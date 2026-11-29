@@ -942,7 +942,7 @@ export const practice: TopicPractice = {
           question:
             "A beaker contains a mixture of insoluble sand, water, dissolved ethanol (b.p. 78 °C) and dissolved sodium chloride. Describe a three-step physical separation sequence to isolate pure sand, pure liquid ethanol and dry solid sodium chloride, naming the physical property exploited at each step.",
           modelAnswer:
-            "First, perform filtration to trap the insoluble sand as residue on filter paper while the aqueous ethanol–salt filtrate passes through, exploiting differences in solubility and particle size. Second, perform fractional distillation on the filtrate to collect pure ethanol at 78 °C before water (100 °C), exploiting the difference in boiling points of miscible liquids. Third, evaporate and crystallize the remaining aqueous sodium chloride solution to obtain dry solid NaCl, exploiting the difference in volatility between water and the non-volatile ionic salt.",
+            "First, perform filtration to trap the insoluble sand as residue on filter paper while the aqueous ethanol–salt filtrate passes through, exploiting differences in solubility and particle size. Second, perform fractional distillation on the filtrate to collect ethanol at about 78 °C before water (100 °C) (in practice an azeotrope limits the distillate to about 96% ethanol), exploiting the difference in boiling points of miscible liquids. Third, evaporate and crystallize the remaining aqueous sodium chloride solution to obtain dry solid NaCl, exploiting the difference in volatility between water and the non-volatile ionic salt.",
           markScheme: [
             {
               point: "Step 1: Filtration to separate insoluble sand (exploits solubility / particle size).",

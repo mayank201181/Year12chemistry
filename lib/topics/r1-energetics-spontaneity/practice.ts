@@ -76,7 +76,7 @@ export const practice: TopicPractice = {
         "Total mass: m = 50.0 + 50.0 = 100.0 g.",
         "{{q = 100.0 * 4.18 * 6.8 = 2842.4}} J = 2.8424 kJ.",
         "Moles of water formed: {{n = 0.0500 * 1.00 = 0.0500}} mol.",
-        "{{ΔH = -2.8424 / 0.0500 = -56.85}} ≈ **−56.8 kJ mol⁻¹**.",
+        "{{ΔH = -2.8424 / 0.0500 = -56.848}} ≈ **−56.8 kJ mol⁻¹**.",
       ],
       commonError: "Using 50.0 g instead of 100.0 g or dropping the negative sign.",
     },
@@ -614,7 +614,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "• Complete combustion (excess oxygen): 2C₈H₁₈(l) + 25O₂(g) → 16CO₂(g) + 18H₂O(l) (or C₈H₁₈ + 12.5O₂ → 8CO₂ + 9H₂O), releasing maximum thermal energy.\n" +
             "• Incomplete combustion (limited oxygen): 2C₈H₁₈(l) + 17O₂(g) → 16CO(g) + 18H₂O(l) (or forming solid soot C(s)), releasing less energy per mole.\n" +
-            "• Hazards: CO is a toxic gas that binds irreversibly to haemoglobin to form carboxyhaemoglobin, starving tissues of oxygen, while fine carbon soot particulates trigger respiratory/cardiovascular illness and atmospheric haze.",
+            "• Hazards: CO is a toxic gas that binds strongly (about 200 times more tightly than O₂, and only slowly reversibly) to haemoglobin to form carboxyhaemoglobin, starving tissues of oxygen, while fine carbon soot particulates trigger respiratory/cardiovascular illness and atmospheric haze.",
           markScheme: [
             { point: "Balanced complete combustion equation for octane (C₈H₁₈ + 12.5O₂ → 8CO₂ + 9H₂O or doubled).", keywords: ["8co", "16co", "9h", "18h"] },
             { point: "Balanced incomplete combustion equation producing CO (e.g. 2C₈H₁₈ + 17O₂ → 16CO + 18H₂O or C₈H₁₈ + 8.5O₂ → 8CO + 9H₂O).", keywords: ["17o", "8.5o", "limited oxygen"] },
@@ -776,7 +776,7 @@ export const practice: TopicPractice = {
           strategy: "Coulomb scaling & covalent polarisation",
           marks: 4,
           question:
-            "Explain why (a) `ΔH_lat⊖(MgO)` (`+3791 kJ mol⁻¹`) is more than four times larger than `ΔH_lat⊖(NaF)` (`+930 kJ mol⁻¹`), and (b) the experimental Born–Haber `ΔH_lat⊖` of `AgBr` (`+905 kJ mol⁻¹`) is significantly larger than the theoretical value from a purely ionic model (`+830 kJ mol⁻¹`), whereas `NaCl` matches within 1%.",
+            "Explain why (a) `ΔH_lat⊖(MgO)` (`+3791 kJ mol⁻¹`) is more than four times larger than `ΔH_lat⊖(NaF)` (`+930 kJ mol⁻¹`), and (b) the experimental Born–Haber `ΔH_lat⊖` of `AgBr` (`+905 kJ mol⁻¹`) is significantly larger than the theoretical value from a purely ionic model (`+830 kJ mol⁻¹`), whereas `NaCl` agrees closely.",
           hints: [
             "For (a), compare both ionic charge product (2×2 = 4 vs 1×1 = 1) and ionic radii (Mg²⁺ < Na⁺).",
             "For (b), explain how Ag⁺ polarises the large Br⁻ electron cloud to create covalent character.",

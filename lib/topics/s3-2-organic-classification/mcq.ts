@@ -904,7 +904,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "First compare the **atomic number (`Z`)** of the single atom directly attached to the `C=C` carbon: `Br (35) > O (8) > C (6)`.",
+          "First compare the **atomic number (`Z`)** of the single atom directly attached to the stereocentre: `Br (35) > O (8) > C (6)`.",
           "Break the tie between `−CHO` and `−CH₂OH`: double-bonded `C=O` counts as bonded to `(O, O, H)`, whereas `−CH₂OH` is bonded to `(O, H, H)`.",
         ],
         explanation:
@@ -1029,11 +1029,11 @@ export const mcqPapers: Paper[] = [
         options: ["2 stereoisomers", "3 stereoisomers", "6 stereoisomers", "4 stereoisomers"],
         answerIndex: 3,
         hints: [
-          "Check C2=C3 for E/Z isomerism: C-2 has `(H, CH₃)` and C-3 has `(H, CH(OH)C₂H₅)` → 2 options (`E` or `Z`).",
-          "Check C-4 for chirality: C-4 has `(H, OH, C₂H₅, CH=CHCH₃)` → 2 options (`+` or `−`). Multiply the independent choices!",
+          "Check C4=C5 for E/Z isomerism: C-5 has `(H, CH₃)` and C-4 has `(H, CH(OH)C₂H₅)` → 2 options (`E` or `Z`).",
+          "Check C-3 for chirality: C-3 has `(H, OH, C₂H₅, CH=CHCH₃)` → 2 options (`+` or `−`). Multiply the independent choices!",
         ],
         explanation:
-          "`hex-2-en-4-ol` contains one E/Z double bond (`m = 1`) and one chiral carbon (`n = 1`), with no internal symmetry: total stereoisomers = `2^(1+1) = 4` (`(E,+), (E,−), (Z,+), (Z,−)`).",
+          "`hex-4-en-3-ol` contains one E/Z double bond (`m = 1`) and one chiral carbon (`n = 1`), with no internal symmetry: total stereoisomers = `2^(1+1) = 4` (`(E,+), (E,−), (Z,+), (Z,−)`).",
       },
       {
         id: "s3-2-organic-classification-m3-q08",
@@ -2241,12 +2241,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Butanoic acid, `CH₃CH₂CH₂COOH`",
           "Methyl propanoate, `CH₃CH₂COOCH₃`",
-          "Propyl methanoate, `HCOOCH₂CH₂CH₃`",
+          "2-methylpropanoic acid, `(CH₃)₂CHCOOH`",
           "Ethyl ethanoate, `CH₃COOCH₂CH₃`",
         ],
         answerIndex: 3,
         hints: [
-          "Sharp `1740 cm⁻¹` with NO broad `O−H` (`2500–3600 cm⁻¹`) rules out `butanoic acid`, leaving esters.",
+          "Sharp `1740 cm⁻¹` with NO broad `O−H` (`2500–3600 cm⁻¹`) rules out any carboxylic acid, leaving esters.",
           "Check which ester splits across `C(=O)−O` into `m/z = 43` (`CH₃CO⁺`) and `m/z = 45` (`C₂H₅O⁺`) (`43 + 45 = 88`)!",
         ],
         explanation:

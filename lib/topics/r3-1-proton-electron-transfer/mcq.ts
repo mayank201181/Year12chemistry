@@ -633,7 +633,7 @@ export const mcqPapers: Paper[] = [
           "Substitute into ΔG⊖ = −n F E⊖_cell and divide by 1000 to convert J mol⁻¹ to kJ mol⁻¹.",
         ],
         explanation:
-          "E⊖_cell = +0.34 − (−2.37) = +2.71 V and n = 2. Thus ΔG⊖ = −2 × 96 500 × 2.71 = −523 030 J mol⁻¹ = −523 kJ mol⁻¹. Using n = 1 gives −262 kJ mol⁻¹, and adding rather than subtracting −2.37 V gives −392 kJ mol⁻¹.",
+          "E⊖_cell = +0.34 − (−2.37) = +2.71 V and n = 2. Thus ΔG⊖ = −2 × 96 500 × 2.71 = −523 030 J mol⁻¹ = −523 kJ mol⁻¹. Using n = 1 gives −262 kJ mol⁻¹, and subtracting the magnitudes (2.37 − 0.34 = 2.03 V) gives −392 kJ mol⁻¹.",
       },
       {
         id: "r3-1-proton-electron-transfer-m2-q10",
@@ -1669,7 +1669,7 @@ export const mcqPapers: Paper[] = [
           "Subtract 0.0100 mol from CH₃COOH (→ 0.0400 mol) and add 0.0100 mol to CH₃COO⁻ (→ 0.0600 mol), then apply Henderson–Hasselbalch.",
         ],
         explanation:
-          "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O converts 0.0100 mol of acid into conjugate base, giving n(CH₃COOH) = 0.0400 mol and n(CH₃COO⁻) = 0.0600 mol. Therefore pH = 4.76 + log₁₀(0.0600 / 0.0400) = 4.76 + 0.176 = 4.94. Swapping the signs to add OH⁻ to HA gives the distractor 4.58.",
+          "CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O converts 0.0100 mol of acid into conjugate base, giving n(CH₃COOH) = 0.0400 mol and n(CH₃COO⁻) = 0.0600 mol. Therefore pH = 4.76 + log₁₀(0.0600 / 0.0400) = 4.76 + 0.176 = 4.94. Inverting the ratio to log₁₀(0.0400 / 0.0600) gives the distractor 4.58.",
       },
       {
         id: "r3-1-proton-electron-transfer-m4-q17",
@@ -1751,7 +1751,7 @@ export const mcqPapers: Paper[] = [
           "Apply [H⁺] ≈ √(K_a × [NH₄⁺]) = √(5.62 × 10⁻¹⁰ × 0.0500), then take −log₁₀[H⁺].",
         ],
         explanation:
-          "Mixing equal volumes halves the salt concentration to [NH₄⁺] = 0.0500 mol dm⁻³. Hydrolysis NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ gives [H⁺] ≈ √(5.62 × 10⁻¹⁰ × 0.0500) = 5.30 × 10⁻⁶ mol dm⁻³, so pH = 5.28. Forgetting to account for dilution to 0.0500 mol dm⁻³ produces the classic trap answer 5.13, while 8.72 is the alkaline equivalence pH of CH₃COOH + NaOH.",
+          "Mixing equal volumes halves the salt concentration to [NH₄⁺] = 0.0500 mol dm⁻³. Hydrolysis NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ gives [H⁺] ≈ √(5.62 × 10⁻¹⁰ × 0.0500) = 5.30 × 10⁻⁶ mol dm⁻³, so pH = 5.28. Forgetting to account for dilution to 0.0500 mol dm⁻³ produces the classic trap answer 5.13, while 8.72 is 14.00 − 5.28, which wrongly treats the calculated value as pOH.",
       },
     ],
   },

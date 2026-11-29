@@ -224,7 +224,7 @@ export const mcqPapers: Paper[] = [
           "Does converting 2 mol H₂O(g) → 2 mol H₂O(l) absorb or release heat?",
         ],
         explanation:
-          "Bond enthalpies apply strictly to gaseous species and calculate ΔH for forming H₂O(g). Under standard conditions (298 K), water is a liquid, and condensing 2 mol H₂O(g) → 2 mol H₂O(l) releases ~88 kJ of additional exothermic enthalpy (accounting for almost the entire 83 kJ mol⁻¹ gap).",
+          "Bond enthalpies apply strictly to gaseous species and calculate ΔH for forming H₂O(g). Under standard conditions (298 K), water is a liquid, and condensing 2 mol H₂O(g) → 2 mol H₂O(l) releases ~88 kJ of additional exothermic enthalpy (more than accounting for the 83 kJ mol⁻¹ gap).",
       },
       {
         id: "r1-energetics-spontaneity-m1-q10",
@@ -513,7 +513,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Excess zinc powder (`2.00 g`) is added to **50.0 cm³** of **0.400 mol dm⁻³** `CuSO₄(aq)` in an insulated cup: `Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)`. The temperature rises by **20.0 °C**. Using `c = 4.18 J g⁻¹ K⁻¹` and density `1.00 g cm⁻³`, what is `ΔH`?",
         options: [
-          "−136 kJ mol⁻¹",
+          "−137 kJ mol⁻¹",
           "−209 kJ mol⁻¹",
           "+209 kJ mol⁻¹",
           "−418 kJ mol⁻¹",
@@ -524,7 +524,7 @@ export const mcqPapers: Paper[] = [
           "Compute q = 50.0 × 4.18 × 20.0 (in kJ) and divide by n(CuSO₄) = 0.0500 × 0.400.",
         ],
         explanation:
-          "n(CuSO₄) = 0.0500 × 0.400 = 0.0200 mol (limiting). Heat absorbed by the 50.0 g aqueous solution: q = 50.0 × 4.18 × 20.0 = 4180 J = 4.18 kJ. Exothermic rise gives ΔH = −4.18 / 0.0200 = −209 kJ mol⁻¹. Dividing by moles of excess Zn (0.0306 mol) wrongly gives −136 kJ mol⁻¹.",
+          "n(CuSO₄) = 0.0500 × 0.400 = 0.0200 mol (limiting). Heat absorbed by the 50.0 g aqueous solution: q = 50.0 × 4.18 × 20.0 = 4180 J = 4.18 kJ. Exothermic rise gives ΔH = −4.18 / 0.0200 = −209 kJ mol⁻¹. Dividing by moles of excess Zn (0.0306 mol) wrongly gives −137 kJ mol⁻¹.",
       },
       {
         id: "r1-energetics-spontaneity-m2-q02",
@@ -1184,7 +1184,7 @@ export const mcqPapers: Paper[] = [
           "Ensure both ΔH and ΔS use the same energy unit: 131 kJ mol⁻¹ / 0.134 kJ K⁻¹ mol⁻¹.",
         ],
         explanation:
-          "At the crossover temperature, ΔG = 0 ⇒ T = ΔH / ΔS = 131 / 0.134 = 977.6 ≈ 978 K. Forgetting to convert J to kJ produces 0.978 K, and inverting ΔS/ΔH gives 1023 K.",
+          "At the crossover temperature, ΔG = 0 ⇒ T = ΔH / ΔS = 131 / 0.134 = 977.6 ≈ 978 K. Forgetting to convert J to kJ produces 0.978 K, and inverting the ratio (134 / 131 = 1.023) then multiplying by 1000 gives 1023 K.",
       },
       {
         id: "r1-energetics-spontaneity-m3-q09",
@@ -1428,7 +1428,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "entropy-gibbs-spontaneity-hl",
         strategy: "Hydration-shell ordering and negative ΔS_sol",
         question:
-          "Dissolving solid `MgCl₂(s)` in water produces a slightly **negative** entropy of solution (`ΔS_sol⊖ < 0`), whereas dissolving `NaCl(s)` has `ΔS_sol⊖ > 0`. What best explains why `ΔS_sol⊖(MgCl₂)` is negative?",
+          "Dissolving solid `MgCl₂(s)` in water produces a **negative** entropy of solution (`ΔS_sol⊖ < 0`), whereas dissolving `NaCl(s)` has `ΔS_sol⊖ > 0`. What best explains why `ΔS_sol⊖(MgCl₂)` is negative?",
         options: [
           "MgCl₂(s) dissolves endothermically, so the surrounding water molecules lose kinetic energy and slow down.",
           "MgCl₂(s) releases fewer aqueous ions per mole of crystal dissolved than NaCl(s) releases.",

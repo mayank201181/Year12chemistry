@@ -175,7 +175,7 @@ export const morePapers: Paper[] = [
         question:
           "At 298 K, a `0.200 mol dm⁻³` aqueous solution of an unknown weak monoprotic acid `HA(aq)` has a measured pH of `3.10`. Calculate (a) `[H⁺]`, (b) the percentage dissociation of `HA`, (c) `K_a` and `pK_a` of `HA`, and (d) state whether the small-x approximation is justified.",
         modelAnswer:
-          "First convert pH to hydrogen ion concentration: [H⁺] = 10^(−3.10) = 7.94 × 10⁻⁴ mol dm⁻³ (which equals [A⁻] from 1 : 1 dissociation). Second, percentage dissociation = (7.94 × 10⁻⁴ / 0.200) × 100% = 0.40%. Because 0.40% is well below the 5% threshold, [HA]_eq ≈ 0.200 mol dm⁻³ and the small-x approximation is fully justified. Substituting into K_a = [H⁺][A⁻] / [HA] gives K_a = (7.94 × 10⁻⁴)² / 0.200 = 3.16 × 10⁻⁶, and taking −log₁₀(3.16 × 10⁻⁶) yields pK_a = 5.50.",
+          "First convert pH to hydrogen ion concentration: [H⁺] = 10^(−3.10) = 7.94 × 10⁻⁴ mol dm⁻³ (which equals [A⁻] from 1 : 1 dissociation). Second, percentage dissociation = (7.94 × 10⁻⁴ / 0.200) × 100% = 0.40%. Because 0.40% is well below the 5% threshold, [HA]_eq ≈ 0.200 mol dm⁻³ and the small-x approximation is fully justified. Substituting into K_a = [H⁺][A⁻] / [HA] gives K_a = (7.94 × 10⁻⁴)² / 0.200 = 3.15 × 10⁻⁶, and taking −log₁₀(3.15 × 10⁻⁶) yields pK_a = 5.50.",
         markScheme: [
           {
             point: "Calculates [H⁺] = 10^(−3.10) = 7.94 × 10⁻⁴ mol dm⁻³ (with [A⁻] = [H⁺]).",
@@ -190,8 +190,8 @@ export const morePapers: Paper[] = [
             keywords: ["below the 5%", "5% threshold", "fully justified", "less than 5%"],
           },
           {
-            point: "Computes K_a = 3.16 × 10⁻⁶ (accept 3.17 × 10⁻⁶) and pK_a = 5.50.",
-            keywords: ["3.16", "5.50", "3.17"],
+            point: "Computes K_a = 3.15 × 10⁻⁶ (accept 3.16–3.17 × 10⁻⁶) and pK_a = 5.50.",
+            keywords: ["3.15", "3.16", "5.50", "3.17"],
           },
         ],
         markbands: [

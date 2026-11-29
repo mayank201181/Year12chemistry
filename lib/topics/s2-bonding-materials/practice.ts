@@ -313,7 +313,7 @@ export const practice: TopicPractice = {
           guideRef: "ionic-metallic-bonding",
           marks: 3,
           question:
-            "Calcium oxide (CaO, mp 2613 °C) and potassium chloride (KCl, mp 770 °C) both adopt the rock-salt crystal lattice with comparable inter-ionic distances. Explain why CaO has a much higher melting point than KCl.",
+            "Calcium oxide (CaO, mp 2613 °C) and potassium chloride (KCl, mp 770 °C) both adopt the rock-salt crystal lattice. Explain why CaO has a much higher melting point than KCl.",
           hints: [
             "State the exact charges on the ions in CaO versus KCl.",
             "Link ionic charge (and smaller ionic radii of Ca²⁺ and O²⁻) to stronger electrostatic attraction and higher lattice enthalpy.",
@@ -996,7 +996,7 @@ export const practice: TopicPractice = {
             "Write Step 1 (NO• + O₃ → ...) and Step 2 (NO₂• + O• → ...) ensuring NO• is regenerated.",
           ],
           modelAnswer:
-            "O₂ contains a localized double bond with a bond order of 2.0, whereas ozone (O₃) is a resonance hybrid with delocalized π electrons giving two equal O–O bonds of bond order 1.5. Because O₃ has weaker O–O bonds than O₂, less photon energy is needed to dissociate O₃; since photon energy is inversely proportional to wavelength (E = hc/λ), O₃ absorbs lower-energy, longer-wavelength UV-B radiation (<330 nm vs <242 nm for O₂). Nitrogen monoxide radicals catalytically destroy ozone in two steps: Step 1: NO• + O₃ → NO₂• + O₂; Step 2: NO₂• + O• → NO• + O₂ (overall: O₃ + O• → 2 O₂, regenerating the NO• catalyst).",
+            "O₂ contains a localized double bond with a bond order of 2.0, whereas ozone (O₃) is a resonance hybrid with delocalized π electrons giving two equal O–O bonds of bond order 1.5. Because O₃ has weaker O–O bonds than O₂, less photon energy is needed to dissociate O₃; since photon energy is inversely proportional to wavelength (E = hc/λ), O₃ absorbs lower-energy, longer-wavelength UV radiation, including UV-B (<330 nm vs <242 nm for O₂). Nitrogen monoxide radicals catalytically destroy ozone in two steps: Step 1: NO• + O₃ → NO₂• + O₂; Step 2: NO₂• + O• → NO• + O₂ (overall: O₃ + O• → 2 O₂, regenerating the NO• catalyst).",
           markScheme: [
             {
               point: "O₂ has bond order 2.0 (double bond) whereas O₃ has delocalized bonding with bond order 1.5.",
@@ -1563,7 +1563,7 @@ export const practice: TopicPractice = {
       guideRef: "ionic-metallic-bonding",
       question:
         "According to Coulomb's law, electrostatic lattice energy scales approximately with the charge-to-distance ratio {{|q_+ * q_-| / r_0}}, where {{r_0 = r_+ + r_-}} is the inter-ionic distance. Given {{r_0(\"MgO\") = 210}} pm and {{r_0(\"NaCl\") = 282}} pm, calculate the ratio {{(|q_+ * q_-| / r_0)_\"MgO\" / (|q_+ * q_-| / r_0)_\"NaCl\"}} to **2 significant figures**.",
-      answer: { type: "number", value: 5.4, tolerance: 0.15, display: "5.4" },
+      answer: { type: "number", value: 5.4, tolerance: 0.05, display: "5.4" },
       traps: [
         {
           spec: { type: "number", value: 4, tolerance: 0.05 },
@@ -1728,14 +1728,14 @@ export const practice: TopicPractice = {
       guideRef: "covalent-vsepr-imfs",
       marks: 5,
       question:
-        "Four unknown solids (A, B, C, and D) were tested in the laboratory with the results below:\n\n| Solid | Melting / Sublimation Point | Solubility | Mechanical Behaviour | Conductivity (Solid / Molten) |\n|---|---|---|---|---|\n| A | 801 °C (mp) | Soluble in water | Brittle | Insulator / High |\n| B | 1713 °C (mp) | Insoluble in water & hexane | Hard, brittle | Insulator / Insulator |\n| C | 660 °C (mp) | Insoluble in water & hexane | Malleable | High / High |\n| D | 114 °C (sublimes) | Soluble in hexane | Soft, flaky | Insulator / Insulator |\n\nDeduce the **structure and bonding model** of each solid (A–D) and justify your assignments using the experimental evidence.",
+        "Four unknown solids (A, B, C, and D) were tested in the laboratory with the results below:\n\n| Solid | Melting / Sublimation Point | Solubility | Mechanical Behaviour | Conductivity (Solid / Molten) |\n|---|---|---|---|---|\n| A | 801 °C (mp) | Soluble in water | Brittle | Insulator / High |\n| B | 1713 °C (mp) | Insoluble in water & hexane | Hard, brittle | Insulator / Insulator |\n| C | 660 °C (mp) | Insoluble in water & hexane | Malleable | High / High |\n| D | 114 °C (mp; sublimes on gentle warming) | Soluble in hexane | Soft, flaky | Insulator / Insulator |\n\nDeduce the **structure and bonding model** of each solid (A–D) and justify your assignments using the experimental evidence.",
       hints: [
         "Match conductivity first: High solid + molten = metallic; Insulator solid + High molten = ionic; Insulator both = covalent (network vs molecular).",
         "Separate covalent network (B: 1713 °C, hard, insoluble) from molecular covalent (D: 114 °C, soft, soluble in non-polar hexane).",
         "Make sure your justification explicitly connects each physical property (mp, conductivity, solubility, brittleness/malleability) to the microscopic particles and forces.",
       ],
       modelAnswer:
-        "Solid A is a **giant ionic lattice** (e.g. NaCl): strong electrostatic attractions between oppositely charged ions give a high melting point (801 °C) and brittleness (shifted layers align like charges), ions are fixed in the solid (insulator) but become mobile when molten (high conductivity), and polar water hydrates the ions. Solid B is a **giant covalent network** (e.g. SiO₂): strong directional covalent bonds throughout a 3D lattice explain its very high melting point (1713 °C), hardness, insolubility, and lack of mobile charge carriers in both solid and molten states. Solid C is a **metallic lattice** (e.g. Al): cations attracted non-directionally to a sea of delocalized valence electrons explain high conductivity in both solid and molten states, malleability, insolubility, and moderately high melting point. Solid D is a **non-polar molecular covalent solid** (e.g. I₂): discrete neutral molecules held together only by weak London dispersion forces explain its low sublimation point (114 °C), softness, solubility in non-polar hexane, and absence of mobile charge carriers.",
+        "Solid A is a **giant ionic lattice** (e.g. NaCl): strong electrostatic attractions between oppositely charged ions give a high melting point (801 °C) and brittleness (shifted layers align like charges), ions are fixed in the solid (insulator) but become mobile when molten (high conductivity), and polar water hydrates the ions. Solid B is a **giant covalent network** (e.g. SiO₂): strong directional covalent bonds throughout a 3D lattice explain its very high melting point (1713 °C), hardness, insolubility, and lack of mobile charge carriers in both solid and molten states. Solid C is a **metallic lattice** (e.g. Al): cations attracted non-directionally to a sea of delocalized valence electrons explain high conductivity in both solid and molten states, malleability, insolubility, and moderately high melting point. Solid D is a **non-polar molecular covalent solid** (e.g. I₂): discrete neutral molecules held together only by weak London dispersion forces explain its low melting point (114 °C) and ready sublimation, softness, solubility in non-polar hexane, and absence of mobile charge carriers.",
       markScheme: [
         {
           point: "Solid A = giant ionic lattice justified by high mp, brittleness, water solubility, and solid insulator → molten mobile-ion conductor.",
@@ -1750,7 +1750,7 @@ export const practice: TopicPractice = {
           keywords: ["metallic", "delocalized", "delocalised", "non-directional"],
         },
         {
-          point: "Solid D = non-polar molecular covalent solid justified by low sublimation point (114 °C), softness, and hexane solubility via weak London dispersion forces.",
+          point: "Solid D = non-polar molecular covalent solid justified by low melting point (114 °C), softness, and hexane solubility via weak London dispersion forces.",
           keywords: ["molecular covalent", "london dispersion", "discrete", "hexane"],
         },
         {

@@ -118,7 +118,7 @@ export const guide: TopicGuide = {
             "Temperature change: ΔT = 28.2 − 21.4 = +6.8 °C = +6.8 K.",
             "Heat absorbed by solution: q = m c ΔT = 100.0 × 4.18 × 6.8 = 2842.4 J = 2.8424 kJ.",
             "Identify the limiting reactant: n(HCl) = 0.0500 × 1.00 = 0.0500 mol; n(NaOH) = 0.0500 × 1.20 = 0.0600 mol. HCl is limiting, so n(H₂O formed) = 0.0500 mol.",
-            "Molar enthalpy of neutralisation (temperature rose ⇒ exothermic ⇒ negative sign): {{ΔH = -2.8424 / 0.0500 = -56.85}} kJ mol⁻¹ ≈ −56.8 kJ mol⁻¹ (3 s.f.; or −57 kJ mol⁻¹ to 2 s.f. matching ΔT = 6.8 °C).",
+            "Molar enthalpy of neutralisation (temperature rose ⇒ exothermic ⇒ negative sign): {{ΔH = -2.8424 / 0.0500 = -56.848}} kJ mol⁻¹ ≈ −56.8 kJ mol⁻¹ (3 s.f.; or −57 kJ mol⁻¹ to 2 s.f. matching ΔT = 6.8 °C).",
           ],
           answer: "−56.8 kJ mol⁻¹ (or −57 kJ mol⁻¹ to 2 s.f.)",
           yourTurn: {

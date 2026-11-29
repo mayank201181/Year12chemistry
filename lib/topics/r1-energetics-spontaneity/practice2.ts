@@ -425,7 +425,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "(a) CO₂ per MJ: Burning 1 mol of C(s) produces 1 mol CO₂ and 394 kJ, emitting 1000 / 394 = 2.54 mol CO₂ per MJ (112 g CO₂ MJ⁻¹). Burning 1 mol of CH₄(g) produces 1 mol CO₂ and 891 kJ, emitting only 1000 / 891 = 1.12 mol CO₂ per MJ (49.4 g CO₂ MJ⁻¹) — less than half as much. Methane's high 4 : 1 H : C ratio means a large share of exothermic energy comes from forming 2 mol H₂O without emitting extra carbon.\n" +
           "(b) Carbon cycle: Both coal and natural gas are non-renewable fossil fuels that release ancient sequestered carbon, raising net atmospheric CO₂. Biodiesel is a renewable biofuel whose combustion returns CO₂ recently absorbed by crops during photosynthesis, bringing it closer to carbon neutrality.\n" +
-          "(c) Incomplete combustion: Limited oxygen in any of these fuels produces toxic carbon monoxide (CO, which binds irreversibly to haemoglobin) and particulate carbon soot (causing respiratory harm and haze) while lowering energy output.\n" +
+          "(c) Incomplete combustion: Limited oxygen in any of these fuels produces toxic carbon monoxide (CO, which binds far more strongly than O₂ to haemoglobin) and particulate carbon soot (causing respiratory harm and haze) while lowering energy output.\n" +
           "(d) Biodiesel trade-offs: Large-scale biodiesel competes with food crops for arable land and water, risks deforestation, and still incurs lifecycle fossil emissions from fertilisers, harvesting, and transesterification.\n" +
           "(e) Overall judgement: Natural gas offers an immediate >50% reduction in CO₂ per MJ over coal as a transition fuel, while sustainably sourced biodiesel (e.g. from waste cooking oils rather than food crops) reduces net fossil carbon without worsening land-use conflict.",
         markScheme: [
@@ -651,7 +651,7 @@ export const morePapers: Paper[] = [
         strategy: "Coulomb's law lattice trends and covalent polarisation",
         marks: 4,
         question:
-          "Compare the lattice enthalpies of **LiF** (`+1049 kJ mol⁻¹`), **NaF** (`+930 kJ mol⁻¹`), and **MgF₂** (`+2961 kJ mol⁻¹`) using ionic charge and ionic radius. Then explain why the experimental Born–Haber `ΔH_lat⊖` of **AgCl** (`+916 kJ mol⁻¹`) exceeds its theoretical purely ionic value (`+833 kJ mol⁻¹`) by `+83 kJ mol⁻¹`, whereas **NaCl** agrees within 1%.",
+          "Compare the lattice enthalpies of **LiF** (`+1049 kJ mol⁻¹`), **NaF** (`+930 kJ mol⁻¹`), and **MgF₂** (`+2961 kJ mol⁻¹`) using ionic charge and ionic radius. Then explain why the experimental Born–Haber `ΔH_lat⊖` of **AgCl** (`+916 kJ mol⁻¹`) exceeds its theoretical purely ionic value (`+833 kJ mol⁻¹`) by `+83 kJ mol⁻¹`, whereas **NaCl** agrees closely.",
         hints: [
           "Apply Coulomb's law ΔH_lat ∝ (q₊ × q₋) / (r₊ + r₋): compare LiF vs NaF (radius only) and NaF vs MgF₂ (charge AND radius).",
           "Link the +83 kJ mol⁻¹ excess in AgCl to cation polarising power distorting the Cl⁻ electron cloud (covalent character).",
@@ -903,7 +903,7 @@ export const morePapers: Paper[] = [
           "Anhydrous **magnesium sulfate** (`MgSO₄(s)`, `ΔH_sol⊖ = −91 kJ mol⁻¹`) is used in instant hot packs, whereas **ammonium chloride** (`NH₄Cl(s)`, `ΔH_sol⊖ = +15 kJ mol⁻¹`) is used in instant cold packs. Both salts dissolve spontaneously in water at `298 K`.\n\n" +
           "Evaluate the full thermodynamics of both dissolution processes by analysing:\n" +
           "(a) the solution cycle `ΔH_sol⊖ = ΔH_lat⊖ + ΣΔH_hyd⊖` and why `Mg²⁺` makes `MgSO₄` strongly exothermic whereas `NH₄Cl` is endothermic,\n" +
-          "(b) why `ΔS_sol⊖` is positive for `NH₄Cl` yet slightly **negative** for `MgSO₄`,\n" +
+          "(b) why `ΔS_sol⊖` is positive for `NH₄Cl` yet **negative** for `MgSO₄`,\n" +
           "(c) how `ΔG_sol⊖ = ΔH_sol⊖ − TΔS_sol⊖` explains spontaneity for **both** salts at `298 K`, and\n" +
           "(d) how raising the temperature of the water alters the thermodynamic spontaneity (`ΔG_sol`) of each salt.",
         hints: [

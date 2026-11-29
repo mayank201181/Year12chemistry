@@ -71,7 +71,7 @@ export const mcqPapers: Paper[] = [
           "In solid ionic crystals, ions are locked in fixed lattice positions, whereas melting releases them to migrate.",
         ],
         explanation:
-          "Solid KBr locks K⁺ and Br⁻ in fixed lattice sites so it does not conduct electricity; melting frees the ions to migrate toward electrodes. Solid copper conducts via its sea of delocalized valence electrons while its Cu²⁺ cations remain in lattice positions. Molten salts never conduct via delocalized electrons.",
+          "Solid KBr locks K⁺ and Br⁻ in fixed lattice sites so it does not conduct electricity; melting frees the ions to migrate toward electrodes. Solid copper conducts via its sea of delocalized valence electrons while its copper cations remain in lattice positions. Molten salts never conduct via delocalized electrons.",
       },
       {
         id: "s2-bonding-materials-m1-q04",
@@ -582,7 +582,7 @@ export const mcqPapers: Paper[] = [
           "After bonding S to both O atoms and completing outer octets, 1 lone pair remains on S — giving 3 electron domains total.",
         ],
         explanation:
-          "Sulfur in SO₂ has 2 bonding domains (to the two O atoms) plus 1 lone pair = 3 electron domains. Thus its electron domain geometry is trigonal planar, its molecular geometry is bent (V-shaped), and LP–BP repulsion compresses the O−S−O angle slightly below 120° to ~117° (actually 119°). Confusing SO₂ with H₂O (4 domains) gives the wrong 104.5° choice.",
+          "Sulfur in SO₂ has 2 bonding domains (to the two O atoms) plus 1 lone pair = 3 electron domains. Thus its electron domain geometry is trigonal planar, its molecular geometry is bent (V-shaped), and LP–BP repulsion compresses the O−S−O angle slightly below 120° (~117° by VSEPR estimate; measured about 119°). Confusing SO₂ with H₂O (4 domains) gives the wrong 104.5° choice.",
       },
       {
         id: "s2-bonding-materials-m2-q07",
@@ -1049,7 +1049,7 @@ export const mcqPapers: Paper[] = [
           "Substitute carefully: carbon FC = 4 − 2 − 3 and oxygen FC = 6 − 2 − 3.",
         ],
         explanation:
-          "For carbon: FC = 4 − 2 − 3 = −1. For oxygen: FC = 6 − 2 − 3 = +1 (sum = −1 + 1 = 0 ✓). This unexpected negative formal charge on C helps explain why CO has an unusually tiny dipole moment and coordinates to transition metals via its carbon atom! Reversing the signs confuses oxidation state (+2, −2) with formal charge.",
+          "For carbon: FC = 4 − 2 − 3 = −1. For oxygen: FC = 6 − 2 − 3 = +1 (sum = −1 + 1 = 0 ✓). This unexpected negative formal charge on C helps explain why CO has an unusually tiny dipole moment and coordinates to transition metals via its carbon atom! Reversing the signs (C = +1, O = −1) wrongly follows electronegativity intuition, while C = +2, O = −2 confuses oxidation state with formal charge.",
       },
       {
         id: "s2-bonding-materials-m3-q07",
@@ -1118,7 +1118,7 @@ export const mcqPapers: Paper[] = [
           "Compare the O–O bond order in O₂ (double bond, BO = 2.0) versus resonant O₃ (BO = 1.5).",
         ],
         explanation:
-          "In O₃, delocalized π bonding yields two identical O–O bonds of bond order 1.5 (weaker than the bond order 2.0 double bond in O₂). Breaking a weaker bond requires lower photon energy E = hc/λ, which corresponds to **longer-wavelength** UV-B radiation (240–330 nm).",
+          "In O₃, delocalized π bonding yields two identical O–O bonds of bond order 1.5 (weaker than the bond order 2.0 double bond in O₂). Breaking a weaker bond requires lower photon energy E = hc/λ, which corresponds to **longer-wavelength** UV radiation (about 240–330 nm, spanning part of UV-C and UV-B).",
       },
       {
         id: "s2-bonding-materials-m3-q10",
@@ -1464,7 +1464,7 @@ export const mcqPapers: Paper[] = [
           "Ask what happens when actual cations and anions physically reach oppositely charged electrodes.",
         ],
         explanation:
-          "In copper, only delocalized electrons drift through a stationary Cu²⁺ lattice, so the wire remains chemically unchanged. In molten PbBr₂, entire Pb²⁺ cations and Br⁻ anions migrate to the cathode and anode where they undergo redox discharge (electrolysis), chemically decomposing the salt. Claiming molten PbBr₂ conducts via free electrons is a major IB misconception.",
+          "In copper, only delocalized electrons drift through a stationary lattice of copper cations, so the wire remains chemically unchanged. In molten PbBr₂, entire Pb²⁺ cations and Br⁻ anions migrate to the cathode and anode where they undergo redox discharge (electrolysis), chemically decomposing the salt. Claiming molten PbBr₂ conducts via free electrons is a major IB misconception.",
       },
       {
         id: "s2-bonding-materials-m4-q05",
@@ -2367,11 +2367,11 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "expanded-octets-hybridization-hl",
         question:
-          "Iodine pentafluoride (`IF₅`) adopts a square pyramidal molecular geometry in which the `F_axial−I−F_equatorial` bond angle is approximately `85°` rather than `90°`. Why is this angle compressed below `90°`?",
+          "Iodine pentafluoride (`IF₅`) adopts a square pyramidal molecular geometry in which the `F_axial−I−F_equatorial` bond angle is approximately `82°` rather than `90°`. Why is this angle compressed below `90°`?",
         options: [
           "Iodine's axial F atom forms a triple bond that pulls the four equatorial fluorine atoms upward.",
           "Stronger lone pair–bonding pair repulsion from iodine's single lone pair pushes the four equatorial I−F bonds slightly toward the axial bond.",
-          "Five bonding domains around iodine adopt a trigonal bipyramid whose ideal angle is naturally 85°.",
+          "Five bonding domains around iodine adopt a trigonal bipyramid whose ideal angle is naturally 82°.",
           "Intermolecular hydrogen bonds between neighbouring IF₅ molecules distort the axial iodine–fluorine bond inward.",
         ],
         answerIndex: 1,
@@ -2380,7 +2380,7 @@ export const mcqPapers: Paper[] = [
           "Recall how LP–BP repulsion compares with BP–BP repulsion in an octahedral domain framework.",
         ],
         explanation:
-          "IF₅ has 6 electron domains (5 BP, 1 LP) in an octahedral arrangement. Because the lone pair opposite the axial F atom spreads wider than a bonding pair (LP–BP > BP–BP), it repels the four equatorial I−F bonding pairs slightly away from itself and toward the axial F, compressing the F_axial−I−F_equatorial angle from 90° to ~85°. Assuming IF₅ has only 5 domains overlooks the lone pair on iodine.",
+          "IF₅ has 6 electron domains (5 BP, 1 LP) in an octahedral arrangement. Because the lone pair opposite the axial F atom spreads wider than a bonding pair (LP–BP > BP–BP), it repels the four equatorial I−F bonding pairs slightly away from itself and toward the axial F, compressing the F_axial−I−F_equatorial angle from 90° to ~82°. Assuming IF₅ has only 5 domains overlooks the lone pair on iodine.",
       },
       {
         id: "s2-bonding-materials-m6-q05",
@@ -2403,7 +2403,7 @@ export const mcqPapers: Paper[] = [
           "Three Br−F bonds and 9 lone pairs on the three F atoms use 24 e⁻, leaving 2 lone pairs on Br → 5 electron domains (3 BP, 2 LP).",
         ],
         explanation:
-          "Bromine in BrF₃ has 3 bonding pairs and 2 lone pairs = 5 electron domains (trigonal bipyramidal electron domain geometry). Both lone pairs take equatorial sites, leaving a **T-shaped** molecular geometry (F−Br−F ≈ 87.5°) whose asymmetric Br−F dipoles do not cancel (**polar**). Selecting trigonal pyramidal forgets the second lone pair on bromine.",
+          "Bromine in BrF₃ has 3 bonding pairs and 2 lone pairs = 5 electron domains (trigonal bipyramidal electron domain geometry). Both lone pairs take equatorial sites, leaving a **T-shaped** molecular geometry (F−Br−F ≈ 86°) whose asymmetric Br−F dipoles do not cancel (**polar**). Selecting trigonal pyramidal forgets the second lone pair on bromine.",
       },
       {
         id: "s2-bonding-materials-m6-q06",
@@ -2559,7 +2559,7 @@ export const mcqPapers: Paper[] = [
           "Find a wavelength that is LONGER than 242 nm (too weak to break O₂) yet SHORTER than 330 nm (energetic enough to break O₃).",
         ],
         explanation:
-          "Because photon energy scales as 1/λ, radiation must have λ > 242 nm to avoid breaking O₂ and λ < 330 nm to provide at least ~364 kJ mol⁻¹ to dissociate O₃. Only 290 nm lies in the UV-B window (242–330 nm). Both 190 nm and 230 nm are energetic enough to dissociate both O₂ and O₃, while 420 nm visible light cannot dissociate either.",
+          "Because photon energy scales as 1/λ, radiation must have λ > 242 nm to avoid breaking O₂ and λ < 330 nm to provide at least ~364 kJ mol⁻¹ to dissociate O₃. Only 290 nm (a UV-B wavelength) lies in the 242–330 nm window. Both 190 nm and 230 nm are energetic enough to dissociate both O₂ and O₃, while 420 nm visible light cannot dissociate either.",
       },
       {
         id: "s2-bonding-materials-m6-q13",

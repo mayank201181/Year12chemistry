@@ -832,7 +832,7 @@ export const mcqPapers: Paper[] = [
           "Eliminate any set containing lone-pair donors like NH₃, H₂O, OH⁻, Cl⁻, or CN⁻.",
         ],
         explanation:
-          "AlCl₃ and BF₃ have incomplete octets (6 valence electrons), Fe³⁺ has vacant d orbitals that accept ligand lone pairs, and NO₂⁺ is a positively charged electrophile — all four are electron-pair acceptors (Lewis acids). Every other list contains at least one Lewis base.",
+          "AlCl₃ and BF₃ have incomplete octets (6 valence electrons), Fe³⁺ has vacant orbitals that accept ligand lone pairs, and NO₂⁺ is a positively charged electrophile — all four are electron-pair acceptors (Lewis acids). Every other list contains at least one Lewis base.",
       },
       {
         id: "r3-2-organic-mechanisms-m2-q15",
@@ -967,16 +967,16 @@ export const mcqPapers: Paper[] = [
         options: [
           "Fluorine atoms are too large to depart cleanly from a primary carbon chain in aqueous solution.",
           "1-fluorobutane forms an unstable tertiary carbocation that immediately reverses back to the reactant.",
-          "The very high C−F bond enthalpy (467 kJ mol⁻¹) creates a prohibitive activation barrier that outweighs bond polarity.",
+          "The very high C−F bond enthalpy (492 kJ mol⁻¹) creates a prohibitive activation barrier that outweighs bond polarity.",
           "The C−F bond is completely non-polar because carbon and fluorine share nearly identical atomic radii.",
         ],
         answerIndex: 2,
         hints: [
-          "Compare C−F bond enthalpy (467 kJ mol⁻¹) with C−I bond enthalpy (228 kJ mol⁻¹).",
+          "Compare C−F bond enthalpy (492 kJ mol⁻¹) with C−I bond enthalpy (228 kJ mol⁻¹).",
           "Does bond polarity or bond strength control the activation energy of C−X cleavage?",
         ],
         explanation:
-          "Although fluorine creates the largest δ⁺ charge on carbon, the C−F bond is exceptionally strong (467 kJ mol⁻¹ vs 228 kJ mol⁻¹ for C−I). Because C−X bond breaking occurs in the rate-determining step, bond enthalpy dominates and makes 1-fluorobutane kinetically inert — reversing this trend by arguing from electronegativity alone is a classic IB misconception.",
+          "Although fluorine creates the largest δ⁺ charge on carbon, the C−F bond is exceptionally strong (492 kJ mol⁻¹ vs 228 kJ mol⁻¹ for C−I). Because C−X bond breaking occurs in the rate-determining step, bond enthalpy dominates and makes 1-fluorobutane kinetically inert — reversing this trend by arguing from electronegativity alone is a classic IB misconception.",
       },
     ],
   },

@@ -271,8 +271,8 @@ export const mcqPapers: Paper[] = [
         options: [
           "`P₄O₁₀(s) + 4H₂O(l) → 4H₂PO₃(aq)`",
           "`P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)`",
-          "`P₄O₁₀(s) + 2H₂O(l) → 4HPO₃(aq)`",
-          "`P₄O₁₀(s) + 6H₂O(l) → 2H₆P₂O₈(aq)`",
+          "`P₄O₁₀(s) + 2H₂O(l) → 2H₃PO₄(aq)`",
+          "`P₄O₁₀(s) + 4H₂O(l) → 4H₃PO₄(aq)`",
         ],
         answerIndex: 1,
         explanation:
@@ -728,7 +728,7 @@ export const mcqPapers: Paper[] = [
           "Electronegativity increases across a period and decreases down a group. Nitrogen (`Period 2, Group 15`, `χ = 3.0`) sits higher up than `S` (`2.6`), `P` (`2.2`), and `Si` (`1.9`), because its smaller atomic radius and minimal core shielding (`2` core electrons) give stronger attraction for bonding electrons.",
         hints: [
           "Compare `N` (Period 2) against Period 3 elements `Si`, `P`, and `S`.",
-          "Remember the top three most electronegative elements in the entire periodic table: `F > O > N ≈ Cl`.",
+          "Remember the most electronegative elements in the entire periodic table: `F > O > Cl > N`.",
         ],
       },
       {
@@ -1036,7 +1036,7 @@ export const mcqPapers: Paper[] = [
           "Only **iron (`Fe`), cobalt (`Co`), and nickel (`Ni`)** among the first-row `d`-block metals form aligned long-range magnetic domains that retain permanent magnetism (**ferromagnetism**) after the external field is removed.",
         hints: [
           "Think of the classic magnetic metals found next to each other in Groups 8, 9, and 10.",
-          "Eliminate diamagnetic `Zn` and purely paramagnetic metals like `Ti` or `Cr`.",
+          "Eliminate diamagnetic `Zn` and non-ferromagnetic metals like `Ti` or `Cr`.",
         ],
       },
       {
@@ -2672,7 +2672,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "In an isolated gaseous transition-metal ion, the electrostatic environment is spherically symmetric, so all five `3d` orbitals (`d_xy, d_xz, d_yz, d_x²−y², d_z²`) have identical energy — they are **degenerate**. It is the directional electric field of approaching **ligands** that removes this degeneracy and splits them by `ΔE`. Thinking `3d` orbitals are already split in a free gaseous ion overlooks why anhydrous salts like white `CuSO₄(s)` only turn blue upon adding water ligands!",
+          "In an isolated gaseous transition-metal ion, the electrostatic environment is spherically symmetric, so all five `3d` orbitals (`d_xy, d_xz, d_yz, d_x²−y², d_z²`) have identical energy — they are **degenerate**. It is the directional electric field of approaching **ligands** that removes this degeneracy and splits them by `ΔE`. Thinking `3d` orbitals are already split in a free gaseous ion overlooks that splitting is caused only by the directional field of surrounding ligands.",
         hints: [
           "What causes `d`-orbital splitting: the metal's own core electrons or approaching external ligands?",
           "Recall the exact IB term for orbitals that share identical energy.",

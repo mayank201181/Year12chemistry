@@ -24,7 +24,7 @@ export const morePapers: Paper[] = [
           "Describe what happens to adjacent charges when one plane of a KBr crystal shifts by half an ion spacing.",
         ],
         modelAnswer:
-          "Copper consists of a regular lattice of positive Cu²⁺ cations surrounded by a sea of delocalized valence electrons. Because this electrostatic attraction is non-directional, layers of cations slide over one another under tension without disrupting metallic bonding, allowing copper to be stretched into wires. In potassium bromide, alternating K⁺ and Br⁻ ions occupy fixed alternating positions; applying a shear impact shifts one plane so like charges align directly opposite each other (K⁺ next to K⁺, Br⁻ next to Br⁻), generating intense electrostatic repulsion that cleaves the crystal cleanly.",
+          "Copper consists of a regular lattice of positive copper cations surrounded by a sea of delocalized valence electrons. Because this electrostatic attraction is non-directional, layers of cations slide over one another under tension without disrupting metallic bonding, allowing copper to be stretched into wires. In potassium bromide, alternating K⁺ and Br⁻ ions occupy fixed alternating positions; applying a shear impact shifts one plane so like charges align directly opposite each other (K⁺ next to K⁺, Br⁻ next to Br⁻), generating intense electrostatic repulsion that cleaves the crystal cleanly.",
         markScheme: [
           {
             point: "Copper has metal cations in a sea of delocalized electrons with non-directional metallic bonding.",

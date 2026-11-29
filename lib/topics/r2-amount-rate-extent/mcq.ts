@@ -1125,7 +1125,7 @@ export const mcqPapers: Paper[] = [
           "Evaluate `K_c = ([H₂][I₂]) / [HI]²`.",
         ],
         explanation:
-          "Equilibrium concentrations are `[H₂] = [I₂] = 0.050 mol dm⁻³` and `[HI] = 0.400 − 2(0.050) = 0.300 mol dm⁻³`. Thus `K_c = (0.050 × 0.050) / (0.300)² = 0.0025 / 0.0900 = 0.0278`. Forgetting to square `[HI]` gives `0.111` (or `0.00833`).",
+          "Equilibrium concentrations are `[H₂] = [I₂] = 0.050 mol dm⁻³` and `[HI] = 0.400 − 2(0.050) = 0.300 mol dm⁻³`. Thus `K_c = (0.050 × 0.050) / (0.300)² = 0.0025 / 0.0900 = 0.0278`. Mixing moles of `H₂` and `I₂` (`0.100 mol`) with `[HI] = 0.300 mol dm⁻³` gives `0.111`, while forgetting to square `[HI]` gives `0.00833`.",
       },
       {
         id: "r2-amount-rate-extent-m3-q11",
@@ -2648,7 +2648,7 @@ export const mcqPapers: Paper[] = [
           "Because `ΔG⊖ > 0`, `ln K` is negative, so `K = e^(ln K)` MUST lie strictly between `0` and `1`.",
         ],
         explanation:
-          "`ln K = −13,400 / (8.31 × 350) = −13,400 / 2908.5 = −4.607`, giving `K = e^(−4.607) = 1.00 × 10⁻²`. Forgetting the negative sign gives `1.00 × 10²` (`K > 1`), omitting the `kJ → J` factor of `1000` gives `0.995`, and stopping at `ln K` gives an impossible negative constant `−4.61`.",
+          "`ln K = −13,400 / (8.31 × 350) = −13,400 / 2908.5 = −4.607`, giving `K = e^(−4.607) = 9.98 × 10⁻³ ≈ 1.00 × 10⁻²`. Forgetting the negative sign gives `1.00 × 10²` (`K > 1`), omitting the `kJ → J` factor of `1000` gives `0.995`, and stopping at `ln K` gives an impossible negative constant `−4.61`.",
       },
       {
         id: "r2-amount-rate-extent-m6-q19",

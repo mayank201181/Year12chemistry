@@ -882,7 +882,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "Stratospheric Ozone UV-B Shield [HL]",
-        detail: "Delocalized 1.5-order O–O bonds in O₃ absorb harmful UV-B radiation (240–330 nm) that O₂ (bond order 2.0) lets pass, protecting DNA on Earth — until CFC-derived Cl• radicals catalyse O₃ breakdown.",
+        detail: "Delocalized 1.5-order O–O bonds in O₃ absorb harmful UV radiation (about 240–330 nm, spanning part of UV-C and UV-B) that O₂ (bond order 2.0) lets pass, protecting DNA on Earth — until CFC-derived Cl• radicals catalyse O₃ breakdown.",
         emoji: "🌍",
       },
       {

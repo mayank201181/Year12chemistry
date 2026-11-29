@@ -670,7 +670,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "mole-ideal-gases",
         strategy: "Comparing real-gas deviations by IMF strength",
         question:
-          "At 300 K and 5000 kPa, which of the following gases deviates **most** from ideal gas behaviour?",
+          "At 450 K and 5000 kPa, which of the following gases deviates **most** from ideal gas behaviour?",
         options: [
           "Ammonia, NH₃",
           "Helium, He",
@@ -1235,7 +1235,7 @@ export const mcqPapers: Paper[] = [
           "Compute IE₂ = (h × f × N_A) / 1000 (or simply multiply H's IE₁ ≈ 1313 kJ mol⁻¹ by 4).",
         ],
         explanation:
-          "Since {{IE ∝ f_{limit}}}, quadrupling the convergence frequency quadruples the ionization energy: {{IE_2(He) = 4 * (6.63 * 10^(-34) * 3.29 * 10^{15} * 6.02 * 10^{23})/1000 = 5252 ≈ 5250}} kJ mol⁻¹ (matching the IB Data Booklet value 5251 kJ mol⁻¹!).",
+          "Since {{IE ∝ f_{limit}}}, quadrupling the convergence frequency quadruples the ionization energy: {{IE_2(He) = 4 * (6.63 * 10^(-34) * 3.29 * 10^{15} * 6.02 * 10^{23})/1000 = 5252 ≈ 5250}} kJ mol⁻¹ (matching the accepted literature value 5251 kJ mol⁻¹!).",
       },
       {
         id: "s1-particulate-matter-m3-q15",
@@ -2172,7 +2172,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "mole-ideal-gases",
         strategy: "Identifying the real gas closest to ideal behaviour",
         question:
-          "At 250 K and 8000 kPa, which of the following gases exhibits a value of {{(pV)/(nRT)}} **closest to 1.0**?",
+          "At 450 K and 8000 kPa, which of the following gases exhibits a value of {{(pV)/(nRT)}} **closest to 1.0**?",
         options: [
           "Ammonia, NH₃",
           "Carbon dioxide, CO₂",
