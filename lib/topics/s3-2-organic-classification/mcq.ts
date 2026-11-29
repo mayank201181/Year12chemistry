@@ -318,6 +318,122 @@ export const mcqPapers: Paper[] = [
         explanation:
           "`2-methylpent-2-ene` has formula `(CH₃)₂C=CHCH₂CH₃`, which totals `C₆H₁₂` (**12 hydrogen atoms**). Using `C₅H₁₀` (forgetting the methyl carbon) wrongly gives `10`; using the alkane formula `C₆H₁₄` wrongly gives `14`.",
       },
+      {
+        id: "s3-2-organic-classification-m1-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Omit C−H hydrogens but always draw heteroatom H in skeletal formulas",
+        question:
+          "When drawing the **skeletal formula** of `3-aminopropan-1-ol` (`H₂NCH₂CH₂CH₂OH`), which hydrogen atoms must still be written explicitly?",
+        options: [
+          "Only the hydrogen atoms bonded to carbon-1 and carbon-3.",
+          "All hydrogen atoms in the molecule, including every C−H bond.",
+          "None, because skeletal formulas omit every hydrogen atom.",
+          "The hydrogen atoms bonded directly to oxygen (−OH) and nitrogen (−NH₂).",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall which bonds are represented implicitly by the vertices and line segments of a skeletal formula.",
+          "Carbon–hydrogen (`C−H`) atoms are implied by carbon's four bonds, whereas hydrogens on heteroatoms (`O`, `N`) are not.",
+        ],
+        explanation:
+          "In skeletal formulas, only hydrogens bonded to carbon (`C−H`) are omitted; hydrogens attached to heteroatoms such as **`−OH` and `−NH₂` must always be written explicitly**. Omitting heteroatom hydrogens is a frequent exam error that turns an alcohol or amine into an incomplete radical symbol.",
+      },
+      {
+        id: "s3-2-organic-classification-m1-q17",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "State",
+        guideRef: "homologous-series-iupac",
+        strategy: "Distinguish amide class from carboxamide functional group",
+        question: "What is the official IB name of the **functional group** present in `CH₃CH₂CONH₂`?",
+        options: [
+          "Carboxamide functional group",
+          "Amide compound class",
+          "Amino and ketone groups",
+          "Nitrile functional group",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Be careful not to confuse the *class* of compound (amide) with the *functional group* name.",
+          "The `−CONH₂` unit acts as a single combined functional group, not separate ketone and amino groups.",
+        ],
+        explanation:
+          "`CH₃CH₂CONH₂` (propanamide) belongs to the compound class **amide**, and its official IB functional group name is **carboxamide** (`−CONH₂`). Splitting `−CONH₂` into separate ketone and amino groups—or writing the compound class 'amide'—loses the mark in IB assessments.",
+      },
+      {
+        id: "s3-2-organic-classification-m1-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Name ethers as alkoxy-substituted longest alkane chain",
+        question: "What is the correct IUPAC name of the ether with condensed formula `CH₃OCH(CH₃)₂`?",
+        options: [
+          "1-methoxypropane",
+          "2-propoxyethane",
+          "2-methoxypropane",
+          "Methyl propanoate",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Choose the longest continuous carbon chain attached to `−O−` as the parent alkane (`propane`, 3 carbons).",
+          "Identify which carbon of the 3-carbon chain carries the `−OCH₃` (**methoxy**) substituent.",
+        ],
+        explanation:
+          "The longest carbon chain is the 3-carbon `propane` skeleton, with the `−OCH₃` (**methoxy**) group attached to C-2 → **2-methoxypropane**. Naming it `1-methoxypropane` wrongly describes the unbranched isomer `CH₃OCH₂CH₂CH₃`, while `methyl propanoate` confuses an ether (`−O−`) with an ester (`−COO−`).",
+      },
+      {
+        id: "s3-2-organic-classification-m1-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Classify amines by carbons bonded directly to nitrogen",
+        question: "Which nitrogen-containing compound is a **secondary (2°) amine**?",
+        options: [
+          "`CH₃CH(NH₂)CH₃`",
+          "`(CH₃)₃N`",
+          "`CH₃CH₂CONH₂`",
+          "`CH₃NHCH₂CH₃`",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Amines are classified by counting how many carbon atoms are bonded **directly to the nitrogen atom** (`R₂NH` = 2°).",
+          "Watch out for `CH₃CH(NH₂)CH₃`: how many carbons are attached directly to N in `−NH₂`?",
+        ],
+        explanation:
+          "In **`CH₃NHCH₂CH₃`** (`N`-methylethanamine), the nitrogen atom is bonded directly to **two** carbon atoms (`R₂NH`), making it a **secondary (2°) amine**. The tempting distractor `CH₃CH(NH₂)CH₃` is a **primary (1°) amine** because N is bonded to only one carbon—students often misapply the alcohol α-carbon rule here. `(CH₃)₃N` is tertiary (3°) and `CH₃CH₂CONH₂` is an amide.",
+      },
+      {
+        id: "s3-2-organic-classification-m1-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Apply IUPAC functional group priority to bifunctional molecules",
+        question: "What is the correct IUPAC name of the bifunctional compound `CH₃CH(OH)CH₂COOH`?",
+        options: [
+          "2-hydroxybutanoic acid",
+          "3-hydroxybutanoic acid",
+          "3-carboxybutan-2-ol",
+          "3-hydroxypropanoic acid",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compare functional-group priorities: carboxylic acid (`−COOH`) outranks alcohol (`−OH`), so `−COOH` sets the suffix (`-oic acid`) and is C-1.",
+          "Count all 4 carbons from `−COOH` (C-1) to `−CH₃` (C-4) and locate the `hydroxy-` prefix.",
+        ],
+        explanation:
+          "Because carboxylic acid outranks alcohol, `−COOH` is automatically **C-1** and sets the suffix `-oic acid`, while `−OH` is named as the prefix `hydroxy-`. Numbering from `−COOH` puts `−OH` at C-3 on the 4-carbon chain → **3-hydroxybutanoic acid**. Numbering from the left wrongly gives `2-hydroxybutanoic acid`, and forgetting the carbonyl carbon wrongly gives `3-hydroxypropanoic acid`.",
+      },
     ],
   },
 
@@ -643,6 +759,120 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "The `−CH₂−` protons are adjacent to the `−CH₃` group (`n = 3` non-equivalent neighbouring protons), so they split into `n + 1 = 4` lines—a **quartet** with intensity ratio `1 : 3 : 3 : 1`. (The `−CH₃` signal is the matching 3H triplet.)",
+      },
+      {
+        id: "s3-2-organic-classification-m2-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Omit divalent sulfur and include +N in the IHD equation",
+        question: "Calculate the Index of Hydrogen Deficiency (IHD) of a compound with molecular formula `C₆H₇NS`.",
+        options: ["3", "4", "5", "2"],
+        answerIndex: 1,
+        hints: [
+          "Use `IHD = (2C + 2 + N − H − X) / 2` with `C = 6`, `H = 7`, `N = 1`.",
+          "Just like oxygen, divalent sulfur (`S`) does NOT alter the saturated hydrogen count and is excluded from the formula.",
+        ],
+        explanation:
+          "Ignoring divalent sulfur and adding `+1` for nitrogen gives `IHD = (2(6) + 2 + 1 − 7) / 2 = 8 / 2 = 4`. Treating sulfur as a halogen (`−1`) wrongly yields `3.5` or `3`, while subtracting nitrogen instead of adding it wrongly gives `3`.",
+      },
+      {
+        id: "s3-2-organic-classification-m2-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Recognize triple-bond absorptions in the 2000–2500 cm⁻¹ IR window",
+        question:
+          "An unknown organic liquid with molecular formula `C₄H₇N` exhibits a sharp IR absorption at `2250 cm⁻¹` and no absorptions above `3100 cm⁻¹` or near `1720 cm⁻¹`. Which functional group is present?",
+        options: [
+          "Amine (`−NH₂`)",
+          "Carboxamide (`−CONH₂`)",
+          "Alkenyl (`C=C`)",
+          "Nitrile (`−C≡N`)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "First compute `IHD` of `C₄H₇N`: `(2×4 + 2 + 1 − 7) / 2 = 2` (consistent with one triple bond).",
+          "Which nitrogen-containing triple bond absorbs sharply at `2220–2260 cm⁻¹` in the otherwise quiet `2000–2500 cm⁻¹` IR region?",
+        ],
+        explanation:
+          "`C₄H₇N` has `IHD = 2` (two π bonds) and its sharp band at `2250 cm⁻¹` lies squarely inside the diagnostic **`C≡N` nitrile range (`2220–2260 cm⁻¹`)**. Amines absorb at `3300–3500 cm⁻¹` (`N−H`), carboxamides require oxygen and `C=O` (`1700–1750 cm⁻¹`), and alkenes absorb much lower (`1620–1680 cm⁻¹`).",
+      },
+      {
+        id: "s3-2-organic-classification-m2-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Account for the small M+1 peak from natural ¹³C abundance",
+        question:
+          "In the mass spectrum of pure hexane (`C₆H₁₄`, `M⁺ = 86`), a small peak appears at `m/z = 87` with about `6.6%` of the height of the `M⁺` peak. What causes this `M+1` peak?",
+        options: [
+          "Hexane molecules containing one naturally occurring ¹³C isotope (`1.1%` abundance per carbon).",
+          "Protonation of hexane molecules by stray H⁺ ions formed inside the vacuum chamber.",
+          "Incomplete electron bombardment that adds one electron's mass to `M⁺`.",
+          "Thermal decomposition of hexane into a heavier heptane impurity during vaporization.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the isotopic composition of natural carbon (`~98.9% ¹²C` and `~1.1% ¹³C`).",
+          "Notice that `6 carbons × 1.1% = 6.6%`!",
+        ],
+        explanation:
+          "Because `1.1%` of natural carbon atoms are **¹³C** (`1` mass unit heavier than ¹²C), a molecule with 6 carbons has roughly a `6 × 1.1% ≈ 6.6%` chance of containing one ¹³C atom, producing a small **`M+1` peak at `m/z = 87`**. Students often mistakenly think `M+1` is the true `M_r` or results from adding an electron's mass (which is negligible, `~1/1836 u`).",
+      },
+      {
+        id: "s3-2-organic-classification-m2-q19",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Distinguish",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Contrast free σ-bond rotation (conformers) with bond-breaking configurational isomers",
+        question:
+          "Why are staggered and eclipsed forms of ethane **not** classified as configurational stereoisomers, whereas `(E)-but-2-ene` and `(Z)-but-2-ene` are?",
+        options: [
+          "Ethane molecules have different structural formulas in staggered and eclipsed forms.",
+          "Staggered and eclipsed ethane interconvert freely by C−C rotation without breaking bonds.",
+          "But-2-ene contains chiral carbons that cannot interconvert at room temperature.",
+          "Eclipsed ethane is an ionic compound whereas but-2-ene is purely covalent.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Recall the definition of *configurational* stereoisomers: can they interconvert without breaking a covalent bond?",
+          "Compare free rotation about a `C−C` σ single bond in ethane with the restricted `C=C` π bond in but-2-ene.",
+        ],
+        explanation:
+          "Staggered and eclipsed ethane are **conformational** isomers that interconvert rapidly at room temperature via free rotation around the C−C single bond without breaking any bonds. In contrast, **configurational** stereoisomers like `(E)`- and `(Z)`-but-2-ene cannot interconvert without breaking the C=C π bond (~`260 kJ mol⁻¹`). Confusing `E/Z` alkenes with chiral optical isomers is another common slip.",
+      },
+      {
+        id: "s3-2-organic-classification-m2-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Determine",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Apply mirror-plane symmetry to disubstituted benzene rings",
+        question:
+          "How many distinct ¹H NMR signals appear for **`1,2-dichlorobenzene`**, **`1,3-dichlorobenzene`**, and **`1,4-dichlorobenzene`**, respectively?",
+        options: [
+          "3, 2, and 1 signals",
+          "4, 3, and 2 signals",
+          "2, 3, and 1 signals",
+          "2, 2, and 1 signals",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Sketch each benzene ring with two `−Cl` atoms and draw every mirror plane of symmetry.",
+          "In `1,2-dichlorobenzene`, H-3/H-6 match and H-4/H-5 match (`2` signals). In `1,3-dichlorobenzene`, H-2 sits alone between both Cl atoms, H-4/H-6 match, and H-5 sits opposite H-2 (`3` signals).",
+        ],
+        explanation:
+          "Symmetry gives **`1,2-dichlorobenzene` = 2 signals** (`H3=H6`, `H4=H5`), **`1,3-dichlorobenzene` = 3 signals** (`H2`, `H4=H6`, `H5`), and **`1,4-dichlorobenzene` = 1 signal** (all four ring H equivalent). A frequent trap is assuming `1,2-` has more environments than `1,3-` (`3, 2, 1`) without actually locating the mirror planes.",
       },
     ],
   },
@@ -995,6 +1225,1569 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "**Phenylethanone (`C₆H₅COCH₃`)** matches every datum: `IHD = 5` (benzene + `C=O`), monosubstituted ring (5H at `7.4–8.0 ppm`, `m/z = 77` `C₆H₅⁺`), ketone `C=O` (`1690 cm⁻¹`, no aldehyde proton at `9.5–10 ppm`), and `−COCH₃` (3H singlet at `2.6 ppm`, loss of `CH₃• = 15` giving `C₆H₅CO⁺` at `m/z = 105`).",
+      },
+      {
+        id: "s3-2-organic-classification-m3-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Check every sp³ carbon for four distinct attached groups",
+        question: "Which carboxylic acid exhibits **optical isomerism**?",
+        options: [
+          "2-methylbutanoic acid, `CH₃CH₂CH(CH₃)COOH`",
+          "3-methylbutanoic acid, `(CH₃)₂CHCH₂COOH`",
+          "2-methylpropanoic acid, `(CH₃)₂CHCOOH`",
+          "2,2-dimethylpropanoic acid, `(CH₃)₃CCOOH`",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check the four groups bonded to the branched `CH` carbon in each molecule.",
+          "Any carbon bonded to two or three identical `−CH₃` groups cannot be a chiral centre.",
+        ],
+        explanation:
+          "In **2-methylbutanoic acid** (`CH₃CH₂C*H(CH₃)COOH`), C-2 is bonded to four distinct groups: `−H`, `−CH₃`, `−CH₂CH₃`, and `−COOH`, making it chiral. Students often pick `3-methylbutanoic acid` or `2-methylpropanoic acid` because they are branched, overlooking that their branched carbons carry two identical `−CH₃` groups.",
+      },
+      {
+        id: "s3-2-organic-classification-m3-q17",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Match n adjacent equivalent protons to the (n + 1) row of Pascal's triangle",
+        question:
+          "What relative sub-peak intensity ratio is predicted by Pascal's triangle for the single **`−CH−`** proton signal in the high-resolution ¹H NMR spectrum of `2-iodopropane`, `(CH₃)₂CHI`?",
+        options: [
+          "`1 : 3 : 3 : 1`",
+          "`1 : 4 : 6 : 4 : 1`",
+          "`1 : 6 : 15 : 20 : 15 : 6 : 1`",
+          "`1 : 5 : 10 : 10 : 5 : 1`",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Count all equivalent protons on the carbons directly adjacent to the `−CHI−` carbon (`two −CH₃ groups → n = 6`).",
+          "A signal with `n = 6` neighbours splits into `n + 1 = 7` lines (a septet).",
+        ],
+        explanation:
+          "In `(CH₃)₂CHI`, the methine proton has `n = 6` adjacent equivalent methyl protons, splitting into a **7-line septet** with Pascal's triangle intensity ratio **`1 : 6 : 15 : 20 : 15 : 6 : 1`**. Counting only one methyl group (`n = 3`) is a classic mistake that wrongly predicts a quartet (`1 : 3 : 3 : 1`).",
+      },
+      {
+        id: "s3-2-organic-classification-m3-q18",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Use D₂O shake test to identify exchangeable −OH protons",
+        question:
+          "A sample of `butan-1-ol` (`CH₃CH₂CH₂CH₂OH`) is shaken with `D₂O` (`²H₂O`) before re-recording its ¹H NMR spectrum. Which change is observed?",
+        options: [
+          "All four signals shift downfield by 2.0 ppm due to hydrogen bonding.",
+          "The broad 1H `−OH` singlet disappears because `¹H` exchanges rapidly for `²H`.",
+          "The `−CH₂−OH` triplet splits into a quartet as deuterium couples to carbon.",
+          "The `−CH₃` triplet vanishes because `D₂O` reacts with terminal methyl groups.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Which proton in `CH₃CH₂CH₂CH₂OH` is acidic/labile enough to exchange rapidly with water (`D₂O`)?",
+          "Deuterium (`²H`) does not resonate in the ¹H NMR frequency window.",
+        ],
+        explanation:
+          "Shaking with **`D₂O`** rapidly replaces the labile alcohol proton (`R−OH + D₂O ⇌ R−OD + HOD`), causing the **broad 1H `−OH` singlet to disappear** from the ¹H NMR spectrum because `²H` is invisible in ¹H NMR. Non-labile `C−H` protons do not exchange with `D₂O`, ruling out changes to the alkyl peaks.",
+      },
+      {
+        id: "s3-2-organic-classification-m3-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Use the 3.7–4.8 ppm −O−CH₂− anchor and splitting to assign ester orientation",
+        question:
+          "An ester of molecular formula `C₅H₁₀O₂` shows four ¹H NMR signals: `δ = 4.05 ppm` (2H triplet), `δ = 2.05 ppm` (3H singlet), `δ = 1.65 ppm` (2H sextet), and `δ = 0.95 ppm` (3H triplet). Which ester is it?",
+        options: [
+          "Propyl ethanoate, `CH₃COOCH₂CH₂CH₃`",
+          "Methyl butanoate, `CH₃CH₂CH₂COOCH₃`",
+          "Ethyl propanoate, `CH₃CH₂COOCH₂CH₃`",
+          "Propan-2-yl ethanoate, `CH₃COOCH(CH₃)₂`",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Look at which group sits downfield in the `3.7–4.8 ppm` (`−O−CHₙ`) ester region: it is a **2H triplet** (`−O−CH₂−CH₂−`), NOT a 3H singlet!",
+          "The **3H singlet at `2.05 ppm`** confirms a `CH₃−C(=O)−` ethanoate acyl group.",
+        ],
+        explanation:
+          "The **2H triplet at `4.05 ppm`**, **2H sextet at `1.65 ppm`**, and **3H triplet at `0.95 ppm`** establish a propyl chain attached to the single-bonded ester oxygen (`−O−CH₂CH₂CH₃`), while the **3H singlet at `2.05 ppm`** establishes `CH₃−C(=O)−` → **propyl ethanoate**. Choosing `methyl butanoate` is the classic ester-orientation trap—its 3H singlet would sit downfield at `~3.7 ppm` and its 2H triplet upfield at `~2.3 ppm`.",
+      },
+      {
+        id: "s3-2-organic-classification-m3-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Calculate",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Cancel equal opposing enantiomer fractions before calculating net rotation",
+        question:
+          "Under standard polarimeter conditions, pure `(+)-butan-2-ol` rotates plane-polarized light by `+13.5°`. What net optical rotation is observed for a mixture containing `75%` `(+)-butan-2-ol` and `25%` `(−)-butan-2-ol` under identical conditions?",
+        options: [
+          "`+10.1°`",
+          "`0.0°`",
+          "`+3.4°`",
+          "`+6.75°`",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Remember that `(−)-butan-2-ol` rotates light by `−13.5°`, actively cancelling an equal fraction of `(+)-butan-2-ol`!",
+          "Pair `25% (+)` with `25% (−)` (`50%` racemic portion → `0°`), then find the rotation of the remaining `50%` excess of `(+)`.",
+        ],
+        explanation:
+          "The `25%` of `(−)-butan-2-ol` cancels `25%` of `(+)-butan-2-ol` (forming a `50%` optically inactive racemic portion), leaving a `50%` excess of `(+)-butan-2-ol`: `0.75(+13.5°) + 0.25(−13.5°) = 0.50 × (+13.5°) = +6.75°`. Simply taking `75%` of `+13.5°` (`+10.1°`) is a classic mistake that forgets the opposite rotation of the `(−)` enantiomer.",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // PAPER M4 — Formulas, IUPAC Nomenclature & Structural Isomerism Mastery [SL]
+  // answerIndex spread: [5, 5, 5, 5]
+  // ===========================================================================
+  {
+    id: "s3-2-organic-classification-m4",
+    title: "MCQ Paper 4 · Formulas, IUPAC & Isomerism Mastery [SL]",
+    level: "SL",
+    questions: [
+      {
+        id: "s3-2-organic-classification-m4-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Divide molecular subscripts by their greatest common divisor",
+        question:
+          "Which organic compound has the empirical formula `CH₂O` while its molecular formula is different from `CH₂O`?",
+        options: [
+          "Methanal, `HCHO`",
+          "Ethanoic acid, `CH₃COOH`",
+          "Ethanol, `CH₃CH₂OH`",
+          "Propanone, `CH₃COCH₃`",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Write the molecular formula (`CₓHᵧO_z`) of each compound first.",
+          "Simplify the subscripts to the lowest whole-number ratio and check that it actually simplifies (meaning molecular ≠ empirical).",
+        ],
+        explanation:
+          "**Ethanoic acid** (`CH₃COOH`) has molecular formula `C₂H₄O₂`, which simplifies by dividing by 2 to empirical formula **`CH₂O`**. `Methanal` (`CH₂O`) is a classic trap because its empirical and molecular formulas are identical, while ethanol (`C₂H₆O`) and propanone (`C₃H₆O`) do not reduce to `CH₂O`.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Match general formula CₙH₂ₙO₂ to saturated mono-functional families",
+        question:
+          "Which pair of homologous series shares the general formula `CₙH₂ₙO₂` for acyclic saturated compounds with one functional group?",
+        options: [
+          "Aldehydes and ketones",
+          "Alcohols and ethers",
+          "Alkenes and cycloalkanes",
+          "Carboxylic acids and esters",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check the number of oxygen atoms (`O₂`) and the degree of unsaturation (`IHD = 1` for `CₙH₂ₙO₂`).",
+          "Test `n = 2` (`C₂H₄O₂`): ethanoic acid (`CH₃COOH`) and methyl methanoate (`HCOOCH₃`).",
+        ],
+        explanation:
+          "Both **carboxylic acids** (`R−COOH`) and **esters** (`R−COO−R'`) contain two oxygen atoms and one `C=O` double bond (`IHD = 1`), giving the shared general formula **`CₙH₂ₙO₂`**. Aldehydes/ketones have only one oxygen (`CₙH₂ₙO`), and alcohols/ethers follow `CₙH₂ₙ₊₂O`.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Verify identical functional group AND successive −CH₂− increments",
+        question:
+          "Which sequence of condensed formulas represents four consecutive members of the **same** homologous series?",
+        options: [
+          "`HCHO`, `CH₃CHO`, `CH₃CH₂CHO`, `CH₃CH₂CH₂CHO`",
+          "`CH₃OH`, `CH₃CHO`, `CH₃COOH`, `CH₃COOCH₃`",
+          "`CH₃CH₂OH`, `CH₃OCH₃`, `CH₃CH₂CH₂OH`, `CH₃OCH₂CH₃`",
+          "`CH₃CH₃`, `CH₂=CH₂`, `HC≡CH`, `C₆H₆`",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Every member in a homologous series must share the **same functional group** AND increase by exactly one `−CH₂−` unit each step.",
+          "Check which list keeps the exact same functional group (`−CHO`) throughout from C1 to C4.",
+        ],
+        explanation:
+          "**`HCHO`, `CH₃CHO`, `CH₃CH₂CHO`, `CH₃CH₂CH₂CHO`** are methanal, ethanal, propanal, and butanal—four consecutive aldehydes differing by `−CH₂−` each step. The trap sequence `CH₃OH → CH₃CHO → CH₃COOH → CH₃COOCH₃` changes the functional group at every step rather than extending the carbon chain.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q04",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Distinguish official IB functional group names from compound classes",
+        question:
+          "A compound has the condensed formula `C₆H₅CH₂Br`. Which pair states the official IB **functional group names** present in this molecule?",
+        options: [
+          "Arene and halogenoalkane",
+          "Alkene and halogeno",
+          "Phenyl and halogeno (bromo)",
+          "Benzene ring and bromide ion",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Remember IB strictly separates the *compound class* (e.g. arene, halogenoalkane) from the *functional group* name.",
+          "Check the IB table: `−C₆H₅` is named **phenyl**, and `−Br` is named **halogeno** (specifically bromo).",
+        ],
+        explanation:
+          "In IB nomenclature, `−C₆H₅` is the **phenyl** functional group and `−Br` is the **halogeno (bromo)** functional group. Writing 'arene and halogenoalkane' names the *compound classes* rather than the functional groups, while 'alkene' wrongly treats the delocalized benzene ring as localized `C=C` bonds.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Count carbons bonded to the carbon carrying the halogen atom",
+        question: "Which compound is classified as a **secondary (2°) halogenoalkane**?",
+        options: [
+          "`2-bromopentane`, `CH₃CH(Br)CH₂CH₂CH₃`",
+          "`1-bromo-2-methylpropane`, `(CH₃)₂CHCH₂Br`",
+          "`2-bromo-2-methylpropane`, `(CH₃)₃CBr`",
+          "`1-bromobutane`, `CH₃CH₂CH₂CH₂Br`",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Locate the α-carbon directly bonded to `−Br` and count how many OTHER carbon atoms are attached to it.",
+          "Be careful with `1-bromo-2-methylpropane`: the branch is on C-2, NOT on the `−CH₂Br` carbon!",
+        ],
+        explanation:
+          "In **`2-bromopentane`** (`CH₃CH(Br)CH₂CH₂CH₃`), the carbon bearing `−Br` is bonded to **two** other carbons (`−CH₃` and `−CH₂CH₂CH₃`), making it **secondary (2°)**. A common trap is selecting `1-bromo-2-methylpropane` because of its branching, yet its `−CH₂Br` carbon is bonded to only one carbon (primary, 1°); `2-bromo-2-methylpropane` is tertiary (3°).",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q06",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "homologous-series-iupac",
+        strategy: "Count carbon atoms bonded directly to nitrogen in amines",
+        question: "How is `N,N-dimethylethanamine`, `CH₃CH₂N(CH₃)₂`, correctly classified?",
+        options: [
+          "Primary (1°) amine, because the ethyl chain is unbranched.",
+          "Secondary (2°) amine, because two methyl groups are attached to N.",
+          "Quaternary (4°) amine, because the molecule contains four carbons.",
+          "Tertiary (3°) amine, because three carbon atoms are bonded directly to N.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "For amines, count ALL carbon atoms attached directly to the nitrogen atom (`R−NH₂` = 1°, `R₂NH` = 2°, `R₃N` = 3°).",
+          "In `CH₃CH₂N(CH₃)₂`, nitrogen is bonded to one ethyl carbon and two methyl carbons.",
+        ],
+        explanation:
+          "Because the nitrogen atom in `CH₃CH₂N(CH₃)₂` is bonded directly to **three** carbon atoms (`R₃N`, with no `N−H` bonds), it is a **tertiary (3°) amine**. Counting only the two methyl substituents wrongly suggests secondary (2°), while counting all four carbons in the molecule wrongly gives quaternary.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Choose lowest locant set and alphabetize ignoring multiplying prefixes",
+        question: "What is the correct IUPAC name of `CH₃C(CH₃)₂CH(Cl)CH₂CH₂CH₃`?",
+        options: [
+          "2,2-dimethyl-3-chlorohexane",
+          "3-chloro-2,2-dimethylhexane",
+          "4-chloro-5,5-dimethylhexane",
+          "3-chloro-2-dimethylhexane",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Trace the longest chain (`6` carbons → `hexane`) and compare locant sets from left (`2, 2, 3`) vs right (`4, 5, 5`).",
+          "Order substituents alphabetically (`chloro` vs `methyl`), ignoring the multiplying prefix `di-`!",
+        ],
+        explanation:
+          "The 6-carbon chain (`hexane`) numbered from the left gives the lower locant set `{2, 2, 3}` (two methyls at C-2, chloro at C-3). Ignoring the prefix `di-`, `chloro` comes alphabetically before `methyl` → **3-chloro-2,2-dimethylhexane**. Writing `2,2-dimethyl-3-chlorohexane` orders by locant instead of alphabetically, while `2-dimethyl` omits the required repeated locant.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Break a symmetric principal-group tie by giving the substituent the lower locant",
+        question: "What is the correct IUPAC name of the ketone `CH₃CH(CH₃)COCH₂CH₃`?",
+        options: [
+          "4-methylpentan-3-one",
+          "2-methylbutan-3-one",
+          "2-methylpentan-3-one",
+          "3-methylpentan-2-one",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Find the longest carbon chain containing the `C=O` group: `5` carbons (`pentan-`).",
+          "The `C=O` sits at C-3 from either direction—so which end gives the methyl branch the lower locant?",
+        ],
+        explanation:
+          "The longest chain containing `C=O` has 5 carbons (`pentan-3-one`), with `C=O` at C-3 from either end. Breaking the tie to give the methyl substituent the lower locant assigns C-2 to methyl → **2-methylpentan-3-one**. Numbering from the right wrongly gives `4-methylpentan-3-one`, while forgetting the carbonyl carbon gives the invalid `2-methylbutan-3-one`.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Always assign C-1 to the aldehyde −CHO carbon",
+        question: "What is the correct IUPAC name of the branched aldehyde `(CH₃)₂CHCH₂CHO`?",
+        options: [
+          "2-methylbutanal",
+          "3-methylpropanal",
+          "2-methylbutan-4-al",
+          "3-methylbutanal",
+        ],
+        answerIndex: 3,
+        hints: [
+          "The terminal aldehyde carbon (`−CHO`) is automatically **C-1**, and `1` is omitted from the suffix `-al`.",
+          "Number away from `−CHO`: C-1 (`CHO`), C-2 (`CH₂`), C-3 (`CH(CH₃)`), C-4 (`CH₃`).",
+        ],
+        explanation:
+          "Including the `−CHO` carbon as C-1 gives a 4-carbon chain (**butanal**) with a methyl branch at C-3 → **3-methylbutanal**. Numbering from the left (`2-methylbutanal` or `2-methylbutan-4-al`) violates the rule that `−CHO` is always C-1, and excluding the `−CHO` carbon wrongly gives `3-methylpropanal`.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Identify the 1-carbon methanoate acyl group in HCOO−R'",
+        question: "What is the correct IUPAC name of the ester `HCOOCH₂CH₂CH₃`?",
+        options: [
+          "Propyl methanoate",
+          "Methyl propanoate",
+          "Propyl ethanoate",
+          "Butyl methanoate",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Slice the ester right after the carbonyl carbon: `H−C(=O) | O−CH₂CH₂CH₃`.",
+          "Count carbons on the single-bonded `−O−` side (`3` → propyl) and on the carbonyl side (`1` → methanoate).",
+        ],
+        explanation:
+          "The alkyl chain attached to `−O−` has 3 carbons (**propyl**), and the acid-derived acyl group `HCOO−` has 1 carbon (**methanoate**) → **propyl methanoate**. Reversing the two ends produces the common trap `methyl propanoate` (`CH₃CH₂COOCH₃`), while counting all 4 carbons together wrongly yields `butyl methanoate`.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Include the carboxamide carbonyl carbon as C-1",
+        question: "What is the correct IUPAC name of `CH₃CH₂CH₂CONH₂`?",
+        options: [
+          "Propanamide",
+          "Butan-1-amine",
+          "Butanamide",
+          "Propylamide",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Identify the functional group `−CONH₂` (carboxamide → IUPAC suffix `-amide`).",
+          "Count ALL carbons in the chain, including the carbonyl carbon inside `−CONH₂`.",
+        ],
+        explanation:
+          "`CH₃CH₂CH₂CONH₂` contains a carboxamide group (`-amide`) on a 4-carbon chain (counting the carbonyl carbon as C-1) → **butanamide**. Forgetting to count the `C=O` carbon gives the classic error `propanamide`, while `butan-1-amine` refers to `CH₃CH₂CH₂CH₂NH₂` (no `C=O`).",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Give the C=C double bond a lower locant than alkyl branches",
+        question: "What is the correct IUPAC name of the alkene `CH₃CH(CH₃)CH=CHCH₃`?",
+        options: [
+          "2-methylpent-3-ene",
+          "4-methylpent-2-ene",
+          "2-methylpent-2-ene",
+          "4-methylpent-3-ene",
+        ],
+        answerIndex: 1,
+        hints: [
+          "The longest chain containing `C=C` has 5 carbons (`pent-`).",
+          "The `C=C` functional group has higher priority than an alkyl branch—number from the end closest to `C=C`!",
+        ],
+        explanation:
+          "Because `C=C` outranks alkyl substituents, number from right to left so the double bond starts at C-2 (giving `-2-ene`) and the methyl group sits at C-4 → **4-methylpent-2-ene**. Numbering left to right to put methyl at C-2 (`2-methylpent-3-ene`) wrongly prioritizes an alkyl branch over the alkene functional group.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "homologous-series-iupac",
+        strategy: "Compare intermolecular hydrogen bonding vs dipole–dipole forces in isomers",
+        question:
+          "Ethanol (`CH₃CH₂OH`, `bp 78 °C`) and methoxymethane (`CH₃OCH₃`, `bp −24 °C`) have identical molar mass (`46 g mol⁻¹`). Why does ethanol boil more than `100 °C` higher?",
+        options: [
+          "Ethanol forms strong intermolecular hydrogen bonds via its −OH group, whereas methoxymethane cannot.",
+          "Ethanol has a much larger electron cloud and stronger London dispersion forces than methoxymethane.",
+          "Covalent C−O and O−H bonds inside ethanol are stronger and must be broken during boiling.",
+          "Methoxymethane is strictly non-polar because its two C−O dipoles cancel in a linear shape.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Both isomers have the exact same formula (`C₂H₆O`), so their electron counts and London dispersion forces are very similar.",
+          "Which molecule has a hydrogen atom bonded directly to an electronegative oxygen atom (`O−H`)?",
+        ],
+        explanation:
+          "**Ethanol** possesses an `−OH` group and forms strong **intermolecular hydrogen bonds**, whereas **methoxymethane** has no `O−H` bond and experiences only weaker permanent dipole–dipole and London dispersion forces. Claiming covalent bonds break on boiling is a major bonding misconception, and methoxymethane is actually bent (polar), not linear.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "homologous-series-iupac",
+        strategy: "Link chain branching to reduced surface contact area and weaker LDFs",
+        question:
+          "Pentan-1-ol (`bp 138 °C`) has a significantly higher boiling point than its isomer `2-methylbutan-2-ol` (`bp 102 °C`). Which factor best explains this difference?",
+        options: [
+          "`2-methylbutan-2-ol` cannot form hydrogen bonds because its hydroxyl group is tertiary.",
+          "Pentan-1-ol has a higher molar mass than `2-methylbutan-2-ol` due to its longer main chain.",
+          "Pentan-1-ol dissociates into ions in the liquid state, adding electrostatic attractions.",
+          "Unbranched pentan-1-ol packs closer with larger surface contact area, strengthening LDFs.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Do both isomers have the same formula (`C₅H₁₂O`) and can both form intermolecular hydrogen bonds? Yes!",
+          "How does branching affect molecular shape, packing efficiency, and surface area for London dispersion forces?",
+        ],
+        explanation:
+          "Both isomers have the same formula (`C₅H₁₂O`) and can hydrogen-bond, but straight-chain **pentan-1-ol** has a larger surface contact area and packs more closely than compact, branched `2-methylbutan-2-ol`, giving stronger **London dispersion forces** (and less steric hindrance to hydrogen bonding). Thinking tertiary alcohols cannot hydrogen-bond is a common misconception.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q15",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Classify structural isomer pairs as chain, position, or functional-group",
+        question: "What type of isomerism is shown by the pair `but-1-ene` (`CH₂=CHCH₂CH₃`) and `cyclobutane` (`C₄H₈`)?",
+        options: [
+          "Chain isomerism",
+          "Position isomerism",
+          "Functional-group isomerism",
+          "Configurational stereoisomerism",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Check both molecular formulas: both are `C₄H₈` (`IHD = 1`).",
+          "One is an unsaturated alkene (`C=C`), while the other is a saturated cycloalkane (only single bonds).",
+        ],
+        explanation:
+          "`But-1-ene` (alkene) and `cyclobutane` (cycloalkane) share the formula `C₄H₈` yet belong to different organic classes with different functional groups, making them **functional-group isomers**. Chain isomers must retain the same functional group, while stereoisomers must share identical atom-to-atom connectivity.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Systematically shorten the longest chain from C6 → C5 → C4",
+        question: "How many **structural isomers** exist for the saturated alkane with molecular formula `C₆H₁₄`?",
+        options: [
+          "4 structural isomers",
+          "5 structural isomers",
+          "6 structural isomers",
+          "3 structural isomers",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Enumerate systematically by parent chain length: 6-C (`1`), 5-C with one methyl (`2`), and 4-C with two methyls (`2`).",
+          "Check whether a 3-carbon parent chain with 3 extra carbons is possible without accidentally creating a 4-carbon chain!",
+        ],
+        explanation:
+          "The **5** structural isomers of `C₆H₁₄` are: `hexane` (1), `2-methylpentane` and `3-methylpentane` (2), and `2,2-dimethylbutane` and `2,3-dimethylbutane` (2). Writing `4-methylpentane` or `2-ethylbutane` duplicates existing isomers and causes students to overcount to 6.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Count aldehydes and ketones separately for C₄H₈O",
+        question:
+          "How many **structural isomers** with molecular formula `C₄H₈O` contain a **carbonyl group (`C=O`)** (aldehydes and ketones combined)?",
+        options: [
+          "2 carbonyl isomers",
+          "4 carbonyl isomers",
+          "5 carbonyl isomers",
+          "3 carbonyl isomers",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Count aldehydes (`C₃H₇−CHO`): a 3-carbon propyl group can be straight-chain or branched (`2` aldehydes).",
+          "Count ketones (`R−CO−R'` with 4 total carbons): placing `C=O` at C-2 or C-3 gives the exact same molecule!",
+        ],
+        explanation:
+          "`C₄H₈O` has **3** carbonyl structural isomers: two aldehydes (`butanal` and `2-methylpropanal`) and one ketone (`butanone`). Counting `butan-2-one` and `butan-3-one` as separate isomers is a classic trap that wrongly gives 4.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Partition 4 carbons across R−O−R' including branched alkyl groups",
+        question: "How many **structural isomers** with molecular formula `C₄H₁₀O` are **ethers**?",
+        options: [
+          "2 ether isomers",
+          "4 ether isomers",
+          "3 ether isomers",
+          "5 ether isomers",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Split the 4 carbons across the two sides of `−O−`: `C₂ + C₂` or `C₁ + C₃`.",
+          "Remember that a `C₃` alkyl group can attach via C-1 (`propyl`) OR via C-2 (`propan-2-yl`)!",
+        ],
+        explanation:
+          "The **3** ether isomers of `C₄H₁₀O` are `ethoxyethane` (`CH₃CH₂OCH₂CH₃`), `1-methoxypropane` (`CH₃OCH₂CH₂CH₃`), and `2-methoxypropane` (`CH₃OCH(CH₃)₂`). Forgetting the branched propyl chain gives only 2, while confusing ethers with `C₄H₁₀O` alcohols wrongly gives 4.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Sketch the misnamed molecule and re-find the true longest carbon chain",
+        question:
+          "A student mistakenly names a branched alkane `2-ethylbutane`. What is the **correct** IUPAC name of the molecule they drew?",
+        options: [
+          "3-methylpentane",
+          "2-methylpentane",
+          "2,2-dimethylbutane",
+          "3-ethylbutane",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Draw the structure implied by `2-ethylbutane`: `CH₃−CH(CH₂CH₃)−CH₂−CH₃`.",
+          "Now trace the true longest continuous carbon chain through the ethyl group—how many carbons long is it?",
+        ],
+        explanation:
+          "Expanding `CH₃−CH(CH₂CH₃)−CH₂−CH₃` reveals a continuous **5-carbon** parent chain (`pentane`) running from the ethyl branch through C-2 to C-4, leaving a single methyl group on C-3 → **3-methylpentane**. An ethyl group can never sit on C-2 of a parent chain because it always extends the chain by one carbon.",
+      },
+      {
+        id: "s3-2-organic-classification-m4-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Count distinct alkene connectivities only (excluding stereoisomers and rings)",
+        question:
+          "How many **structural isomers** of molecular formula `C₄H₈` are **alkenes** (excluding cis–trans stereoisomers and cycloalkanes)?",
+        options: [
+          "2 alkene structural isomers",
+          "3 alkene structural isomers",
+          "4 alkene structural isomers",
+          "5 alkene structural isomers",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Try placing `C=C` on an unbranched 4-carbon chain (`but-1-ene`, `but-2-ene`), then on a branched 3-carbon chain (`2-methylpropene`).",
+          "Do NOT count `(E)-but-2-ene` and `(Z)-but-2-ene` separately—they are stereoisomers with identical connectivity, not structural isomers!",
+        ],
+        explanation:
+          "There are **3** alkene structural isomers of `C₄H₈`: `but-1-ene`, `but-2-ene`, and `2-methylpropene`. Counting `(E)` and `(Z)` forms of `but-2-ene` as separate structural isomers wrongly gives 4, while including `cyclobutane` and `methylcyclopropane` wrongly includes cycloalkanes to give 5.",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // PAPER M5 — IHD, Mass Spectrometry & IR Spectroscopy [SL]
+  // answerIndex spread: [5, 5, 5, 5]
+  // ===========================================================================
+  {
+    id: "s3-2-organic-classification-m5",
+    title: "MCQ Paper 5 · IHD, Mass Spec & IR Spectroscopy [SL]",
+    level: "SL",
+    questions: [
+      {
+        id: "s3-2-organic-classification-m5-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Translate IHD into rings plus π bonds for an acyclic hydrocarbon",
+        question:
+          "A hydrocarbon with molecular formula `C₆H₁₀` is known to be **acyclic** (contains no rings). Which combination of carbon–carbon multiple bonds matches its IHD?",
+        options: [
+          "Exactly one `C=C` double bond and no triple bonds",
+          "One `C≡C` triple bond and one `C=C` double bond",
+          "Either one `C≡C` triple bond or two `C=C` double bonds",
+          "Two `C≡C` triple bonds and no double bonds",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compute `IHD = (2C + 2 − H) / 2` for `C₆H₁₀`.",
+          "With zero rings, `IHD = 2` equals the total number of π bonds (1 double bond = 1 π; 1 triple bond = 2 π).",
+        ],
+        explanation:
+          "`IHD(C₆H₁₀) = (12 + 2 − 10) / 2 = 2`. Since the molecule is acyclic (0 rings), it must contain **2 π bonds**—**either one `C≡C` triple bond or two `C=C` double bonds**. Assuming a triple bond contributes `3` instead of `2` to the IHD is a frequent mistake.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q02",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Subtract monovalent halogens (F, Cl, Br, I) in the IHD formula",
+        question: "Calculate the Index of Hydrogen Deficiency (IHD) of `C₄H₄BrF`.",
+        options: ["2", "3", "4", "1"],
+        answerIndex: 0,
+        hints: [
+          "Count ALL halogen atoms (`Br` and `F` → `X = 2`) and substitute into `IHD = (2C + 2 + N − H − X) / 2`.",
+          "Evaluate `(2×4 + 2 − 4 − 2) / 2`.",
+        ],
+        explanation:
+          "Each monovalent halogen replaces one H atom (`X = 2`), giving `IHD = (8 + 2 − 4 − 2) / 2 = 4 / 2 = 2`. Ignoring the two halogens wrongly yields `3`, and adding them instead of subtracting wrongly gives `4`.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Determine",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Sum structural IHD contributions directly without needing the formula",
+        question:
+          "Ibuprofen contains one benzene ring and one carboxylic acid group (`−COOH`), with all remaining carbon–carbon bonds being acyclic single bonds. What is the IHD of ibuprofen?",
+        options: ["3", "4", "6", "5"],
+        answerIndex: 3,
+        hints: [
+          "Recall the IHD contribution of a single benzene ring (`1 ring + 3 π bonds = 4`).",
+          "Add the `C=O` double bond inside the `−COOH` group (`+1`); the `O−H` and `C−O` single bonds contribute `0`.",
+        ],
+        explanation:
+          "One benzene ring contributes **`+4`** (1 ring + 3 π bonds) and one carboxyl `C=O` double bond contributes **`+1`**, giving a total **IHD of `5`** (matching ibuprofen's formula `C₁₃H₁₈O₂`: `(26 + 2 − 18)/2 = 5`). Counting a benzene ring as `3` (forgetting the ring itself) wrongly gives `4`.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q04",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Rearrange the IHD equation to solve for the number of hydrogen atoms",
+        question:
+          "Paracetamol contains `8` carbon atoms, `1` nitrogen atom, `2` oxygen atoms, and has an IHD of `5` (one benzene ring plus one amide `C=O`). How many hydrogen atoms are in one molecule of paracetamol?",
+        options: [
+          "7 hydrogen atoms",
+          "9 hydrogen atoms",
+          "8 hydrogen atoms",
+          "11 hydrogen atoms",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Substitute `IHD = 5`, `C = 8`, `N = 1`, `X = 0` into `IHD = (2C + 2 + N − H − X) / 2` (oxygen is omitted!).",
+          "Solve `5 = (16 + 2 + 1 − H) / 2` for `H`.",
+        ],
+        explanation:
+          "Rearranging `5 = (2(8) + 2 + 1 − H) / 2` gives `10 = 19 − H`, so **`H = 9`** (formula `C₈H₉NO₂`). Forgetting to include `+1` for nitrogen gives the wrong even count `8`, while subtracting nitrogen instead of adding it wrongly gives `7`.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Apply +N and −X together with multiple nitrogens and halogens",
+        question: "What is the Index of Hydrogen Deficiency (IHD) of `C₈H₇N₂Br`?",
+        options: ["4", "5", "7", "6"],
+        answerIndex: 3,
+        hints: [
+          "Identify `C = 8`, `H = 7`, `N = 2`, and `X = 1` (one `Br`).",
+          "Substitute carefully into `(2C + 2 + N − H − X) / 2`.",
+        ],
+        explanation:
+          "`IHD = (2(8) + 2 + 2 − 7 − 1) / 2 = (20 − 8) / 2 = 12 / 2 = 6`. Subtracting `N = 2` instead of adding it is a common sign error that wrongly yields `4`, while adding `Br` instead of subtracting wrongly gives `7`.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q06",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Define",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Distinguish the base peak from the molecular ion peak in MS",
+        question: "In an organic mass spectrum, what does the **base peak** represent?",
+        options: [
+          "The most abundant fragment ion detected, assigned `100%` relative intensity.",
+          "The highest `m/z` peak in the spectrum, corresponding to the intact molecular ion.",
+          "The uncharged free radical produced when the molecular ion undergoes cleavage.",
+          "The lowest `m/z` peak formed by complete atomization of the organic sample.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Recall the y-axis of a mass spectrum: relative abundance (%) is scaled against one tallest peak.",
+          "Is the tallest peak always the molecular ion `M⁺`, or is it the most stable/abundant ion formed?",
+        ],
+        explanation:
+          "The **base peak** is the tallest peak (`100%` relative intensity), corresponding to the **most stable and abundant fragment ion** detected. Students frequently confuse the base peak with the **molecular ion peak (`M⁺`)**, which is the highest major `m/z` peak (often much shorter than the base peak).",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q07",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Link positive ionic charge to acceleration and deflection in MS",
+        question:
+          "When `CH₃CH₂COCH₃⁺•` fragments via `CH₃CH₂COCH₃⁺• → CH₃CO⁺ + C₂H₅•`, why is `CH₃CO⁺` (`m/z = 43`) detected in the mass spectrum while `C₂H₅•` (`mass = 29`) is not?",
+        options: [
+          "`C₂H₅•` has too small a relative mass to trigger the electronic detector plate.",
+          "`C₂H₅•` instantly dimerizes into butane before leaving the ionization chamber.",
+          "Only positively charged ions are accelerated and deflected through the spectrometer.",
+          "`CH₃CO⁺` contains an oxygen atom, which is essential for detection in mass spectrometry.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Look at the electrical charge on each product: `CH₃CO⁺` (`+1`) versus `C₂H₅•` (`0`).",
+          "What force accelerates and separates particles inside a mass spectrometer?",
+        ],
+        explanation:
+          "A mass spectrometer uses electric and magnetic fields that act **only on charged ions**; uncharged radicals like `C₂H₅•` are neither accelerated nor deflected and are pumped away undetected. That is why IB mark schemes penalize omitting the `+` charge on fragment ion formulas.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Match dehydration (M − 18) and primary-alcohol α-cleavage (m/z = 31)",
+        question:
+          "The mass spectrum of `butan-1-ol` (`C₄H₁₀O`, `M⁺ = 74`; `C = 12, H = 1, O = 16`) shows major peaks at `m/z = 56` and `m/z = 31`. Which pair correctly accounts for these two peaks?",
+        options: [
+          "`m/z = 56` from loss of `OH•`; `m/z = 31` from `CH₃O⁺`",
+          "`m/z = 56` from loss of `H₂O`; `m/z = 31` from `CH₂OH⁺`",
+          "`m/z = 56` from loss of `CH₃•`; `m/z = 31` from `C₂H₅⁺`",
+          "`m/z = 56` from loss of `CO`; `m/z = 31` from `CHO⁺`",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Compute the mass lost to reach `m/z = 56`: `74 − 56 = 18`—which small neutral molecule has mass `18`?",
+          "Cleave the `C−C` bond next to the `−CH₂OH` group of `CH₃CH₂CH₂−CH₂OH`: calculate the mass of `CH₂OH⁺` (`12 + 2 + 16 + 1`).",
+        ],
+        explanation:
+          "`74 − 56 = 18` corresponds to **dehydration (loss of `H₂O`)** from the alcohol molecular ion, and **`m/z = 31` is `CH₂OH⁺`** (`12 + 2 + 16 + 1 = 31`), the signature α-cleavage ion of a primary alcohol (losing `C₃H₇• = 43`). Losing `OH•` (`17`) would give `m/z = 57`, not `56`, and `butan-1-ol` has no `CH₃O−` methoxy group.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q09",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Compare α-cleavage acylium ions on both sides of C=O",
+        question:
+          "Both `pentan-2-one` (`CH₃COCH₂CH₂CH₃`) and `pentan-3-one` (`CH₃CH₂COCH₂CH₃`) have `M⁺ = 86` (`C = 12, H = 1, O = 16`). Which mass-spectrometry feature confirms **pentan-2-one** rather than **pentan-3-one**?",
+        options: [
+          "Strong peaks at `m/z = 71` (`C₃H₇CO⁺`, loss of `CH₃•`) and `m/z = 43` (`CH₃CO⁺`)",
+          "A dominant base peak at `m/z = 57` (`C₂H₅CO⁺`, loss of `C₂H₅•`) with negligible `m/z = 43`",
+          "A molecular ion peak shifted to `m/z = 88` due to its unsymmetrical chain",
+          "A prominent peak at `m/z = 45` (`COOH⁺`) caused by cleavage of the carbonyl carbon",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Break the `C−C` bonds directly next to `C=O` in `CH₃−CO−C₃H₇` (`pentan-2-one`) vs `C₂H₅−CO−C₂H₅` (`pentan-3-one`).",
+          "Which ketone can lose `CH₃•` (`15`, leaving `86 − 15 = 71`) and form `CH₃CO⁺` (`m/z = 43`)?",
+        ],
+        explanation:
+          "α-Cleavage of **pentan-2-one** (`CH₃−CO−C₃H₇`) loses `CH₃•` (`15`) to give **`C₃H₇CO⁺` (`m/z = 71`)** and loses `C₃H₇•` (`43`) to give **`CH₃CO⁺` (`m/z = 43`)**. Symmetrical **pentan-3-one** instead loses `C₂H₅•` (`29`) to produce `C₂H₅CO⁺` at **`m/z = 57`** without forming `m/z = 43` or `71`.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Subtract successive MS fragment masses to identify neutral loss",
+        question:
+          "The mass spectrum of benzaldehyde (`C₆H₅CHO`, `M⁺ = 106`; `C = 12, H = 1, O = 16`) shows strong peaks at `m/z = 105` (`C₆H₅CO⁺`) and `m/z = 77` (`C₆H₅⁺`). Which neutral species is lost between `m/z = 105` and `m/z = 77`?",
+        options: [
+          "An ethyl radical, `C₂H₅•` (mass `29`)",
+          "A hydroxyl radical, `OH•` (mass `17`)",
+          "A methyl radical, `CH₃•` (mass `15`)",
+          "A carbon monoxide molecule, `CO` (mass `28`)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Subtract the two fragment `m/z` values: `105 − 77`.",
+          "Compare the formulas `C₆H₅CO⁺` and `C₆H₅⁺` to see which atoms were lost!",
+        ],
+        explanation:
+          "Subtracting `105 − 77 = 28`, and comparing `C₆H₅CO⁺ → C₆H₅⁺ + CO`, confirms loss of neutral **carbon monoxide (`CO`, mass `28`)**. Confusing mass `28` (`CO`) with mass `29` (`C₂H₅•` or `CHO•`) is a very common arithmetic slip.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Cleave ester C(=O)−OR' bond to predict acylium ion m/z",
+        question:
+          "Ethyl ethanoate (`CH₃COOCH₂CH₃`) and methyl propanoate (`CH₃CH₂COOCH₃`) both have `M⁺ = 88` (`C = 12, H = 1, O = 16`). Which fragment ion at `m/z = 57` distinguishes **methyl propanoate** from **ethyl ethanoate**?",
+        options: [
+          "`CH₃CO⁺` formed by loss of `C₂H₅O•` (mass `45`)",
+          "`CH₃CH₂CO⁺` formed by loss of `CH₃O•` (mass `31`)",
+          "`CH₃CH₂O⁺` formed by loss of `CH₃CO•` (mass `43`)",
+          "`COOH⁺` formed by loss of `C₃H₇•` (mass `43`)",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Subtract `57` from `88`: `88 − 57 = 31`—which radical (`CH₃O•` or `C₂H₅O•`) has mass `31`?",
+          "Cleave `CH₃CH₂C(=O) | OCH₃` and compute the mass of `CH₃CH₂CO⁺` (`24 + 5 + 12 + 16`).",
+        ],
+        explanation:
+          "Cleaving the `C(=O)−O` bond in **methyl propanoate** loses `CH₃O•` (`31`), leaving the acylium ion **`CH₃CH₂CO⁺` at `m/z = 57`** (`88 − 31 = 57`). By contrast, ethyl ethanoate loses `C₂H₅O•` (`45`) to give `CH₃CO⁺` at `m/z = 43` (and `CH₃CH₂O⁺` at `m/z = 45`), never `m/z = 57`.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q12",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Apply quantum spring model: stiffer bond = higher IR wavenumber",
+        question:
+          "Why does a `C≡C` triple bond absorb IR radiation at a higher wavenumber (`2100–2260 cm⁻¹`) than a `C=C` double bond (`1620–1680 cm⁻¹`)?",
+        options: [
+          "A `C≡C` bond is longer and weaker, allowing carbon atoms to oscillate faster.",
+          "Carbon atoms in alkynes have a smaller atomic mass than carbons in alkenes.",
+          "A `C≡C` bond is stronger and stiffer, so its vibration absorbs higher-energy photons.",
+          "Alkynes form strong intermolecular hydrogen bonds that raise stretching wavenumber.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Model a covalent bond as a spring of stiffness `k` connecting two masses.",
+          "Does higher bond order (`C≡C > C=C > C−C`) increase or decrease bond strength/stiffness `k`?",
+        ],
+        explanation:
+          "A **`C≡C` triple bond is stronger and stiffer** (higher force constant `k`) than a `C=C` double bond, so it vibrates at a higher frequency and absorbs **higher-wavenumber (higher-energy)** IR radiation. Atomic mass is identical (`12 u`) for carbon in both bonds, and alkynes do not form intermolecular hydrogen bonds.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Match medium, narrower 3300–3500 cm⁻¹ IR band in an oxygen-free formula to N−H",
+        question:
+          "An organic liquid with molecular formula `C₄H₁₁N` shows medium-intensity, relatively narrow IR bands between `3300` and `3500 cm⁻¹` and no absorption between `1600` and `2500 cm⁻¹`. Which bond causes the `3300–3500 cm⁻¹` absorption?",
+        options: [
+          "Alkyl `C−H` stretch",
+          "Nitrile `C≡N` stretch",
+          "Alcohol `O−H` stretch",
+          "Amine `N−H` stretch",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Check the molecular formula `C₄H₁₁N`: there is no oxygen (`O = 0`) and `IHD = (8 + 2 + 1 − 11) / 2 = 0`!",
+          "Which bond absorbs at `3300–3500 cm⁻¹` with medium intensity (narrower than alcohol `O−H`)?",
+        ],
+        explanation:
+          "The medium, narrower absorption at **`3300–3500 cm⁻¹`** is the diagnostic **`N−H` stretch** of a primary or secondary amine (`C₄H₁₁N`, `IHD = 0`). Students often reflexively assign any peak near `3400 cm⁻¹` to alcohol `O−H`, forgetting to check that `C₄H₁₁N` contains no oxygen!",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Distinguish",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Compare C≡C (2100–2260 cm⁻¹) vs C=C (1620–1680 cm⁻¹) in IR",
+        question:
+          "Which infrared (IR) absorption band uniquely distinguishes `but-1-yne` (`HC≡CCH₂CH₃`) from `but-1-ene` (`CH₂=CHCH₂CH₃`)?",
+        options: [
+          "A strong sharp absorption at `1720 cm⁻¹` present only in `but-1-yne`.",
+          "A sharp absorption between `2100` and `2260 cm⁻¹` present only in `but-1-yne`.",
+          "A very broad trough between `2500` and `3000 cm⁻¹` present only in `but-1-yne`.",
+          "A strong `C−H` absorption near `2900 cm⁻¹` absent from `but-1-ene`.",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Locate the `C≡C` triple-bond stretching range in the IB IR Data Booklet table.",
+          "Remember `1700–1750 cm⁻¹` is `C=O` and `2500–3000 cm⁻¹` is carboxylic acid `O−H`—neither hydrocarbon contains oxygen!",
+        ],
+        explanation:
+          "The **`C≡C` triple bond** of `but-1-yne` absorbs sharply in the quiet **`2100–2260 cm⁻¹`** window, whereas `but-1-ene` shows a `C=C` band at `1620–1680 cm⁻¹`. Both hydrocarbons contain `C−H` bonds (`2850–3090 cm⁻¹`) and neither contains oxygen (`C=O` or `O−H`).",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q15",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Apply the dipole-moment-change IR selection rule to a symmetric alkyne",
+        question:
+          "Why does a `C≡C` stretching absorption near `2150 cm⁻¹` appear in the IR spectrum of `but-1-yne` (`HC≡CCH₂CH₃`) yet is **absent** from the IR spectrum of `but-2-yne` (`CH₃C≡CCH₃`)?",
+        options: [
+          "Stretching the symmetrical `C≡C` bond in `but-2-yne` produces no change in dipole moment.",
+          "The triple bond in `but-2-yne` is too strong to be excited by infrared photons.",
+          "`But-2-yne` has a higher boiling point, which prevents all bond stretching vibrations.",
+          "Both methyl groups physically shield the central triple bond from infrared waves.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "State the fundamental selection rule for IR absorption: a vibration must cause a **change in molecular dipole moment**.",
+          "Compare the symmetry of `H−C≡C−CH₂CH₃` (unsymmetrical) with `CH₃−C≡C−CH₃` (completely symmetrical around `C≡C`).",
+        ],
+        explanation:
+          "IR absorption requires a **change in dipole moment** during vibration. In completely symmetrical `CH₃−C≡C−CH₃` (`but-2-yne`), stretching the central `C≡C` bond preserves zero net dipole moment at all times, making that stretch **IR-inactive**. Assuming every bond present in a molecule must appear in its IR spectrum is a classic misconception.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q16",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Track disappearance of alcohol O−H and appearance of acid O−H + C=O",
+        question:
+          "A chemist monitors the complete oxidation of `propan-1-ol` to `propanoic acid` using IR spectroscopy. Which spectral change confirms complete conversion to the carboxylic acid?",
+        options: [
+          "Disappearance of all `O−H` bands above `2500 cm⁻¹` and appearance of sharp `C=O` at `1720 cm⁻¹`.",
+          "Disappearance of a sharp `1720 cm⁻¹` peak and appearance of a broad band at `3400 cm⁻¹`.",
+          "Replacement of broad `3200–3600 cm⁻¹` `O−H` with very broad `2500–3000 cm⁻¹` `O−H` plus sharp `C=O`.",
+          "Appearance of a sharp peak at `2240 cm⁻¹` alongside complete loss of the fingerprint region.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare the IR bands of an alcohol (`3200–3600 cm⁻¹`, no `C=O`) with those of a carboxylic acid (`2500–3000 cm⁻¹` + `1700–1750 cm⁻¹`).",
+          "Watch out: complete loss of `O−H` plus appearance of `C=O` would indicate the aldehyde intermediate (`propanal`), NOT propanoic acid!",
+        ],
+        explanation:
+          "Complete oxidation to **propanoic acid** replaces the alcohol's `3200–3600 cm⁻¹` `O−H` band with the carboxylic acid's **very broad `2500–3000 cm⁻¹` `O−H` trough** together with a **strong sharp `C=O` peak (`1700–1750 cm⁻¹`)**. Expecting `O−H` to disappear completely confuses oxidation to an aldehyde (`propanal`) with full oxidation to the acid.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Combine percentage composition, M+, IHD = 0, and IR peak absences",
+        question:
+          "Compound **K** contains `60.0% C`, `13.3% H`, and `26.7% O` by mass (`C = 12, H = 1, O = 16`) and shows `M⁺ = 60`. Its IR spectrum shows **no** broad absorption above `3100 cm⁻¹` and **no** peak near `1720 cm⁻¹`. What is **K**?",
+        options: [
+          "Methoxyethane, `CH₃OCH₂CH₃`",
+          "Propan-1-ol, `CH₃CH₂CH₂OH`",
+          "Propan-2-ol, `(CH₃)₂CHOH`",
+          "Propanone, `CH₃COCH₃`",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Divide `%` by `A_r`: `60.0/12 = 5.00`, `13.3/1 = 13.3`, `26.7/16 = 1.67` → divide by `1.67` to obtain molecular formula `C₃H₈O` (`M_r = 60`).",
+          "Check the **absence** of peaks: no broad `O−H` (`3200–3600 cm⁻¹`) eliminates both alcohols!",
+        ],
+        explanation:
+          "Mole ratios `5.00 : 13.3 : 1.67` simplify to **`C₃H₈O`** (`M_r = 60`, `IHD = 0`). The complete absence of broad `O−H` absorption (`3200–3600 cm⁻¹`) rules out `propan-1-ol` and `propan-2-ol`, uniquely identifying the ether **methoxyethane (`CH₃OCH₂CH₃`)**. Ignoring the *absence* of an IR band is a classic mistake that leads students to pick an alcohol.",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Use IR ester confirmation plus MS fragments m/z = 43 and 45",
+        question:
+          "Compound **L** (`C₄H₈O₂`, `M⁺ = 88`; `C = 12, H = 1, O = 16`) shows a strong sharp IR peak at `1740 cm⁻¹` with no broad band between `2500` and `3600 cm⁻¹`. Its mass spectrum has strong peaks at `m/z = 43` and `m/z = 45`, with negligible signal at `m/z = 57`. What is **L**?",
+        options: [
+          "Butanoic acid, `CH₃CH₂CH₂COOH`",
+          "Methyl propanoate, `CH₃CH₂COOCH₃`",
+          "Propyl methanoate, `HCOOCH₂CH₂CH₃`",
+          "Ethyl ethanoate, `CH₃COOCH₂CH₃`",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Sharp `1740 cm⁻¹` with NO broad `O−H` (`2500–3600 cm⁻¹`) rules out `butanoic acid`, leaving esters.",
+          "Check which ester splits across `C(=O)−O` into `m/z = 43` (`CH₃CO⁺`) and `m/z = 45` (`C₂H₅O⁺`) (`43 + 45 = 88`)!",
+        ],
+        explanation:
+          "IR confirms an **ester** (sharp `C=O` at `1740 cm⁻¹`, no broad `O−H`), and cleavage of **ethyl ethanoate** (`CH₃CO−OCH₂CH₃`) produces both **`CH₃CO⁺` (`m/z = 43`)** and **`C₂H₅O⁺` (`m/z = 45`)** with no `m/z = 57`. Seeing `m/z = 45` often tricks students into picking `butanoic acid` (`COOH⁺`), overlooking the absence of the broad `2500–3000 cm⁻¹` acid `O−H` band!",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Attribute IHD = 1 to a ring when IR excludes both C=O and C=C",
+        question:
+          "Compound **M** (`C₅H₁₀O`, `M⁺ = 86`) exhibits a strong broad IR band at `3350 cm⁻¹`, **no** peak near `1720 cm⁻¹`, and **no** `C=C` absorption between `1620` and `1680 cm⁻¹`. Which structure fits all the evidence?",
+        options: [
+          "`Pent-4-en-1-ol`, `CH₂=CHCH₂CH₂CH₂OH`",
+          "`Cyclopentanol`, `C₅H₉OH`",
+          "`Pentan-2-one`, `CH₃COCH₂CH₂CH₃`",
+          "`Pentan-1-ol`, `CH₃CH₂CH₂CH₂CH₂OH`",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Calculate `IHD` of `C₅H₁₀O`: `(2×5 + 2 − 10) / 2 = 1` (either one ring OR one double bond).",
+          "Broad `3350 cm⁻¹` confirms `O−H`, while absence of `1720 cm⁻¹` (`C=O`) AND `1620–1680 cm⁻¹` (`C=C`) eliminates every double bond!",
+        ],
+        explanation:
+          "`C₅H₁₀O` has `IHD = 1` and a broad alcohol `O−H` band (`3350 cm⁻¹`), yet lacks both `C=O` (`1700–1750 cm⁻¹`) and `C=C` (`1620–1680 cm⁻¹`). Therefore the `IHD = 1` must come from a **ring**, identifying **cyclopentanol**. Students often forget that a ring contributes `+1` to IHD and mistakenly choose `pent-4-en-1-ol` (which has a `C=C` band) or `pentan-1-ol` (`C₅H₁₂O`, `IHD = 0`).",
+      },
+      {
+        id: "s3-2-organic-classification-m5-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ihd-ms-ir-spectroscopy",
+        strategy: "Combine IHD = 5, acid IR bands, and MS losses from M+ = 122",
+        question:
+          "An aromatic solid **N** (`C₇H₆O₂`, `M⁺ = 122`; `C = 12, H = 1, O = 16`) shows major MS peaks at `m/z = 105` and `m/z = 77`, plus IR bands at `1695 cm⁻¹` (strong, sharp) and `2500–3000 cm⁻¹` (very broad). What is **N**, and which neutral species is lost to form `m/z = 105`?",
+        options: [
+          "Phenyl methanoate (`HCOOC₆H₅`); loss of `CH₃•` (mass `15`)",
+          "Methyl benzoate (`C₆H₅COOCH₃`); loss of `CH₃O•` (mass `31`)",
+          "Benzoic acid (`C₆H₅COOH`); loss of `OH•` (mass `17`)",
+          "Benzaldehyde (`C₆H₅CHO`); loss of `H•` (mass `1`)",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Use the IR pair (`1695 cm⁻¹` sharp + `2500–3000 cm⁻¹` very broad) to lock in a **carboxylic acid**.",
+          "Compute `122 − 105 = 17` and check the formula mass of `C₆H₅COOH` (`84 + 6 + 32 = 122`).",
+        ],
+        explanation:
+          "`C₇H₆O₂` (`M⁺ = 122`, `IHD = 5`) with sharp `C=O` (`1695 cm⁻¹`) and very broad `2500–3000 cm⁻¹` `O−H` is **benzoic acid (`C₆H₅COOH`)**. Losing **`OH•` (`122 − 105 = 17`)** yields `C₆H₅CO⁺` (`m/z = 105`), which then loses `CO` (`28`) to give `C₆H₅⁺` (`m/z = 77`). Picking `methyl benzoate` (`M_r = 136`) or `benzaldehyde` (`M_r = 106`) ignores both `M⁺ = 122` and the broad carboxylic acid `O−H` band.",
+      },
+    ],
+  },
+
+  // ===========================================================================
+  // PAPER M6 — Stereochemistry, ¹H NMR & Combined Elucidation [HL]
+  // answerIndex spread: [5, 5, 5, 5]
+  // ===========================================================================
+  {
+    id: "s3-2-organic-classification-m6",
+    title: "MCQ Paper 6 · Stereochemistry, ¹H NMR & Combined Elucidation [HL]",
+    level: "HL",
+    questions: [
+      {
+        id: "s3-2-organic-classification-m6-q01",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "HL",
+        commandTerm: "Explain",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Connect restricted C=C rotation to breaking side-on p-orbital overlap",
+        question:
+          "Why do `(E)-but-2-ene` and `(Z)-but-2-ene` not interconvert spontaneously at room temperature?",
+        options: [
+          "The σ bond between the two `sp²` carbons prevents any bond bending or stretching.",
+          "Steric repulsion between hydrogen atoms permanently locks both methyl groups.",
+          "The two `C=C` carbon atoms are held together by electrostatic ionic attractions.",
+          "Rotation breaks the side-on p-orbital overlap of the π bond, requiring high energy.",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall how a `C=C` π bond is formed from two parallel atomic p orbitals.",
+          "What happens to that parallel p-orbital overlap if one carbon twists by `90°` relative to the other?",
+        ],
+        explanation:
+          "Twisting one `sp²` carbon by `90°` destroys the **side-on overlap of parallel p orbitals forming the π bond** (costing ~`260 kJ mol⁻¹`), which locks `(E)` and `(Z)` isomers apart at room temperature. Unlike a π bond, a single σ bond is cylindrically symmetrical and rotates freely.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q02",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Check each C=C carbon for two identical attached substituents",
+        question: "Which alkene does **not** exhibit cis–trans (E/Z) stereoisomerism?",
+        options: [
+          "`1,2-dibromoethene`, `BrHC=CHBr`",
+          "`2-methylpent-2-ene`, `(CH₃)₂C=CHCH₂CH₃`",
+          "`hex-3-ene`, `CH₃CH₂CH=CHCH₂CH₃`",
+          "`1-chloropropene`, `ClHC=CHCH₃`",
+        ],
+        answerIndex: 1,
+        hints: [
+          "E/Z isomerism fails if EITHER carbon of the `C=C` bond carries **two identical groups**.",
+          "Inspect the substituents on C-2 of `(CH₃)₂C=CHCH₂CH₃`.",
+        ],
+        explanation:
+          "In **`2-methylpent-2-ene`** (`(CH₃)₂C=CHCH₂CH₃`), C-2 is bonded to **two identical `−CH₃` groups**, so swapping them gives the identical molecule and no E/Z isomerism occurs. Students often eliminate `1-chloropropene` because it starts at C-1, overlooking that C-1 carries two *different* groups (`−H` and `−Cl`).",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q03",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Apply",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Break CIP carbon ties by listing bonded atoms in descending Z order",
+        question:
+          "According to Cahn–Ingold–Prelog (CIP) priority rules, which order ranks these four carbon-bonded substituents from **highest** to **lowest** priority?",
+        options: [
+          "`−CH₂OH` > `−CH₂Cl` > `−CH₂CH₃` > `−CH₃`",
+          "`−CH₂CH₃` > `−CH₂Cl` > `−CH₂OH` > `−CH₃`",
+          "`−CH₂Cl` > `−CH₂OH` > `−CH₂CH₃` > `−CH₃`",
+          "`−CH₂Cl` > `−CH₂CH₃` > `−CH₂OH` > `−CH₃`",
+        ],
+        answerIndex: 2,
+        hints: [
+          "All four substituents attach via a carbon atom (`Z = 6`), so list the three atoms bonded to that carbon in decreasing `Z` order.",
+          "Compare the highest-`Z` atom on each list: `Cl (17)` vs `O (8)` vs `C (6)` vs `H (1)`.",
+        ],
+        explanation:
+          "Moving one bond outward from the tied first carbon gives `(Cl, H, H)` for `−CH₂Cl`, `(O, H, H)` for `−CH₂OH`, `(C, H, H)` for `−CH₂CH₃`, and `(H, H, H)` for `−CH₃`. Ranking by descending atomic number (`Cl = 17 > O = 8 > C = 6 > H = 1`) yields **`−CH₂Cl > −CH₂OH > −CH₂CH₃ > −CH₃`**. Ranking by chain length wrongly puts ethyl ahead of `−CH₂OH`.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q04",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Rank directly bonded atoms by atomic number Z (never total molar mass)",
+        question:
+          "In a stereoisomer of `3-fluoropent-2-ene`, `CH₃CH=C(F)CH₂CH₃`, the `−CH₃` group (on C-2) and the `−CH₂CH₃` group (on C-3) lie on **opposite sides** of the `C=C` bond. What is the correct IUPAC designation?",
+        options: [
+          "`(Z)-3-fluoropent-2-ene`, because priority-1 `−CH₃` and `−F` lie on the same side.",
+          "`(E)-3-fluoropent-2-ene`, because `−CH₂CH₃` has higher molar mass than `−F`.",
+          "`(E)-3-fluoropent-2-ene`, because both alkyl chains lie trans across `C=C`.",
+          "`(Z)-3-fluoropent-2-ene`, because `−H` and `−F` lie on the same side of `C=C`.",
+        ],
+        answerIndex: 0,
+        hints: [
+          "On C-3, compare atomic number `Z` of the directly bonded atom: `−F (Z = 9)` vs `−CH₂CH₃ (C, Z = 6)`—do NOT compare molar mass (`19` vs `29`)!",
+          "On C-2, `−CH₃` (`Z = 6`) beats `−H` (`Z = 1`). If `−CH₃` and `−CH₂CH₃` are on opposite sides, where are priority-1 `−CH₃` and priority-1 `−F`?",
+        ],
+        explanation:
+          "On C-2, `−CH₃` is priority 1; on C-3, **`−F (Z = 9)` outranks `−CH₂CH₃ (C, Z = 6)`** despite fluorine's smaller molar mass (`19 < 29`). Placing `−CH₃` opposite `−CH₂CH₃` puts priority-1 `−CH₃` and priority-1 `−F` on the **same side** → **`(Z)-3-fluoropent-2-ene`**. Equating *trans* alkyl chains with `(E)` or ranking by molar mass are both classic HL traps.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q05",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Check for two different ring carbons each carrying two distinct groups",
+        question: "Which saturated cyclic hydrocarbon exhibits **cis–trans stereoisomerism**?",
+        options: [
+          "`1,1-dimethylcyclohexane`",
+          "`1,4-dimethylcyclohexane`",
+          "`Methylcyclohexane`",
+          "`Ethylcyclopentane`",
+        ],
+        answerIndex: 1,
+        hints: [
+          "A cyclic ring restricts C−C single-bond rotation, just like a `C=C` π bond.",
+          "For *cis*/*trans* isomers to exist, TWO different ring carbons must each carry two different substituents (`−H` and `−CH₃`).",
+        ],
+        explanation:
+          "In **`1,4-dimethylcyclohexane`**, both C-1 and C-4 carry two different groups (`−H` and `−CH₃`), so the two methyl groups can sit on the same face of the ring (*cis*) or on opposite faces (*trans*). `1,1-dimethylcyclohexane` puts both methyls on the same carbon, while monosubstituted rings have only one substituted carbon and cannot form *cis*/*trans* pairs.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q06",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Identify",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Check whether the α-carbon carries four different groups",
+        question: "Which amino acid is **achiral** (does not exhibit optical isomerism)?",
+        options: [
+          "Alanine, `H₂NCH(CH₃)COOH`",
+          "Serine, `H₂NCH(CH₂OH)COOH`",
+          "Cysteine, `H₂NCH(CH₂SH)COOH`",
+          "Glycine, `H₂NCH₂COOH`",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Inspect the central α-carbon located between `−NH₂` and `−COOH` in each amino acid.",
+          "Which α-carbon is bonded to **two identical hydrogen atoms** (`−CH₂−`)?",
+        ],
+        explanation:
+          "In **glycine** (`H₂NCH₂COOH`), the central carbon is bonded to **two identical `−H` atoms**, so it has no chiral carbon and is superimposable on its mirror image (achiral). Alanine, serine, and cysteine each carry four distinct groups (`−H`, `−NH₂`, `−COOH`, and a unique side chain `−R`) and therefore exist as enantiomer pairs.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q07",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Determine",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Count both chiral centres (n) and E/Z double bonds (m) for 2^(n + m)",
+        question:
+          "How many **configurational stereoisomers** exist in total for `4,5-dichlorohex-2-ene`, `CH₃CH=CHCH(Cl)CH(Cl)CH₃`?",
+        options: [
+          "8 stereoisomers",
+          "4 stereoisomers",
+          "6 stereoisomers",
+          "2 stereoisomers",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Check `C2=C3` for E/Z isomerism (`m = 1`), and inspect BOTH `C-4` and `C-5` for four different attached groups (`n = 2`).",
+          "Because the two ends of the chain differ (`−CH=CHCH₃` vs `−CH₃`), there is no internal symmetry—evaluate `2^(n + m)`!",
+        ],
+        explanation:
+          "`4,5-dichlorohex-2-ene` has one E/Z double bond (`C2=C3`, `m = 1`) and two asymmetric chiral centres (`C-4` and `C-5`, `n = 2`) with no internal mirror plane: `N = 2^(2 + 1) = 2³ = 8` configurational stereoisomers. Forgetting either the E/Z bond (`2² = 4`) or adding `2 + 2 + 2 = 6` instead of multiplying is a frequent exam error.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q08",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Compare",
+        guideRef: "structural-isomers-stereoisomers-hl",
+        strategy: "Distinguish achiral properties from chiral interactions of enantiomers",
+        question:
+          "Which statement about a pure pair of enantiomers, `(+)-2-bromobutane` and `(−)-2-bromobutane`, is **correct**?",
+        options: [
+          "They have different boiling points and can be separated by fractional distillation.",
+          "They react at different rates with aqueous sodium hydroxide, an achiral reagent.",
+          "They have identical IR spectra and achiral reactions, but interact differently with chiral molecules.",
+          "They rotate plane-polarized light in the same direction but by different angles.",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Enantiomers have identical bond lengths, bond energies, and overall polarity.",
+          "In what two ways do enantiomers actually differ experimentally?",
+        ],
+        explanation:
+          "Enantiomers share **identical physical properties** (boiling point, melting point, solubility, IR and NMR spectra) and **identical reactivity with achiral reagents** (like aqueous `NaOH`), differing ONLY in the **direction they rotate plane-polarized light** (equal angle, opposite signs) and their **interactions with other chiral molecules** (such as enzymes or chiral catalysts). Claiming they react differently with achiral reagents or separate by distillation are classic traps.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q09",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "HL",
+        commandTerm: "State",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Match spectroscopic techniques to regions of the electromagnetic spectrum",
+        question:
+          "Which region of the electromagnetic spectrum provides the photons absorbed by hydrogen nuclei during ¹H NMR spectroscopy?",
+        options: [
+          "Infrared radiation",
+          "Radio waves",
+          "Ultraviolet radiation",
+          "Visible light",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Nuclear spin energy gaps inside an applied magnetic field `B₀` are very tiny compared with electronic or vibrational transitions.",
+          "Which low-energy, long-wavelength region lies below microwaves and infrared?",
+        ],
+        explanation:
+          "¹H NMR spectroscopy uses low-energy **radio waves** to excite proton nuclear spin transitions in a strong magnetic field `B₀`. Infrared radiation excites molecular bond vibrations (IR spectroscopy), while UV/visible light excites electronic transitions.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q10",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Determine",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Group chemically equivalent isopropyl methyls when counting NMR signals",
+        question:
+          "How many distinct signals appear in the ¹H NMR spectrum of `3-methylbutan-2-one`, `CH₃COCH(CH₃)₂`?",
+        options: [
+          "3 signals",
+          "2 signals",
+          "4 signals",
+          "5 signals",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Identify the distinct groups attached to `C=O`: `−CH₃` on the left and `−CH(CH₃)₂` on the right.",
+          "Are the two `−CH₃` groups on the isopropyl end chemically equivalent to each other? Yes!",
+        ],
+        explanation:
+          "`3-methylbutan-2-one` has **3** chemically distinct proton environments: `CH₃−C(=O)−` (`3H` singlet), `−CH(CH₃)₂` methine (`1H` septet), and the two equivalent isopropyl `−CH₃` groups (`6H` doublet). Counting the two equivalent methyls separately wrongly gives `4`, while forgetting the methine `H` wrongly gives `2`.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q11",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Rank deshielding by directly attached O vs adjacent C=O vs saturated alkyl",
+        question:
+          "Which sequence lists the methyl (`−CH₃`) protons of ethane (`CH₃CH₃`), propanone (`CH₃COCH₃`), and methoxymethane (`CH₃OCH₃`) in order of **increasing** ¹H NMR chemical shift (`δ`, lowest to highest)?",
+        options: [
+          "`CH₃OCH₃` < `CH₃COCH₃` < `CH₃CH₃`",
+          "`CH₃CH₃` < `CH₃OCH₃` < `CH₃COCH₃`",
+          "`CH₃COCH₃` < `CH₃CH₃` < `CH₃OCH₃`",
+          "`CH₃CH₃` < `CH₃COCH₃` < `CH₃OCH₃`",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Compare IB Data Booklet `δ` ranges: `R−CH₃` (`0.9–1.0 ppm`), `R−CO−CH₃` (`2.0–2.7 ppm`), and `R−O−CH₃` (`3.3–4.3 ppm`).",
+          "Direct attachment of the carbon to electronegative `−O−` withdraws more electron density than attachment to a carbonyl carbon (`C=O`).",
+        ],
+        explanation:
+          "Deshielding increases as electron-withdrawing groups pull electron density away from the protons: saturated **`CH₃CH₃` (`~0.9 ppm`) < `CH₃COCH₃` (`~2.1 ppm`) < `CH₃OCH₃` (`~3.3 ppm`)**. Reversing the order confuses higher `δ` (downfield/left) with greater shielding, and swapping propanone and methoxymethane underestimates the direct inductive pull of `−O−`.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q12",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Scale the relative NMR integration ratio to match the molecular formula H count",
+        question:
+          "A saturated acyclic ether (`C₄H₁₀O`, `M⁺ = 74`) shows two ¹H NMR signals with a relative integration ratio of `2 : 3` (a quartet and a triplet). How many protons actually correspond to each signal?",
+        options: [
+          "2 protons (quartet) and 3 protons (triplet)",
+          "3 protons (quartet) and 7 protons (triplet)",
+          "4 protons (quartet) and 6 protons (triplet)",
+          "5 protons (quartet) and 5 protons (triplet)",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Remember that the integration trace shows only the **simplest relative ratio** of protons, not necessarily the absolute count!",
+          "The formula `C₄H₁₀O` contains `10` H atoms in total, whereas `2 + 3 = 5`—what multiplier scales `5` to `10`?",
+        ],
+        explanation:
+          "Because `C₄H₁₀O` contains **10 hydrogen atoms**, the simplified `2 : 3` integration ratio (sum `5`) must be multiplied by 2 to give **4 protons (quartet) and 6 protons (triplet)**—confirming two symmetrical ethyl groups in `ethoxyethane` (`CH₃CH₂OCH₂CH₃`). Reading `2 : 3` literally as 2H and 3H ignores half the hydrogens in the molecular formula.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q13",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Apply n + 1 splitting and Cl deshielding to 1,1-dichloroethane",
+        question:
+          "What high-resolution ¹H NMR splitting pattern and relative shift order are predicted for `1,1-dichloroethane`, `CH₃CHCl₂`?",
+        options: [
+          "A `1H` quartet (further downfield) and a `3H` doublet (further upfield)",
+          "A `1H` doublet (further downfield) and a `3H` quartet (further upfield)",
+          "A single `4H` singlet because both carbons belong to the same ethyl chain",
+          "A `1H` triplet (further downfield) and a `3H` singlet (further upfield)",
+        ],
+        answerIndex: 0,
+        hints: [
+          "The `−CHCl₂` proton (`1H`) sits directly on the carbon bonded to TWO electronegative Cl atoms (further downfield) and is adjacent to `−CH₃` (`n = 3`).",
+          "The `−CH₃` protons (`3H`) sit further upfield and are adjacent to `−CHCl₂` (`n = 1`).",
+        ],
+        explanation:
+          "In `CH₃CHCl₂`, the strongly deshielded `−CHCl₂` proton (`1H`) couples to `n = 3` adjacent methyl protons → **1H quartet (downfield)**, while the `−CH₃` protons (`3H`) couple to `n = 1` adjacent methine proton → **3H doublet (upfield)**. Swapping to `1H doublet + 3H quartet` is the classic mistake of counting protons on the same carbon instead of the adjacent carbon.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q14",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Predict",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Count adjacent non-equivalent H carefully for CHCl₂−CH₂Cl",
+        question:
+          "What high-resolution ¹H NMR splitting pattern is observed for `1,1,2-trichloroethane`, `CHCl₂CH₂Cl`?",
+        options: [
+          "A `1H` doublet and a `2H` triplet",
+          "A `1H` triplet and a `2H` doublet",
+          "A `1H` singlet and a `2H` singlet",
+          "A `1H` quartet and a `2H` triplet",
+        ],
+        answerIndex: 1,
+        hints: [
+          "For the `1H` signal (`−CHCl₂`), count non-equivalent protons on the adjacent `−CH₂Cl` carbon (`n = 2`).",
+          "For the `2H` signal (`−CH₂Cl`), count non-equivalent protons on the adjacent `−CHCl₂` carbon (`n = 1`).",
+        ],
+        explanation:
+          "In `CHCl₂CH₂Cl`, the `−CHCl₂` proton (`1H`) has `n = 2` adjacent protons on `−CH₂Cl`, splitting into a **`1H` triplet** (`1 : 2 : 1`), while the `−CH₂Cl` protons (`2H`) have `n = 1` adjacent proton on `−CHCl₂`, splitting into a **`2H` doublet** (`1 : 1`). Predicting a `1H doublet + 2H triplet` reverses `n` by counting self-protons instead of neighbours.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q15",
+        kind: "mcq",
+        difficulty: "core",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Combine aldehyde δ (9.4–10.0 ppm), absence of IR O−H, and 9H singlet",
+        question:
+          "Compound **P** (`C₅H₁₀O`) shows a strong sharp IR band at `1725 cm⁻¹` with **no** broad absorption above `2500 cm⁻¹`. Its ¹H NMR spectrum consists of just **two singlets**: `δ = 9.5 ppm` (`1H`) and `δ = 1.1 ppm` (`9H`). What is **P**?",
+        options: [
+          "`2,2-dimethylpropanoic acid`, `(CH₃)₃CCOOH`",
+          "`3-methylbutanal`, `(CH₃)₂CHCH₂CHO`",
+          "`2,2-dimethylpropan-1-ol`, `(CH₃)₃CCH₂OH`",
+          "`2,2-dimethylpropanal`, `(CH₃)₃CCHO`",
+        ],
+        answerIndex: 3,
+        hints: [
+          "No broad IR band above `2500 cm⁻¹` rules out carboxylic acids and alcohols; the `1H` peak at `9.5 ppm` sits in the aldehyde `R−CHO` range (`9.4–10.0 ppm`).",
+          "A `9H` singlet requires three equivalent `−CH₃` groups attached to a quaternary carbon with zero adjacent H (`(CH₃)₃C−`).",
+        ],
+        explanation:
+          "The `1725 cm⁻¹` IR peak (no `O−H`) and the **`1H` singlet at `9.5 ppm`** confirm an aldehyde `−CHO` with no adjacent H, while the **`9H` singlet at `1.1 ppm`** confirms a *tert*-butyl group `(CH₃)₃C−` → **`2,2-dimethylpropanal` (`(CH₃)₃CCHO`)**. `2,2-dimethylpropanoic acid` has formula `C₅H₁₀O₂` and a broad acid `O−H` band, while `3-methylbutanal` would show 4 split signals.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q16",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Combine aldehyde doublet at 9.6 ppm with isopropyl 6H doublet",
+        question:
+          "Compound **R** (`C₄H₈O`) shows a sharp IR peak at `1725 cm⁻¹` (no broad `O−H`) and three ¹H NMR signals: `δ = 9.6 ppm` (`1H` doublet), `δ = 2.4 ppm` (`1H` multiplet), and `δ = 1.1 ppm` (`6H` doublet). Identify **R**.",
+        options: [
+          "Butanal, `CH₃CH₂CH₂CHO`",
+          "Butanone, `CH₃COCH₂CH₃`",
+          "`2-methylpropanal`, `(CH₃)₂CHCHO`",
+          "`2-methylpropanoic acid`, `(CH₃)₂CHCOOH`",
+        ],
+        answerIndex: 2,
+        hints: [
+          "The `1H` peak at `9.6 ppm` (with no IR `O−H`) confirms an aldehyde (`−CHO`), immediately ruling out `butanone` and `2-methylpropanoic acid`.",
+          "Look at the `6H` doublet (`1.1 ppm`) and notice `−CHO` is a **doublet** (`n = 1` adjacent methine proton, not `2`!).",
+        ],
+        explanation:
+          "The **`1H` doublet at `9.6 ppm`** proves an aldehyde group attached to a single `−CH−` carbon (`n = 1`), and the **`6H` doublet at `1.1 ppm`** proves two equivalent methyl groups on that same methine carbon → **`2-methylpropanal` (`(CH₃)₂CHCHO`)**. Straight-chain `butanal` would give 4 NMR signals (including a `1H` triplet at `9.8 ppm` and a `3H` triplet upfield).",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q17",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Pair absence of IR O−H/C=O with monosubstituted phenyl + −OCH₂CH₃ NMR motif",
+        question:
+          "Compound **S** (`C₈H₁₀O`, `M⁺ = 122`) shows **no** broad IR peak above `3100 cm⁻¹` and **no** peak near `1720 cm⁻¹`. Its ¹H NMR spectrum has three regions: `δ = 6.9–7.3 ppm` (`5H` multiplet), `δ = 4.0 ppm` (`2H` quartet), and `δ = 1.4 ppm` (`3H` triplet). Deduce the structure of **S**.",
+        options: [
+          "`1-phenylethanol`, `C₆H₅CH(OH)CH₃`",
+          "`Ethoxybenzene`, `C₆H₅OCH₂CH₃`",
+          "`(Methoxymethyl)benzene`, `C₆H₅CH₂OCH₃`",
+          "`2-phenylethanol`, `C₆H₅CH₂CH₂OH`",
+        ],
+        answerIndex: 1,
+        hints: [
+          "No broad IR band above `3100 cm⁻¹` eliminates every alcohol (`−OH`), confirming an aromatic **ether** (`IHD = 4` = benzene ring only).",
+          "Look at the classic **2H quartet (`4.0 ppm`, next to `−O−`) + 3H triplet (`1.4 ppm`)**—which alkyl group is attached to oxygen?",
+        ],
+        explanation:
+          "Absence of IR `O−H` confirms an ether (`C₈H₁₀O`, `IHD = 4`), `5H` at `6.9–7.3 ppm` confirms a monosubstituted phenyl ring (`C₆H₅−`), and the **`2H` quartet (`4.0 ppm`) + `3H` triplet (`1.4 ppm`)** proves an ethoxy group (`−OCH₂CH₃`) → **ethoxybenzene**. `(Methoxymethyl)benzene` would instead give two unsplit singlets (`2H` and `3H`), while both alcohols would show a broad `3200–3600 cm⁻¹` IR peak.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q18",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Combine two-singlet 1 : 3 NMR symmetry with MS m/z = 57 and 43",
+        question:
+          "Compound **T** (`C₆H₁₂O`, `M⁺ = 100`; `C = 12, H = 1, O = 16`) shows a strong sharp IR band at `1710 cm⁻¹` (no `O−H`), major MS peaks at `m/z = 57` and `m/z = 43`, and a ¹H NMR spectrum with **only two singlets**: `δ = 2.1 ppm` (`3H`) and `δ = 1.1 ppm` (`9H`). Identify **T**.",
+        options: [
+          "`3,3-dimethylbutan-2-one`, `CH₃COC(CH₃)₃`",
+          "`Hexan-2-one`, `CH₃COCH₂CH₂CH₂CH₃`",
+          "`2-methylpentan-3-one`, `(CH₃)₂CHCOCH₂CH₃`",
+          "`Hexanal`, `CH₃CH₂CH₂CH₂CH₂CHO`",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Only **two singlets** (`3H` at `2.1 ppm` and `9H` at `1.1 ppm`) means there is ZERO spin–spin splitting anywhere in the molecule!",
+          "Match `3H` at `2.1 ppm` (`CH₃−C(=O)−`, giving `CH₃CO⁺` at `m/z = 43`) with `9H` at `1.1 ppm` (`−C(CH₃)₃`, giving `C₄H₉⁺` at `m/z = 57`).",
+        ],
+        explanation:
+          "**`3,3-dimethylbutan-2-one`** (`CH₃COC(CH₃)₃`) has a sharp ketone `C=O` (`1710 cm⁻¹`), cleaves into `C₄H₉⁺` (`m/z = 57`) and `CH₃CO⁺` (`m/z = 43`), and produces exactly **two singlets** (`3H` at `2.1 ppm` and `9H` at `1.1 ppm`). Seeing `m/z = 57` sometimes tricks students into picking `2-methylpentan-3-one` (`C₂H₅CO⁺ = 57`), overlooking that it would show 4 split NMR signals (septet, doublet, quartet, triplet).",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q19",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Use 4H aromatic integration + acid IR/NMR to identify a disubstituted ring",
+        question:
+          "Compound **U** (`C₈H₈O₂`, `M⁺ = 136`) exhibits a sharp IR peak at `1690 cm⁻¹` and a very broad band from `2500–3000 cm⁻¹`. Its ¹H NMR spectrum displays three regions: `δ = 11.8 ppm` (`1H` broad singlet), `δ = 7.2–8.0 ppm` (`4H` aromatic multiplet), and `δ = 2.4 ppm` (`3H` singlet). What is **U**?",
+        options: [
+          "`Methyl benzoate`, `C₆H₅COOCH₃`",
+          "`2-phenylethanoic acid`, `C₆H₅CH₂COOH`",
+          "`4-methylbenzoic acid`, `CH₃C₆H₄COOH`",
+          "`Phenyl ethanoate`, `CH₃COOC₆H₅`",
+        ],
+        answerIndex: 2,
+        hints: [
+          "The very broad `2500–3000 cm⁻¹` IR trough and `11.8 ppm` `1H` singlet prove a **carboxylic acid (`−COOH`)**, eliminating both esters.",
+          "Count the aromatic ring integration (`4H`, NOT `5H`!) and the `3H` singlet (`−CH₃`, NOT a `2H` `−CH₂−` singlet!).",
+        ],
+        explanation:
+          "IR (`1690 cm⁻¹` + very broad `2500–3000 cm⁻¹`) and NMR (`11.8 ppm` `1H` singlet) establish a carboxylic acid, while **`4H` aromatic integration** proves a **disubstituted benzene ring** (`−C₆H₄−`) carrying `−COOH` and `−CH₃` (`2.4 ppm`, `3H` singlet) → **`4-methylbenzoic acid`**. Choosing `2-phenylethanoic acid` ignores that a monosubstituted ring integrates to `5H` and has a `2H` `−CH₂−` singlet rather than a `3H` methyl singlet.",
+      },
+      {
+        id: "s3-2-organic-classification-m6-q20",
+        kind: "mcq",
+        difficulty: "challenge",
+        level: "HL",
+        commandTerm: "Deduce",
+        guideRef: "proton-nmr-combined-hl",
+        strategy: "Identify two distinct ethyl groups from two quartets + two triplets in an ester",
+        question:
+          "An ester **V** (`C₅H₁₀O₂`, `M⁺ = 102`; `C = 12, H = 1, O = 16`) shows a strong sharp IR band at `1740 cm⁻¹` (no `O−H`), an MS base peak at `m/z = 57` (negligible `m/z = 43`), and four ¹H NMR signals: `δ = 4.1 ppm` (`2H` quartet), `δ = 2.3 ppm` (`2H` quartet), `δ = 1.25 ppm` (`3H` triplet), and `δ = 1.15 ppm` (`3H` triplet). Identify **V**.",
+        options: [
+          "`Methyl butanoate`, `CH₃CH₂CH₂COOCH₃`",
+          "`Propyl ethanoate`, `CH₃COOCH₂CH₂CH₃`",
+          "`Propan-2-yl ethanoate`, `CH₃COOCH(CH₃)₂`",
+          "`Ethyl propanoate`, `CH₃CH₂COOCH₂CH₃`",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Count the splitting motifs: **TWO separate `2H` quartets** (`4.1` and `2.3 ppm`) and **TWO separate `3H` triplets** (`1.25` and `1.15 ppm`), with NO singlets!",
+          "Confirm MS: `102 − 57 = 45` (loss of `C₂H₅O•`, leaving `C₂H₅CO⁺` at `m/z = 57`).",
+        ],
+        explanation:
+          "Two distinct ethyl motifs—`−O−CH₂CH₃` (`4.1 ppm` `2H` quartet + `1.25 ppm` `3H` triplet) and `CH₃CH₂−C(=O)−` (`2.3 ppm` `2H` quartet + `1.15 ppm` `3H` triplet)—together with `C₂H₅CO⁺` at `m/z = 57` (`102 − 45`) uniquely identify **`ethyl propanoate` (`CH₃CH₂COOCH₂CH₃`)**. Every other `C₅H₁₀O₂` ester listed contains a `3H` singlet (`−OCH₃` or `CH₃CO−`) and cannot produce two quartets.",
       },
     ],
   },
