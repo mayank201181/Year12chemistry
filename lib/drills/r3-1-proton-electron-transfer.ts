@@ -151,9 +151,12 @@ const strongPhPohDrill: Drill = {
     const na = clean((va / 1000) * ca, 6);
     let nb = clean((vb / 1000) * cb, 6);
     const vTot = clean((va + vb) / 1000, 6);
-    if (Math.abs(na - nb) / vTot < 0.005) {
-      cb = roundTo(ca + 0.12, 2);
+    // Step cb until the excess is at least 0.005 mol dm-3 (a single reset could itself land on exact neutralisation)
+    let guard = 0;
+    while (Math.abs(na - nb) / vTot < 0.005 && guard < 40) {
+      cb = roundTo(cb >= 0.37 ? 0.1 : cb + 0.04, 2);
       nb = clean((vb / 1000) * cb, 6);
+      guard++;
     }
     const diff = clean(Math.abs(na - nb), 6);
     const excessConc = clean(diff / vTot, 6);
@@ -271,11 +274,11 @@ const redoxWinklerDrill: Drill = {
       const cTitrant = rng.pick([0.01, 0.015, 0.02, 0.025, 0.04, 0.05]);
       const nTitrant = clean((vTitrant / 1000) * cTitrant, 6);
       const nAnalyte = clean(nTitrant * rxn.ratio, 6);
-      const cAnalyte = roundTo(nAnalyte / (vAnalyte / 1000), 4);
-      const tol = Math.max(0.0005, roundTo(cAnalyte * 0.015, 4));
+      const cAnalyte = clean(nAnalyte / (vAnalyte / 1000), 3); // 3 s.f., as the question asks
+      const tol = clean(cAnalyte * 0.015, 3);
       return {
         prompt: `A ${vAnalyte}.0 cm³ sample of ${rxn.analyte}(aq) reacts completely with ${vTitrant.toFixed(1)} cm³ of ${cTitrant.toFixed(3)} mol dm⁻³ ${rxn.titrant}(aq) according to \`${rxn.eq}\`. Calculate [${rxn.analyte}] in mol dm⁻³ to 3 significant figures.`,
-        answer: { type: "number", value: roundTo(cAnalyte, 4), tolerance: tol, display: `${clean(cAnalyte, 3)}` },
+        answer: { type: "number", value: cAnalyte, tolerance: tol, display: `${cAnalyte}` },
         hint: `Compute n(${rxn.titrant}) = c × V, multiply by the stoichiometric ratio (${rxn.ratioText}), and divide by ${clean(vAnalyte / 1000, 4)} dm³.`,
         solution: [
           `n(${rxn.titrant}) = ${roundTo(vTitrant / 1000, 4)} × ${cTitrant.toFixed(3)} = ${fmtSmall(nTitrant)} mol.`,
@@ -287,7 +290,9 @@ const redoxWinklerDrill: Drill = {
 
     // Tier 3: Winkler dissolved O2 (or 5-day BOD) in mg dm-3
     const vSample = rng.pick([50, 100, 200, 250]);
-    const cThio = rng.pick([0.002, 0.004, 0.005, 0.008, 0.01]);
+    let cThio = rng.pick([0.002, 0.004, 0.005, 0.008, 0.01]);
+    // Keep dissolved O₂ realistic (at most about 13 mg dm⁻³; water saturates near 9 mg dm⁻³ at 20 °C)
+    if ((cThio * 8000) / vSample > 0.5) cThio = vSample === 50 ? 0.002 : 0.005;
     const isBod = rng.bool(0.45);
     if (!isBod) {
       const vThio = roundTo(rng.int(60, 260) / 10, 1);

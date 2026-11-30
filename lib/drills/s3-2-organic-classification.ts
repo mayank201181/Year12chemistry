@@ -462,14 +462,14 @@ const iupacDrill: Drill = {
 };
 
 // =============================================================================
-// DRILL 3 (SL, Level 2): Mass Spectrometry M+ & Fragmentation
+// DRILL 3 (HL, Level 2): Mass Spectrometry M+ & Fragmentation (S3.2.8 is AHL in the 2025 guide)
 // =============================================================================
 const msDrill: Drill = {
   id: "s3-2-organic-classification.mass-spec-fragments",
   topicId: "s3-2-organic-classification",
-  title: "Mass Spectrometry: M⁺ & Fragment Losses",
+  title: "Mass Spectrometry: M⁺ & Fragment Losses [HL]",
   level: 2,
-  ibLevel: "SL",
+  ibLevel: "HL",
   guideRef: "ihd-ms-ir-spectroscopy",
   generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
     if (tier === 1) {
@@ -515,8 +515,10 @@ const msDrill: Drill = {
       ];
       const item = rng.pick(lossBank);
       const c = rng.int(4, 9);
-      const o = item.radical.includes("O") ? rng.int(1, 2) : rng.int(0, 2);
-      const ihd = rng.int(0, 2);
+      // The formula must be able to lose the fragment: COOH needs two O and a C=O; CO needs a C=O (IHD >= 1)
+      const needsCarbonyl = item.radical === "CO" || item.radical === "COOH•";
+      const o = item.radical === "COOH•" ? rng.int(2, 2) : item.radical.includes("O") ? rng.int(1, 2) : rng.int(0, 2);
+      const ihd = needsCarbonyl ? rng.int(1, 2) : rng.int(0, 2);
       const h = 2 * c + 2 - 2 * ihd;
       const mr = 12 * c + h + 16 * o;
       const frag = mr - item.loss;
@@ -550,11 +552,21 @@ const msDrill: Drill = {
 
     // Tier 3: Empirical formula + M+ -> find molecular carbon count OR acylium -> CO loss cascade
     if (rng.bool()) {
-      const ec = rng.int(1, 4);
-      const eo = rng.int(1, 2);
-      const eh = rng.int(Math.max(1, ec), 2 * ec + 1);
+      // Genuine empirical formulae (lowest terms) with multipliers that give real C/H/O molecules (even H, H <= 2C + 2)
+      const emp = rng.pick([
+        { ec: 1, eh: 2, eo: 1, mults: [2, 3, 4, 5] },
+        { ec: 2, eh: 4, eo: 1, mults: [2, 3, 4] },
+        { ec: 3, eh: 6, eo: 1, mults: [2, 3] },
+        { ec: 2, eh: 3, eo: 1, mults: [2, 4] },
+        { ec: 1, eh: 3, eo: 1, mults: [2] },
+        { ec: 2, eh: 5, eo: 1, mults: [2] },
+        { ec: 3, eh: 4, eo: 1, mults: [2] },
+      ]);
+      const ec = emp.ec;
+      const eo = emp.eo;
+      const eh = emp.eh;
       const eMass = 12 * ec + eh + 16 * eo;
-      const mult = rng.int(2, 5);
+      const mult = rng.pick(emp.mults);
       const mr = eMass * mult;
       const empStr = formulaStr([
         ["C", ec],

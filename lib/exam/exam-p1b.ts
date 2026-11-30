@@ -697,7 +697,7 @@ export const paper: ExamPaper = {
       kind: "written",
       topicId: "s3-2-organic-classification",
       guideRef: "ihd-ms-ir-spectroscopy",
-      level: "SL",
+      level: "HL",
       difficulty: "core",
       commandTerm: "Analyse",
       strategy: "Link stronger polar adsorption to lower R_f, then confirm propanone via M⁺, IR C=O, and m/z 43",

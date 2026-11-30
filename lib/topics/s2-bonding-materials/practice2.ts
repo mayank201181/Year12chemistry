@@ -378,14 +378,14 @@ export const morePapers: Paper[] = [
         guideRef: "bonding-triangle-polymers",
         marks: 4,
         question:
-          "Using Pauling electronegativities (`K = 0.8`, `Cl = 3.2`, `Si = 1.9`, `C = 2.6`, `Cu = 1.9`, `Zn = 1.7`), calculate `({{χ_\"avg\"}}, {{Δχ}})` for `KCl`, `SiC`, and `CuZn` (brass), classify the dominant bonding type of each on the Van Arkel–Ketelaar bonding triangle, and explain why `{{χ_\"avg\"}}` must be used alongside `{{Δχ}}`.",
+          "Using Pauling electronegativities (`K = 0.8`, `Cl = 3.2`, `Si = 1.9`, `C = 2.6`, `Cu = 1.9`, `Zn = 1.6`), calculate `({{χ_\"avg\"}}, {{Δχ}})` for `KCl`, `SiC`, and `CuZn` (brass), classify the dominant bonding type of each on the Van Arkel–Ketelaar bonding triangle, and explain why `{{χ_\"avg\"}}` must be used alongside `{{Δχ}}`.",
         hints: [
           "Apply {{χ_\"avg\" = (χ_A + χ_B)/2}} and {{Δχ = |χ_A - χ_B|}} for each of the three pairs.",
           "Classify ionic (Δχ > 1.8), polar covalent / covalent network (high χ_avg, moderate Δχ), and metallic (low χ_avg, low Δχ).",
           "Consider two pure elements such as Cs (0.8) and F₂ (4.0) that BOTH have Δχ = 0.",
         ],
         modelAnswer:
-          "For KCl: χ_avg = (0.8 + 3.2)/2 = 2.00 and Δχ = |3.2 − 0.8| = 2.4 → dominant bonding is ionic (Δχ > 1.8). For SiC: χ_avg = (1.9 + 2.6)/2 = 2.25 and Δχ = |2.6 − 1.9| = 0.7 → dominant bonding is polar covalent (forming a giant covalent network). For CuZn (brass): χ_avg = (1.9 + 1.7)/2 = 1.80 and Δχ = |1.9 − 1.7| = 0.2 → dominant bonding is metallic (a substitutional alloy). Plotting χ_avg alongside Δχ is essential because both pure metals (e.g. Na or Cs) and non-polar covalent elements (e.g. Cl₂ or F₂) have Δχ = 0; only low χ_avg distinguishes delocalized metallic bonding from high-χ_avg localized covalent electron sharing.",
+          "For KCl: χ_avg = (0.8 + 3.2)/2 = 2.00 and Δχ = |3.2 − 0.8| = 2.4 → dominant bonding is ionic (Δχ > 1.8). For SiC: χ_avg = (1.9 + 2.6)/2 = 2.25 and Δχ = |2.6 − 1.9| = 0.7 → dominant bonding is polar covalent (forming a giant covalent network). For CuZn (brass): χ_avg = (1.9 + 1.6)/2 = 1.75 and Δχ = |1.9 − 1.6| = 0.3 → dominant bonding is metallic (a substitutional alloy). Plotting χ_avg alongside Δχ is essential because both pure metals (e.g. Na or Cs) and non-polar covalent elements (e.g. Cl₂ or F₂) have Δχ = 0; only low χ_avg distinguishes delocalized metallic bonding from high-χ_avg localized covalent electron sharing.",
         markScheme: [
           {
             point: "KCl: χ_avg = 2.00, Δχ = 2.4 → ionic bonding.",
@@ -396,8 +396,8 @@ export const morePapers: Paper[] = [
             keywords: ["2.25", "0.7", "polar covalent"],
           },
           {
-            point: "CuZn: χ_avg = 1.80, Δχ = 0.2 → metallic bonding.",
-            keywords: ["1.80", "0.2", "metallic"],
+            point: "CuZn: χ_avg = 1.75, Δχ = 0.3 → metallic bonding.",
+            keywords: ["1.75", "0.3", "metallic"],
           },
           {
             point: "Explains that Δχ = 0 for both pure metals and covalent elements, so χ_avg separates low-χ_avg metallic delocalization from high-χ_avg localized covalent sharing.",

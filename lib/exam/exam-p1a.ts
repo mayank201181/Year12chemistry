@@ -296,7 +296,7 @@ export const paper: ExamPaper = {
       kind: "mcq",
       topicId: "s3-2-organic-classification",
       guideRef: "ihd-ms-ir-spectroscopy",
-      level: "SL",
+      level: "HL",
       difficulty: "core",
       commandTerm: "Deduce",
       strategy: "Match molecular formula IHD against diagnostic IR stretches (C=O vs O−H)",

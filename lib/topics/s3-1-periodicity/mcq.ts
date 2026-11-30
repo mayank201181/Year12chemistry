@@ -60,7 +60,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-1-periodicity-m1-q03",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "periodic-trends-nuclear-charge",
         question:
@@ -125,7 +125,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-1-periodicity-m1-q05",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "periodic-trends-nuclear-charge",
         question:
@@ -1233,7 +1233,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Following the IB spectrochemical series (`I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CO ≈ CN⁻`), splitting energy `ΔE` increases smoothly in the order `Cl⁻ < H₂O < NH₃ < CN⁻`.",
+          "Following the spectrochemical series (`I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CO ≈ CN⁻`), splitting energy `ΔE` increases smoothly in the order `Cl⁻ < H₂O < NH₃ < CN⁻`.",
         hints: [
           "Recall the spectrochemical series order for `Cl⁻`, `H₂O`, `NH₃`, and `CN⁻`.",
           "Weak-field halide ligands lie at the bottom (`smallest ΔE`); `CN⁻` lies at the top (`largest ΔE`).",
@@ -1440,7 +1440,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "In the IB spectrochemical series, splitting energy `ΔE` increases as `I⁻ < H₂O < en < CN⁻`. Because `ΔE = hc / λ`, absorbed wavelength `λ` is **inversely** proportional to `ΔE`: the strongest-field ligand (`CN⁻`) has the largest `ΔE` and the **shortest** absorbed `λ`, while `I⁻` has the smallest `ΔE` and the **longest** absorbed `λ`. Giving `I⁻ < H₂O < en < CN⁻` is the classic inverse-proportionality trap of ranking by `ΔE` instead of `λ`.",
+          "In the spectrochemical series, splitting energy `ΔE` increases as `I⁻ < H₂O < en < CN⁻`. Because `ΔE = hc / λ`, absorbed wavelength `λ` is **inversely** proportional to `ΔE`: the strongest-field ligand (`CN⁻`) has the largest `ΔE` and the **shortest** absorbed `λ`, while `I⁻` has the smallest `ΔE` and the **longest** absorbed `λ`. Giving `I⁻ < H₂O < en < CN⁻` is the classic inverse-proportionality trap of ranking by `ΔE` instead of `λ`.",
         hints: [
           "First rank the four ligands from smallest `ΔE` to largest `ΔE` using the spectrochemical series.",
           "Now invert the order using `λ = hc / ΔE`: largest `ΔE` produces the SHORTEST absorbed wavelength!",
@@ -1554,7 +1554,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-1-periodicity-m4-q04",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         guideRef: "periodic-trends-nuclear-charge",
         question:
@@ -2026,7 +2026,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-1-periodicity-m5-q04",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Identify",
         guideRef: "periodic-trends-nuclear-charge",
         question:
@@ -2764,9 +2764,9 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "In the IB spectrochemical series (`... < H₂O < NH₃ < en < CO ≈ CN⁻`), `en` is a **stronger-field ligand** than `H₂O`, so replacing `H₂O` with `en` **increases `ΔE`**. Because `ΔE = hc / λ`, larger `ΔE` shifts absorption to a **shorter** wavelength (from red in green `[Ni(H₂O)₆]²⁺` toward yellow-orange in violet-blue `[Ni(en)₃]²⁺`). Claiming `ΔE` and `λ_max` both increase violates their inverse proportionality.",
+          "In the spectrochemical series (`... < H₂O < NH₃ < en < CO ≈ CN⁻`), `en` is a **stronger-field ligand** than `H₂O`, so replacing `H₂O` with `en` **increases `ΔE`**. Because `ΔE = hc / λ`, larger `ΔE` shifts absorption to a **shorter** wavelength (from red in green `[Ni(H₂O)₆]²⁺` toward yellow-orange in violet-blue `[Ni(en)₃]²⁺`). Claiming `ΔE` and `λ_max` both increase violates their inverse proportionality.",
         hints: [
-          "Locate `H₂O` and `en` in the IB spectrochemical series (`H₂O < NH₃ < en`).",
+          "Locate `H₂O` and `en` in the spectrochemical series (`H₂O < NH₃ < en`).",
           "Connect larger `ΔE` directly to `λ_max` via `ΔE = hc / λ`.",
         ],
       },

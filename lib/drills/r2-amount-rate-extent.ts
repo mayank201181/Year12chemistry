@@ -86,7 +86,9 @@ const limitingYieldAtomEconomy: Drill = {
       // Percentage yield from reactant mass (excess other reactant) and actual product mass
       const nLim = roundTo(rng.int(10, 45) * 0.02, 2);
       const mReact = roundTo(nLim * rxn.aM, 2);
-      const nTheor = clean((nLim / rxn.aCoeff) * rxn.pCoeff);
+      // Work from the displayed (2 d.p.) reactant mass so the key matches the data the student sees
+      const nFromMass = mReact / rxn.aM;
+      const nTheor = clean((nFromMass / rxn.aCoeff) * rxn.pCoeff);
       const mTheor = roundTo(nTheor * rxn.pM, 2);
       const pctTarget = rng.int(58, 94);
       const mActual = roundTo((mTheor * pctTarget) / 100, 2);
@@ -100,8 +102,8 @@ const limitingYieldAtomEconomy: Drill = {
         traps,
         hint: `Find \`n(${rxn.aName}) = m / M\`, apply the \`${rxn.aCoeff} : ${rxn.pCoeff}\` ratio to find theoretical mass of \`${rxn.pName}\`, then compute \`(actual / theoretical) × 100%\`.`,
         solution: [
-          `\`n(${rxn.aName}) = ${fmtDp(mReact, 2)} / ${fmtDp(rxn.aM, 2)} = ${fmtDp(nLim, 2)} mol\`.`,
-          `Theoretical \`n(${rxn.pName}) = ${fmtDp(nLim, 2)} × (${rxn.pCoeff}/${rxn.aCoeff}) = ${roundTo(nTheor, 4)} mol\`, so \`m_theor = ${fmtDp(mTheor, 2)} g\`.`,
+          `\`n(${rxn.aName}) = ${fmtDp(mReact, 2)} / ${fmtDp(rxn.aM, 2)} = ${roundTo(nFromMass, 4)} mol\`.`,
+          `Theoretical \`n(${rxn.pName}) = ${roundTo(nFromMass, 4)} × (${rxn.pCoeff}/${rxn.aCoeff}) = ${roundTo(nTheor, 4)} mol\`, so \`m_theor = ${fmtDp(mTheor, 2)} g\`.`,
           `\`% yield = (${fmtDp(mActual, 2)} / ${fmtDp(mTheor, 2)}) × 100% = ${num(ans)}%\`.`,
         ],
       };

@@ -57,8 +57,8 @@ export const guide: TopicGuide = {
         "   - Across Period 3 ions, radius falls from `Na⁺` (`102 pm`) to `Al³⁺` (`54 pm`), then **jumps sharply** at `P³⁻` (`212 pm`, which has three occupied shells instead of two), before decreasing again from `P³⁻` to `Cl⁻` (`181 pm`).",
         "   - In any **isoelectronic series** (identical electron count, e.g., `N³⁻, O²⁻, F⁻, Na⁺, Mg²⁺, Al³⁺` all have `10 e⁻`), **higher nuclear charge (`Z`) = smaller ionic radius**.",
         "3. **First ionization energy (`IE₁`):** Energy required to remove 1 mole of electrons from 1 mole of gaseous atoms: `X(g) → X⁺(g) + e⁻`. Generally increases across a period (higher `Z_eff`, smaller radius) and decreases down a group (larger radius, more shielding).",
-        "   - **Group 2 → 13 dip (`Be → B`, `Mg → Al`):** The outermost electron enters a `p` sublevel (`2p¹`/`3p¹`), which is slightly higher in energy and partially shielded by the filled `s²` sublevel, so it takes less energy to remove.",
-        "   - **Group 15 → 16 dip (`N → O`, `P → S`):** The fourth `p` electron (`p⁴`) must pair up in an already singly occupied `p` orbital; **spin–pair electron repulsion** makes it slightly easier to remove than an unpaired electron from a half-filled `p³` sublevel.",
+        "   - **[HL] Group 2 → 13 dip (`Be → B`, `Mg → Al`):** The outermost electron enters a `p` sublevel (`2p¹`/`3p¹`), which is slightly higher in energy and partially shielded by the filled `s²` sublevel, so it takes less energy to remove.",
+        "   - **[HL] Group 15 → 16 dip (`N → O`, `P → S`):** The fourth `p` electron (`p⁴`) must pair up in an already singly occupied `p` orbital; **spin–pair electron repulsion** makes it slightly easier to remove than an unpaired electron from a half-filled `p³` sublevel.",
         "4. **Electron affinity (`EA₁`):** Enthalpy change when 1 mole of gaseous atoms gains 1 mole of electrons: `X(g) + e⁻ → X⁻(g)`. Generally becomes **more exothermic** (more negative) across a period as `Z_eff` increases. **Key exception:** `EA₁` of fluorine (`−328 kJ mol⁻¹`) is *less* exothermic than chlorine (`−349 kJ mol⁻¹`) because fluorine's compact `2p` shell causes strong electron–electron repulsion against the incoming electron. Second electron affinity (`O⁻(g) + e⁻ → O²⁻(g)`) is always **endothermic** due to repulsion between a negative ion and an incoming negative electron.",
         "5. **Electronegativity (`χ`) & metallic character:** Electronegativity (ability of an atom in a covalent bond to attract a shared pair of electrons) increases across a period and decreases down a group (peaking at `F = 4.0`). **Metallic character** follows the opposite pattern: strongest at the bottom-left (`Cs`, low `IE₁`, loses `e⁻` easily) and weakest at the top-right (`F`, high `χ`, gains `e⁻` easily).",
       ].join("\n"),
@@ -132,7 +132,7 @@ export const guide: TopicGuide = {
           },
         },
         {
-          title: "Accounting for a First Ionization Energy Anomaly",
+          title: "Accounting for a First Ionization Energy Anomaly [HL]",
           problem:
             "Explain why the first ionization energy of sulfur (`1000 kJ mol⁻¹`) is lower than that of phosphorus (`1012 kJ mol⁻¹`), even though sulfur has a higher nuclear charge.",
           steps: [
@@ -155,7 +155,7 @@ export const guide: TopicGuide = {
         "Always anchor IB trend explanations in three variables: **nuclear charge (`Z`)**, **number of occupied energy levels / distance**, and **inner-shell shielding (`S`)**.",
         "Across a period: `Z` increases, same main shell, shielding stays nearly constant → `Z_eff` increases → smaller radius, higher `IE₁`, higher `χ`.",
         "Down a group: new main shell added, distance and shielding increase → weaker valence attraction → larger radius, lower `IE₁`, lower `χ`.",
-        "Two classic `IE₁` dips across Periods 2 & 3: **Group 2 → 13** (`p¹` sublevel higher energy + `s²` shielding) and **Group 15 → 16** (`p⁴` spin–pair repulsion).",
+        "[HL] Two classic `IE₁` dips across Periods 2 & 3: **Group 2 → 13** (`p¹` sublevel higher energy + `s²` shielding) and **Group 15 → 16** (`p⁴` spin–pair repulsion).",
       ],
       whyItWorks:
         "Coulomb's law tells us electrostatic attraction scales as {{F ∝ (Z_eff * e) / r^2}}. Adding protons inside the same shell boosts the numerator `Z_eff`, shrinking `r` and amplifying attraction even further. Moving down a group jumps to a larger principal shell `n`, rapidly increasing `r` (squared in the denominator!) and core shielding — overpowering the larger `Z`.",
@@ -716,9 +716,9 @@ export const guide: TopicGuide = {
         level: "SL",
       },
       {
-        front: "Explain the two dips in first ionization energy across Period 3 (Mg → Al and P → S).",
+        front: "[HL] Explain the two dips in first ionization energy across Period 3 (Mg → Al and P → S).",
         back: "`Mg → Al`: Al's outermost electron is in a higher-energy `3p` sublevel partially shielded by `3s²`. `P → S`: S removes a **paired** `3p` electron experiencing **spin–pair repulsion**, unlike P's unpaired `3p³` electrons.",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "Order the isoelectronic ions `O²⁻`, `F⁻`, `Na⁺`, `Mg²⁺`, `Al³⁺` from largest to smallest radius.",
@@ -771,7 +771,7 @@ export const guide: TopicGuide = {
         level: "HL",
       },
       {
-        front: "Recall the IB spectrochemical series from weakest to strongest field ligand.",
+        front: "Recall the spectrochemical series from weakest to strongest field ligand.",
         back: "`I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CO ≈ CN⁻`. Moving right increases `ΔE` and decreases absorbed wavelength `λ`.",
         level: "HL",
       },
@@ -834,7 +834,7 @@ export const guide: TopicGuide = {
       "Writing 'nuclear charge increases' without also mentioning **constant shielding / same main energy level** — IB markschemes require both halves for full credit across a period.",
       "Writing `Na₂O + H₂O → NaOH` unbalanced instead of `Na₂O + H₂O → 2NaOH`, or writing `P₂O₅` when the IB syllabus specifies molecular `P₄O₁₀` (`P₄O₁₀ + 6H₂O → 4H₃PO₄`).",
       "Forgetting the sign **before** the number in oxidation states (write `+6`, not `6+`, which denotes an ionic charge) or omitting Roman numerals in IUPAC stock names.",
-      "Explaining the `P → S` `IE₁` dip by saying 'half-filled `p³` is magically stable' without stating **spin–pair electron repulsion** in sulfur's doubly occupied `3p` orbital.",
+      "[HL] Explaining the `P → S` `IE₁` dip by saying 'half-filled `p³` is magically stable' without stating **spin–pair electron repulsion** in sulfur's doubly occupied `3p` orbital.",
       "[HL] Claiming 'transition metals have incomplete `d` orbitals' without clarifying that copper qualifies via its **`Cu²⁺` (`3d⁹`) cation**, whereas zinc fails in **both** `Zn` (`3d¹⁰ 4s²`) and `Zn²⁺` (`3d¹⁰`).",
       "[HL] Confusing the **absorbed** colour with the **observed** colour on the IB colour wheel — always cross straight through the centre to the opposite sector.",
       "[HL] Forgetting to convert `λ` from `nm` to `m` (`× 10⁻⁹`), or forgetting to multiply by `N_A` and divide by `1000` when asked for `ΔE` in `kJ mol⁻¹` instead of `J` per photon.",

@@ -501,7 +501,7 @@ const complexIonsDrill: Drill = {
       const c = rng.pick(COMPLEXES_IONIC);
       if (rng.bool()) {
         // Ask for overall charge q given metal OS and ligands
-        const stripped = c.formula.replace(/\](\d*[⁺⁻])?$/, "]^q");
+        const stripped = c.formula.replace(/\][⁰¹²³⁴⁵⁶⁷⁸⁹]*[⁺⁻]?$/, "]^q");
         return {
           prompt: `A complex ion has formula \`${stripped}\` where **${c.metal}** is in the \`${fmtSigned(c.os)}\` oxidation state (${c.ligandsDesc}). Deduce the overall charge \`q\` of the complex ion.`,
           answer: { type: "number", value: c.charge, display: fmtSigned(c.charge) },

@@ -62,7 +62,7 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
 
 **4. Mass spectrometry & relative atomic mass ({{A_r}})**
 - **Relative atomic mass ({{A_r}})** is the weighted average mass of the naturally occurring isotopes of an element relative to {{1/12}} of the mass of an atom of carbon-12 ({{^{12}C}}). It has **no units**.
-- A **mass spectrometer** vaporizes a sample, ionizes atoms into gaseous cations (typically {{X^+}}), separates them by their **mass-to-charge ratio ({{m/z}})**, and records each isotope's relative abundance as a peak height.
+- **[HL]** A **mass spectrometer** vaporizes a sample, ionizes atoms into gaseous cations (typically {{X^+}}), separates them by their **mass-to-charge ratio ({{m/z}})**, and records each isotope's relative abundance as a peak height.
 - Calculate {{A_r}} from percentage abundances ({{%}}) or arbitrary peak heights:
   - {{A_r = (m_1 a_1 + m_2 a_2 + ...)/(a_1 + a_2 + ...)}} (when abundances are percentages summing to 100, divide by 100).`,
       diagram: `<svg viewBox="0 0 540 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Side-by-side heating curve of water showing flat phase-change plateaus and a mass spectrum of boron showing B-10 at 19.9 percent and B-11 at 80.1 percent">
@@ -164,10 +164,10 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
       strategies: [
         "Sanity-check every {{A_r}} calculation: if isotope A has 80% abundance and isotope B has 20%, {{A_r}} must sit 80% of the way from B to A.",
         "When mass-spectrum peaks do not sum to 100 (e.g. relative peak heights 30 and 10), divide by the **sum of peak heights** (40), not by 100!",
-        "For diatomic molecules like Cl₂ (³⁵Cl : ³⁷Cl ≈ 3 : 1), list all combinations (35+35=70, 35+37=72, 37+35=72, 37+37=74) to see the 9 : 6 : 1 molecular peak ratio.",
+        "[HL] For diatomic molecules like Cl₂ (³⁵Cl : ³⁷Cl ≈ 3 : 1), list all combinations (35+35=70, 35+37=72, 37+35=72, 37+37=74) to see the 9 : 6 : 1 molecular peak ratio.",
       ],
       thinkDeeper:
-        "In a mass spectrum of chlorine gas (Cl₂), why do peaks appear at m/z = 35, 37, 70, 72 and 74 — and why is the m/z = 72 peak twice as tall as you might first guess from multiplying (3/4)(1/4)? Because two distinct molecular isotopologues give mass 72: ³⁵Cl—³⁷Cl and ³⁷Cl—³⁵Cl!",
+        "[HL] In a mass spectrum of chlorine gas (Cl₂), why do peaks appear at m/z = 35, 37, 70, 72 and 74 — and why is the m/z = 72 peak twice as tall as you might first guess from multiplying (3/4)(1/4)? Because two distinct molecular isotopologues give mass 72: ³⁵Cl—³⁷Cl and ³⁷Cl—³⁵Cl!",
     },
 
     // =========================================================================

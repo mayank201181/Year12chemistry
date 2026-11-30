@@ -2707,7 +2707,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "bonding-triangle-polymers",
         question:
-          "Using Pauling electronegativities `P = 2.2`, `Cl = 3.2`, `Al = 1.6`, `O = 3.4`, `Cu = 1.9`, and `Zn = 1.7`, which binary substance sits directly on the approximate ionic / polar-covalent boundary (`{{Δχ = 1.8}}`) of the Van Arkel–Ketelaar bonding triangle?",
+          "Using Pauling electronegativities `P = 2.2`, `Cl = 3.2`, `Al = 1.6`, `O = 3.4`, `Cu = 1.9`, and `Zn = 1.6`, which binary substance sits directly on the approximate ionic / polar-covalent boundary (`{{Δχ = 1.8}}`) of the Van Arkel–Ketelaar bonding triangle?",
         options: [
           "Phosphorus trichloride (`PCl₃`)",
           "Brass (`CuZn`)",
@@ -2720,7 +2720,7 @@ export const mcqPapers: Paper[] = [
           "Compare each Δχ value directly with 1.8.",
         ],
         explanation:
-          "Computing Δχ for each pair: PCl₃ = |3.2 − 2.2| = 1.0 (polar covalent); CuZn = |1.9 − 1.7| = 0.2 (metallic); AlCl₃ = |3.2 − 1.6| = 1.6 (polar covalent); Al₂O₃ = |3.4 − 1.6| = 1.8 with χ_avg = 2.50, placing Al₂O₃ right on the ionic / polar-covalent boundary (consistent with its amphoteric, high-melting intermediate character). Multiplying by subscripts in Al₂O₃ would yield a nonsensical Δχ.",
+          "Computing Δχ for each pair: PCl₃ = |3.2 − 2.2| = 1.0 (polar covalent); CuZn = |1.9 − 1.6| = 0.3 (metallic); AlCl₃ = |3.2 − 1.6| = 1.6 (polar covalent); Al₂O₃ = |3.4 − 1.6| = 1.8 with χ_avg = 2.50, placing Al₂O₃ right on the ionic / polar-covalent boundary (consistent with its amphoteric, high-melting intermediate character). Multiplying by subscripts in Al₂O₃ would yield a nonsensical Δχ.",
       },
       {
         id: "s2-bonding-materials-m6-q20",

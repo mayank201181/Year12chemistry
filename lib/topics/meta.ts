@@ -176,7 +176,7 @@ export const TOPIC_META: TopicMeta[] = [
       {
         id: "ihd-ms-ir-spectroscopy",
         heading: "S3.2 Index of Hydrogen Deficiency, Mass Spec & IR Spectroscopy",
-        level: "SL",
+        level: "HL",
         covers: "Calculating Index of Hydrogen Deficiency IHD = (2C + 2 + N − H − X)/2 to count rings + π bonds; Mass Spectrometry (molecular ion M⁺ peak for M_r, characteristic fragment losses like −15 CH₃, −17 OH, −29 C₂H₅/CHO, −45 COOH); Infrared spectroscopy (bond stretching/bending, dipole-moment change, identifying broad O−H, sharp C=O, N−H, C−H, and fingerprint region).",
       },
       {
@@ -319,7 +319,7 @@ export const TOPIC_META: TopicMeta[] = [
         id: "nucleophiles-electrophiles-core",
         heading: "R3.4 Heterolytic Fission, Nucleophiles, Electrophiles & Core Reactions",
         level: "SL",
-        covers: "Heterolytic fission & curly full-arrows (movement of an electron pair), electron-rich nucleophiles (OH⁻, CN⁻, NH₃, H₂O) vs electron-deficient electrophiles (H⁺, Br₂, NO₂⁺), nucleophilic substitution of halogenoalkanes, electrophilic addition of alkenes (H₂, X₂, HX, H₂O/steam — bromine water test), and [HL] Lewis acids & bases (BF₃, AlCl₃, transition-metal complex formation).",
+        covers: "Heterolytic fission & curly full-arrows (movement of an electron pair), electron-rich nucleophiles (OH⁻, CN⁻, NH₃, H₂O) vs electron-deficient electrophiles (H⁺, Br₂, NO₂⁺), nucleophilic substitution of halogenoalkanes, addition reactions of alkenes (catalytic hydrogenation with H₂; electrophilic addition of X₂, HX, H₂O/steam — bromine water test), and [HL] Lewis acids & bases (BF₃, AlCl₃, transition-metal complex formation).",
       },
       {
         id: "sn1-sn2-markovnikov-hl",

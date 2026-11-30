@@ -177,7 +177,7 @@ export const practice: TopicPractice = {
       commandTerm: "Deduce",
       guideRef: "d-orbital-splitting-colour-hl",
       question:
-        "Which ligand in the IB spectrochemical series produces the **largest** crystal field splitting energy (`ΔE`) for a given octahedral `Cr³⁺` complex?",
+        "Which ligand in the spectrochemical series produces the **largest** crystal field splitting energy (`ΔE`) for a given octahedral `Cr³⁺` complex?",
       options: ["`I⁻`", "`Cl⁻`", "`H₂O`", "`CN⁻`"],
       answerIndex: 3,
       explanation:
@@ -306,7 +306,7 @@ export const practice: TopicPractice = {
           id: "s3-1-periodicity-p1-q04",
           kind: "written",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           marks: 4,
           commandTerm: "Explain",
           guideRef: "periodic-trends-nuclear-charge",

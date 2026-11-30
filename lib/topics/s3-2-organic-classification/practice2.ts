@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-2-organic-classification-p3",
-    title: "Written Paper 3 · IUPAC, Isomerism, IHD, MS & IR [SL]",
+    title: "Written Paper 3 · IUPAC, Isomerism, IHD, MS & IR [SL/HL]",
     level: "SL",
     questions: [
       {
@@ -25,15 +25,15 @@ export const morePapers: Paper[] = [
           "Think about which hydrogen atoms are omitted by convention in zig-zag skeletal formulas.",
         ],
         modelAnswer:
-          "The two functional groups present in CH₃CH(OH)CH₂CONH₂ are the hydroxyl group (−OH) and the carboxamide group (−CONH₂). In a skeletal formula, only hydrogen atoms bonded to carbon (C−H) are omitted and implied by carbon's tetravalency; hydrogen atoms bonded directly to heteroatoms such as oxygen and nitrogen must always be written explicitly to show the correct bonding and functional group.",
+          "The two functional groups present in CH₃CH(OH)CH₂CONH₂ are the hydroxyl group (−OH) and the amido group (−CONH₂). In a skeletal formula, only hydrogen atoms bonded to carbon (C−H) are omitted and implied by carbon's tetravalency; hydrogen atoms bonded directly to heteroatoms such as oxygen and nitrogen must always be written explicitly to show the correct bonding and functional group.",
         markScheme: [
           {
             point: "Identifies −OH as the hydroxyl functional group (not 'alcohol').",
             keywords: ["hydroxyl"],
           },
           {
-            point: "Identifies −CONH₂ as the carboxamide functional group (not 'amide').",
-            keywords: ["carboxamide"],
+            point: "Identifies −CONH₂ as the amido functional group (not the class name 'amide').",
+            keywords: ["amido"],
           },
           {
             point: "Explains that skeletal formulas omit only C−H hydrogens (bonded to carbon), so heteroatom hydrogens on O and N must be drawn explicitly.",
@@ -41,7 +41,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Writing the compound classes ('alcohol' and 'amide') instead of the functional group names ('hydroxyl' and 'carboxamide'), or splitting `−CONH₂` into ketone and amino groups.",
+          "Writing the compound classes ('alcohol' and 'amide') instead of the functional group names ('hydroxyl' and 'amido'), or splitting `−CONH₂` into ketone and amino groups.",
       },
       {
         id: "s3-2-organic-classification-p3-q02",
@@ -193,7 +193,7 @@ export const morePapers: Paper[] = [
         id: "s3-2-organic-classification-p3-q06",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Write ionization equation and apply α-cleavage to primary vs secondary alcohols",
@@ -237,7 +237,7 @@ export const morePapers: Paper[] = [
         id: "s3-2-organic-classification-p3-q07",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Distinguish",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Pair diagnostic IB IR wavenumber ranges with key absent bands for each class",
@@ -281,7 +281,7 @@ export const morePapers: Paper[] = [
         id: "s3-2-organic-classification-p3-q08",
         kind: "written",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Connect spring stiffness (bond strength), hydrogen-bonded dimers, and skeletal fingerprint matching",
@@ -326,7 +326,7 @@ export const morePapers: Paper[] = [
         id: "s3-2-organic-classification-p3-q09",
         kind: "written",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Empirical formula → M+ → IHD → IR carbonyl check → MS α-cleavage ions",
@@ -375,7 +375,7 @@ export const morePapers: Paper[] = [
         id: "s3-2-organic-classification-p3-q10",
         kind: "written",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Handle 1.5 : 2 : 1 empirical scaling, IHD = 2, dual-band IR, and MS cleavage",

@@ -76,7 +76,7 @@ export const extras: TopicExtras = {
   <text x="166" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="var(--brand)">SN2: 180° Backside Attack → Inversion</text>
   <!-- Incoming OH -->
   <text x="56" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--brand)">HOδ⁻</text>
-  <line x1="78" y1="127" x2="104" y2="127" stroke="var(--brand)" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="78" y1="127" x2="154" y2="127" stroke="var(--brand)" stroke-width="2" stroke-dasharray="4 3"/>
   <!-- Bracketed TS -->
   <text x="22" y="138" font-size="38" font-weight="300" fill="var(--ink-2)">[</text>
   <text x="166" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">C</text>
@@ -86,7 +86,7 @@ export const extras: TopicExtras = {
   <text x="134" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">R²</text>
   <line x1="174" y1="138" x2="192" y2="164" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="3 2"/>
   <text x="198" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">R³</text>
-  <line x1="180" y1="127" x2="214" y2="127" stroke="var(--bad)" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="180" y1="127" x2="246" y2="127" stroke="var(--bad)" stroke-width="2" stroke-dasharray="4 3"/>
   <text x="286" y="138" font-size="38" font-weight="300" fill="var(--ink-2)">]</text>
   <text x="300" y="108" font-size="14" font-weight="700" fill="var(--bad)">−</text>
   <text x="266" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--bad)">Brδ⁻</text>

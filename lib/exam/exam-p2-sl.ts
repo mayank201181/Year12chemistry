@@ -414,7 +414,7 @@ export const paper: ExamPaper = {
       kind: "written",
       topicId: "s3-2-organic-classification",
       guideRef: "ihd-ms-ir-spectroscopy",
-      level: "SL",
+      level: "HL",
       difficulty: "core",
       commandTerm: "Deduce",
       strategy: "Combine IHD = 1, broad carboxylic O−H + C=O IR bands, and MS loss of 45 (COOH) to confirm propanoic acid",

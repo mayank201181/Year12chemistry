@@ -240,12 +240,12 @@ export const guide: TopicGuide = {
     },
 
     // =========================================================================
-    // SECTION 3: IHD, Mass Spectrometry & IR Spectroscopy (SL)
+    // SECTION 3: IHD, Mass Spectrometry & IR Spectroscopy (HL: S3.2.8 MS and S3.2.9 IR are AHL in the 2025 guide)
     // =========================================================================
     {
       id: "ihd-ms-ir-spectroscopy",
       heading: "S3.2 Index of Hydrogen Deficiency, Mass Spec & IR Spectroscopy",
-      level: "SL",
+      level: "HL",
       discovery: {
         problem:
           "An acyclic saturated alkane with `n` carbons has formula `CₙH₂ₙ₊₂`. Yet benzene (`C₆H₆`) is missing **8 hydrogen atoms** compared with hexane (`C₆H₁₄`). Every ring or every π bond removes exactly **2 hydrogen atoms**. How many rings + π bonds does benzene have—and why does inserting an oxygen atom (`C₆H₁₄O`, hexanol) not change the hydrogen count at all?",
@@ -391,7 +391,7 @@ export const guide: TopicGuide = {
         "| `R−CH₃` | `0.9 – 1.0` | Saturated terminal methyl |",
         "| `R−CH₂−R` / `R₃CH` | `1.3 – 1.5` | Internal alkyl chain |",
         "| `R−CO−CH₃` / `R−CH₂−C=O` | `2.0 – 2.7` | Next to carbonyl (`C=O`) |",
-        "| `R−O−CH₃` / `R−O−CH₂−R` / `−CH₂−OH` | `3.3 – 4.3` | Directly on carbon bonded to `−O−` |",
+        "| `R−O−CH₃` / `R−O−CH₂−R` / `−CH₂−OH` | `3.3 – 3.7` (data booklet; `CH−OH` can reach ~`4.0`) | Directly on carbon bonded to `−O−` |",
         "| `R−COO−CH₂−` (ester) | `3.7 – 4.8` | Alcohol side of an ester! |",
         "| `C=C−H` | `4.5 – 6.0` | Alkene proton |",
         "| `Ar−H` (benzene ring) | `6.9 – 9.0` | Aromatic ring (usually `7.0–7.5`) |",
@@ -505,17 +505,17 @@ export const guide: TopicGuide = {
       {
         front: "What physical condition makes a molecular vibration IR-active?",
         back: "The stretching or bending vibration must cause a **change in the molecule's dipole moment**. (Homonuclear diatomics like `N₂` and `O₂` are IR-inactive.)",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "How do IR spectra distinguish an alcohol `O−H` from a carboxylic acid `O−H`?",
         back: "Alcohol `O−H`: strong, broad band at **`3200–3600 cm⁻¹`** (no `C=O`). Carboxylic acid `O−H`: strong, **very broad** band at **`2500–3000 cm⁻¹`** (overlapping `C−H`) PLUS a sharp **`C=O` peak at `1700–1750 cm⁻¹`**.",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "Identify the common MS fragment losses of `15`, `17`, `29`, and `45`, and fragment `m/z = 43`.",
         back: "Loss `15` = `CH₃•`; loss `17` = `OH•`; loss `29` = `C₂H₅•` or `CHO•`; loss `45` = `COOH•` or `C₂H₅O•`; fragment `m/z = 43` = `CH₃CO⁺` or `C₃H₇⁺`.",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "State the two requirements for cis–trans / E–Z stereoisomerism.",
@@ -553,8 +553,8 @@ export const guide: TopicGuide = {
       "Know every IB class vs functional group name: alcohol (`hydroxyl`), carboxylic acid (`carboxyl`), amine (`amino`), amide (`amido`), ester (`ester`), ether (`alkoxy`), arene (`phenyl`), aldehyde/ketone (`carbonyl`).",
       "Ester naming: `alkyl` comes from the alcohol (`−O−R'`), `alkanoate` comes from the acid (`R−COO−`) including its carbonyl carbon.",
       "`IHD = (2C + 2 + N − H − X) / 2` counts rings + π bonds (oxygen is excluded; benzene = `IHD 4`).",
-      "IR big four: alcohol `O−H` broad `3200–3600 cm⁻¹`; carboxylic acid `O−H` very broad `2500–3000 cm⁻¹`; sharp `C=O` `1700–1750 cm⁻¹`; fingerprint region `< 1500 cm⁻¹`.",
-      "MS `M⁺` gives `M_r`; always write `+` charges on detected fragment ions (`CH₃CO⁺` at `m/z = 43`, `C₂H₅⁺`/`CHO⁺` at `m/z = 29`, `C₆H₅⁺` at `m/z = 77`).",
+      "[HL] IR big four: alcohol `O−H` broad `3200–3600 cm⁻¹`; carboxylic acid `O−H` very broad `2500–3000 cm⁻¹`; sharp `C=O` `1700–1750 cm⁻¹`; fingerprint region `< 1500 cm⁻¹`.",
+      "[HL] MS `M⁺` gives `M_r`; always write `+` charges on detected fragment ions (`CH₃CO⁺` at `m/z = 43`, `C₂H₅⁺`/`CHO⁺` at `m/z = 29`, `C₆H₅⁺` at `m/z = 77`).",
       "[HL] CIP E/Z priority uses **atomic number (`Z`)** of the directly bonded atom—not overall molar mass; `Z` = same side, `E` = opposite sides.",
       "[HL] A chiral carbon has 4 *different* groups, giving enantiomers (non-superimposable mirror images); a 50:50 racemic mixture is optically inactive.",
       "[HL] ¹H NMR gives environments (number of signals), deshielding (`δ` in ppm relative to TMS = 0), H ratio (integration), and adjacent non-equivalent H count (`n + 1` splitting).",
@@ -579,7 +579,7 @@ export const guide: TopicGuide = {
       {
         wrong: "A molecule with `C=O` at `1720 cm⁻¹` and `C−H` at `2950 cm⁻¹` must be a carboxylic acid.",
         right: "Carboxylic acids require a **very broad `O−H` trough spanning `2500–3000 cm⁻¹`** in addition to `C=O`. Without a broad `O−H` peak, it is an aldehyde, ketone, or ester.",
-        level: "SL",
+        level: "HL",
       },
       {
         wrong: "In CIP E/Z rules, `−CH₂CH₂CH₃` has higher priority than `−OH` because it has a larger molar mass (`43 > 17`).",
@@ -604,10 +604,10 @@ export const guide: TopicGuide = {
     ],
     examMistakes: [
       "Writing **compound class** when the question asks for the **functional group** (e.g. writing 'alcohol' instead of 'hydroxyl', or 'carboxylic acid' instead of 'carboxyl').",
-      "Omitting the **`+` charge** when identifying mass-spectrometry fragment ions (always write `CH₃CO⁺`, not `CH₃CO`).",
+      "[HL] Omitting the **`+` charge** when identifying mass-spectrometry fragment ions (always write `CH₃CO⁺`, not `CH₃CO`).",
       "Forgetting to include the **carbonyl carbon** when counting the acid chain length in esters, aldehydes, carboxylic acids, amides, and nitriles (e.g. `CH₃CN` is **ethanenitrile**, 2 carbons, not methanenitrile!).",
       "Drawing skeletal formulas of aldehydes or alcohols and omitting the `H` on `−OH` or `−NH₂` (only C−H hydrogens are omitted in skeletal formulas).",
-      "Quoting only a single number instead of linking **wavenumber + bond** in IR answers (e.g. state 'strong sharp peak at `1720 cm⁻¹` indicates `C=O`' AND mention absence of `O−H` if ruling out acids/alcohols).",
+      "[HL] Quoting only a single number instead of linking **wavenumber + bond** in IR answers (e.g. state 'strong sharp peak at `1720 cm⁻¹` indicates `C=O`' AND mention absence of `O−H` if ruling out acids/alcohols).",
       "[HL] Saying enantiomers 'have different chemical properties' without specifying **towards other chiral molecules / biological receptors** (their reactions with achiral reagents are identical!).",
       "[HL] Confusing `n` in the `n + 1` NMR rule with the integration of the signal itself, or expecting symmetric `ClCH₂−CH₂Cl` to split (equivalent protons never split each other).",
       "[HL] Failing to state ALL THREE NMR pieces (shift `δ`, integration, and splitting) when an IB Paper 2 question asks you to deduce a structure from combined spectra.",
@@ -719,19 +719,19 @@ export const guide: TopicGuide = {
         name: "IR Carbonyl Stretch (C=O)",
         formula: "1700 – 1750 cm⁻¹ (strong, sharp)",
         note: "Present in aldehydes, ketones, carboxylic acids, and esters.",
-        level: "SL",
+        level: "HL",
       },
       {
         name: "IR Hydroxyl Stretch (O−H)",
         formula: "Alcohol: 3200–3600 cm⁻¹ (broad) · Acid: 2500–3000 cm⁻¹ (very broad)",
         note: "Acid O−H overlaps C−H (2850–3090 cm⁻¹) and pairs with sharp C=O.",
-        level: "SL",
+        level: "HL",
       },
       {
         name: "Key MS Fragment Ions",
         formula: "15 (CH₃⁺) · 29 (C₂H₅⁺/CHO⁺) · 43 (CH₃CO⁺/C₃H₇⁺) · 45 (COOH⁺/C₂H₅O⁺) · 77 (C₆H₅⁺)",
         note: "M⁺ gives M_r; always include the + charge on fragment formulas.",
-        level: "SL",
+        level: "HL",
       },
       {
         name: "CIP Priority Rule (E/Z)",
@@ -753,7 +753,7 @@ export const guide: TopicGuide = {
       },
       {
         name: "Diagnostic ¹H NMR Chemical Shifts",
-        formula: "R−CH₃ (0.9) · −COCH₃ (2.1) · −OCH₂− (3.7–4.3) · Ar−H (7.2) · −CHO (9.8) · −COOH (11.5) ppm",
+        formula: "R−CH₃ (0.9) · −COCH₃ (2.1) · R−O−CH₂− (3.3–3.7) · −COO−CH₂− (3.7–4.8) · Ar−H (7.2) · −CHO (9.8) · −COOH (11.5) ppm",
         note: "Higher δ = downfield (left) = more deshielded by electronegative atoms.",
         level: "HL",
       },
