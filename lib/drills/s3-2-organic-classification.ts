@@ -832,7 +832,7 @@ const nmrDrill: Drill = {
       const families: Array<() => DrillItem> = [
         // 1. Haloalkane CH3-(CH2)k-CH2-X -> pick a carbon and count adjacent H
         () => {
-          const hal = rng.pick(["Cl", "Br", "F", "I"]);
+          const hal = rng.pick(["Cl", "Br", "I"]);
           const c = rng.int(2, 5);
           const pos = rng.int(1, c); // 1 = terminal CH3, c = CH2X
           const segs: string[] = [];

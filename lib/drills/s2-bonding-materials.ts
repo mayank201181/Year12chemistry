@@ -292,7 +292,7 @@ const FC_CASES: readonly FcCase[] = [
   { atom: "N", v: 5, bonds: 4, lp: 0, context: "ammonium (NH₄⁺) or nitrate (NO₃⁻)" },
   { atom: "N", v: 5, bonds: 2, lp: 2, context: "amide ion (NH₂⁻) or N=N=O terminal N" },
   { atom: "N", v: 5, bonds: 1, lp: 3, context: "minor resonance form [S≡C−N]⁻" },
-  { atom: "N", v: 5, bonds: 3, lp: 0, context: "an electron-deficient nitrenium ion" },
+  { atom: "N", v: 5, bonds: 3, lp: 0, context: "a hypothetical electron-deficient nitrogen centre" },
   { atom: "O", v: 6, bonds: 2, lp: 2, context: "water (H₂O) or C=O" },
   { atom: "O", v: 6, bonds: 1, lp: 3, context: "hydroxide (OH⁻) or single-bonded O in CO₃²⁻" },
   { atom: "O", v: 6, bonds: 3, lp: 1, context: "hydronium (H₃O⁺) or central O in ozone (O₃)" },
@@ -311,7 +311,7 @@ const FC_CASES: readonly FcCase[] = [
   { atom: "S", v: 6, bonds: 4, lp: 0, context: "octet-rule Lewis form of SO₄²⁻" },
   { atom: "S", v: 6, bonds: 6, lp: 0, context: "SF₆ or expanded-octet SO₄²⁻" },
   { atom: "S", v: 6, bonds: 1, lp: 3, context: "resonance form [S−C≡N]⁻" },
-  { atom: "S", v: 6, bonds: 3, lp: 0, context: "minor resonance form [S≡C−N]⁻ with 0 LP" },
+  { atom: "S", v: 6, bonds: 3, lp: 1, context: "minor resonance form [S≡C−N]⁻" },
   { atom: "Cl", v: 7, bonds: 1, lp: 3, context: "hydrogen chloride (HCl)" },
   { atom: "Cl", v: 7, bonds: 3, lp: 2, context: "chlorine trifluoride (ClF₃)" },
   { atom: "Cl", v: 7, bonds: 5, lp: 1, context: "chlorine pentafluoride (ClF₅)" },
@@ -323,7 +323,7 @@ const FC_CASES: readonly FcCase[] = [
   { atom: "I", v: 7, bonds: 4, lp: 1, context: "tetrafluoroiodonium (IF₄⁺)" },
   { atom: "Xe", v: 8, bonds: 2, lp: 3, context: "xenon difluoride (XeF₂)" },
   { atom: "Xe", v: 8, bonds: 4, lp: 2, context: "xenon tetrafluoride (XeF₄)" },
-  { atom: "Xe", v: 8, bonds: 6, lp: 0, context: "xenon trioxide (XeO₃, three Xe=O bonds)" },
+  { atom: "Xe", v: 8, bonds: 6, lp: 1, context: "xenon trioxide (XeO₃, three Xe=O bonds)" },
 ];
 
 interface HybCase {

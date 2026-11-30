@@ -395,7 +395,7 @@ const nucleophileElectrophileRxn: Drill = {
           "Br₂(aq) at room temperature in the dark",
           "HBr gas at room temperature",
           "steam H₂O(g) with H₃PO₄ catalyst at 300 °C and 60 atm",
-          "H₂ gas over a Ni catalyst at 150 °C",
+          "HCl gas at room temperature",
         ]);
         return {
           prompt: `Classify the reaction mechanism when **${sub.name}** reacts with **${reag}** (**electrophilic addition**, **nucleophilic substitution**, or **free-radical substitution**).`,
@@ -509,7 +509,7 @@ const nucleophileElectrophileRxn: Drill = {
     const sub = rng.pick(RXN_SUBSTRATES);
     const reag = rng.pick(["Br₂", "Cl₂", "HBr", "HCl", "H₂", "steam H₂O(g)"]);
     return {
-      prompt: `**${sub.name}** reacts with **${reag}** via electrophilic addition to form a single saturated organic product. State the exact **percentage atom economy** (whole number).`,
+      prompt: `**${sub.name}** reacts with **${reag}** in an addition reaction to form a single saturated organic product. State the exact **percentage atom economy** (whole number).`,
       answer: { type: "number", value: 100, display: "100%" },
       hint: "How many byproduct molecules are formed in an addition reaction?",
       solution: [

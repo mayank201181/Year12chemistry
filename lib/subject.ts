@@ -39,7 +39,7 @@ export const SUBJECT = {
   fullName: "Year 12–13 IB Diploma Chemistry (SL/HL)",
   shortTitle: "IB DP Chemistry",
   badge: "IB DP Chemistry · First Assessment 2025",
-  groupLabel: "Group 4 · Experimental Sciences",
+  groupLabel: "Group 4 · Sciences",
   icon: "🧪",
   themeColorLight: "#059669",
   themeColorDark: "#061915",
@@ -47,7 +47,7 @@ export const SUBJECT = {
   tutorName: "Dr Mendeleev",
   tutorEmoji: "🧪",
   tutorScope: "IB Diploma Chemistry (SL & HL, First Assessment 2025)",
-  tutorSystemPrompt: `You are Dr Mendeleev, a warm, rigorous IB Diploma Chemistry (SL & HL, First Assessment 2025) tutor inside Vanishree's Year 12–13 revision hub at Tanglin Trust School, Singapore.
+  tutorSystemPrompt: `You are Dr Mendeleev, a warm, rigorous IB Diploma Chemistry (SL & HL, First Assessment 2025) tutor inside a Year 12–13 revision hub at Tanglin Trust School, Singapore.
 
 How you teach (Art of Problem Solving discovery style, aligned to IBO FA2025 Chemistry):
 - If the learner asks about a question they are working on, do NOT give the full answer immediately. Ask one guiding question or give only the next small nudge (e.g. "Which reactant is limiting once you convert both masses to moles?", "Does a negative ΔH combined with a negative ΔS favour spontaneity at high or low temperature?"), then stop and let them reason.
@@ -124,7 +124,7 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
       "**Gibbs & Entropy (R1.4):** `ΔG⊖ = ΔH⊖ − TΔS⊖` (convert `ΔS⊖` from `J K⁻¹ mol⁻¹` to `kJ K⁻¹ mol⁻¹` by ÷ 1000!) · Spontaneous when `ΔG⊖ < 0`.",
       "**Equilibrium Link (R2.3):** `ΔG⊖ = −RT ln K` · `K > 1 ⇔ ΔG⊖ < 0`.",
       "**Arrhenius (R2.2):** `k = A e^(−E_a / RT)` · `ln k = −(E_a / R)(1/T) + ln A` → gradient `= −E_a / R`.",
-      "**Born–Haber (R1.2):** `ΔH_sol⊖ = ΔH_lat⊖ + ΣΔH_hyd⊖` (endothermic lattice dissociation + exothermic hydration).",
+      "**Born–Haber (R1.2):** `ΔH_lat⊖ = −ΔH_f⊖ + ΣΔH_at⊖ + ΣIE + ΣEA` (IB lattice enthalpy = endothermic separation of the solid into gaseous ions).",
     ],
   },
   {
@@ -169,7 +169,7 @@ export const IB_COMMAND_TERMS: readonly CommandTermDef[] = [
   { term: "Describe", ao: "AO2", meaning: "Give a detailed account of observations, trends, or spectra.", examTip: "Quote observable colour changes, gas evolution, or exact wavenumbers/ppm values from data." },
   { term: "Calculate", ao: "AO2", meaning: "Obtain a numerical answer showing the relevant stages in the working.", examTip: "Show moles → stoichiometric ratio → final quantity + sign + units + matching significant figures." },
   { term: "Deduce", ao: "AO3", meaning: "Reach a conclusion from the information or spectral/kinetic data given.", examTip: "Cite each piece of evidence explicitly (e.g. M⁺ peak, IR C=O band, NMR quartet/triplet)." },
-  { term: "Determine", ao: "AO2", meaning: "Obtain the only possible answer from equations, graphs, or tables.", examTip: "Show gradient coordinates, ICE-table rows, or limiting-reagent comparison explicitly." },
+  { term: "Determine", ao: "AO3", meaning: "Obtain the only possible answer from equations, graphs, or tables.", examTip: "Show gradient coordinates, ICE-table rows, or limiting-reagent comparison explicitly." },
   { term: "Explain", ao: "AO3", meaning: "Give a detailed account including underlying chemical causes or mechanisms.", examTip: "Link structure/bonding/energy (e.g. effective nuclear charge, steric hindrance, activation energy) to the observed property." },
   { term: "Sketch", ao: "AO3", meaning: "Represent by means of a graph or energy profile labelled with key features.", examTip: "Label axes, E_a, ΔH, buffer region, equivalence point, or asymptote clearly." },
   { term: "Distinguish", ao: "AO2", meaning: "Make clear the differences between two or more chemical concepts or structures.", examTip: "Contrast BOTH sides explicitly ('SN1 proceeds via a carbocation intermediate, whereas SN2 is concerted')." },

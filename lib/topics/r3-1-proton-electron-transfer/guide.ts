@@ -173,7 +173,7 @@ Natural unpolluted rainwater is slightly acidic (**pH ≈ 5.6**) because atmosph
       level: "HL",
       discovery: {
         problem:
-          "You titrate 25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid (`pK_a = 4.76`) with 0.100 mol dm⁻³ NaOH. Halfway to equivalence (12.5 cm³ added), the pH is exactly 4.76 and barely moves when you add more NaOH. At equivalence (25.0 cm³ added), every mole of acid has reacted with every mole of NaOH — yet the pH meter reads **8.72**, not 7.00! Why is the equivalence point basic, and why does the curve flatten around pH 4.76?",
+          "You titrate 25.0 cm³ of 0.100 mol dm⁻³ ethanoic acid (`pK_a = 4.76`) with 0.100 mol dm⁻³ NaOH. Halfway to equivalence (12.5 cm³ added), the pH is exactly 4.76 and barely moves when you add more NaOH. At equivalence (25.0 cm³ added), every mole of acid has reacted with every mole of NaOH — yet the pH meter reads **8.73**, not 7.00! Why is the equivalence point basic, and why does the curve flatten around pH 4.76?",
         idea:
           "At **half-equivalence**, `[CH₃COOH] = [CH₃COO⁻]` — a maximum-capacity **buffer** where both acid and conjugate base exist in equal reservoirs, so `K_a = [H⁺][A⁻]/[HA]` simplifies to `[H⁺] = K_a` and **`pH = pK_a = 4.76`**. At **equivalence**, the flask contains pure aqueous **CH₃COONa**; the conjugate base `CH₃COO⁻` hydrolyses water (`CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻`), producing excess OH⁻ and raising pH above 7!",
       },
@@ -209,11 +209,11 @@ A **buffer solution** resists changes in pH upon addition of small amounts of st
 
 ### pH Titration Curves & Acid–Base Indicators
 - **Strong acid + Strong base:** Starts low (~pH 1), huge vertical jump (pH 3 → 11), equivalence at **pH = 7.00**. Both methyl orange and phenolphthalein work!
-- **Weak acid + Strong base:** Starts higher (~pH 2.9), rises gradually through the **buffer region**, passes **half-equivalence where \`pH = pK_a\`**, shows a shorter vertical jump (pH 7 → 10.5) with **equivalence pH > 7** (e.g. 8.72). Choose **phenolphthalein** (range 8.3–10.0), NOT methyl orange!
+- **Weak acid + Strong base:** Starts higher (~pH 2.9), rises gradually through the **buffer region**, passes **half-equivalence where \`pH = pK_a\`**, shows a shorter vertical jump (pH 7 → 10.5) with **equivalence pH > 7** (e.g. 8.73). Choose **phenolphthalein** (range 8.3–10.0), NOT methyl orange!
 - **Strong acid + Weak base:** Equivalence **pH < 7** (e.g. 5.28 for HCl + NH₃), vertical jump ~pH 3 → 7. Choose **methyl orange** (3.1–4.4) or **methyl red** (4.4–6.2), NOT phenolphthalein!
 - **Weak acid + Weak base:** No sharp vertical jump — **no indicator is suitable**; use a pH meter instead.
 - **Indicator theory:** An indicator is a weak acid \`HIn(aq) ⇌ H⁺(aq) + In⁻(aq)\` whose protonated (\`HIn\`) and deprotonated (\`In⁻\`) forms have distinct colours. Colour changes visibly over **\`pK_In ± 1\`**; an indicator is suitable when its entire transition range lies inside the vertical inflection of the titration curve.`,
-      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="pH titration curves comparing 25 cm3 of 0.10 M HCl versus 0.10 M CH3COOH titrated with 0.10 M NaOH, marking the buffer region, half-equivalence point pH equals pKa 4.76, equivalence points at pH 7.0 and 8.72, and phenolphthalein versus methyl orange indicator bands">
+      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-label="pH titration curves comparing 25 cm3 of 0.10 M HCl versus 0.10 M CH3COOH titrated with 0.10 M NaOH, marking the buffer region, half-equivalence point pH equals pKa 4.76, equivalence points at pH 7.0 and 8.73, and phenolphthalein versus methyl orange indicator bands">
   <rect width="640" height="310" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <text x="320" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Titration Curves: Weak Acid (CH₃COOH) vs Strong Acid (HCl) + 0.10 M NaOH</text>
   <rect x="70" y="42" width="380" height="224" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
@@ -249,7 +249,7 @@ A **buffer solution** resists changes in pH upon addition of small amounts of st
   <text x="478" y="164" font-size="9.5" font-weight="700" fill="#312e81">pH = pKₐ = 4.76</text>
   <text x="478" y="188" font-size="10" font-weight="700" fill="#2563eb">● Equivalence point:</text>
   <text x="478" y="202" font-size="9.5" fill="#334155">V = 25.0 cm³</text>
-  <text x="478" y="215" font-size="9.5" fill="#334155">Weak: pH = 8.72 (&gt;7)</text>
+  <text x="478" y="215" font-size="9.5" fill="#334155">Weak: pH = 8.73 (&gt;7)</text>
   <text x="478" y="228" font-size="9.5" fill="#334155">Strong: pH = 7.00</text>
   <text x="478" y="250" font-size="9.5" font-weight="700" fill="#0f172a">Buffer zone: 5–20 cm³</text>
 </svg>`,
@@ -497,7 +497,7 @@ Every half-cell in the IB Data Booklet is written as a **reduction** (\`Ox + ne�
   - Even when \`E⊖_cell > 0\`, a reaction may appear not to occur if its **activation energy is very high** (kinetic control) or concentrations are far from 1.0 mol dm⁻³.
 
 ### Selective Discharge in Aqueous Electrolysis
-In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e⁻ → H₂ + 2OH⁻\`, \`−0.83 V\` at pH 7/alkaline; \`2H⁺ + 2e⁻ → H₂\`, \`0.00 V\` in acid) or oxidised at the anode (\`2H₂O → O₂ + 4H⁺ + 4e⁻\`, \`+1.23 V\`). Three factors govern which species discharges:
+In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e⁻ → H₂ + 2OH⁻\`, \`−0.83 V\` standard value at pH 14; about −0.41 V at pH 7; \`2H⁺ + 2e⁻ → H₂\`, \`0.00 V\` in acid) or oxidised at the anode (\`2H₂O → O₂ + 4H⁺ + 4e⁻\`, \`+1.23 V\`). Three factors govern which species discharges:
 1. **Position in the \`E⊖\` series:** At the cathode, the species with the **most positive \`E⊖\`** is reduced first (e.g. \`Cu²⁺\` at +0.34 V beats \`H₂O\`, whereas \`Na⁺\` at −2.71 V loses to \`H₂O\`, producing **H₂(g)** + alkaline **OH⁻**!). At the anode, the species with the **least positive (most negative) \`E⊖\`** is oxidised first.
 2. **Concentration & overpotential:** In **concentrated NaCl(aq)**, \`Cl⁻\` oxidises to **Cl₂(g)** at the anode; in **dilute NaCl(aq)**, \`H₂O\` oxidises to **O₂(g)**. At the cathode, BOTH yield **H₂(g)** + **OH⁻(aq)**.
 3. **Nature of electrodes (inert vs active):** Electrolysing \`CuSO₄(aq)\` with **inert graphite/Pt electrodes** deposits Cu at the cathode and evolves **O₂(g)** at the anode (solution fades from blue to colourless and turns acidic as H⁺ accumulates). With **active copper electrodes**, the Cu anode itself oxidises (\`Cu(s) → Cu²⁺(aq) + 2e⁻\`, \`+0.34 V\`, much easier than oxidising water at \`+1.23 V\`!), so \`[Cu²⁺]\` and blue colour stay constant — the basis of industrial **copper electrorefining**!
@@ -788,7 +788,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
       },
       {
         title: "Chlor-Alkali Brine Electrolysis & Copper Electrorefining",
-        detail: "Concentrated NaCl(aq) electrolysis supplies global Cl₂, H₂, and NaOH, while active-anode CuSO₄(aq) electrorefining purifies copper wiring to >99.99% conductivity.",
+        detail: "Concentrated NaCl(aq) electrolysis supplies global Cl₂, H₂, and NaOH, while active-anode CuSO₄(aq) electrorefining purifies copper wiring to >99.99% purity.",
         emoji: "🏭",
       },
     ],

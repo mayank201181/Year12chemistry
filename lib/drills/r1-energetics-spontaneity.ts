@@ -121,9 +121,9 @@ export const drills: Drill[] = [
 
       // Spirit burner combustion branch
       const fuels = [
-        { name: "methanol (CH₃OH)", M: 32.04, dHRange: [520, 680] as const },
+        { name: "methanol (CH₃OH)", M: 32.05, dHRange: [520, 680] as const },
         { name: "ethanol (C₂H₅OH)", M: 46.08, dHRange: [950, 1250] as const },
-        { name: "propan-1-ol (C₃H₇OH)", M: 60.10, dHRange: [1350, 1750] as const },
+        { name: "propan-1-ol (C₃H₇OH)", M: 60.11, dHRange: [1350, 1750] as const },
       ];
       const fuel = rng.pick(fuels);
       const mWater = rng.pick([150, 200, 250, 300]);

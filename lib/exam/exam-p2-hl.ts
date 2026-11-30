@@ -731,7 +731,7 @@ export const paper: ExamPaper = {
         },
         {
           spec: { type: "number", value: 153, tolerance: 2 },
-          feedback: "Remember to square [HI] in K_c = [HI]² / ([H₂][I₂]) and subtract 0.310 mol (not 0.620 mol) from initial H₂ and I₂.",
+          feedback: "Remember to square [HI] in K_c = [HI]² / ([H₂][I₂]): 0.310² / (0.045 × 0.045) = 47.5, not 0.310 / (0.045 × 0.045).",
         },
       ],
       hints: [

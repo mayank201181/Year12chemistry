@@ -44,7 +44,7 @@ export const extras: TopicExtras = {
         "Observe each complex's transmitted colour and look straight across the colour wheel to estimate its absorbed wavelength `λ_max` (in `nm`).",
         "Rank the complexes from smallest `ΔE` (longest absorbed `λ`) to largest `ΔE` (shortest absorbed `λ`).",
         "Calculate each complex's approximate molar crystal field splitting energy `ΔE` in `kJ mol⁻¹`.",
-        "Compare your ligand ranking for `[Cu(H₂O)₆]²⁺` vs `[Cu(NH₃)₄(H₂O)₂]²⁺` against the IB spectrochemical series.",
+        "Compare your ligand ranking for `[Cu(H₂O)₆]²⁺` vs `[Cu(NH₃)₄(H₂O)₂]²⁺` against the spectrochemical series (not printed in the 2025 data booklet).",
       ],
       maths:
         "Use {{ΔE (kJ mol^(-1)) = (N_A * h * c) / (1000 * λ) ≈ 119700 / λ(nm)}}. For example, absorbing `600 nm` orange light corresponds to `ΔE ≈ 200 kJ mol⁻¹` and transmits **blue** light.",
@@ -53,7 +53,7 @@ export const extras: TopicExtras = {
       title: "Isoelectronic Radius Contract-a-Cloud Challenge",
       emoji: "⚛️",
       materials: [
-        "IB Data Booklet Section 9 (Atomic & Ionic Radii)",
+        "IB Data Booklet Section 10 (Atomic & Ionic Radii)",
         "Graph paper or spreadsheet",
       ],
       steps: [
@@ -115,7 +115,7 @@ export const extras: TopicExtras = {
       title: "Spectrochemical Series: Ligand Strength, ΔE & Absorbed Wavelength [HL]",
       svg: `<svg viewBox="0 0 560 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Spectrochemical series staircase showing crystal field splitting ΔE increasing and absorbed wavelength decreasing from I- to CN-">
   <rect x="0" y="0" width="560" height="190" rx="12" fill="#f8fafc"/>
-  <text x="280" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">IB Spectrochemical Series: Weak-Field → Strong-Field Ligands [HL]</text>
+  <text x="280" y="23" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Spectrochemical Series: Weak-Field → Strong-Field Ligands [HL]</text>
   <g font-size="10.5" font-weight="700" text-anchor="middle">
     <rect x="24" y="116" width="56" height="28" rx="6" fill="#fee2e2" stroke="#dc2626"/><text x="52" y="134" fill="#991b1b">I⁻ / Br⁻</text>
     <rect x="92" y="106" width="52" height="28" rx="6" fill="#ffedd5" stroke="#ea580c"/><text x="118" y="124" fill="#9a3412">Cl⁻</text>
@@ -132,7 +132,7 @@ export const extras: TopicExtras = {
   <text x="415" y="177" text-anchor="middle" font-size="9.5" font-weight="700" fill="#5b21b6">Large ΔE · Absorbs shorter λ (blue/violet)</text>
 </svg>`,
       caption:
-        "Moving right along the IB spectrochemical series widens octahedral splitting `ΔE` and shifts `d–d` light absorption toward shorter, higher-energy wavelengths.",
+        "Moving right along the spectrochemical series widens octahedral splitting `ΔE` and shifts `d–d` light absorption toward shorter, higher-energy wavelengths.",
     },
   ],
 

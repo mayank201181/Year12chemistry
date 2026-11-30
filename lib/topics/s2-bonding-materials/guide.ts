@@ -189,7 +189,7 @@ export const guide: TopicGuide = {
         "| 3 | 2 : 1 | Trigonal planar | Bent (V-shaped) | ~117° (<120°) | SO₂, O₃, NO₂⁻ |\n" +
         "| 4 | 4 : 0 | Tetrahedral | Tetrahedral | 109.5° | CH₄, CCl₄, NH₄⁺, SO₄²⁻ |\n" +
         "| 4 | 3 : 1 | Tetrahedral | Trigonal pyramidal | 107° | NH₃, PCl₃, H₃O⁺ |\n" +
-        "| 4 | 2 : 2 | Tetrahedral | Bent (V-shaped) | 104.5° | H₂O, H₂S, OF₂ |\n\n" +
+        "| 4 | 2 : 2 | Tetrahedral | Bent (V-shaped) | 104.5° (H₂O) | H₂O; also bent with smaller angles: H₂S (~92°), OF₂ (~103°) |\n\n" +
         "### Molecular Polarity & Intermolecular Forces (IMFs)\n" +
         "A molecule is **polar** if and only if (1) it contains polar bonds (Δχ > 0) AND (2) its 3D geometry is **asymmetric** so individual bond dipoles do **not** cancel. Symmetric molecules with identical outer atoms (CO₂, BF₃, CCl₄) are **non-polar** despite having polar bonds.\n\n" +
         "Intermolecular forces act **between** discrete molecules (far weaker than covalent bonds within molecules):\n" +
@@ -326,7 +326,7 @@ export const guide: TopicGuide = {
         "Repulsion hierarchy **LP–LP > LP–BP > BP–BP** compresses bond angles: 109.5° (CH₄) → 107° (NH₃) → 104.5° (H₂O).",
         "Boiling a molecular covalent liquid breaks **intermolecular forces**, NEVER the strong covalent bonds inside molecules — except in covalent network solids (diamond, SiO₂).",
         "Hydrogen bonding requires H bonded **directly to F, O, or N** interacting with a lone pair on an F, O, or N atom — propanone and ethoxyethane do NOT H-bond to themselves!",
-        "London dispersion forces can beat dipole–dipole forces when molar mass is much larger (e.g. I₂ is a solid at 25 °C while polar HCl is a gas at −85 °C).",
+        "London dispersion forces can beat dipole–dipole forces when molar mass is much larger (e.g. I₂ is a solid at 25 °C while polar HCl boils at −85 °C).",
       ],
       whyItWorks:
         "Why does a lone pair repel more strongly than a bonding pair? A bonding pair is stretched tightly between **two** positively charged nuclei, confining its electron cloud into a narrow cylinder. A lone pair is attracted by only **one** nucleus, so its electron cloud balloons closer to the central atom and spreads over a wider solid angle — pushing neighbouring bonding domains away and narrowing the bond angle.",
@@ -575,7 +575,7 @@ export const guide: TopicGuide = {
         "- **Horizontal axis (average electronegativity):** {{χ_\"avg\" = (χ_A + χ_B) / 2}}\n" +
         "- **Vertical axis (electronegativity difference):** {{Δχ = |χ_A - χ_B|}}\n\n" +
         "The three corners represent pure archetypes:\n" +
-        "- **Bottom-left — Metallic** (low χ_avg, low Δχ): e.g. Cs (0.8, 0), Na (0.9, 0), CuZn brass (1.8, 0.2).\n" +
+        "- **Bottom-left — Metallic** (low χ_avg, low Δχ): e.g. Cs (0.8, 0), Na (0.9, 0), CuZn brass (1.75, 0.3).\n" +
         "- **Bottom-right — Covalent** (high χ_avg, low Δχ): e.g. F₂ (4.0, 0), Cl₂ (3.2, 0), C/diamond (2.6, 0).\n" +
         "- **Top-centre — Ionic** (intermediate χ_avg, high Δχ > 1.8): e.g. CsF (2.4, 3.2), NaCl (2.05, 2.3), MgO (2.35, 2.1).\n" +
         "- **Middle-right — Polar Covalent** (high χ_avg, moderate Δχ ≈ 0.5–1.8): e.g. SiO₂ (2.65, 1.5), H₂O (2.8, 1.2), HCl (2.7, 1.0), AlCl₃ (2.4, 1.6).\n\n" +
@@ -601,10 +601,10 @@ export const guide: TopicGuide = {
         '<rect x="385" y="5" width="250" height="242" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
         '<text x="190" y="24" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Van Arkel–Ketelaar Bonding Triangle</text>' +
         '<polygon points="62,208 338,208 200,48" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>' +
-        '<polygon points="200,48 122,138 278,138" fill="#ede9fe" fill-opacity="0.85"/>' +
+        '<polygon points="200,48 140,118 260,118" fill="#ede9fe" fill-opacity="0.85"/>' +
         '<polygon points="62,208 175,208 136,155 107,155" fill="#fef3c7" fill-opacity="0.9"/>' +
         '<polygon points="245,208 338,208 310,176 266,176" fill="#d1fae5" fill-opacity="0.9"/>' +
-        '<line x1="122" y1="138" x2="278" y2="138" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 3"/>' +
+        '<line x1="140" y1="118" x2="260" y2="118" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 3"/>' +
         '<line x1="175" y1="208" x2="136" y2="155" stroke="#d97706" stroke-width="1.3" stroke-dasharray="4 3"/>' +
         '<line x1="245" y1="208" x2="266" y2="176" stroke="#059669" stroke-width="1.3" stroke-dasharray="4 3"/>' +
         '<text x="200" y="96" font-size="11" font-weight="800" text-anchor="middle" fill="#6d28d9">IONIC</text>' +
@@ -664,13 +664,13 @@ export const guide: TopicGuide = {
         {
           title: "Classifying Compounds on the Bonding Triangle",
           problem:
-            "Given Pauling electronegativities Mg = 1.3, Si = 1.9, O = 3.4, and Cu = 1.9, Zn = 1.7, calculate χ_avg and Δχ for (a) MgO, (b) SiO₂, and (c) CuZn (brass), and classify each dominant bonding type.",
+            "Given Pauling electronegativities Mg = 1.3, Si = 1.9, O = 3.4, and Cu = 1.9, Zn = 1.6, calculate χ_avg and Δχ for (a) MgO, (b) SiO₂, and (c) CuZn (brass), and classify each dominant bonding type.",
           steps: [
             "**(a) MgO:** {{χ_\"avg\" = (1.3 + 3.4)/2 = 2.35}}, {{Δχ = |3.4 - 1.3| = 2.1}}. Because Δχ > 1.8, MgO sits solidly in the **ionic** region.",
             "**(b) SiO₂:** {{χ_\"avg\" = (1.9 + 3.4)/2 = 2.65}}, {{Δχ = |3.4 - 1.9| = 1.5}}. High χ_avg and moderate Δχ place SiO₂ in the **polar covalent** region (forming a giant covalent network solid).",
-            "**(c) CuZn (brass):** {{χ_\"avg\" = (1.9 + 1.7)/2 = 1.80}}, {{Δχ = |1.9 - 1.7| = 0.2}}. Low χ_avg and very low Δχ place brass in the **metallic** region (a substitutional alloy).",
+            "**(c) CuZn (brass):** {{χ_\"avg\" = (1.9 + 1.6)/2 = 1.75}}, {{Δχ = |1.9 - 1.6| = 0.3}}. Low χ_avg and very low Δχ place brass in the **metallic** region (a substitutional alloy).",
           ],
-          answer: "(a) MgO (2.35, 2.1) = ionic; (b) SiO₂ (2.65, 1.5) = polar covalent; (c) CuZn (1.80, 0.2) = metallic.",
+          answer: "(a) MgO (2.35, 2.1) = ionic; (b) SiO₂ (2.65, 1.5) = polar covalent; (c) CuZn (1.75, 0.3) = metallic.",
           yourTurn: {
             question:
               "Using Pauling electronegativities Al = 1.6 and Cl = 3.2, calculate the average electronegativity χ_avg of AlCl₃.",

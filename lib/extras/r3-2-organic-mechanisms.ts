@@ -7,7 +7,7 @@ export const extras: TopicExtras = {
     "A single chlorine free radical (Cl•) released from a CFC molecule in the stratosphere can catalytically destroy up to 100,000 ozone (O₃) molecules before finally hitting a termination step!",
     "The Walden inversion in an SN2 reaction behaves just like an umbrella flipping inside-out in a strong gust of wind — in fact, Sir Christopher Ingold himself popularized the umbrella-flip analogy in the 1930s!",
     "When Vladimir Markovnikov published his famous addition rule in 1869, electrons and carbocations hadn't even been discovered yet (J. J. Thomson discovered the electron 28 years later in 1897)!",
-    "In an SN2 transition state, carbon is momentarily surrounded by FIVE groups in a trigonal bipyramid for roughly 10⁻¹³ seconds — about the time it takes light to travel the width of a single bacterium.",
+    "In an SN2 transition state, carbon is momentarily surrounded by FIVE groups in a trigonal bipyramid for roughly 10⁻¹³ seconds — about the time it takes light to cross a single human cell (~30 µm).",
     "Because a planar SN1 carbocation forms a 50:50 racemic mixture, pharmaceutical companies go to extraordinary lengths to steer chiral drug syntheses down SN2 pathways so patients don't receive an inactive or harmful mirror-image enantiomer.",
     "Benzene's 152 kJ mol⁻¹ resonance stabilization energy is so powerful that even a super-electrophile like NO₂⁺ cannot force benzene into an addition reaction — the ring immediately kicks out H⁺ to snap its delocalized cloud right back into place.",
     "Industrial chemists use retrosynthesis software inspired by Nobel laureate E. J. Corey (1990 Chemistry Nobel Prize) to plan 10- to 30-step syntheses backwards from complex medicines to cheap petrochemical building blocks.",
@@ -75,10 +75,10 @@ export const extras: TopicExtras = {
   <rect x="20" y="44" width="292" height="186" rx="10" fill="var(--surface-2)" stroke="var(--brand)" stroke-width="1.4"/>
   <text x="166" y="63" text-anchor="middle" font-size="12" font-weight="700" fill="var(--brand)">SN2: 180° Backside Attack → Inversion</text>
   <!-- Incoming OH -->
-  <text x="48" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--brand)">HO⁻</text>
-  <line x1="68" y1="127" x2="104" y2="127" stroke="var(--brand)" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="56" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--brand)">HOδ⁻</text>
+  <line x1="78" y1="127" x2="104" y2="127" stroke="var(--brand)" stroke-width="2" stroke-dasharray="4 3"/>
   <!-- Bracketed TS -->
-  <text x="112" y="138" font-size="38" font-weight="300" fill="var(--ink-2)">[</text>
+  <text x="22" y="138" font-size="38" font-weight="300" fill="var(--ink-2)">[</text>
   <text x="166" y="132" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">C</text>
   <line x1="166" y1="115" x2="166" y2="85" stroke="var(--ink)" stroke-width="2"/>
   <text x="166" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">R¹</text>
@@ -87,8 +87,8 @@ export const extras: TopicExtras = {
   <line x1="174" y1="138" x2="192" y2="164" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="3 2"/>
   <text x="198" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink)">R³</text>
   <line x1="180" y1="127" x2="214" y2="127" stroke="var(--bad)" stroke-width="2" stroke-dasharray="4 3"/>
-  <text x="220" y="138" font-size="38" font-weight="300" fill="var(--ink-2)">]</text>
-  <text x="234" y="108" font-size="14" font-weight="700" fill="var(--bad)">−</text>
+  <text x="286" y="138" font-size="38" font-weight="300" fill="var(--ink-2)">]</text>
+  <text x="300" y="108" font-size="14" font-weight="700" fill="var(--bad)">−</text>
   <text x="266" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--bad)">Brδ⁻</text>
   <text x="166" y="202" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink)">5-coordinate TS · Umbrella flips!</text>
   <text x="166" y="218" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">100% opposite enantiomer (optically active)</text>

@@ -138,7 +138,7 @@ Free-radical substitution is notoriously unselective for laboratory synthesis:
           steps: [
             "Energy needed to cleave ONE Cl−Cl bond: {{E = (242 * 10^3)/(6.02 * 10^23) = 4.02 * 10^(-19)}} J.",
             "Using {{E = (hc)/lambda}}, rearrange to {{lambda = (hc)/E}}.",
-            "Substitute: {{lambda = (6.63 * 10^(-34) * 3.00 * 10^8)/(4.02 * 10^(-19)) = 4.95 * 10^(-7)}} m = **495 nm** (blue/violet border, easily supplied by UV light ≤ 400 nm).",
+            "Substitute: {{lambda = (6.63 * 10^(-34) * 3.00 * 10^8)/(4.02 * 10^(-19)) = 4.95 * 10^(-7)}} m = **495 nm** (blue-green visible light, so UV light ≤ 400 nm carries more than enough energy).",
             "By contrast, cleaving C−H (414 kJ mol⁻¹) would require λ ≤ 289 nm, so Cl−Cl breaks selectively first.",
           ],
           answer: "495 nm",
@@ -482,7 +482,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
 | Conversion | Exact Reagents & Conditions | Reaction Type / Notes |
 |---|---|---|
 | Alkane → Halogenoalkane | Cl₂ or Br₂, **UV light** | Free-radical substitution (avoid if alkene route exists!) |
-| Alkene → Alkane | H₂, **Ni catalyst, 150 °C** | Electrophilic addition / hydrogenation |
+| Alkene → Alkane | H₂, **Ni catalyst, 150 °C** | Addition (catalytic hydrogenation) |
 | Alkene → Halogenoalkane | HCl or HBr, **room temp** | Electrophilic addition (**Markovnikov** major product!) |
 | Alkene → Dihalogenoalkane | Br₂ or Cl₂, **room temp, dark** | Electrophilic addition (orange → colourless) |
 | Alkene → Alcohol | H₂O(g) (steam), **H₃PO₄, 300 °C, 60 atm** (or conc. H₂SO₄ then H₂O) | Electrophilic addition (hydration; Markovnikov!) |
@@ -745,7 +745,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
       },
       {
         wrong: "Fluoroalkanes hydrolyse fastest because C−F is the most polar bond with the largest δ⁺ on carbon.",
-        right: "**Iodoalkanes (R−I)** hydrolyse fastest! The C−F bond enthalpy (467 kJ mol⁻¹) is far too strong to break easily; the much weaker C−I bond (228 kJ mol⁻¹) has the lowest activation energy.",
+        right: "**Iodoalkanes (R−I)** hydrolyse fastest! The C−F bond enthalpy (492 kJ mol⁻¹) is far too strong to break easily; the much weaker C−I bond (228 kJ mol⁻¹) has the lowest activation energy.",
         level: "HL",
       },
       {
@@ -822,8 +822,8 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
         emoji: "🏭",
       },
       {
-        title: "Paracetamol & Azo Dyes from Phenylamine",
-        detail: "Benzene nitration followed by reduction to phenylamine (aniline) is the classic aromatic gateway to pharmaceuticals (paracetamol/acetaminophen), polyurethane foams, and vivid azo textile dyes.",
+        title: "Azo Dyes & Polyurethanes from Phenylamine",
+        detail: "Benzene nitration followed by reduction to phenylamine (aniline) is the classic aromatic gateway to pharmaceuticals (e.g. sulfonamide antibacterials), polyurethane foams, and vivid azo textile dyes.",
         emoji: "🎨",
       },
       {
