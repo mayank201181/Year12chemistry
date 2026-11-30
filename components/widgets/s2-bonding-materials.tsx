@@ -127,7 +127,7 @@ const VSEPR_TABLE: Record<string, VseprConfig> = {
     angles: "104.5°",
     hybridization: "sp³",
     symmetricPolar: true,
-    examples: "H₂O, H₂S, OF₂",
+    examples: "H₂O (also bent but narrower: H₂S ~92°, OF₂ ~103°)",
     note: "Two bulky lone pairs exert LP–LP > LP–BP > BP–BP repulsion, compressing the angle to 104.5° and creating a strong net dipole moment (polar).",
     bonds: [
       { dx: -66, dy: 50, style: "solid" },
@@ -571,7 +571,7 @@ const PRESETS: readonly PresetPoint[] = [
   { label: "SiO₂", chiA: 1.9, chiB: 3.4 },
   { label: "H₂O", chiA: 2.2, chiB: 3.4 },
   { label: "Cl₂", chiA: 3.2, chiB: 3.2 },
-  { label: "Brass (CuZn)", chiA: 1.9, chiB: 1.7 },
+  { label: "Brass (CuZn)", chiA: 1.9, chiB: 1.6 },
 ];
 
 const LANDMARKS: readonly { label: string; avg: number; diff: number; dx?: number; dy?: number }[] = [
@@ -582,7 +582,7 @@ const LANDMARKS: readonly { label: string; avg: number; diff: number; dx?: numbe
   { label: "SiO₂", avg: 2.65, diff: 1.5, dx: 8, dy: 5 },
   { label: "HCl", avg: 2.7, diff: 1.0, dx: 8, dy: 3 },
   { label: "Si", avg: 1.9, diff: 0.0, dx: 0, dy: -8 },
-  { label: "CuZn", avg: 1.8, diff: 0.2, dx: -34, dy: -4 },
+  { label: "CuZn", avg: 1.75, diff: 0.3, dx: -34, dy: -4 },
   { label: "Cs", avg: 0.8, diff: 0.0, dx: -6, dy: 14 },
   { label: "F₂", avg: 4.0, diff: 0.0, dx: 4, dy: 14 },
 ];
@@ -592,8 +592,7 @@ const CHI_REF: readonly [number, string][] = [
   [0.9, "Na / Ba"],
   [1.0, "Li / Ca"],
   [1.3, "Mg"],
-  [1.6, "Al / Be"],
-  [1.7, "Zn"],
+  [1.6, "Al / Be / Zn"],
   [1.8, "Fe"],
   [1.9, "Cu / Si"],
   [2.0, "B / Sn"],

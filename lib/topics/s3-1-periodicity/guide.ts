@@ -101,8 +101,8 @@ export const guide: TopicGuide = {
     <circle cx="474" cy="136" r="4"/><circle cx="534" cy="113" r="4"/><circle cx="560" cy="88" r="4"/>
   </g>
   <circle cx="414" cy="177" r="5" fill="#dc2626"/><circle cx="504" cy="137" r="5" fill="#dc2626"/>
-  <text x="414" y="201" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">3p¹ dip</text>
-  <text x="506" y="160" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">3p⁴ pair</text>
+  <text x="414" y="201" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">3p¹ dip [HL]</text>
+  <text x="506" y="160" text-anchor="middle" font-size="9" font-weight="700" fill="#dc2626">3p⁴ pair [HL]</text>
   <text x="506" y="170" text-anchor="middle" font-size="8.5" fill="#dc2626">repulsion</text>
   <g font-size="9.5" font-weight="700" fill="#1e293b" text-anchor="middle">
     <text x="354" y="246">Na</text><text x="384" y="246">Mg</text><text x="414" y="246" fill="#dc2626">Al</text><text x="444" y="246">Si</text>
@@ -111,7 +111,7 @@ export const guide: TopicGuide = {
   <text x="453" y="262" text-anchor="middle" font-size="9.5" fill="#475569">General rise across Period 3 with sublevel anomalies</text>
 </svg>`,
       diagramCaption:
-        "Across Period 3, rising effective nuclear charge contracts atomic radius while generally increasing first ionization energy — interrupted only by the 3p¹ sublevel jump at Al and 3p⁴ spin–pair repulsion at S.",
+        "Across Period 3, rising effective nuclear charge contracts atomic radius while generally increasing first ionization energy — interrupted only by small dips at Al and S ([HL]: the 3p¹ sublevel jump at Al and 3p⁴ spin–pair repulsion at S).",
       workedExamples: [
         {
           title: "Explaining an Isoelectronic Radius Order",

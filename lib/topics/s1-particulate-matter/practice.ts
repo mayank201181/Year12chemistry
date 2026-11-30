@@ -1402,7 +1402,7 @@ export const practice: TopicPractice = {
       id: "s1-particulate-matter-ch-q08",
       kind: "written",
       difficulty: "challenge",
-      level: "SL",
+      level: "HL",
       commandTerm: "Analyse",
       guideRef: "particulate-nuclear-atom",
       strategy: "Interpreting diatomic molecular & doubly-charged mass-spectrum peaks",

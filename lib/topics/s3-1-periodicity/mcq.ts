@@ -1646,7 +1646,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-1-periodicity-m4-q08",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Explain",
         guideRef: "periodic-trends-nuclear-charge",
         question:
@@ -1692,7 +1692,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-1-periodicity-m4-q10",
         kind: "mcq",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "periodic-trends-nuclear-charge",
         question:

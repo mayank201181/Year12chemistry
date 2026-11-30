@@ -108,7 +108,7 @@ export const morePapers: Paper[] = [
         id: "s3-1-periodicity-p3-q04",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         marks: 4,
         commandTerm: "Analyse",
         guideRef: "periodic-trends-nuclear-charge",

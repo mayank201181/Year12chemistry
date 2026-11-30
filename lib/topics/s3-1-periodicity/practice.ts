@@ -1223,7 +1223,7 @@ export const practice: TopicPractice = {
       id: "s3-1-periodicity-ch-q02",
       kind: "written",
       difficulty: "challenge",
-      level: "SL",
+      level: "HL",
       marks: 5,
       commandTerm: "Analyse",
       guideRef: "periodic-trends-nuclear-charge",

@@ -338,7 +338,7 @@ export const paper: ExamPaper = {
       answerIndex: 3,
       hints: [
         "A quartet (2H) coupled to a triplet (3H) signals an ethyl group (`−CH₂CH₃`), while a singlet (3H) near `2.0 ppm` indicates `CH₃−C=O`.",
-        "Check which group sits directly next to the electronegative ester oxygen (`−O−`, shifting protons to `3.7–4.3 ppm`): here it is the `CH₂` quartet at `4.12 ppm`!",
+        "Check which group sits directly next to the electronegative ester oxygen (`−O−`, shifting protons to `3.7–4.8 ppm`): here it is the `CH₂` quartet at `4.12 ppm`!",
       ],
       explanation:
         "The `3H` triplet (`1.26 ppm`) and `2H` quartet (`4.12 ppm`) reveal an `−OCH₂CH₃` ethyl group whose `CH₂` protons are strongly deshielded to `~4.1 ppm` by the adjacent ester oxygen, while the `3H` singlet at `2.04 ppm` belongs to `CH₃−C=O`. This uniquely identifies `ethyl ethanoate` (`CH₃COOCH₂CH₃`). In `methyl propanoate` (`CH₃CH₂COOCH₃`), the `−OCH₃` singlet appears around `3.7 ppm` and the `−COCH₂−` quartet around `2.3 ppm`.",

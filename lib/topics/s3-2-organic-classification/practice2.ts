@@ -651,14 +651,14 @@ export const morePapers: Paper[] = [
           "Spot the classic ethyl motif (`2H quartet + 3H triplet`) plus `3H singlet` in methoxyethane versus the `D₂O`-exchangeable `1H broad singlet` and `2H sextet` in propan-1-ol.",
         ],
         modelAnswer:
-          "Methoxyethane (CH₃OCH₂CH₃) displays 3 signals in relative integration ratio 3 : 2 : 3: a 3H singlet at δ = 3.3–4.0 ppm (CH₃−O−), a 2H quartet at δ = 3.3–4.3 ppm (−O−CH₂−CH₃, coupled to 3 adjacent H), and a 3H triplet at δ = 0.9–1.3 ppm (−CH₃, coupled to 2 adjacent H); none of its signals change upon shaking with D₂O. Propan-1-ol (CH₃CH₂CH₂OH) displays 4 signals in ratio 3 : 2 : 2 : 1: a 3H triplet at 0.9–1.0 ppm (−CH₃), a 2H sextet (multiplet, n = 5) at 1.3–1.6 ppm (middle −CH₂−), a 2H triplet at 3.3–4.3 ppm (−CH₂−OH), and a 1H broad singlet at variable shift 1.0–6.0 ppm (−OH) that disappears when shaken with D₂O due to rapid proton–deuterium exchange.",
+          "Methoxyethane (CH₃OCH₂CH₃) displays 3 signals in relative integration ratio 3 : 2 : 3: a 3H singlet at δ = 3.3–3.7 ppm (CH₃−O−), a 2H quartet at δ = 3.3–3.7 ppm (−O−CH₂−CH₃, coupled to 3 adjacent H), and a 3H triplet at δ = 0.9–1.3 ppm (−CH₃, coupled to 2 adjacent H); none of its signals change upon shaking with D₂O. Propan-1-ol (CH₃CH₂CH₂OH) displays 4 signals in ratio 3 : 2 : 2 : 1: a 3H triplet at 0.9–1.0 ppm (−CH₃), a 2H sextet (multiplet, n = 5) at 1.3–1.6 ppm (middle −CH₂−), a 2H triplet at 3.3–3.7 ppm (−CH₂−OH), and a 1H broad singlet at variable shift 1.0–6.0 ppm (−OH) that disappears when shaken with D₂O due to rapid proton–deuterium exchange.",
         markScheme: [
           {
             point: "Methoxyethane gives 3 signals with integration 3 : 2 : 3.",
             keywords: ["3 signals", "3 : 2 : 3"],
           },
           {
-            point: "Methoxyethane shows a downfield 3H singlet (CH₃O−, 3.3–4.0 ppm) plus a 2H quartet (3.3–4.3 ppm) and 3H triplet (0.9–1.3 ppm).",
+            point: "Methoxyethane shows a downfield 3H singlet (CH₃O−, 3.3–3.7 ppm) plus a 2H quartet (3.3–3.7 ppm) and 3H triplet (0.9–1.3 ppm).",
             keywords: ["3h singlet", "quartet"],
           },
           {
