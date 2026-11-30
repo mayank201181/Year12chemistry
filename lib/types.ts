@@ -133,6 +133,8 @@ export type AnswerSpec =
       type: "text";
       accept: string[];
       display?: string;
+      /** Exact-form questions (spelling, accents, chemical names): no typo, plural, hyphen or apostrophe tolerance (case and surrounding whitespace still ignored). */
+      exact?: boolean;
     };
 
 // ---------------------------------------------------------------------------

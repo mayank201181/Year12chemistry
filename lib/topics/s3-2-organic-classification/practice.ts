@@ -41,7 +41,7 @@ export const practice: TopicPractice = {
       guideRef: "homologous-series-iupac",
       strategy: "Count all carbons including the aldehyde −CHO carbon",
       question: "State the IUPAC name of `CH₃CH₂CH₂CHO`.",
-      answer: { type: "text", accept: ["butanal", "butan-1-al"], display: "butanal" },
+      answer: { type: "text", exact: true, accept: ["butanal", "butan-1-al"], display: "butanal" },
       hints: [
         "The terminal `−CHO` group identifies an aldehyde (suffix `-al`).",
         "Include the carbonyl carbon when counting the chain length (`4` carbons).",
@@ -67,7 +67,7 @@ export const practice: TopicPractice = {
       guideRef: "homologous-series-iupac",
       strategy: "Slice ester at C(=O) | O−R'",
       question: "Deduce the IUPAC name of the ester `CH₃COOCH₂CH₃`.",
-      answer: { type: "text", accept: ["ethyl ethanoate"], display: "ethyl ethanoate" },
+      answer: { type: "text", exact: true, accept: ["ethyl ethanoate"], display: "ethyl ethanoate" },
       hints: [
         "Split across the single `C−O` bond: `CH₃C(=O) | O−CH₂CH₃`.",
         "Name the `−O−R'` alcohol half first (`alkyl`), then the `R−COO` acid half (`-oate`).",
@@ -82,7 +82,7 @@ export const practice: TopicPractice = {
       id: "s3-2-organic-classification-quiz-q04",
       kind: "short",
       difficulty: "warmup",
-      level: "SL",
+      level: "HL",
       commandTerm: "Calculate",
       guideRef: "ihd-ms-ir-spectroscopy",
       strategy: "Use IHD = (2C + 2 − H)/2",
@@ -101,7 +101,7 @@ export const practice: TopicPractice = {
       id: "s3-2-organic-classification-quiz-q05",
       kind: "short",
       difficulty: "core",
-      level: "SL",
+      level: "HL",
       commandTerm: "Calculate",
       guideRef: "ihd-ms-ir-spectroscopy",
       strategy: "Exclude divalent oxygen from the IHD equation",
@@ -256,11 +256,11 @@ export const practice: TopicPractice = {
   ],
 
   // ===========================================================================
-  // PRACTICE PAPERS — p1 (15 Qs, SL Core) & p2 (15 Qs, HL + Combined Analysis)
+  // PRACTICE PAPERS — p1 (15 Qs, SL core + HL) & p2 (15 Qs, HL + Combined Analysis)
   // ===========================================================================
   papers: [
     // -------------------------------------------------------------------------
-    // PAPER P1 — 15 Questions (SL Core: Functional Groups, IUPAC, IHD, MS, IR)
+    // PAPER P1 — 15 Questions (SL core: Functional Groups, IUPAC; HL-only: IHD, MS, IR)
     // -------------------------------------------------------------------------
     {
       id: "s3-2-organic-classification-p1",
@@ -300,7 +300,7 @@ export const practice: TopicPractice = {
           guideRef: "homologous-series-iupac",
           strategy: "Number to give the hydroxyl carbon the lowest locant",
           question: "Give the IUPAC name of `CH₃CH(OH)CH₂CH₃`.",
-          answer: { type: "text", accept: ["butan-2-ol", "2-butanol"], display: "butan-2-ol" },
+          answer: { type: "text", exact: true, accept: ["butan-2-ol", "2-butanol"], display: "butan-2-ol" },
           hints: [
             "Longest chain has 4 carbons (`butan-`) and the principal group is `−OH` (`-ol`).",
             "Number from the left so `−OH` is on C-2 rather than C-3.",
@@ -318,7 +318,7 @@ export const practice: TopicPractice = {
           guideRef: "homologous-series-iupac",
           strategy: "Split ester across C(=O) | O−R'",
           question: "Deduce the IUPAC name of the ester `CH₃CH₂CH₂COOCH₃`.",
-          answer: { type: "text", accept: ["methyl butanoate"], display: "methyl butanoate" },
+          answer: { type: "text", exact: true, accept: ["methyl butanoate"], display: "methyl butanoate" },
           hints: [
             "Identify the alkyl group attached to the single-bonded oxygen: `−O−CH₃`.",
             "Count all carbons on the carbonyl (acid) side including `C=O`: `CH₃CH₂CH₂COO−` has 4 carbons.",
@@ -344,7 +344,7 @@ export const practice: TopicPractice = {
           guideRef: "homologous-series-iupac",
           strategy: "Alphabetical priority breaks a numbering locant tie",
           question: "Give the IUPAC name of `CH₃CH(CH₃)CH(Br)CH₃`.",
-          answer: { type: "text", accept: ["2-bromo-3-methylbutane"], display: "2-bromo-3-methylbutane" },
+          answer: { type: "text", exact: true, accept: ["2-bromo-3-methylbutane"], display: "2-bromo-3-methylbutane" },
           hints: [
             "Longest chain = 4 carbons (`butane`), carrying one `bromo` and one `methyl` substituent.",
             "Numbering from either end gives the same locant set `{2, 3}`—break the tie alphabetically (`b` before `m`)!",
@@ -385,7 +385,7 @@ export const practice: TopicPractice = {
           id: "s3-2-organic-classification-p1-q06",
           kind: "short",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Calculate",
           guideRef: "ihd-ms-ir-spectroscopy",
           strategy: "Apply IHD with C, H, N, and ignored O",
@@ -410,7 +410,7 @@ export const practice: TopicPractice = {
           id: "s3-2-organic-classification-p1-q07",
           kind: "short",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Calculate",
           guideRef: "ihd-ms-ir-spectroscopy",
           strategy: "Add N and subtract halogens X in IHD",
@@ -1182,7 +1182,7 @@ export const practice: TopicPractice = {
       id: "s3-2-organic-classification-ch-q01",
       kind: "short",
       difficulty: "challenge",
-      level: "SL",
+      level: "HL",
       commandTerm: "Calculate",
       guideRef: "ihd-ms-ir-spectroscopy",
       strategy: "Count rings + π bonds via IHD formula on a real pharmaceutical",
@@ -1264,7 +1264,7 @@ export const practice: TopicPractice = {
       strategy: "Scale simplified NMR integration ratio to molecular H count via symmetry",
       question:
         "A ketone of formula `C₅H₁₀O` (`M⁺ = 86`; `C = 12, H = 1, O = 16`) shows a base peak in MS at `m/z = 57` (with almost no peak at `m/z = 43`), and its ¹H NMR spectrum has **only two signals**: a quartet at `δ = 2.4 ppm` and a triplet at `δ = 1.05 ppm` in relative area ratio `2 : 3`. Give the IUPAC name of this ketone.",
-      answer: { type: "text", accept: ["pentan-3-one", "3-pentanone"], display: "pentan-3-one" },
+      answer: { type: "text", exact: true, accept: ["pentan-3-one", "3-pentanone"], display: "pentan-3-one" },
       hints: [
         "The molecule has 10 hydrogens, yet its two NMR signals integrate `2 : 3` (sum 5) → multiply by 2 to get `4H : 6H`, indicating two identical ethyl groups!",
         "Check MS: `86 − 57 = 29` (loss of `C₂H₅•` leaving `C₂H₅CO⁺ = 57`), and absence of `m/z = 43` rules out any `CH₃CO−` ketone.",

@@ -193,7 +193,7 @@ export const practice: TopicPractice = {
       question:
         "Give the IUPAC name of the **major** organic product formed when propene (CH₃CH=CH₂) reacts with HCl.",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["2-chloropropane", "2 chloropropane"],
         display: "2-chloropropane",
       },
@@ -506,7 +506,7 @@ export const practice: TopicPractice = {
           question:
             "Give the IUPAC name of the organic product formed when but-2-ene (`CH₃CH=CHCH₃`) reacts with bromine (`Br₂`) at room temperature in the dark.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["2,3-dibromobutane", "2,3 dibromobutane"],
             display: "2,3-dibromobutane",
           },
@@ -577,7 +577,7 @@ export const practice: TopicPractice = {
           question:
             "1-chlorobutane is warmed under reflux with aqueous potassium hydroxide. Give the IUPAC name of the organic product formed.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["butan-1-ol", "1-butanol", "butan 1 ol"],
             display: "butan-1-ol",
           },
@@ -888,7 +888,7 @@ export const practice: TopicPractice = {
           question:
             "Give the IUPAC name of the **major** product formed when 2-methylbut-1-ene (`CH₂=C(CH₃)CH₂CH₃`) reacts with HBr.",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["2-bromo-2-methylbutane", "2 bromo 2 methylbutane"],
             display: "2-bromo-2-methylbutane",
           },
@@ -1197,7 +1197,7 @@ export const practice: TopicPractice = {
           question:
             "4-oxopentanoic acid (`CH₃COCH₂CH₂COOH`) is treated with **NaBH₄** in aqueous ethanol. State the IUPAC name of the organic product (a hydroxy-substituted carboxylic acid).",
           answer: {
-            type: "text",
+            type: "text", exact: true,
             accept: ["4-hydroxypentanoic acid", "4 hydroxypentanoic acid"],
             display: "4-hydroxypentanoic acid",
           },
@@ -1468,7 +1468,7 @@ export const practice: TopicPractice = {
       question:
         "1-methylcyclohexene reacts with hydrogen chloride (`HCl`) at room temperature. Give the IUPAC name of the **major** organic product.",
       answer: {
-        type: "text",
+        type: "text", exact: true,
         accept: ["1-chloro-1-methylcyclohexane", "1 chloro 1 methylcyclohexane"],
         display: "1-chloro-1-methylcyclohexane",
       },

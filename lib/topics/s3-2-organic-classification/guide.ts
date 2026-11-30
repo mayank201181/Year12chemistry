@@ -96,7 +96,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question: "Give the IUPAC name of the ester `CH₃COOCH₂CH₂CH₃`.",
             answer: {
-              type: "text",
+              type: "text", exact: true,
               accept: ["propyl ethanoate", "propan-1-yl ethanoate", "1-propyl ethanoate"],
               display: "propyl ethanoate",
             },

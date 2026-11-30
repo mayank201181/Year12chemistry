@@ -384,8 +384,28 @@ function checkExpression(spec: Extract<AnswerSpec, { type: "expression" }>, inpu
   return { status: "correct" };
 }
 
+/**
+ * Strict form for `exact` text answers (spelling / accent / exact-form questions):
+ * only letter case, surrounding whitespace and sentence punctuation, and curly-vs-straight
+ * quote style are ignored. Every letter, accent, hyphen and apostrophe must match.
+ */
+export function exactText(s: string): string {
+  return s
+    .normalize("NFC")
+    .replace(/[‘’`´]/g, "'")
+    .replace(/[“”]/g, '"')
+    .replace(/^[\s"¿¡(«]+|[\s".,;:!?)»]+$/g, "")
+    .replace(/\s+/g, " ")
+    .toLowerCase();
+}
+
 function checkText(spec: Extract<AnswerSpec, { type: "text" }>, input: string): CheckResult {
   const candidates = spec.display && !spec.accept.includes(spec.display) ? [...spec.accept, spec.display] : spec.accept;
+  if (spec.exact) {
+    // The point of the question is the exact written form: skip every tolerance below.
+    const e = exactText(input);
+    return candidates.some((a) => exactText(a) === e) ? { status: "correct" } : { status: "incorrect" };
+  }
   const n = normText(input);
   if (candidates.some((a) => normText(a) === n)) return { status: "correct" };
   // Key terms: forgive a leading article on multi-word phrases, plurals, hyphens, "&"/"and" and small typos
