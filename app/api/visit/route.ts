@@ -3,7 +3,7 @@ import { createHmac, timingSafeEqual } from "crypto";
 
 // Visit log for the shared study hubs and apps.
 //   POST  {name, app, ts}   one line per browser session, sent by lib/visitor.ts (sendBeacon)
-//   GET   ?key=<VISIT_VIEW_KEY>   owner's summary page
+//   GET   with header x-view-key: <VISIT_VIEW_KEY>   owner's summary (bookmark: /api/visit#key=...)
 // Each visit is one tiny blob whose pathname carries the data, so the summary needs
 // only list() calls: visits/<store tag>/<yyyy-mm-dd>/<ts>~<app>~<name>~<rand>.json
 // Only a first name, the app and the time are kept. No IP address, no device details.
@@ -104,9 +104,16 @@ function keyOk(given: string | null): boolean {
   return a.length === b.length && timingSafeEqual(a, b);
 }
 
+const SHELL = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Not found</title></head><body><p id="m">Not found</p><script>
+(async function(){var m=/(?:^|[#&])key=([^&]+)/.exec(location.hash);if(!m)return;try{var r=await fetch(location.pathname,{headers:{"x-view-key":decodeURIComponent(m[1])},cache:"no-store"});if(!r.ok)return;var t=await r.text();document.open();document.write(t);document.close();}catch(e){}})();
+</script></body></html>`;
+
 export async function GET(req: Request) {
-  const url = new URL(req.url);
-  if (!keyOk(url.searchParams.get("key"))) return new Response("Not found", { status: 404 });
+  // The key travels in a request header, never in the address: the owner's bookmark is
+  // /api/visit#key=..., and the small page below reads the fragment and asks again with it.
+  const given = req.headers.get("x-view-key");
+  if (given === null) return new Response(SHELL, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" } });
+  if (!keyOk(given)) return new Response("Not found", { status: 404 });
   const root = prefix();
   if (!root) return new Response("Storage is not configured.", { status: 503 });
   const { visits, truncated } = await loadVisits(root);
