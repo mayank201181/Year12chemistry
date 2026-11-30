@@ -2814,7 +2814,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "homologous-series-iupac",
         strategy: "Identify each functional group using official IB functional group names",
         question:
-          "An organic compound has condensed structural formula `CH₂=CHCH₂CHO`. Which pair states the official IB names of the **two functional groups** present?",
+          "An organic compound has condensed structural formula `CH₂=CHCH₂CHO`. Which pair names the **two functional groups** present?",
         options: [
           "Alkynyl and ketone",
           "Alkenyl and carboxyl",
@@ -2827,7 +2827,7 @@ export const mcqPapers: Paper[] = [
           "Distinguish terminal `−CHO` (`aldehyde`) from internal `R−CO−R'` (`ketone`) and `−COOH` (`carboxyl`).",
         ],
         explanation:
-          "The molecule `CH₂=CHCH₂CHO` (`but-3-enal`) contains a `C=C` double bond (**alkenyl**) and a terminal `−CHO` carbonyl (**aldehyde**). Choosing `carboxyl` mistakes `−CHO` for `−COOH`, while `alkoxy` refers to an ether linkage (`−O−R`).",
+          "The molecule `CH₂=CHCH₂CHO` (`but-3-enal`) contains a `C=C` double bond (**alkenyl**) and a terminal `−CHO` group (the **aldehyde** group, a carbonyl at the end of the chain). Choosing `carboxyl` mistakes `−CHO` for `−COOH`, while `alkoxy` refers to an ether linkage (`−O−R`).",
       },
       {
         id: "s3-2-organic-classification-m5-q25",
@@ -2905,21 +2905,21 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Deduce",
         guideRef: "homologous-series-iupac",
-        strategy: "Include the −C≡N carbon as C-1 of the parent nitrile chain",
-        question: "What is the correct IUPAC name of the branched nitrile `CH₃CH(CH₃)CN`?",
+        strategy: "Assign C-1 to the −CHO carbon and include it in the parent chain length",
+        question: "What is the correct IUPAC name of the branched aldehyde `CH₃CH₂CH(CH₃)CHO`?",
         options: [
-          "1-methylethanenitrile",
-          "2-methylbutanenitrile",
-          "2-methylpropanenitrile",
-          "1-cyanopropane",
+          "2-methylbutan-1-one",
+          "3-methylbutanal",
+          "2-methylbutanal",
+          "2-ethylpropanal",
         ],
         answerIndex: 2,
         hints: [
-          "In IUPAC naming of nitriles, the carbon atom of `−C≡N` is **C-1** and counts as part of the parent chain.",
-          "Trace the longest chain starting from `−CN`: `C-1 (CN)` → `C-2 (CH)` → `C-3 (CH₃)` (`propanenitrile`).",
+          "In IUPAC naming of aldehydes, the carbon atom of `−CHO` is **C-1** and counts as part of the parent chain.",
+          "Trace the longest chain starting from `−CHO`: `C-1 (CHO)` → `C-2 (CH)` → `C-3 (CH₂)` → `C-4 (CH₃)` (`butanal`), leaving one methyl branch on `C-2`.",
         ],
         explanation:
-          "Starting at the nitrile carbon as `C-1`, the longest continuous chain has 3 carbons (`propanenitrile`) with a methyl substituent at `C-2`, giving **2-methylpropanenitrile**. Writing `1-methylethanenitrile` forgets to include the `−C≡N` carbon in the parent chain, whereas `2-methylbutanenitrile` miscounts the longest chain as 4 carbons.",
+          "Starting at the aldehyde carbon as `C-1`, the longest continuous chain has 4 carbons (`butanal`) with a methyl substituent at `C-2`, giving **2-methylbutanal**. Writing `3-methylbutanal` numbers the chain from the wrong end instead of from the `−CHO` carbon, `2-ethylpropanal` fails to choose the longest 4-carbon chain, and the suffix `-one` belongs to ketones, where the `C=O` carbon is not at the end of the chain.",
       },
       {
         id: "s3-2-organic-classification-m5-q29",
@@ -3046,7 +3046,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "A ketone requires an internal `C=O` carbon bonded to two other carbons — so it cannot sit on a terminal carbon OR on a carbon already bonded to three other carbons.",
-          "Test the unbranched `pentane` skeleton (`C-2` and `C-3`) and the branched `2-methylbutane` skeleton (`C-2` only).",
+          "Test the unbranched `pentane` skeleton (`C-2` and `C-3`) and the branched `2-methylbutane` skeleton (only its `C-3`, the one `CH₂` carbon).",
         ],
         explanation:
           "There are **3** ketone structural isomers of `C₅H₁₀O`: `pentan-2-one` (`CH₃COCH₂CH₂CH₃`), `pentan-3-one` (`CH₃CH₂COCH₂CH₃`), and `3-methylbutan-2-one` (`CH₃COCH(CH₃)₂`). The `2,2-dimethylpropane` skeleton has no internal carbon able to form `C=O` without exceeding 4 bonds. Answering `4` mistakenly counts `pentan-4-one` (identical to `pentan-2-one`) or includes an aldehyde.",
@@ -3058,21 +3058,21 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         commandTerm: "Deduce",
         guideRef: "homologous-series-iupac",
-        strategy: "Apply IUPAC functional-group priority: ketone (−one) outranks alcohol (hydroxy−)",
-        question: "What is the correct IUPAC name of the bifunctional compound `CH₃COCH₂CH(OH)CH₃`?",
+        strategy: "Choose the longest chain, then number from the end that gives the lowest locant set",
+        question: "What is the correct IUPAC name of the branched halogenoalkane `CH₃CH(Cl)CH(CH₃)CH₂CH₃`?",
         options: [
-          "2-hydroxypentan-4-one",
-          "4-hydroxypentan-2-one",
-          "4-oxopentan-2-ol",
-          "4-hydroxybutan-2-one",
+          "4-chloro-3-methylpentane",
+          "2-chloro-3-methylpentane",
+          "3-methyl-2-chloropentane",
+          "2-chloro-3-ethylbutane",
         ],
         answerIndex: 1,
         hints: [
-          "In IUPAC priority order, **ketone** outranks **alcohol**, so the suffix is `-one` and `−OH` becomes the prefix `hydroxy-`.",
-          "Number the 5-carbon chain from the left so the principal ketone group gets the lower locant (`2` instead of `4`).",
+          "The longest continuous carbon chain has `5` carbons (`pentane`), carrying one chloro and one methyl substituent.",
+          "Number from the end that gives the lower locant set (`2, 3` from the left rather than `3, 4` from the right), then list the substituents alphabetically (`chloro` before `methyl`).",
         ],
         explanation:
-          "Because ketone outranks alcohol in IUPAC priority, `C=O` determines the suffix (`-one`) and gets the lowest locant (`C-2` from the left on the 5-carbon chain), while `−OH` at `C-4` is named as a prefix (`4-hydroxy`), yielding **4-hydroxypentan-2-one**. Naming it `2-hydroxypentan-4-one` wrongly prioritizes `−OH` over `C=O`, and `4-oxopentan-2-ol` reverses the priority hierarchy.",
+          "The longest continuous chain has 5 carbons (`pentane`). Numbering from the left gives the substituents the locant set `2, 3` (chloro on `C-2`, methyl on `C-3`), which is lower than `3, 4` from the right, and listing the prefixes alphabetically gives **2-chloro-3-methylpentane**. Writing `4-chloro-3-methylpentane` numbers from the wrong end, `3-methyl-2-chloropentane` ignores alphabetical order, and `2-chloro-3-ethylbutane` fails to choose the longest 5-carbon chain.",
       },
     ],
   },

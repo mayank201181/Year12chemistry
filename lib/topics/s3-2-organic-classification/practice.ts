@@ -710,10 +710,10 @@ export const practice: TopicPractice = {
             "Count all carbon, hydrogen, bromine, and oxygen atoms carefully, then check whether their subscripts share any common divisor greater than 1.",
           ],
           modelAnswer:
-            "(a) The two official IB functional groups present are the halogeno (bromo) group and the aldehyde (terminal carbonyl) group. (b) Taking the aldehyde carbon as C-1 gives a 5-carbon parent chain (pentanal) with a bromo substituent at C-3, so the IUPAC name is 3-bromopentanal. (c) Counting atoms across CH₃CH₂CH(Br)CH₂CHO gives 5 C, 9 H, 1 Br, and 1 O, so the molecular formula is C₅H₉BrO; because 5, 9, 1, and 1 share no common factor greater than 1, its empirical formula is also C₅H₉BrO.",
+            "(a) The two functional groups present are the halogeno (bromo) group and the carbonyl group, here at the end of the chain, so the compound is an aldehyde. (b) Taking the aldehyde carbon as C-1 gives a 5-carbon parent chain (pentanal) with a bromo substituent at C-3, so the IUPAC name is 3-bromopentanal. (c) Counting atoms across CH₃CH₂CH(Br)CH₂CHO gives 5 C, 9 H, 1 Br, and 1 O, so the molecular formula is C₅H₉BrO; because 5, 9, 1, and 1 share no common factor greater than 1, its empirical formula is also C₅H₉BrO.",
           markScheme: [
             {
-              point: "States both official IB functional group names: halogeno (bromo) and aldehyde.",
+              point: "States both functional group names: halogeno (bromo) and aldehyde (accept carbonyl).",
               keywords: ["halogeno", "bromo", "aldehyde"],
             },
             {
