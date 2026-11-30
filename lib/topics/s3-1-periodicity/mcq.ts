@@ -489,6 +489,52 @@ export const mcqPapers: Paper[] = [
           "Count the number of `O²⁻` ions in one formula unit of `Na₂O` vs `MgO`—is there any difference?",
         ],
       },
+      {
+        id: "s3-1-periodicity-m1-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "periodic-trends-nuclear-charge",
+        question:
+          "Why does electronegativity generally increase from left to right across Period 2 (from lithium to fluorine)?",
+        options: [
+          "Nuclear charge increases while electrons enter the same energy level, strengthening attraction for bonding electrons.",
+          "Additional inner electron shells increase shielding, pushing bonding pairs closer to the nucleus.",
+          "Atomic radius increases steadily across the period, making room to attract more shared electrons.",
+          "The number of core shielding electrons decreases from lithium to fluorine, raising effective nuclear charge.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Across Period 2, nuclear charge (`Z`) rises from `+3` (`Li`) to `+9` (`F`) while valence electrons enter the **same `n = 2` shell**, so inner-shell shielding (`1s²`) stays constant and atomic radius decreases. The resulting higher effective nuclear charge attracts shared bonding electrons much more strongly, raising electronegativity to `4.0` at fluorine. Core shielding does not decrease across a period, and atomic radius decreases rather than increases.",
+        hints: [
+          "Track both nuclear charge `Z` and core-electron shielding `S` as you move across a single period.",
+          "Electronegativity measures how strongly an atom attracts a shared pair of electrons in a covalent bond.",
+        ],
+      },
+      {
+        id: "s3-1-periodicity-m1-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "periodic-trends-nuclear-charge",
+        question:
+          "Which statement accurately compares the radius of an ion with that of its parent neutral atom?",
+        options: [
+          "A magnesium ion (`Mg²⁺`) is larger than a magnesium atom (`Mg`) because positive charges repel the remaining shells outward.",
+          "A sulfide ion (`S²⁻`) is larger than a sulfur atom (`S`) because added electrons increase valence-shell electron–electron repulsion.",
+          "A sodium ion (`Na⁺`) is larger than a sodium atom (`Na`) because removing one electron reduces nuclear attraction.",
+          "A chloride ion (`Cl⁻`) is smaller than a chlorine atom (`Cl`) because gaining an electron completes the stable `3p⁶` sublevel.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Anions are always **larger** than their parent atoms: adding two electrons to `S` (`Z = 16`) increases inter-electronic repulsion in the `n = 3` shell while nuclear charge stays constant, expanding `S²⁻` (`184 pm`) well beyond `S` (`104 pm`). Conversely, cations (`Na⁺`, `Mg²⁺`) are **smaller** than their parent atoms because losing the outer valence shell removes an entire energy level and leaves a higher proton-to-electron ratio.",
+        hints: [
+          "Remember the universal SL rule: cations are smaller than their parent atoms; anions are larger than their parent atoms.",
+          "Compare how electron–electron repulsion and number of occupied shells change when electrons are gained versus lost.",
+        ],
+      },
     ],
   },
 
@@ -1939,6 +1985,74 @@ export const mcqPapers: Paper[] = [
         hints: [
           "Calculate the oxidation state of phosphorus in `P₄O₁₀` AND in `H₃PO₄`.",
           "A reaction is only redox if at least one element changes its oxidation state.",
+        ],
+      },
+      {
+        id: "s3-1-periodicity-m4-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "periodic-trends-nuclear-charge",
+        question:
+          "An element has the ground-state electron configuration `1s² 2s² 2p⁶ 3s² 3p⁶ 4s²`. To which **period**, **group**, and **orbital block** does it belong?",
+        options: [
+          "Period 2, Group 4, s-block",
+          "Period 4, Group 2, s-block",
+          "Period 4, Group 12, d-block",
+          "Period 3, Group 2, p-block",
+        ],
+        answerIndex: 1,
+        explanation:
+          "The highest occupied principal energy level is `n = 4` (Period 4), the outermost sublevel being filled is `4s` (s-block), and it contains two valence electrons (`4s²`), placing the element (calcium, `Z = 20`) in **Group 2**. Swapping the principal quantum number `4` and valence electron count `2` produces the distractor Period 2, Group 4.",
+        hints: [
+          "Period number equals the highest occupied main shell `n`; block matches the sublevel of the highest-energy valence electrons.",
+        ],
+      },
+      {
+        id: "s3-1-periodicity-m4-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "group-trends-period3-oxides",
+        question:
+          "Which balanced chemical equation correctly represents amphoteric aluminium oxide (`Al₂O₃`) acting as an **acid** with aqueous sodium hydroxide?",
+        options: [
+          "`Al₂O₃(s) + 2NaOH(aq) → 2Al(OH)₃(s) + Na₂O(aq)`",
+          "`Al₂O₃(s) + 6NaOH(aq) → 2AlNa₃(s) + 3H₂O(l)`",
+          "`Al₂O₃(s) + 2NaOH(aq) + 3H₂O(l) → 2NaAl(OH)₄(aq)`",
+          "`Al₂O₃(s) + NaOH(aq) + H₂O(l) → NaAl(OH)₄(aq)`",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Acting as an acid toward aqueous `NaOH`, aluminium oxide dissolves to form soluble sodium tetrahydroxoaluminate: `Al₂O₃(s) + 2NaOH(aq) + 3H₂O(l) → 2NaAl(OH)₄(aq)` (2 Al, 2 Na, 8 O, 8 H on both sides). Using only `1 NaOH` and `1 H₂O` leaves the aluminium, oxygen, and hydrogen atoms unbalanced, while forming `Na₂O(aq)` is chemically impossible in water.",
+        hints: [
+          "Amphoteric `Al₂O₃` reacts with `NaOH(aq)` and water to form the soluble aluminate salt `NaAl(OH)₄(aq)`.",
+          "Check exact atom counts for Al, Na, O, and H on both sides of the arrow.",
+        ],
+      },
+      {
+        id: "s3-1-periodicity-m4-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "group-trends-period3-oxides",
+        question:
+          "What is the oxidation state of **sulfur** in the hydrogensulfite ion (`HSO₃⁻`) and of **nitrogen** in the ammonium ion (`NH₄⁺`), respectively?",
+        options: [
+          "`+6` and `−3`",
+          "`+4` and `+3`",
+          "`+2` and `−5`",
+          "`+4` and `−3`",
+        ],
+        answerIndex: 3,
+        explanation:
+          "In `HSO₃⁻`, setting `(+1) + x + 3(−2) = −1` gives `x − 5 = −1`, so `S = +4`. In `NH₄⁺`, setting `y + 4(+1) = +1` gives `y = −3`. Assigning `+6` for sulfur mistakenly applies the sulfate (`SO₄²⁻`) oxidation state, while `+3` for nitrogen drops the minus sign when subtracting `+4` from `+1`.",
+        hints: [
+          "Remember the sum of oxidation states equals the overall charge of each polyatomic ion (`−1` for `HSO₃⁻`, `+1` for `NH₄⁺`).",
+          "Take `H = +1` (bonded to non-metals) and `O = −2` (not a peroxide or fluoride).",
         ],
       },
     ],

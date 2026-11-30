@@ -474,6 +474,73 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Infrared emission lines of hydrogen belong to the **Paschen series**, produced when excited electrons fall to {{n = 3}} (such as {{n = 5 → n = 3}}), where the energy gaps are smallest. Moving up from {{n = 3}} to {{n = 5}} represents *absorption* rather than emission, while drops to {{n = 1}} emit UV and drops to {{n = 2}} emit visible light.",
       },
+      {
+        id: "s1-particulate-matter-m1-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "particulate-nuclear-atom",
+        strategy: "Reverse relative atomic mass algebra",
+        question:
+          "Naturally occurring rubidium consists of two isotopes, ⁸⁵Rb and ⁸⁷Rb, and has a relative atomic mass ({{A_r}}) of 85.47. What is the percentage abundance of ⁸⁵Rb?",
+        options: ["76.5%", "23.5%", "53.0%", "47.0%"],
+        answerIndex: 0,
+        hints: [
+          "Let the fractional abundance of ⁸⁵Rb be x, so the fractional abundance of ⁸⁷Rb is 1 − x.",
+          "Solve 85x + 87(1 − x) = 85.47 for x, then multiply by 100.",
+        ],
+        explanation:
+          "Setting {{85x + 87(1 - x) = 85.47}} gives {{87 - 2x = 85.47}}, so {{2x = 1.53}} and {{x = 0.765}}, which is **76.5%** ⁸⁵Rb. The value 23.5% is the abundance of the heavier isotope ⁸⁷Rb, while 47.0% comes from mistakenly reading the decimal part 0.47 directly as a percentage.",
+      },
+      {
+        id: "s1-particulate-matter-m1-q22",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "particulate-nuclear-atom",
+        strategy: "Subatomic particle counts for an anion",
+        question:
+          "How many protons, neutrons, and electrons are present in a single phosphide ion represented by **³¹₁₅P³⁻**?",
+        options: [
+          "15 protons, 16 neutrons, 12 electrons",
+          "15 protons, 16 neutrons, 18 electrons",
+          "15 protons, 31 neutrons, 18 electrons",
+          "18 protons, 16 neutrons, 15 electrons",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Atomic number Z = 15 gives protons; mass number A = 31 gives protons + neutrons.",
+          "A 3− anion has gained three extra electrons relative to a neutral phosphorus atom.",
+        ],
+        explanation:
+          "For ³¹₁₅P³⁻, protons = {{Z = 15}}, neutrons = {{A - Z = 31 - 15 = 16}}, and electrons = {{Z - q = 15 - (-3) = 18}}. Subtracting 3 to get 12 electrons confuses anions with cations, while taking 31 as the neutron count confuses mass number with neutrons.",
+      },
+      {
+        id: "s1-particulate-matter-m1-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "electron-configurations",
+        strategy: "Ground-state configuration and Hund's rule up to Z = 36",
+        question:
+          "What is the condensed ground-state electron configuration of a neutral selenium atom, Se ({{Z = 34}}), and how many unpaired electrons does it contain?",
+        options: [
+          "[Ar] 3d¹⁰ 4s² 4p⁴ with 4 unpaired electrons",
+          "[Ar] 3d⁸ 4s² 4p⁶ with 2 unpaired electrons",
+          "[Ar] 3d¹⁰ 4s² 4p⁴ with 2 unpaired electrons",
+          "[Ar] 3d¹⁰ 4s² 4p⁴ with 0 unpaired electrons",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Argon accounts for 18 electrons; fill 4s², then 3d¹⁰, then place the remaining 4 electrons in 4p.",
+          "Apply Hund's rule across the three degenerate 4p orbitals to count singly occupied orbitals.",
+        ],
+        explanation:
+          "Selenium ({{Z = 34}}) fills 4s² and 3d¹⁰ completely and places its final 4 electrons in the three 4p orbitals: **[Ar] 3d¹⁰ 4s² 4p⁴**. By Hund's rule, the four 4p electrons occupy the three orbitals as one pair and two single electrons (`↑↓`, `↑`, `↑`), leaving **2 unpaired electrons**. Claiming 4 unpaired electrons ignores that only three 4p orbitals exist, and 0 unpaired electrons violates Hund's rule.",
+      },
     ],
   },
 
@@ -909,6 +976,97 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "{{R_f = 5.2/8.0 = 0.65}} (dimensionless). Dividing solvent distance by spot distance gives 1.54, which is impossible because a solute cannot outrun the mobile phase ({{R_f <= 1}}), while 0.35 comes from wrongly using the remaining distance {{8.0 - 5.2 = 2.8}} cm in the numerator.",
+      },
+      {
+        id: "s1-particulate-matter-m2-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "mole-ideal-gases",
+        strategy: "Empirical formula from combustion products",
+        question:
+          "Complete combustion of a pure hydrocarbon produces 6.60 g of CO₂ ({{M = 44.01}} g mol⁻¹) and 3.60 g of H₂O ({{M = 18.02}} g mol⁻¹). What is the empirical formula of the hydrocarbon?",
+        options: ["C₃H₈", "C₃H₄", "C₂H₅", "CH₄"],
+        answerIndex: 0,
+        hints: [
+          "Calculate moles of CO₂ (equals moles of C atoms) and moles of H₂O (multiply by 2 to get moles of H atoms).",
+          "Divide both mole amounts by the smaller value and scale to the simplest whole-number ratio.",
+        ],
+        explanation:
+          "Moles of carbon equal {{6.60/44.01 = 0.150}} mol and moles of hydrogen equal {{2 * (3.60/18.02) = 0.400}} mol. Dividing by the smaller amount gives the ratio {{C : H = 0.150 : 0.400 = 1 : 2.67 = 3 : 8}}, yielding the empirical formula **C₃H₈**. Forgetting to multiply moles of H₂O by 2 yields the distractor C₃H₄.",
+      },
+      {
+        id: "s1-particulate-matter-m2-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "mole-ideal-gases",
+        strategy: "Ion molar concentration from salt stoichiometry",
+        question:
+          "A student dissolves 4.76 g of anhydrous magnesium chloride, MgCl₂ ({{M = 95.21}} g mol⁻¹), in distilled water to prepare 250.0 cm³ of solution. What is the molar concentration of **chloride ions**, `[Cl⁻]`, in this solution?",
+        options: [
+          "0.200 mol dm⁻³",
+          "0.400 mol dm⁻³",
+          "0.100 mol dm⁻³",
+          "0.800 mol dm⁻³",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Find moles of MgCl₂ using n = m / M, then divide by volume in dm³ (0.2500 dm³).",
+          "Each mole of MgCl₂ dissociates to release 2 moles of Cl⁻ ions.",
+        ],
+        explanation:
+          "{{n(MgCl_2) = 4.76/95.21 = 0.0500}} mol, so {{[MgCl_2] = 0.0500/0.2500 = 0.200}} mol dm⁻³. Since {{MgCl_2(aq) → Mg^{2+}(aq) + 2Cl^-(aq)}}, {{[Cl^-] = 2 * 0.200 = 0.400}} mol dm⁻³. Giving 0.200 mol dm⁻³ forgets the 1 : 2 stoichiometry of chloride ions.",
+      },
+      {
+        id: "s1-particulate-matter-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "mole-ideal-gases",
+        strategy: "Molar mass from the ideal gas equation",
+        question:
+          "A 1.60 g sample of an unknown ideal gas occupies 1.247 dm³ at 300 K and 100.0 kPa ({{R = 8.31}} J K⁻¹ mol⁻¹). What is the molar mass of the gas to 3 significant figures?",
+        options: [
+          "16.0 g mol⁻¹",
+          "28.0 g mol⁻¹",
+          "32.0 g mol⁻¹",
+          "64.0 g mol⁻¹",
+        ],
+        answerIndex: 2,
+        hints: [
+          "With p in kPa and V in dm³, compute moles directly via n = pV / (RT).",
+          "Divide the sample mass (1.60 g) by the calculated number of moles to obtain M = m / n.",
+        ],
+        explanation:
+          "Using consistent units (kPa and dm³), {{n = (100.0 * 1.247)/(8.31 * 300) = 124.7/2493 = 0.0500}} mol. Therefore {{M = m/n = 1.60/0.0500 = 32.0}} g mol⁻¹ (consistent with O₂). Halving or doubling the result gives the distractors 16.0 and 64.0 g mol⁻¹.",
+      },
+      {
+        id: "s1-particulate-matter-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "mole-ideal-gases",
+        strategy: "Real gas positive deviation at high pressure",
+        question:
+          "At very high pressures, the compressibility ratio {{(pV)/(nRT)}} for a real gas becomes significantly **greater than 1**. Which factor primarily accounts for this positive deviation from ideal behaviour?",
+        options: [
+          "Intermolecular attractions pull gas molecules inward, reducing collision pressure",
+          "Gas molecules dissociate into individual atoms, increasing the total moles present",
+          "Average kinetic energy decreases because collisions with the container walls become inelastic",
+          "The finite volume of the gas particles becomes significant relative to the container volume",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Recall the two assumptions of the ideal gas model: negligible particle volume and negligible intermolecular forces.",
+          "Intermolecular attractions pull pV/(nRT) BELOW 1, whereas excluded particle volume pushes it ABOVE 1.",
+        ],
+        explanation:
+          "At very high pressures, gas particles are compressed tightly together so the **finite volume of the particles themselves** is no longer negligible compared with the container volume, leaving less free space for motion and causing {{pV/(nRT) > 1}}. Intermolecular attractions instead reduce wall collision pressure and push {{pV/(nRT) < 1}} at moderate pressures and low temperatures.",
       },
     ],
   },
@@ -1836,6 +1994,30 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Neutral zinc is [Ar] 3d¹⁰ 4s². Removing two electrons from the higher-energy 4s sublevel first yields **Zn²⁺ = [Ar] 3d¹⁰**, in which all five 3d orbitals are completely paired (**0 unpaired electrons**). Writing [Ar] 3d⁸ 4s² falls into the classic trap of removing 3d electrons before 4s.",
+      },
+      {
+        id: "s1-particulate-matter-m4-q21",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "particulate-nuclear-atom",
+        strategy: "Multi-step physical separation by solubility and volatility",
+        question:
+          "A student is given a dry mixture of powdered calcium carbonate (insoluble in water) and sodium chloride (soluble in water). Which sequence of physical separation techniques best isolates **pure dry crystals of sodium chloride** from the mixture?",
+        options: [
+          "Simple distillation, followed by paper chromatography of the distillate",
+          "Fractional distillation, followed by condensation of the lower-boiling fraction",
+          "Filtration of the dry powder, followed by sublimation of the residue",
+          "Dissolving in water, filtration to remove calcium carbonate, and evaporation of the filtrate",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Exploit the solubility difference first: only sodium chloride dissolves in water.",
+          "After filtering off the insoluble solid, remove the water from the aqueous NaCl filtrate to recover solid salt.",
+        ],
+        explanation:
+          "Adding water dissolves only the soluble NaCl; **filtration** traps insoluble CaCO₃ as the residue while NaCl(aq) passes through as the filtrate; **evaporation/crystallization** then removes volatile water to leave pure dry NaCl crystals. Dry powders cannot be separated by direct filtration, and distillation isolates the volatile solvent (water) rather than leaving crystalline salt directly in the distillate.",
       },
     ],
   },

@@ -694,6 +694,125 @@ export const practice: TopicPractice = {
             { band: "5", marks: [5, 5], descriptor: "Complete, rigorous two-stage separation citing exact IR ranges and charged MS fragment ions (CH₃CO⁺ at 43; C₂H₅⁺/CHO⁺ at 29)." },
           ],
         },
+        {
+          id: "s3-2-organic-classification-p1-q16",
+          kind: "written",
+          difficulty: "warmup",
+          level: "SL",
+          commandTerm: "Identify",
+          guideRef: "homologous-series-iupac",
+          strategy: "Identify official IB functional group names, assign C-1 to −CHO, then sum atoms",
+          marks: 3,
+          question:
+            "Consider the organic compound with condensed structural formula `CH₃CH₂CH(Br)CH₂CHO`. (a) State the official IB names of the **two functional groups** present. (b) Deduce its systematic **IUPAC name**. (c) Write its **molecular formula** and **empirical formula**.",
+          hints: [
+            "Look at `−Br` (halogeno) and terminal `−CHO` (aldehyde) — remember `−CHO` is always C-1 in an aldehyde.",
+            "Count all carbon, hydrogen, bromine, and oxygen atoms carefully, then check whether their subscripts share any common divisor greater than 1.",
+          ],
+          modelAnswer:
+            "(a) The two official IB functional groups present are the halogeno (bromo) group and the aldehyde (terminal carbonyl) group. (b) Taking the aldehyde carbon as C-1 gives a 5-carbon parent chain (pentanal) with a bromo substituent at C-3, so the IUPAC name is 3-bromopentanal. (c) Counting atoms across CH₃CH₂CH(Br)CH₂CHO gives 5 C, 9 H, 1 Br, and 1 O, so the molecular formula is C₅H₉BrO; because 5, 9, 1, and 1 share no common factor greater than 1, its empirical formula is also C₅H₉BrO.",
+          markScheme: [
+            {
+              point: "States both official IB functional group names: halogeno (bromo) and aldehyde.",
+              keywords: ["halogeno", "bromo", "aldehyde"],
+            },
+            {
+              point: "Deduces the correct systematic IUPAC name: 3-bromopentanal.",
+              keywords: ["3-bromopentanal"],
+            },
+            {
+              point: "Writes C₅H₉BrO for both the molecular formula and the empirical formula.",
+              keywords: ["c₅h₉bro", "c5h9bro"],
+            },
+          ],
+          markbands: [
+            { band: "0", marks: [0, 0], descriptor: "No correct functional group, IUPAC name, or formula." },
+            { band: "1–2", marks: [1, 2], descriptor: "Correctly answers one or two parts, e.g. misses the aldehyde carbon in chain numbering or miscounts hydrogen atoms." },
+            { band: "3", marks: [3, 3], descriptor: "Accurately names both functional groups, deduces 3-bromopentanal, and gives C₅H₉BrO for both formulas." },
+          ],
+          commonError: "Naming the compound `3-bromobutanal` by forgetting to count the `−CHO` carbon in the 5-carbon parent chain, or writing `ketone` instead of `aldehyde`.",
+        },
+        {
+          id: "s3-2-organic-classification-p1-q17",
+          kind: "written",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Deduce",
+          guideRef: "homologous-series-iupac",
+          strategy: "List terminal −CHO isomers (unbranched and branched) separately from internal C=O ketone",
+          marks: 3,
+          question:
+            "Write the condensed structural formulas and systematic IUPAC names of **all three** acyclic carbonyl structural isomers (aldehydes and ketones) with molecular formula `C₄H₈O`, and identify which pair are **chain isomers** and which pairs are **functional-group isomers**.",
+          hints: [
+            "Start with aldehydes (`R−CHO`): how many different 3-carbon `R` groups can attach to `−CHO`?",
+            "Next place an internal `C=O` inside a 4-carbon chain to find the single ketone isomer.",
+          ],
+          modelAnswer:
+            "The three acyclic carbonyl structural isomers of C₄H₈O are: (1) CH₃CH₂CH₂CHO — butanal (aldehyde), (2) (CH₃)₂CHCHO — 2-methylpropanal (aldehyde), and (3) CH₃COCH₂CH₃ — butanone (or butan-2-one, ketone). Butanal and 2-methylpropanal are chain isomers because they share the same aldehyde functional group and differ only in carbon-skeleton branching. Butanone is a functional-group isomer of both butanal and 2-methylpropanal because it contains an internal ketone group rather than a terminal aldehyde group.",
+          markScheme: [
+            {
+              point: "Correct formulas and IUPAC names of both aldehydes: CH₃CH₂CH₂CHO (butanal) and (CH₃)₂CHCHO (2-methylpropanal).",
+              keywords: ["butanal", "2-methylpropanal"],
+            },
+            {
+              point: "Correct formula and IUPAC name of the ketone: CH₃COCH₂CH₃ (butanone / butan-2-one).",
+              keywords: ["butanone", "butan-2-one"],
+            },
+            {
+              point: "Correctly classifies butanal / 2-methylpropanal as chain isomers (differing in branching) and pairs involving butanone as functional-group isomers.",
+              keywords: ["branching", "ketone group", "terminal aldehyde"],
+            },
+          ],
+          markbands: [
+            { band: "0", marks: [0, 0], descriptor: "Fails to draw valid C₄H₈O carbonyl structures." },
+            { band: "1–2", marks: [1, 2], descriptor: "Identifies two of the three isomers or omits clear isomerism classifications." },
+            { band: "3", marks: [3, 3], descriptor: "Accurately draws and names all three carbonyl isomers and correctly distinguishes chain vs functional-group pairs." },
+          ],
+          commonError: "Drawing `butan-3-one` as a separate fourth isomer (it is identical to `butanone` numbered from the opposite end).",
+        },
+        {
+          id: "s3-2-organic-classification-p1-q18",
+          kind: "written",
+          difficulty: "core",
+          level: "SL",
+          commandTerm: "Explain",
+          guideRef: "homologous-series-iupac",
+          strategy: "Classify structural isomer types first, then compare H-bonding vs dipole–dipole and chain packing",
+          marks: 4,
+          question:
+            "Butan-1-ol (`CH₃CH₂CH₂CH₂OH`, bp `118 °C`), butan-2-ol (`CH₃CH(OH)CH₂CH₃`, bp `99 °C`), and ethoxyethane (`CH₃CH₂OCH₂CH₃`, bp `35 °C`) all share the molecular formula `C₄H₁₀O`. State the type of structural isomerism relating (a) butan-1-ol and butan-2-ol, and (b) butan-1-ol and ethoxyethane, then explain the order of their boiling points in terms of intermolecular forces and molecular geometry.",
+          hints: [
+            "Compare whether the carbon chain, functional-group location, or functional group itself changes in (a) and (b).",
+            "All three isomers have identical molar mass (`74.1 g mol⁻¹`): first separate the two alcohols from the ether using hydrogen bonding, then compare surface contact area and steric access to `−OH` between butan-1-ol and butan-2-ol.",
+          ],
+          modelAnswer:
+            "(a) Butan-1-ol and butan-2-ol are position isomers because they share the same unbranched 4-carbon chain and hydroxyl group, differing only in the locant of −OH (C-1 vs C-2). (b) Butan-1-ol and ethoxyethane are functional-group isomers because they belong to different classes (alcohol vs ether). Both alcohols contain an −OH group and form strong intermolecular hydrogen bonds between molecules, requiring much more thermal energy to vaporize than ethoxyethane, which lacks an O−H bond and experiences only weaker permanent dipole–dipole attractions and London dispersion forces (hence its lowest boiling point of 35 °C). Between the two alcohols, unbranched terminal butan-1-ol packs more closely with greater surface contact area (stronger London dispersion forces) and has less steric hindrance around its terminal −OH group than more compact butan-2-ol, allowing more effective intermolecular hydrogen bonding and giving the highest boiling point (118 °C vs 99 °C).",
+          markScheme: [
+            {
+              point: "Identifies butan-1-ol and butan-2-ol as position isomers.",
+              keywords: ["position isomer", "position isomers"],
+            },
+            {
+              point: "Identifies butan-1-ol and ethoxyethane as functional-group isomers.",
+              keywords: ["functional-group isomer", "functional group isomer"],
+            },
+            {
+              point: "Explains why both alcohols boil much higher than ethoxyethane: intermolecular hydrogen bonding via −OH vs weaker dipole–dipole and London dispersion forces in the ether.",
+              keywords: ["hydrogen bond", "dipole"],
+            },
+            {
+              point: "Explains why butan-1-ol boils higher than butan-2-ol: greater surface contact area (stronger London dispersion forces) and less steric hindrance around the terminal −OH group.",
+              keywords: ["surface", "steric", "london dispersion"],
+            },
+          ],
+          markbands: [
+            { band: "0", marks: [0, 0], descriptor: "Misclassifies isomerism types and attributes boiling points to covalent bond breaking." },
+            { band: "1–2", marks: [1, 2], descriptor: "Correctly names isomer types or explains the alcohol-vs-ether H-bonding difference without comparing butan-1-ol and butan-2-ol." },
+            { band: "3", marks: [3, 3], descriptor: "Correct isomer classifications and alcohol-vs-ether comparison, with a partial explanation of the butan-1-ol vs butan-2-ol gap." },
+            { band: "4", marks: [4, 4], descriptor: "Complete IB explanation covering both structural isomerism types, H-bonding vs dipole–dipole forces, and surface-area/steric packing effects." },
+          ],
+          commonError: "Calling butan-1-ol and butan-2-ol chain isomers (both have an unbranched 4-carbon chain) or claiming ethoxyethane forms intermolecular hydrogen bonds with itself.",
+        },
       ],
     },
 

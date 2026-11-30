@@ -437,6 +437,121 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Because 0.00 V is more positive than −0.76 V, the SHE serves as the positive cathode where 2H⁺(aq) + 2e⁻ → H₂(g) occurs, while Zn is oxidised at the anode, giving E⊖_cell = 0.00 − (−0.76) = +0.76 V. Assuming the SHE is always the anode (which happens only when paired with positive E⊖ couples like Cu²⁺/Cu) or reversing the subtraction to get −0.76 V are frequent pitfalls.",
       },
+      {
+        id: "r3-1-proton-electron-transfer-m1-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "bronsted-ph-strong-weak",
+        question:
+          "Which balanced ionic equation correctly represents the reaction between dilute hydrochloric acid and solid calcium carbonate?",
+        options: [
+          "CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g)",
+          "CaCO₃(s) + H⁺(aq) → Ca²⁺(aq) + OH⁻(aq) + CO₂(g)",
+          "CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂(g) + CO₃²⁻(aq)",
+          "CaCO₃(s) + 2HCl(aq) → CaCl₂(s) + H₂O(l) + CO(g)",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Acids react with metal carbonates to produce a salt, water, and carbon dioxide gas.",
+          "Cancel spectator Cl⁻ ions and check that both atoms and total charge balance on each side.",
+        ],
+        explanation:
+          "An acid reacts with a carbonate to form a salt, water, and carbon dioxide gas: CaCO₃(s) + 2H⁺(aq) → Ca²⁺(aq) + H₂O(l) + CO₂(g), with both atoms and +2 net charge balanced on each side. Forming H₂ gas occurs with reactive metals rather than carbonates, and producing OH⁻ in excess acid is chemically inconsistent.",
+      },
+      {
+        id: "r3-1-proton-electron-transfer-m1-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "bronsted-ph-strong-weak",
+        question:
+          "The hydrogencarbonate ion, `HCO₃⁻(aq)`, is amphiprotic. In which equation is `HCO₃⁻(aq)` acting specifically as a Brønsted–Lowry **acid**?",
+        options: [
+          "HCO₃⁻(aq) + H₃O⁺(aq) → H₂CO₃(aq) + H₂O(l)",
+          "HCO₃⁻(aq) + OH⁻(aq) → CO₃²⁻(aq) + H₂O(l)",
+          "HCO₃⁻(aq) + HCl(aq) → H₂CO₃(aq) + Cl⁻(aq)",
+          "HCO₃⁻(aq) + H₂O(l) ⇌ H₂CO₃(aq) + OH⁻(aq)",
+        ],
+        answerIndex: 1,
+        hints: [
+          "A Brønsted–Lowry acid is a proton (H⁺) donor.",
+          "Check which reaction turns HCO₃⁻ into its conjugate base CO₃²⁻ rather than its conjugate acid H₂CO₃.",
+        ],
+        explanation:
+          "When HCO₃⁻ reacts with OH⁻, it donates a proton (H⁺) to form CO₃²⁻ and H₂O, acting as a Brønsted–Lowry acid. In all three other equations, HCO₃⁻ accepts a proton to form H₂CO₃, meaning it acts as a Brønsted–Lowry base instead.",
+      },
+      {
+        id: "r3-1-proton-electron-transfer-m1-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "bronsted-ph-strong-weak",
+        question:
+          "At 298 K, aqueous solution X has `pH = 3.00` and aqueous solution Y has `pH = 6.00`. How does the hydrogen ion concentration `[H⁺]` of solution X compare with that of solution Y?",
+        options: [
+          "Solution X has twice the [H⁺] of solution Y",
+          "Solution X has 100 times the [H⁺] of solution Y",
+          "Solution X has 1000 times the [H⁺] of solution Y",
+          "Solution X has one-thousandth the [H⁺] of solution Y",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Use [H⁺] = 10^(−pH) to compute [H⁺] for each solution.",
+          "A decrease of 3 pH units multiplies [H⁺] by 10³.",
+        ],
+        explanation:
+          "Solution X has [H⁺] = 10⁻³ mol dm⁻³ and solution Y has [H⁺] = 10⁻⁶ mol dm⁻³, so [H⁺]_X / [H⁺]_Y = 10⁻³ / 10⁻⁶ = 10³ = 1000. Assuming pH is linear gives the distractor of twice as concentrated, while reversing the sign of the negative logarithm wrongly predicts one-thousandth.",
+      },
+      {
+        id: "r3-1-proton-electron-transfer-m1-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "redox-voltaic-electrolytic",
+        question:
+          "When the nitrate ion, `NO₃⁻(aq)`, is reduced to nitrogen monoxide, `NO(g)`, in acidic solution, which balanced half-equation is correct?",
+        options: [
+          "NO₃⁻(aq) + 2H⁺(aq) + e⁻ → NO(g) + H₂O(l)",
+          "NO₃⁻(aq) + 4H⁺(aq) + 5e⁻ → NO(g) + 2H₂O(l)",
+          "NO₃⁻(aq) + 4H⁺(aq) → NO(g) + 2H₂O(l) + 3e⁻",
+          "NO₃⁻(aq) + 4H⁺(aq) + 3e⁻ → NO(g) + 2H₂O(l)",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Balance oxygen atoms with H₂O, then hydrogen atoms with H⁺, then net charge with electrons.",
+          "Nitrogen drops from +5 in NO₃⁻ to +2 in NO, so it must gain 3 electrons on the reactant side.",
+        ],
+        explanation:
+          "Balancing O gives 2H₂O on the right, balancing H gives 4H⁺ on the left, and balancing net charge ((−1) + (+4) = +3 on the left vs 0 on the right) requires 3e⁻ on the left: NO₃⁻(aq) + 4H⁺(aq) + 3e⁻ → NO(g) + 2H₂O(l). Placing 3e⁻ on the right represents oxidation rather than reduction and fails to balance charge.",
+      },
+      {
+        id: "r3-1-proton-electron-transfer-m1-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "redox-voltaic-electrolytic",
+        question:
+          "During the electrolysis of molten magnesium chloride, `MgCl₂(l)`, using inert graphite electrodes, what is produced at each electrode?",
+        options: [
+          "Molten magnesium at the negative cathode and chlorine gas at the positive anode",
+          "Chlorine gas at the negative cathode and molten magnesium at the positive anode",
+          "Molten magnesium at the positive cathode and chlorine gas at the negative anode",
+          "Hydrogen gas at the negative cathode and oxygen gas at the positive anode",
+        ],
+        answerIndex: 0,
+        hints: [
+          "In an electrolytic cell, cations migrate to the negative cathode (reduction) and anions migrate to the positive anode (oxidation).",
+          "Molten MgCl₂(l) contains only Mg²⁺ and Cl⁻ ions — no water is present.",
+        ],
+        explanation:
+          "In an electrolytic cell, the cathode is negative and attracts Mg²⁺ ions, which gain electrons to form molten magnesium (Mg²⁺ + 2e⁻ → Mg), while the anode is positive and attracts Cl⁻ ions, which lose electrons to form chlorine gas (2Cl⁻ → Cl₂ + 2e⁻). Labelling the cathode as positive confuses electrolytic polarity with voltaic polarity, and forming H₂ or O₂ is impossible without water.",
+      },
     ],
   },
 

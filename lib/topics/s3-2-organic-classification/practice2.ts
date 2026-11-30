@@ -424,6 +424,222 @@ export const morePapers: Paper[] = [
         commonError:
           "Rounding `1.50` prematurely to `2` during the empirical formula calculation (giving a wrong ratio) instead of multiplying all ratios by `2` to get `C₃H₄O₂`.",
       },
+      {
+        id: "s3-2-organic-classification-p3-q11",
+        kind: "written",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Describe",
+        guideRef: "homologous-series-iupac",
+        strategy: "State the formal homologous-series definition, link structure to physical/chemical trends, and test C₂→C₄ alkenes",
+        marks: 3,
+        question:
+          "Define the term **homologous series**, outline two key chemical or physical trends across successive members of the acyclic alkene series (`CₙH₂ₙ`), and write the molecular formula and IUPAC names of the **first** unbranched alkene pair that exhibits **position isomerism** of the `C=C` bond.",
+        hints: [
+          "Mention general formula, functional group, and the exact `−CH₂−` increment (`14.03 g mol⁻¹`) between adjacent members.",
+          "Check ethene (`C₂H₄`, 1 isomer), propene (`C₃H₆`, 1 isomer), then `C₄H₈` for where the double bond can sit at two different positions on an unbranched chain.",
+        ],
+        modelAnswer:
+          "A homologous series is a family of organic compounds sharing the same general formula and the same functional group, in which successive members differ by a −CH₂− unit (a molar mass increase of 14.03 g mol⁻¹). Across the acyclic alkene series (CₙH₂ₙ), all members show similar chemical properties because they share the reactive C=C alkenyl functional group, while physical properties such as boiling point increase gradually with chain length due to stronger intermolecular London dispersion forces from larger electron clouds. The first unbranched alkene pair showing position isomerism of the C=C bond has molecular formula C₄H₈: but-1-ene (CH₂=CHCH₂CH₃) and but-2-ene (CH₃CH=CHCH₃).",
+        markScheme: [
+          {
+            point: "Defines homologous series accurately: same general formula and functional group, successive members differing by −CH₂− (14.03 g mol⁻¹).",
+            keywords: ["ch₂", "ch2", "14.03"],
+          },
+          {
+            point: "Outlines similar chemical properties (shared C=C group) and gradual physical-property trend (boiling point increases with stronger London dispersion forces).",
+            keywords: ["similar chemical", "gradual", "london dispersion"],
+          },
+          {
+            point: "Identifies C₄H₈ with both unbranched position isomers: but-1-ene and but-2-ene.",
+            keywords: ["but-1-ene", "but-2-ene"],
+          },
+        ],
+        markbands: [
+          { band: "0", marks: [0, 0], descriptor: "No valid definition or alkene isomers provided." },
+          { band: "1–2", marks: [1, 2], descriptor: "Defines homologous series or names but-1-ene/but-2-ene accurately, omitting either the −CH₂− difference or the IMF explanation." },
+          { band: "3", marks: [3, 3], descriptor: "Complete SL response covering the −CH₂− definition, chemical/physical trends with LDFs, and both C₄H₈ unbranched position isomers." },
+        ],
+        commonError: "Claiming that members of a homologous series have *identical* chemical and physical properties (they have *similar* chemical properties and *gradually changing* physical properties), or claiming propene has position isomers.",
+      },
+      {
+        id: "s3-2-organic-classification-p3-q12",
+        kind: "written",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Apply IUPAC chain-priority rules cleanly to alkynes, esters, ethers, and secondary amines",
+        marks: 4,
+        question:
+          "Deduce the systematic IUPAC name for each of the following four organic compounds, briefly justifying chain selection or numbering in each case: (a) `CH₃CH₂CH(CH₃)C≡CH`, (b) `CH₃CH₂COOCH₂CH₂CH₃`, (c) `CH₃CH₂OCH₂CH₂CH₃`, and (d) `CH₃CH₂CH₂NHCH₃`.",
+        hints: [
+          "For (a), give the `C≡C` triple bond the lowest locant (`1`); for (b), split the ester as `R−C(=O) | O−R'`.",
+          "For (c) and (d), choose the LONGER carbon chain as the parent (`propane` / `propan-1-amine`) and name the shorter chain as a prefix (`ethoxy-` / `N-methyl-`).",
+        ],
+        modelAnswer:
+          "(a) 3-methylpent-1-yne: the longest chain containing the C≡C triple bond has 5 carbons (pent-), numbered from the right so the triple bond takes C-1 and the methyl branch takes C-3.\n(b) propyl propanoate: the alcohol-derived alkyl group bonded to the single-bonded oxygen is −CH₂CH₂CH₃ (propyl, 3 carbons) and the acid-derived acyl half including the carbonyl carbon is CH₃CH₂COO− (propanoate, 3 carbons).\n(c) 1-ethoxypropane (ethoxypropane): the longer 3-carbon chain forms the parent alkane (propane) and the shorter CH₃CH₂O− substituent attached at C-1 gives the 1-ethoxy prefix.\n(d) N-methylpropan-1-amine: this secondary amine has a longer 3-carbon chain attached at C-1 to nitrogen (propan-1-amine) and a methyl substituent bonded directly to nitrogen (N-methyl).",
+        markScheme: [
+          {
+            point: "(a) 3-methylpent-1-yne (5-carbon chain numbered to give C≡C locant 1).",
+            keywords: ["3-methylpent-1-yne"],
+          },
+          {
+            point: "(b) propyl propanoate (alkyl −C₃H₇ first, 3-carbon acyl chain including C=O second).",
+            keywords: ["propyl propanoate"],
+          },
+          {
+            point: "(c) 1-ethoxypropane (or ethoxypropane; 3-carbon propane parent with ethoxy prefix).",
+            keywords: ["1-ethoxypropane", "ethoxypropane"],
+          },
+          {
+            point: "(d) N-methylpropan-1-amine (longer 3-carbon parent amine with N-methyl prefix).",
+            keywords: ["n-methylpropan-1-amine"],
+          },
+        ],
+        markbands: [
+          { band: "0", marks: [0, 0], descriptor: "No compound named accurately." },
+          { band: "1–2", marks: [1, 2], descriptor: "Names one or two compounds accurately, with errors in ester orientation or parent-chain selection on ethers/amines." },
+          { band: "3", marks: [3, 3], descriptor: "Names three compounds accurately with clear IUPAC justification." },
+          { band: "4", marks: [4, 4], descriptor: "All four systematic IUPAC names and numbering/parent justifications are completely accurate." },
+        ],
+        commonError: "Writing `3-methylpent-4-yne` by numbering from the left, `propyl ethanoate` by forgetting the carbonyl carbon, or `propoxyethane` by choosing the shorter chain as the ether parent.",
+      },
+      {
+        id: "s3-2-organic-classification-p3-q13",
+        kind: "written",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Partition 3 carbons among 1, 2, or 3 bonds directly attached to nitrogen",
+        marks: 4,
+        question:
+          "Write the condensed structural formulas and systematic IUPAC names of **all four** structural isomers of the saturated amine formula `C₃H₉N`, and classify each isomer as a **primary (1°)**, **secondary (2°)**, or **tertiary (3°)** amine using the nitrogen-bonding rule.",
+        hints: [
+          "For amines, count how many carbon atoms are bonded DIRECTLY to the nitrogen atom: `R−NH₂` (1°), `R−NH−R'` (2°), `R₃N` (3°).",
+          "There are two 1° amines (position isomers on the C₃ chain), one 2° amine, and one 3° amine.",
+        ],
+        modelAnswer:
+          "1. CH₃CH₂CH₂NH₂ — propan-1-amine: primary (1°) amine because nitrogen is bonded directly to 1 carbon atom.\n2. CH₃CH(NH₂)CH₃ — propan-2-amine: primary (1°) amine because nitrogen is bonded directly to 1 carbon atom (even though that carbon is bonded to two others).\n3. CH₃CH₂NHCH₃ — N-methylethanamine: secondary (2°) amine because nitrogen is bonded directly to 2 carbon atoms.\n4. (CH₃)₃N — N,N-dimethylmethanamine: tertiary (3°) amine because nitrogen is bonded directly to 3 carbon atoms.",
+        markScheme: [
+          {
+            point: "CH₃CH₂CH₂NH₂ — propan-1-amine, classified as primary (1°).",
+            keywords: ["propan-1-amine"],
+          },
+          {
+            point: "CH₃CH(NH₂)CH₃ — propan-2-amine, classified as primary (1°).",
+            keywords: ["propan-2-amine"],
+          },
+          {
+            point: "CH₃CH₂NHCH₃ — N-methylethanamine, classified as secondary (2°).",
+            keywords: ["n-methylethanamine"],
+          },
+          {
+            point: "(CH₃)₃N — N,N-dimethylmethanamine, classified as tertiary (3°).",
+            keywords: ["n,n-dimethylmethanamine", "dimethylmethanamine"],
+          },
+        ],
+        markbands: [
+          { band: "0", marks: [0, 0], descriptor: "No valid C₃H₉N amine isomer drawn and classified." },
+          { band: "1–2", marks: [1, 2], descriptor: "Draws and names two isomers accurately, or misclassifies propan-2-amine as a secondary amine." },
+          { band: "3", marks: [3, 3], descriptor: "Correctly draws, names, and classifies three of the four isomers." },
+          { band: "4", marks: [4, 4], descriptor: "All four C₃H₉N amine structures, IUPAC names, and 1°/2°/3° nitrogen-bonding classifications are fully correct." },
+        ],
+        commonError: "Classifying `propan-2-amine` (`(CH₃)₂CHNH₂`) as a secondary amine by mistakenly applying the α-carbon alcohol rule instead of counting carbons bonded directly to nitrogen.",
+      },
+      {
+        id: "s3-2-organic-classification-p3-q14",
+        kind: "written",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Enumerate C₄H₈O₂ acid and ester skeletons exhaustively, then contrast H-bonding vs dipole–dipole IMFs",
+        marks: 4,
+        question:
+          "Carboxylic acids and esters share the general formula `CₙH₂ₙO₂`. (a) Write the condensed structural formulas and IUPAC names of the **two** carboxylic acid structural isomers of `C₄H₈O₂`. (b) Write the condensed structural formulas and IUPAC names of **all four** ester structural isomers of `C₄H₈O₂`. (c) Explain why butanoic acid (bp `164 °C`) has a much higher boiling point than its isomer ethyl ethanoate (bp `77 °C`).",
+        hints: [
+          "For (a), attach either an unbranched propyl group or a branched propan-2-yl group to `−COOH`.",
+          "For (b), partition 4 carbons across `R−COO | R'` as `3+1`, `2+2`, and `1+3` (two distinct 3-carbon alkyl chains on `HCOO−`).",
+          "For (c), both isomers have the exact same molar mass (`88.1 g mol⁻¹`) — compare whether each pure liquid can form intermolecular hydrogen bonds.",
+        ],
+        modelAnswer:
+          "(a) The two carboxylic acid isomers of C₄H₈O₂ are CH₃CH₂CH₂COOH (butanoic acid) and (CH₃)₂CHCOOH (2-methylpropanoic acid).\n(b) The four ester isomers of C₄H₈O₂ are: CH₃CH₂COOCH₃ (methyl propanoate), CH₃COOCH₂CH₃ (ethyl ethanoate), HCOOCH₂CH₂CH₃ (propyl methanoate), and HCOOCH(CH₃)₂ (propan-2-yl methanoate / 1-methylethyl methanoate).\n(c) Butanoic acid and ethyl ethanoate have identical molar mass (88.1 g mol⁻¹) and comparable London dispersion forces, but butanoic acid contains a strongly polar −OH group inside −COOH that forms extensive intermolecular hydrogen bonding (including hydrogen-bonded dimers). Ethyl ethanoate has no O−H bond and experiences only weaker permanent dipole–dipole attractions and London dispersion forces, so far less thermal energy is needed to boil it.",
+        markScheme: [
+          {
+            point: "(a) Gives both carboxylic acids: CH₃CH₂CH₂COOH (butanoic acid) and (CH₃)₂CHCOOH (2-methylpropanoic acid).",
+            keywords: ["2-methylpropanoic acid"],
+          },
+          {
+            point: "(b) Gives the propanoate and ethanoate esters: CH₃CH₂COOCH₃ (methyl propanoate) and CH₃COOCH₂CH₃ (ethyl ethanoate).",
+            keywords: ["methyl propanoate"],
+          },
+          {
+            point: "(b) Gives both methanoate esters: HCOOCH₂CH₂CH₃ (propyl methanoate) and HCOOCH(CH₃)₂ (propan-2-yl / 1-methylethyl methanoate).",
+            keywords: ["propyl methanoate", "propan-2-yl methanoate", "1-methylethyl methanoate"],
+          },
+          {
+            point: "(c) Explains higher boiling point of butanoic acid via strong intermolecular hydrogen bonding (dimers) vs weaker dipole–dipole and London dispersion forces in ethyl ethanoate at equal molar mass.",
+            keywords: ["hydrogen bond", "dimer", "dipole"],
+          },
+        ],
+        markbands: [
+          { band: "0", marks: [0, 0], descriptor: "No valid C₄H₈O₂ isomers or IMF reasoning provided." },
+          { band: "1–2", marks: [1, 2], descriptor: "Names the carboxylic acids or explains hydrogen bonding accurately, but omits two or more ester isomers." },
+          { band: "3", marks: [3, 3], descriptor: "Gives both acids, at least three esters, and a solid IMF boiling-point explanation." },
+          { band: "4", marks: [4, 4], descriptor: "Accurately names all six C₄H₈O₂ isomers (2 acids + 4 esters) and explains the boiling-point gap cleanly via H-bonding vs dipole–dipole forces." },
+        ],
+        commonError: "Forgetting the branched ester `HCOOCH(CH₃)₂` (`propan-2-yl methanoate`), or claiming that esters form hydrogen bonds between their own molecules because they contain oxygen atoms.",
+      },
+      {
+        id: "s3-2-organic-classification-p3-q15",
+        kind: "written",
+        difficulty: "challenge",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "homologous-series-iupac",
+        strategy: "Convert % composition to empirical/molecular formula, enumerate all C₃H₈O isomers, and rank bp by IMFs + shape",
+        marks: 5,
+        question:
+          "A colourless organic compound **Q** contains `59.94% C`, `13.44% H`, and `26.62% O` by mass (`C = 12.01`, `H = 1.01`, `O = 16.00`) and has a molar mass of `60.11 g mol⁻¹`. (a) Determine the empirical and molecular formulas of **Q**, showing your working. (b) Write the condensed structural formulas, systematic IUPAC names, and compound classes (including 1°/2°/3° where relevant) of **all three** structural isomers sharing this formula. (c) Rank the three isomers in order of **increasing boiling point** and explain your ranking using intermolecular forces and molecular geometry.",
+        hints: [
+          "Assume a `100 g` sample, divide each mass by `A_r`, then divide all three mole amounts by the smallest mole value (`O`).",
+          "For `CₙH₂ₙ₊₂O` with `n = 3`, draw two alcohols (position isomers) and one ether (functional-group isomer).",
+          "Compare ether (no `O−H`) vs alcohols (`−OH` hydrogen bonding), then contrast straight-chain vs branched alcohol surface contact area.",
+        ],
+        modelAnswer:
+          "(a) Assuming 100 g: n(C) = 59.94 / 12.01 = 4.991 mol; n(H) = 13.44 / 1.01 = 13.307 mol; n(O) = 26.62 / 16.00 = 1.664 mol. Dividing by 1.664 gives C : H : O = 3.00 : 8.00 : 1.00, so the empirical formula is C₃H₈O (empirical mass = 3×12.01 + 8×1.01 + 16.00 = 60.11 g mol⁻¹). Since M = 60.11 g mol⁻¹, the molecular formula is also C₃H₈O.\n(b) The three structural isomers of C₃H₈O are:\n1. CH₃CH₂CH₂OH — propan-1-ol (primary 1° alcohol).\n2. CH₃CH(OH)CH₃ — propan-2-ol (secondary 2° alcohol).\n3. CH₃OCH₂CH₃ — methoxyethane (ether).\n(c) Order of increasing boiling point: methoxyethane (7 °C) < propan-2-ol (82 °C) < propan-1-ol (97 °C). All three isomers have identical molar mass (60.11 g mol⁻¹). Methoxyethane has no O−H bond and experiences only permanent dipole–dipole attractions and London dispersion forces, giving the lowest boiling point. Both alcohols form much stronger intermolecular hydrogen bonds via their −OH groups, raising their boiling points sharply. Between the two alcohols, straight-chain propan-1-ol has a greater surface contact area (stronger London dispersion forces) and a less sterically hindered terminal −OH group than more spherical propan-2-ol, giving propan-1-ol the highest boiling point.",
+        markScheme: [
+          {
+            point: "(a) Calculates mole ratio 4.99 : 13.31 : 1.66 → 3 : 8 : 1 and deduces empirical and molecular formula C₃H₈O.",
+            keywords: ["c₃h₈o", "c3h8o"],
+          },
+          {
+            point: "(b) Identifies both alcohol isomers with formulas, names, and 1°/2° classification: propan-1-ol (1°) and propan-2-ol (2°).",
+            keywords: ["propan-1-ol", "propan-2-ol"],
+          },
+          {
+            point: "(b) Identifies the ether isomer: CH₃OCH₂CH₃, methoxyethane.",
+            keywords: ["methoxyethane"],
+          },
+          {
+            point: "(c) Ranks methoxyethane lowest and explains alcohols boil higher due to intermolecular hydrogen bonding vs weaker dipole–dipole forces in the ether.",
+            keywords: ["hydrogen bond", "dipole"],
+          },
+          {
+            point: "(c) Explains why propan-1-ol boils higher than propan-2-ol via greater surface contact area (stronger London dispersion forces) and less steric hindrance around −OH.",
+            keywords: ["surface", "london dispersion", "steric"],
+          },
+        ],
+        markbands: [
+          { band: "0", marks: [0, 0], descriptor: "Incorrect empirical formula and no valid structural isomers or IMF reasoning." },
+          { band: "1–2", marks: [1, 2], descriptor: "Determines C₃H₈O accurately or names the isomers without completing the IMF boiling-point explanation." },
+          { band: "3–4", marks: [3, 4], descriptor: "Correct formula, all three isomers named, and alcohol-vs-ether H-bonding explained, with minor omission in 1°/2° classification or propan-1-ol vs propan-2-ol reasoning." },
+          { band: "5", marks: [5, 5], descriptor: "Complete, rigorous SL synthesis connecting % composition → C₃H₈O → all three classified isomers → full IMF and surface-area/steric boiling-point ranking." },
+        ],
+        commonError: "Naming `CH₃OCH₂CH₃` as `ethoxymethane` instead of `methoxyethane`, or claiming `propan-1-ol` and `propan-2-ol` have identical boiling points because both form hydrogen bonds.",
+      },
     ],
   },
 

@@ -906,6 +906,98 @@ export const mcqPapers: Paper[] = [
         explanation:
           "Because zinc (134 pm) and copper (128 pm) have very similar atomic radii, Zn atoms substitute directly for Cu atoms in the metallic lattice, forming a substitutional alloy whose slight size mismatch impedes slip and increases hardness. Confusing brass with an interstitial alloy (like carbon steel, where tiny C atoms occupy gaps) ignores the near-equal radii of Cu and Zn.",
       },
+      {
+        id: "s2-bonding-materials-m2-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Identify",
+        guideRef: "covalent-vsepr-imfs",
+        question:
+          "When ammonia (`NH₃`) reacts with a proton (`H⁺`) to form the ammonium ion (`NH₄⁺`), a coordinate (dative) covalent bond is formed. How do the four N−H bonds in `NH₄⁺` compare?",
+        options: [
+          "All four N−H bonds are identical in length and strength, with a 109.5° bond angle",
+          "The coordinate N−H bond is longer and weaker than the three original N−H bonds",
+          "The coordinate N−H bond is ionic, whereas the other three N−H bonds are covalent",
+          "All four N−H bonds are identical in length, with a 107° trigonal pyramidal angle",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Once formed, a coordinate covalent bond is indistinguishable from any ordinary covalent bond.",
+          "Count bonding and lone pairs on N in NH₄⁺: four bonding pairs and zero lone pairs give a symmetric tetrahedron.",
+        ],
+        explanation:
+          "Once the nitrogen lone pair is shared with H⁺, all four N−H bonds in NH₄⁺ are completely identical in length and strength, arranged tetrahedrally with bond angles of 109.5°. Treating the dative bond as weaker or retaining ammonia's 107° angle ignores that the lone pair has become a fourth equivalent bonding pair.",
+      },
+      {
+        id: "s2-bonding-materials-m2-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "covalent-vsepr-imfs",
+        question:
+          "Which list contains **only** molecules that are **non-polar overall** despite containing polar covalent bonds?",
+        options: [
+          "CO₂, H₂O, and CCl₄",
+          "CO₂, BF₃, and CCl₄",
+          "BF₃, NH₃, and CH₂Cl₂",
+          "CHCl₃, SO₂, and CCl₄",
+        ],
+        answerIndex: 1,
+        hints: [
+          "A molecule with polar bonds is non-polar only if its 3D geometry is completely symmetric so all bond dipoles cancel.",
+          "Eliminate any list containing lone-pair bent/pyramidal molecules (H₂O, NH₃, SO₂) or asymmetrically substituted tetrahedra (CHCl₃, CH₂Cl₂).",
+        ],
+        explanation:
+          "CO₂ (linear, 180°), BF₃ (trigonal planar, 120°), and CCl₄ (tetrahedral, 109.5°) all have identical outer atoms arranged symmetrically around the central atom with zero central lone pairs, so their polar bond dipoles cancel completely. In contrast, H₂O, SO₂, NH₃, CH₂Cl₂, and CHCl₃ are all asymmetric and have net molecular dipoles.",
+      },
+      {
+        id: "s2-bonding-materials-m2-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Calculate",
+        guideRef: "bonding-triangle-polymers",
+        question:
+          "Given Pauling electronegativities `Mg = 1.3` and `F = 4.0`, what are the Van Arkel–Ketelaar bonding triangle coordinates `({{χ_\"avg\"}}, {{Δχ}})` and predicted bonding type of magnesium fluoride (`MgF₂`)?",
+        options: [
+          "(2.7, 2.65); polar covalent",
+          "(1.35, 2.7); metallic",
+          "(2.65, 2.7); ionic",
+          "(2.65, 1.35); polar covalent",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compute average electronegativity χ_avg = (χ_A + χ_B) / 2 and difference Δχ = |χ_A − χ_B|.",
+          "A compound with Δχ > 1.8 lies in the ionic region at the top of the bonding triangle.",
+        ],
+        explanation:
+          "For MgF₂, {{χ_\"avg\" = (1.3 + 4.0)/2 = 2.65}} and {{Δχ = |4.0 - 1.3| = 2.7}}. Because Δχ is well above 1.8, MgF₂ sits firmly in the **ionic** region of the bonding triangle. Swapping the two coordinates or halving Δχ produces the incorrect distractors.",
+      },
+      {
+        id: "s2-bonding-materials-m2-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "bonding-triangle-polymers",
+        question:
+          "High-density poly(ethene) (HDPE) has a higher melting point and greater tensile strength than low-density poly(ethene) (LDPE), even though both are addition polymers of ethene. What structural difference explains this?",
+        options: [
+          "HDPE contains polar ester linkages that allow hydrogen bonding between chains",
+          "HDPE retains C=C double bonds along its backbone, increasing chain rigidity",
+          "HDPE has covalent cross-links between every carbon atom like a diamond lattice",
+          "HDPE has unbranched chains that pack closely, maximizing London dispersion forces",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Both HDPE and LDPE are pure hydrocarbon chains made solely from ethene (CH₂=CH₂), with no oxygen atoms or C=C bonds left.",
+          "Think about how branching affects how closely polymer chains can pack together and how strongly London dispersion forces act between them.",
+        ],
+        explanation:
+          "HDPE consists of largely unbranched hydrocarbon chains that pack tightly side-by-side, maximizing surface contact area and strengthening intermolecular **London dispersion forces**, which raises melting point and strength compared with branched LDPE. Poly(ethene) contains only saturated C−C and C−H bonds, so ester links or remaining C=C bonds are absent.",
+      },
     ],
   },
 
@@ -2277,6 +2369,190 @@ export const mcqPapers: Paper[] = [
         ],
         explanation:
           "Carbon in O=C=O has 2 electron domains → sp; carbon in H₂C=O has 3 electron domains → sp²; carbon in CH₃OH has 4 single bonds (4 electron domains) → sp³. Writing sp³, sp², sp reverses the order by mistakenly linking more bonds to higher hybridization indices instead of counting electron domains.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q21",
+        kind: "mcq",
+        difficulty: "warmup",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "ionic-metallic-bonding",
+        question:
+          "Which chemical formula correctly represents **ammonium phosphate**, formed from ammonium ions (`NH₄⁺`) and phosphate ions (`PO₄³⁻`)?",
+        options: [
+          "(NH₄)₃PO₄",
+          "NH₄(PO₄)₃",
+          "(NH₄)₂PO₄",
+          "NH₄PO₄",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Balance the total positive and negative ionic charges so the neutral formula unit sums to zero.",
+          "Three NH₄⁺ ions (+3 total) are required to balance one PO₄³⁻ ion (−3).",
+        ],
+        explanation:
+          "Each ammonium ion carries a 1+ charge and each phosphate ion carries a 3− charge, so three NH₄⁺ ions combine with one PO₄³⁻ ion to achieve electrical neutrality: **(NH₄)₃PO₄**. Writing NH₄(PO₄)₃ puts the subscript 3 on the wrong polyatomic ion, giving a net charge of 8−.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q22",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Predict",
+        guideRef: "ionic-metallic-bonding",
+        question:
+          "Which sequence arranges the ionic compounds **KCl**, **NaCl**, **NaF**, and **CaO** in order of **increasing** melting point?",
+        options: [
+          "KCl < NaCl < NaF < CaO",
+          "CaO < NaF < NaCl < KCl",
+          "NaF < NaCl < KCl < CaO",
+          "KCl < NaF < NaCl < CaO",
+        ],
+        answerIndex: 0,
+        hints: [
+          "Compare ionic charges first: doubly charged ions (2+/2−) give dramatically stronger lattice attraction than singly charged ions (1+/1−).",
+          "Among the three 1+/1− halides, smaller ionic radii produce shorter inter-ionic distances and higher melting points.",
+        ],
+        explanation:
+          "CaO contains doubly charged Ca²⁺ and O²⁻ ions, giving by far the highest lattice enthalpy and melting point (2572 °C). Among the singly charged alkali halides, shrinking ionic radius increases electrostatic attraction from KCl at 770 °C to NaCl at 801 °C to NaF at 993 °C, giving KCl < NaCl < NaF < CaO. Reversing the halide order mistakes larger molar mass for stronger ionic bonding.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q23",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "ionic-metallic-bonding",
+        question:
+          "How does the electrical conductivity of solid magnesium (`Mg(s)`) compare with that of solid magnesium chloride (`MgCl₂(s)`) and molten magnesium chloride (`MgCl₂(l)`)?",
+        options: [
+          "Mg(s) and MgCl₂(s) both conduct via free electrons; MgCl₂(l) does not conduct",
+          "Mg(s) conducts via delocalized electrons; MgCl₂(s) is an insulator; MgCl₂(l) conducts via mobile ions",
+          "Mg(s) conducts via mobile Mg²⁺ ions; MgCl₂(s) is an insulator; MgCl₂(l) conducts via free electrons",
+          "None conducts in the solid state; both Mg(l) and MgCl₂(l) conduct only via mobile ions",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Electrical conduction requires mobile charge carriers — identify what carries charge in a metal versus an ionic salt.",
+          "Solid ionic lattices lock ions in fixed positions until melted or dissolved.",
+        ],
+        explanation:
+          "Solid magnesium is a metallic conductor because its **delocalized valence electrons** move freely through the cation lattice. Solid MgCl₂ locks Mg²⁺ and Cl⁻ ions in fixed positions so it cannot conduct, whereas molten MgCl₂(l) conducts via **mobile ions**. Claiming that molten ionic salts conduct via free electrons is a common misconception.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q24",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "ionic-metallic-bonding",
+        question:
+          "When struck firmly with a hammer, a crystal of potassium bromide (`KBr`) shatters cleanly, whereas a bar of aluminium (`Al`) bends without breaking. What structural explanation accounts for this contrast?",
+        options: [
+          "KBr has weaker intermolecular forces between molecules, whereas Al has strong directional covalent bonds",
+          "Shifting KBr lattice layers aligns like-charged ions that repel, whereas Al cations remain attracted to delocalized electrons as planes slide",
+          "KBr contains discrete KBr molecules that separate on impact, whereas Al atoms share fixed electron pairs between neighbours",
+          "Shifting KBr lattice layers breaks covalent K−Br bonds, whereas Al ions neutralize one another to prevent electrostatic repulsion",
+        ],
+        answerIndex: 1,
+        hints: [
+          "Think about what happens to alternating +/− charges when one plane of an ionic crystal shifts by half a unit cell.",
+          "Compare that with non-directional metallic bonding between Al³⁺ cations and the surrounding electron sea.",
+        ],
+        explanation:
+          "Displacing a layer of the ionic KBr crystal brings like-charged ions (K⁺ next to K⁺, Br⁻ next to Br⁻) adjacent, causing strong electrostatic repulsion that cleaves the crystal. In metallic aluminium, attraction between Al³⁺ cations and the delocalized electron sea is non-directional, so layers slide smoothly without fracturing the metal. Neither solid consists of discrete molecules or directional covalent bonds.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q25",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Deduce",
+        guideRef: "covalent-vsepr-imfs",
+        question:
+          "Which row correctly identifies the **electron domain geometry** and **molecular geometry** of oxygen difluoride (`OF₂`)?",
+        options: [
+          "Linear electron domain geometry; linear molecular geometry (180°)",
+          "Trigonal planar electron domain geometry; bent molecular geometry (~117°)",
+          "Tetrahedral electron domain geometry; bent molecular geometry (<109.5°)",
+          "Tetrahedral electron domain geometry; trigonal pyramidal molecular geometry (~107°)",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Count total valence electrons in OF₂: 6 + 2(7) = 20 e⁻, then draw its Lewis formula to find the lone pairs on oxygen.",
+          "Oxygen has 2 bonding pairs and 2 lone pairs — 4 electron domains in total.",
+        ],
+        explanation:
+          "In OF₂, oxygen forms two single O−F bonds and retains two lone pairs, giving **4 electron domains** and a **tetrahedral** electron domain geometry. Because two domains are lone pairs (whose stronger repulsion compresses the F−O−F angle below 109.5° to ~103°), the molecular geometry is **bent (V-shaped)**. Choosing trigonal planar forgets the second lone pair on oxygen.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q26",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Compare",
+        guideRef: "covalent-vsepr-imfs",
+        question:
+          "Consider the carbon–carbon bonds in ethane (`H₃C−CH₃`), ethene (`H₂C=CH₂`), and ethyne (`HC≡CH`). Which statement correctly compares their bond length and bond strength?",
+        options: [
+          "Ethyne has the longest and weakest carbon–carbon bond because triple bonds repel nuclei apart",
+          "Ethane has the shortest and strongest carbon–carbon bond because single bonds experience least repulsion",
+          "Ethyne has the shortest and strongest carbon–carbon bond because greater shared electron density pulls the nuclei closer",
+          "All three molecules have identical carbon–carbon bond lengths, but ethyne has a higher bond enthalpy",
+        ],
+        answerIndex: 2,
+        hints: [
+          "Compare the number of shared electron pairs between the two carbon nuclei: 1 (ethane), 2 (ethene), 3 (ethyne).",
+          "Higher electron density between nuclei increases electrostatic attraction, pulling the nuclei closer together.",
+        ],
+        explanation:
+          "Moving from single C−C to double C=C to triple C≡C places more shared electrons between the two carbon nuclei, increasing electrostatic attraction. Consequently, ethyne's triple bond is the **shortest** (120 pm vs 154 pm in ethane) and **strongest** (839 kJ mol⁻¹ vs 346 kJ mol⁻¹). Assuming more electrons push the nuclei farther apart reverses the actual trend.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q27",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "covalent-vsepr-imfs",
+        question:
+          "Why does buckminsterfullerene (`C₆₀`) sublime at a much lower temperature than diamond (`C`) and dissolve readily in non-polar solvents such as methylbenzene?",
+        options: [
+          "C₆₀ has weak ionic bonds between carbon ions that separate easily in non-polar solvents",
+          "C₆₀ forms flat 2D covalent sheets held together by permanent dipole–dipole attractions",
+          "C₆₀ contains weaker C−C covalent bonds than diamond because each carbon bonds to five others",
+          "C₆₀ consists of discrete covalent molecules held together by weak London dispersion forces",
+        ],
+        answerIndex: 3,
+        hints: [
+          "Distinguish giant covalent networks (diamond, graphite) from molecular covalent solids (C₆₀).",
+          "Subliming or dissolving C₆₀ overcomes forces BETWEEN C₆₀ cages, not the covalent bonds inside each cage.",
+        ],
+        explanation:
+          "Unlike diamond's continuous 3D covalent network, C₆₀ consists of **discrete non-polar C₆₀ molecules** attracted to neighbouring cages only by **weak London dispersion forces**. Far less energy is needed to separate these molecules on heating, and non-polar solvents form comparable London dispersion interactions with the cages. Each carbon in C₆₀ is bonded to 3 other carbons, not 5.",
+      },
+      {
+        id: "s2-bonding-materials-m5-q28",
+        kind: "mcq",
+        difficulty: "core",
+        level: "SL",
+        commandTerm: "Explain",
+        guideRef: "bonding-triangle-polymers",
+        question:
+          "Why are addition polymers such as poly(ethene) and poly(propene) chemically inert and non-biodegradable in landfills?",
+        options: [
+          "They are held together by giant ionic lattices that cannot be dissolved by rainwater",
+          "They lose water during polymerization to form water-insoluble metallic cross-links",
+          "Their alkene C=C double bonds repel water molecules and prevent bacterial attachment",
+          "Their saturated backbones contain strong, non-polar C−C and C−H bonds that resist hydrolysis",
+        ],
+        answerIndex: 3,
+        hints: [
+          "During addition polymerization, the reactive C=C π bond opens to leave only saturated single bonds.",
+          "Enzymes and water readily attack polar linkages, not strong non-polar alkane-like chains.",
+        ],
+        explanation:
+          "Once alkene monomers open their C=C double bonds during addition polymerization, the resulting poly(alkene) backbone consists entirely of **strong, non-polar C−C and C−H single bonds**. Without polar functional groups for water or microbial enzymes to attack, addition plastics resist hydrolysis and persist in the environment. No water is eliminated during addition polymerization and no C=C double bonds remain in the saturated backbone.",
       },
     ],
   },

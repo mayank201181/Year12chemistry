@@ -460,6 +460,39 @@ export const morePapers: Paper[] = [
         commonError:
           "Describing `SiO₂` as a simple covalent molecule like `CO₂`, writing `P₂O₅` instead of `P₄O₁₀`, or calling `SiO₂` a neutral oxide because it does not dissolve in water.",
       },
+      {
+        id: "s3-1-periodicity-p3-q11",
+        kind: "written",
+        difficulty: "core",
+        level: "SL",
+        marks: 3,
+        commandTerm: "Explain",
+        guideRef: "periodic-trends-nuclear-charge",
+        question:
+          "Explain the general trend in **first ionization energy (`IE₁`)** down Group 17 from fluorine (`1681 kJ mol⁻¹`) to iodine (`1008 kJ mol⁻¹`), and explain why the ionic radius of a fluoride ion (`F⁻`, `133 pm`) is substantially larger than the covalent radius of a neutral fluorine atom (`F`, `60 pm`). [3]",
+        modelAnswer:
+          "Moving down Group 17 from fluorine to iodine, each successive element has an additional occupied principal energy level, which increases the distance between the valence electrons and the nucleus and increases inner-shell electron shielding. As a result, the electrostatic attraction between the nucleus and the outermost electron weakens despite the larger nuclear charge, so less energy is required to remove a mole of gaseous outer electrons and `IE₁` decreases down the group. When a neutral fluorine atom gains one electron to form `F⁻`, its nuclear charge (`Z = +9`) remains unchanged while the extra electron in the `n = 2` valence shell increases electron–electron repulsion, causing the electron cloud to expand.",
+        markScheme: [
+          {
+            point: "Down Group 17, atoms gain extra occupied energy levels (shells), increasing valence-electron distance from the nucleus and increasing inner-shell shielding.",
+            keywords: ["principal energy level", "occupied shell", "shielding", "extra shell"],
+          },
+          {
+            point: "Electrostatic attraction between the nucleus and outer electron weakens, so less energy is required to remove it and `IE₁` decreases.",
+            keywords: ["electrostatic attraction", "less energy", "weaker attraction"],
+          },
+          {
+            point: "In `F⁻`, nuclear charge stays unchanged (`+9`) while the added electron increases electron–electron repulsion in the valence shell, expanding the electron cloud.",
+            keywords: ["repulsion", "electron cloud", "nuclear charge"],
+          },
+        ],
+        hints: [
+          "Use the IB 3-clause chain for down-group `IE₁`: occupied shells & shielding → nuclear attraction on outer electron → energy required to remove it.",
+          "For `F` vs `F⁻`, compare proton count (`Z = 9` for both) with electron count (`9` vs `10`) and inter-electronic repulsion.",
+        ],
+        commonError:
+          "Stating only that 'iodine is bigger' without citing extra energy levels, inner-shell shielding, and weaker electrostatic attraction, or claiming that `F⁻` gains an extra electron shell.",
+      },
     ],
   },
 
