@@ -74,8 +74,8 @@ Safety and scope:
   iaTitle: "IB Chemistry Scientific Investigation (IA)",
   cramBanner: "Stop losing easy IB Chemistry marks: convert cm³ → dm³ and J → kJ, write signs (+ or −) on every ΔH / ΔG / E⊖, check significant figures & glassware uncertainties, and toggle SL/HL anytime.",
   searchPlaceholder: "Search, e.g. “mole”, “VSEPR”, “Hess”, “equilibrium”, “buffer” or “SN2”",
-  sitcomSeriesName: "IB Chemistry Studio (Phase C)",
-  sitcomBlurb: "Narrated IB Chemistry episodes and vertical Concept Shorts will arrive in Phase C once the Year 9 video batch finishes rendering.",
+  sitcomSeriesName: "IB Chemistry Studio",
+  sitcomBlurb: "Animated IB Chemistry episodes and vertical Concept Shorts covering every syllabus theme — with examiner mark-scheme traps and pause challenges.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
