@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Pair to Poor",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.271,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.643,
+     "cap": "IB Chem Lab C1, Singapore. Episode 8 tracks electrons across **Reactivity 3.3–3.4: Organic Mechanisms & Synthesis**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 8.893,
+     "end": 21.821,
+     "cap": "**Aaron:** Mark this! My arrow runs **Cδ⁺ → OH⁻**, **CH₄ + Cl•** makes **H•**, **R−F** reacts fastest via 2-step **SN2**, and **NaBH₄** reduces carboxylic acids!",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 22.071,
+     "end": 27.276,
+     "cap": "**Dr Siva:** Four mechanism felonies in one breath, Aaron. Zero out of four — step away from the whiteboard.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "mech1",
+     "start": 27.526,
+     "end": 35.483,
+     "cap": "**Arrow:** **Pair to Poor — NEVER Plus to Minus!** Full curly arrows move an **electron pair** from **:OH⁻** or a bond to **Cδ⁺**; **fish-hook half-arrows** move 1 electron!",
+     "who": "mech"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 35.733,
+     "end": 48.427,
+     "cap": "**Delta-G:** Bond enthalpies ban **H•** (**−17** vs **+90 kJ mol⁻¹**)! Weak **C−I** (**228**) beats **C−F** (**492 kJ mol⁻¹**), so **R−I** hydrolyses fastest!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "orbital1",
+     "start": 48.677,
+     "end": 60.453,
+     "cap": "**Orbital:** **[HL]** **SN2** is **1 step** (1° RX, inversion); **SN1** is **2 steps** (planar **sp²** 3° carbocation)! Acids need **LiAlH₄ in dry ether**!",
+     "who": "orbital"
+    },
+    {
+     "id": "aaron2",
+     "start": 60.703,
+     "end": 66.719,
+     "cap": "**Aaron:** Every arrow on my Paper 2 mock is backwards — rebuild **R3.3 and R3.4** right now!",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 66.969,
+     "end": 69.571,
+     "cap": "**ENTROPY CENTRAL** — Episode 8: Pair to Poor.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "radicals",
+   "title": "R3.3 Free-radical substitution",
+   "short": "R3.3 Radicals",
+   "card": true,
+   "start": 71.271,
+   "end": 184.777,
+   "lines": [
+    {
+     "id": "alkanes",
+     "start": 73.071,
+     "end": 84.869,
+     "cap": "**Dr Siva:** **Alkanes** are kinetically unreactive: strong **σ bonds** (**C−C 346**, **C−H 414 kJ mol⁻¹**) and nearly **non-polar** (**C 2.6, H 2.2**). Only combustion or **UV halogenation**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "fission",
+     "start": 85.119,
+     "end": 96.98,
+     "cap": "**Arrow:** **Homolytic fission** splits equally (**1 e⁻ each**) with **fish-hook half-arrows** into neutral **free radicals** (**Cl•**). **Heterolytic fission** sends **both e⁻** to one atom via a **full arrow** → ions!",
+     "who": "mech"
+    },
+    {
+     "id": "init",
+     "start": 97.23,
+     "end": 112.377,
+     "cap": "**Delta-G:** **Initiation (0 → 2)**: UV splits weaker **Cl−Cl** (**242 kJ mol⁻¹**) → **2 Cl•**. Per bond, **4.02 × 10⁻¹⁹ J** → **λ_max = 495 nm**, so UV splits Cl₂ while **C−H** (**414**) holds!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "prop",
+     "start": 112.627,
+     "end": 125.363,
+     "cap": "**Arrow:** **Propagation (1 → 1)**: **CH₄ + Cl• → •CH₃ + HCl**, then **•CH₃ + Cl₂ → CH₃Cl + Cl•**! Adding cancels radicals. **NEVER write H•** (**−17** vs **+90 kJ mol⁻¹**)!",
+     "who": "mech"
+    },
+    {
+     "id": "term",
+     "start": 125.613,
+     "end": 138.882,
+     "cap": "**Orbital:** **Termination (2 → 0)**: **2 Cl• → Cl₂**, **•CH₃ + Cl• → CH₃Cl**, **2 •CH₃ → C₂H₆**! Trace dimers (**ethane**, **C₁₂H₂₆** from hexane, **C₆H₁₄** from propane) prove alkyl radicals exist!",
+     "who": "orbital"
+    },
+    {
+     "id": "ethwork",
+     "start": 139.132,
+     "end": 152.551,
+     "cap": "**Aaron:** Worked **ethane + Br₂ (UV)**: Init **Br₂ → 2 Br•**; Prop **C₂H₆ + Br• → •C₂H₅ + HBr** & **•C₂H₅ + Br₂ → C₂H₅Br + Br•**; Term **2 •C₂H₅ → C₄H₁₀** (butane)!",
+     "who": "aaron"
+    },
+    {
+     "id": "limits",
+     "start": 152.801,
+     "end": 168.353,
+     "cap": "**Dr Siva:** Unselective: further substitution hits **CCl₄** (curb with **excess alkane**) plus isomers. **Bromine test**: **alkane** stays **orange in dark** (fades slowly in **UV** + HBr); **alkene** decolourizes **rapidly in dark**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "ozone",
+     "start": 168.603,
+     "end": 183.877,
+     "cap": "**Orbital:** Real-world chains: UV splits **CFC** C−Cl bonds, so one **Cl•** destroys thousands of ozone molecules. **Vitamins E and C** act as radical-scavenging **antioxidants**!",
+     "who": "orbital"
+    }
+   ]
+  },
+  {
+   "id": "nucleo",
+   "title": "R3.4 Nucleophiles, electrophiles & alkenes",
+   "short": "R3.4 Core Mechs",
+   "card": true,
+   "start": 184.777,
+   "end": 284.764,
+   "lines": [
+    {
+     "id": "targets",
+     "start": 186.577,
+     "end": 198.503,
+     "cap": "**Dr Siva:** Three two-carbon molecules in **R3.4**: **ethane** ignores ions; **ethene**'s exposed **electron-rich π bond** attracts **electrophiles**; **bromoethane**'s polar **Cδ⁺−Brδ⁻** attracts **nucleophiles**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "arrows",
+     "start": 198.753,
+     "end": 208.566,
+     "cap": "**Arrow:** **Pair to Poor**: every full curly arrow starts on a **lone pair**, **negative charge**, or **bond**, pointing to an electron-poor **δ⁺** or **⁺** atom — NEVER from **+**! Check **net charge** every step!",
+     "who": "mech"
+    },
+    {
+     "id": "classify",
+     "start": 208.816,
+     "end": 228.251,
+     "cap": "**Orbital:** **Nucleophiles** donate an e⁻ pair (**[HL] Lewis bases**: **OH⁻, CN⁻, NH₃, H₂O, X⁻**). **Electrophiles** accept one (**[HL] Lewis acids**: **H⁺, Brδ⁺, NO₂⁺, BF₃, AlCl₃**, metal ions)! **•CH₂CH₃** = radical!",
+     "who": "orbital"
+    },
+    {
+     "id": "nucsub",
+     "start": 228.501,
+     "end": 242.005,
+     "cap": "**Dr Siva:** Core Reaction 1 — **Nucleophilic Substitution**: **R−X + OH⁻(aq) → R−OH + X⁻** (**warm NaOH(aq)/KOH(aq), reflux**). On **CH₃CH₂Br**, **:OH⁻ → Cδ⁺** while **C−Br** breaks onto **Br** → **ethanol + :Br⁻**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "addmech",
+     "start": 242.255,
+     "end": 256.953,
+     "cap": "**Arrow:** Core Reaction 2 — **Electrophilic Addition**: ethene's π cloud induces **Brδ⁺−Brδ⁻** in **Br₂**! The π pair attacks **Brδ⁺**, Br−Br breaks to **:Br⁻**, then **:Br⁻** attacks C⁺ → **1,2-dibromoethane** (**100% atom economy**!).",
+     "who": "mech"
+    },
+    {
+     "id": "alkrxns",
+     "start": 257.203,
+     "end": 274.078,
+     "cap": "**Aaron:** Five SL alkene additions: **Br₂** (dark test); **HBr** (r.t.); **H₂** (**Ni, 150 °C** — margarine); **steam H₂O(g)** (**H₃PO₄, 300 °C, 60–70 atm** → ethanol); and **polymerization** → **poly(ethene)**!",
+     "who": "aaron"
+    },
+    {
+     "id": "condcheck",
+     "start": 274.328,
+     "end": 283.864,
+     "cap": "**Dr Siva:** Flash-check: ALWAYS state conditions! Neutral **H₂O** (a nucleophile) cannot add rapidly to ethene alone — an **acid catalyst (H⁺)** must protonate the π bond first!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "substitution",
+   "title": "R3.4 [HL] SN1 vs SN2 mechanisms",
+   "short": "R3.4 SN1 vs SN2",
+   "card": true,
+   "start": 284.764,
+   "end": 411.859,
+   "lines": [
+    {
+     "id": "mystery",
+     "start": 286.564,
+     "end": 299.748,
+     "cap": "**Delta-G:** **[HL]** Kinetics puzzle! Triple **[OH⁻]** on two **C₄H₉Br** isomers: **1° 1-bromobutane**'s rate **triples**, while **3° 2-bromo-2-methylpropane**'s rate does **NOT change at all**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "sn2mech",
+     "start": 299.998,
+     "end": 315.635,
+     "cap": "**Arrow:** **[HL]** **1° RX** follow **SN2** (**1 concerted step**): **:OH⁻** attacks **180° backside** via a **5-coordinate transition state [HO···C···X]⁻** (brackets, dotted bonds, NOT isolable!). **rate = k[RX][Nu⁻]**!",
+     "who": "mech"
+    },
+    {
+     "id": "sn1mech",
+     "start": 315.885,
+     "end": 334.104,
+     "cap": "**Orbital:** **[HL]** **3° RX** are sterically blocked → **SN1** (**2 steps**): **Step 1 (RDS)** forms a **trigonal planar (120°) sp² R₃C⁺** (three **+I** groups); **Step 2 (fast)** **:OH⁻** attacks! **rate = k[RX]**. **2° RX** = **mixture**!",
+     "who": "orbital"
+    },
+    {
+     "id": "profiles",
+     "start": 334.354,
+     "end": 345.853,
+     "cap": "**Delta-G:** **[HL]** Energy profiles! **SN2** climbs **1 peak** (transition state, no well). **SN1** climbs **2 peaks** (**E_a1 > E_a2**, first = RDS) with an **energy well** holding planar **R₃C⁺**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "stereo",
+     "start": 346.103,
+     "end": 362.231,
+     "cap": "**Orbital:** **[HL]** Stereochemistry! **SN2** flips like an umbrella → **100% Walden inversion**; **SN1** attacks both planar faces → **50:50 racemic mixture**! Chiral drugs: active **(S)-ibuprofen** vs inactive **(R)-ibuprofen**!",
+     "who": "orbital"
+    },
+    {
+     "id": "solvents",
+     "start": 362.481,
+     "end": 377.457,
+     "cap": "**Dr Siva:** **[HL]** Solvents! **SN2** prefers **polar aprotic** (**propanone, DMSO, DMF**) leaving **Nu⁻** unsolvated (**OH⁻** > **H₂O**). **SN1** prefers **polar protic** (**H₂O, ethanol**) stabilizing **R₃C⁺** & **X⁻** (Nu⁻ has NO rate effect)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "leaving",
+     "start": 377.707,
+     "end": 394.688,
+     "cap": "**Delta-G:** **[HL]** Leaving groups (BOTH SN1 & SN2): **R−I > R−Br > R−Cl > R−F**! **Bond enthalpy** rules (**C−I 228** < **C−F 492 kJ mol⁻¹**). Warm **AgNO₃(aq)**/ethanol: **yellow AgI** fastest, **cream AgBr**, **white AgCl** slowest!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "snwork",
+     "start": 394.938,
+     "end": 410.959,
+     "cap": "**Aaron:** **[HL]** Worked check! **(R)-2-bromobutane** in propanone (SN2): **2× [RX]**, **3× [OH⁻]** → **6× rate**, inverting to **(S)-butan-2-ol**! **3° 2-chloro-2-methylpropane** (SN1): **3× [RX]**, **4× [OH⁻]** → **3× rate** only!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "markbenz",
+   "title": "R3.4 [HL] Markovnikov & benzene nitration",
+   "short": "R3.4 Markov & Ar",
+   "card": true,
+   "start": 411.859,
+   "end": 514.47,
+   "lines": [
+    {
+     "id": "markrule",
+     "start": 413.659,
+     "end": 426.459,
+     "cap": "**Dr Siva:** **[HL]** **Propene (CH₃CH=CH₂) + HBr** yields **major 2-bromopropane** and **minor 1-bromopropane**. **Markovnikov's Rule** ('the hydrogen-rich get richer'): **H** bonds to the C=C carbon with **more H atoms**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "carbostab",
+     "start": 426.709,
+     "end": 441.856,
+     "cap": "**Orbital:** **[HL]** Alkyl groups donate e⁻ via the **+I inductive effect**, dispersing positive charge: **3° > 2° > 1° > CH₃⁺**! Protonating propene's C-1 builds the lower-energy **2° carbocation** — the same law driving **SN1**!",
+     "who": "orbital"
+    },
+    {
+     "id": "markwork",
+     "start": 442.106,
+     "end": 456.463,
+     "cap": "**Aaron:** **[HL]** Worked **2-methylbut-2-ene + HCl**: C-2 has **0 H**, C-3 has **1 H**. Adding **H⁺** to C-3 builds a **3° carbocation (CH₃)₂C⁺−CH₂CH₃** over 2° → **Cl⁻** attacks C-2 → major **2-chloro-2-methylbutane**!",
+     "who": "aaron"
+    },
+    {
+     "id": "aromatic",
+     "start": 456.713,
+     "end": 469.535,
+     "cap": "**Delta-G:** **[HL]** **Benzene (C₆H₆)**'s **6 delocalized π electrons** confer **~150 kJ mol⁻¹** resonance stability. Addition would shatter the ring — so benzene reacts by **electrophilic substitution**, restoring aromaticity!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "nitronium",
+     "start": 469.785,
+     "end": 482.35,
+     "cap": "**Dr Siva:** **[HL]** Nitration uses **conc. HNO₃ + conc. H₂SO₄ at 50 °C** to generate **NO₂⁺**: **HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O**. Trap: **H₂SO₄** is the stronger acid, so **HNO₃ acts as a Brønsted–Lowry base**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "benzmech",
+     "start": 482.6,
+     "end": 501.459,
+     "cap": "**Arrow:** **[HL]** **Step 1 (RDS)**: benzene π ring → **NO₂⁺** forms the **arenium ion** (**broken horseshoe** over **5 C**, **+** inside, **open gap facing the sp³ C**!). **Step 2 (fast)**: **C−H σ bond** restores the ring + **H⁺** → **nitrobenzene**!",
+     "who": "mech"
+    },
+    {
+     "id": "benztemp",
+     "start": 501.709,
+     "end": 513.57,
+     "cap": "**Orbital:** **[HL]** Hold temperature at **50 °C** to avoid **1,3-dinitrobenzene**! Benzene → nitrobenzene → phenylamine launches pharmaceuticals, polyurethanes, and vivid **azo dyes**!",
+     "who": "orbital"
+    }
+   ]
+  },
+  {
+   "id": "synthesis",
+   "title": "R3.4 [HL] Organic synthesis & retrosynthesis",
+   "short": "R3.4 Synthesis",
+   "card": true,
+   "start": 514.47,
+   "end": 624.206,
+   "lines": [
+    {
+     "id": "retro",
+     "start": 516.27,
+     "end": 529.475,
+     "cap": "**Dr Siva:** **[HL]** Need **propanone** from **propan-1-ol**? Use **retrosynthesis** (**⇒**) backwards up to 4 steps: **propanone ⇒ propan-2-ol ⇒ propene ⇒ propan-1-ol**! Dehydrate (**conc. H₂SO₄, ~170 °C**), hydrate, oxidize!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hub",
+     "start": 529.725,
+     "end": 542.291,
+     "cap": "**Arrow:** **[HL]** **Alcohols (1°/2°)** form the central hub connecting **alkanes, alkenes, and R−X** above to **aldehydes, ketones, acids, and esters** below! Avoid **alkane + Cl₂/UV** whenever clean **alkene + HX** works!",
+     "who": "mech"
+    },
+    {
+     "id": "oxctrl",
+     "start": 542.541,
+     "end": 558.242,
+     "cap": "**Delta-G:** **[HL]** **1° alcohol + K₂Cr₂O₇/H⁺** (orange → green): **warm & distil** → **aldehyde** (no H-bonds, low bp); **excess oxidant + reflux** → **carboxylic acid**! **2°** refluxes to **ketone**; **3°** resists!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "hydrides",
+     "start": 558.492,
+     "end": 574.961,
+     "cap": "**Dr Siva:** **[HL]** **NaBH₄** (aq. ethanol) reduces **aldehydes & ketones ONLY**! **LiAlH₄** (**dry ether**, then **H⁺(aq)** — explosive in water!) reduces **carboxylic acids** too! (Acid → aldehyde = **LiAlH₄**, then **distil**!)",
+     "who": "dr_siva"
+    },
+    {
+     "id": "esterwork",
+     "start": 575.211,
+     "end": 591.361,
+     "cap": "**Aaron:** **[HL]** Worked 3-step **ethene → ethyl ethanoate** (2 C → 4 C): **1.** steam (**H₃PO₄, 300 °C, 60 atm**) → **ethanol**; **2.** oxidize half (**K₂Cr₂O₇/H⁺, reflux**) → **ethanoic acid**; **3.** **conc. H₂SO₄, reflux** → **ester**!",
+     "who": "aaron"
+    },
+    {
+     "id": "aniline",
+     "start": 591.611,
+     "end": 607.888,
+     "cap": "**Arrow:** **[HL]** Worked 2-step **benzene → phenylamine (C₆H₅NH₂)**: **1.** **conc. HNO₃ + H₂SO₄, 50 °C** → **nitrobenzene**; **2a.** **Sn + conc. HCl, reflux** → **C₆H₅NH₃⁺**; **2b.** MUST add **NaOH(aq)** for free **phenylamine**!",
+     "who": "mech"
+    },
+    {
+     "id": "audit",
+     "start": 608.138,
+     "end": 623.306,
+     "cap": "**Orbital:** **[HL]** **4-Check Synthesis Audit**: state (1) **intermediate**, (2) **reagent**, (3) **condition** (reflux/distil/UV/50 °C), and (4) **work-up** (**H⁺(aq)** after LiAlH₄; **NaOH(aq)** after Sn/HCl) — plus **carbon count**!",
+     "who": "orbital"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 624.206,
+   "end": 701.275,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 626.006,
+     "end": 630.251,
+     "cap": "**Dr Siva:** Four Reactivity 3.3–3.4 memory hooks and six IB examiner traps — protect every SL and HL mark.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hooks",
+     "start": 630.501,
+     "end": 645.051,
+     "cap": "**Aaron:** **I-P-T**: **0→2, 1→1, 2→0**! **Pair to Poor**! **[HL] SN2 (1 step, 2 mols, 1°, Inverts, Aprotic)** vs **SN1 (2 steps, 1 mol, 3°, Racemic, Protic)**! **Markovnikov: Hydrogen-Rich Get Richer**!",
+     "who": "aaron"
+    },
+    {
+     "id": "t1",
+     "start": 645.301,
+     "end": 654.175,
+     "cap": "**Arrow:** Trap 1 [SL]: drawing **full arrows** instead of **fish-hooks** in UV initiation — OR writing **H•** in propagation (ALWAYS **•CH₃ + HCl**)!",
+     "who": "mech"
+    },
+    {
+     "id": "t2",
+     "start": 654.425,
+     "end": 659.993,
+     "cap": "**Dr Siva:** Trap 2 [SL]: starting curly arrows from **+** or **δ⁺** — OR omitting lone pairs (**:OH⁻**) and dipoles (**Cδ⁺−Brδ⁻**) in Paper 2!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t3",
+     "start": 660.243,
+     "end": 671.913,
+     "cap": "**Delta-G:** Trap 3 **[HL]**: claiming **R−F** reacts fastest (**R−I > R−Br > R−Cl > R−F**!) — OR dropping brackets, dotted bonds, or **−** on **[HO···C···X]⁻**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t4",
+     "start": 672.163,
+     "end": 680.035,
+     "cap": "**Orbital:** Trap 4 **[HL]**: drawing the **SN1 carbocation** tetrahedral instead of **trigonal planar (120°)** — planarity explains **50:50 racemic** attack!",
+     "who": "orbital"
+    },
+    {
+     "id": "t5",
+     "start": 680.285,
+     "end": 687.73,
+     "cap": "**Dr Siva:** Trap 5 **[HL]**: calling **HNO₃** the acid (**H₂SO₄** protonates HNO₃ as a **base**!), flipping/closing the arenium **horseshoe**, OR forgetting **50 °C**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t6",
+     "start": 687.98,
+     "end": 700.375,
+     "cap": "**Arrow:** Trap 6 **[HL]**: using **NaBH₄** on acids, writing **LiAlH₄ in water** (**dry ether + H⁺(aq)**!), mixing **distil vs reflux**, OR omitting **NaOH(aq)** after **Sn/HCl**!",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 701.275,
+   "end": 852.111,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 703.075,
+     "end": 707.789,
+     "cap": "**Aaron:** Five rapid R3.3–R3.4 questions! Say each answer out loud before the timer ring closes.",
+     "who": "aaron"
+    },
+    {
+     "id": "q1",
+     "start": 708.039,
+     "end": 716.829,
+     "cap": "**Arrow:** Question 1 [SL]: Write both **propagation steps** for **CH₄ + Cl₂ (UV)** — and name the trace alkane proving **•CH₃** exists.",
+     "who": "mech"
+    },
+    {
+     "id": "a1",
+     "start": 721.079,
+     "end": 730.572,
+     "cap": "**Arrow:** **CH₄ + Cl• → •CH₃ + HCl** (never H•!) and **•CH₃ + Cl₂ → CH₃Cl + Cl•** — plus trace **ethane (C₂H₆)**!",
+     "who": "mech"
+    },
+    {
+     "id": "q2",
+     "start": 730.822,
+     "end": 738.822,
+     "cap": "**Orbital:** Question 2 [SL]: Classify **NH₃**, **NO₂⁺**, and **BF₃** — and state the **bromine water test** in the dark.",
+     "who": "orbital"
+    },
+    {
+     "id": "a2",
+     "start": 743.072,
+     "end": 754.72,
+     "cap": "**Aaron:** **NH₃** = **nucleophile**; **NO₂⁺, BF₃** = **electrophiles**! **Alkene** decolourizes orange **Br₂(aq)** rapidly in dark; **alkane** stays orange-brown!",
+     "who": "aaron"
+    },
+    {
+     "id": "q3",
+     "start": 754.97,
+     "end": 768.005,
+     "cap": "**Delta-G:** Question 3 **[HL]**: In **SN1** hydrolysis of 3° **2-chloro-2-methylpropane**, triple **[RX]** and quadruple **[OH⁻]**: rate factor? And fastest **R−X**?",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a3",
+     "start": 772.255,
+     "end": 778.377,
+     "cap": "**Aaron:** **Factor of 3** (**rate = k[RX]**, zero order in OH⁻)! Fastest is **R−I** (weakest **C−I** bond, **228 kJ mol⁻¹**)!",
+     "who": "aaron"
+    },
+    {
+     "id": "q4",
+     "start": 778.627,
+     "end": 787.118,
+     "cap": "**Dr Siva:** Question 4 **[HL]**: Major product of **2-methylbut-2-ene + HCl**? And reagents, temperature, and electrophile for **benzene nitration**?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a4",
+     "start": 791.368,
+     "end": 801.117,
+     "cap": "**Dr Siva:** **2-chloro-2-methylbutane** (3° carbocation)! Nitration uses **conc. HNO₃ + conc. H₂SO₄ at 50 °C** to form **NO₂⁺**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "q5",
+     "start": 801.367,
+     "end": 812.525,
+     "cap": "**Arrow:** Question 5 **[HL]**: Which reagent and solvent reduce **butanoic acid** to **butan-1-ol**? And what MUST follow **Sn / conc. HCl, reflux** on nitrobenzene?",
+     "who": "mech"
+    },
+    {
+     "id": "a5",
+     "start": 816.775,
+     "end": 827.228,
+     "cap": "**Aaron:** **LiAlH₄ in dry ether**, then **H⁺(aq)**! And **NaOH(aq)** MUST follow **Sn / HCl** to liberate free **phenylamine**!",
+     "who": "aaron"
+    },
+    {
+     "id": "outro",
+     "start": 827.478,
+     "end": 834.539,
+     "cap": "**Dr Siva:** Sharp mechanistic mastery. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "sting1",
+     "start": 834.789,
+     "end": 843.835,
+     "cap": "**Arrow:** Five out of five, Aaron! Every curly arrow flying **Pair to Poor**, zero **H•** radicals, and zero **LiAlH₄** explosions in the sink!",
+     "who": "mech"
+    },
+    {
+     "id": "sting2",
+     "start": 844.085,
+     "end": 850.911,
+     "cap": "**Aaron:** YES! Now I'm taping **dry ether** and **NaOH(aq)** straight onto my Paper 2 exam pencil case!",
+     "who": "aaron"
+    }
+   ]
+  }
+ ],
+ "total": 852.111
+}

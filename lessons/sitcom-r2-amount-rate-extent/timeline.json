@@ -1,0 +1,587 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "T-Rex Controls K",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 69.924,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.896,
+     "cap": "IB Chem Lab C1, Singapore. IB DP Chemistry 2025 enters **Reactivity 2: Stoichiometry, Kinetics & Chemical Equilibrium**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 8.176,
+     "end": 22.256,
+     "cap": "**Aaron:** Mark this, Dr Siva! 10 g N₂ + 10 g H₂ makes 20 g NH₃, a catalyst shifts the Maxwell–Boltzmann curve right, 2NO₂ + F₂ gives rate = k[NO₂]²[F₂], and adding N₂ raises K_c!",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 22.536,
+     "end": 29.299,
+     "cap": "**Dr Siva:** Four Reactivity 2 blunders in one breath, Aaron. Zero out of four — how much, how fast, and how far all collapsed.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 29.579,
+     "end": 38.517,
+     "cap": "**Delta-G:** Lock in **T-Rex Controls K**! **ONLY temperature** changes **K_c** — concentration, pressure, and catalysts leave **K_c** untouched!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mech1",
+     "start": 38.797,
+     "end": 47.757,
+     "cap": "**Arrow:** Equations count **moles**, never grams — nitrogen caps **NH₃** at **12.2 g**! And rate orders come from **experiment**, never coefficients!",
+     "who": "mech"
+    },
+    {
+     "id": "orbital1",
+     "start": 48.037,
+     "end": 56.4,
+     "cap": "**Orbital:** Plus a **catalyst** never moves the Maxwell–Boltzmann curve! It lowers **E_a**, shifting only the vertical **E_a** line **left**!",
+     "who": "orbital"
+    },
+    {
+     "id": "aaron2",
+     "start": 56.68,
+     "end": 63.848,
+     "cap": "**Aaron:** My whole Reactivity 2 sheet just disintegrated — rebuild **R2.1 to R2.3** before the bell!",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 64.128,
+     "end": 68.224,
+     "cap": "**ENTROPY CENTRAL** — Episode 6: T-Rex Controls K.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "stoich",
+   "title": "R2.1 Stoichiometry, yield & titrations",
+   "short": "R2.1 Stoichiometry",
+   "card": true,
+   "start": 69.924,
+   "end": 174.72,
+   "lines": [
+    {
+     "id": "bridge",
+     "start": 71.724,
+     "end": 86.508,
+     "cap": "**Dr Siva:** Balanced equations conserve **atoms** and **charge**; cancel spectator ions for net ionic **H⁺(aq) + OH⁻(aq) → H₂O(l)**. By **Avogadro's Law** (**V ∝ n**), gas volume ratios equal mole ratios — at IB STP (**273 K, 100 kPa**), **V_m = 22.7 dm³ mol⁻¹**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "nh3",
+     "start": 86.788,
+     "end": 97.071,
+     "cap": "**Arrow:** Mix **10.0 g N₂** (**0.357 mol**) and **10.0 g H₂** (**4.95 mol**) in **N₂ + 3H₂ → 2NH₃**: only **3 × 0.357 = 1.07 mol H₂** reacts! **N₂ is limiting**, capping **NH₃** at **0.714 × 17.04 = 12.2 g**, never 20 g!",
+     "who": "mech"
+    },
+    {
+     "id": "iron",
+     "start": 97.351,
+     "end": 110.599,
+     "cap": "**Aaron:** Use **M-D-S** (**Moles → Divide by coeff → Smallest wins**)! For **Fe₂O₃ + 3CO → 2Fe + 3CO₂**, **0.2000/1** vs **0.5002/3 = 0.1667** makes **CO** limiting! Theoretical Fe = **18.62 g**; actual **15.83 g** gives **85.0% yield**!",
+     "who": "aaron"
+    },
+    {
+     "id": "atom",
+     "start": 110.879,
+     "end": 126.495,
+     "cap": "**Orbital:** **% yield** tracks practical losses (equilibrium, side reactions, impurities, transfer); **% atom economy** is **ΣM(desired) / ΣM(reactants) × 100%**! Iron hits **45.8%** and fermentation **51.1%**, while addition hits **100%** — and catalytic ibuprofen jumped **40% → 77%** (**99%** with recovery)!",
+     "who": "orbital"
+    },
+    {
+     "id": "titr",
+     "start": 126.775,
+     "end": 144.801,
+     "cap": "**Dr Siva:** In **titrations**, run a **standard solution** from a burette into a pipette aliquot, average **concordant titres** within **0.10 cm³**, and divide **cm³ ÷ 1000** in **n = cV**! Check: **32.0 cm³ 0.125 M NaOH** neutralises **25.0 cm³ H₂SO₄** (**1:2**) → **0.0800 mol dm⁻³**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "back1",
+     "start": 145.081,
+     "end": 157.433,
+     "cap": "**Delta-G:** Use a **back-titration** for insoluble (**CaCO₃**), slow, or volatile samples! Add **known excess** reagent A, titrate leftover A with B, and subtract first: **n_reacted(A) = n_total(A) − n_excess(A)**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "back2",
+     "start": 157.713,
+     "end": 173.82,
+     "cap": "**Aaron:** **0.600 g** limestone + **50.0 cm³ 0.250 M HCl** (**0.01250 mol**); **22.50 cm³ 0.100 M NaOH** finds **0.002250 mol** excess. Subtract: **0.01025 mol** reacted → ÷2 (**1:2**) = **0.005125 mol** → **0.5130 g** → **85.5% CaCO₃**!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "kinetics",
+   "title": "R2.2 Collision theory & Maxwell–Boltzmann",
+   "short": "R2.2 Kinetics",
+   "card": true,
+   "start": 174.72,
+   "end": 267.42,
+   "lines": [
+    {
+     "id": "rate1",
+     "start": 176.52,
+     "end": 189.043,
+     "cap": "**Dr Siva:** **Rate** is **−Δ[R]/Δt = +Δ[P]/Δt** (**mol dm⁻³ s⁻¹**, always positive) — the **tangent gradient**, steepest at **t = 0**. In **2N₂O₅ → 4NO₂ + O₂**, rates scale **2.00 : 4.00 : 1.00 × 10⁻³ mol dm⁻³ s⁻¹**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "tech",
+     "start": 189.323,
+     "end": 202.592,
+     "cap": "**Arrow:** Match technique: **gas syringe** (**CO₂** dissolves slightly), **mass loss** (dense gas + cotton wool, not **H₂**), **colorimetry** (**Beer–Lambert A ∝ c**), **conductivity** (ions, fixed T), or **clock reaction** (**1/t** under **10%**).",
+     "who": "mech"
+    },
+    {
+     "id": "curve",
+     "start": 202.872,
+     "end": 214.819,
+     "cap": "**Aaron:** Curve check! Excess **Mg** with **50 cm³ 1.00 M HCl** vs **25 cm³ 2.00 M HCl**: BOTH hold **0.0500 mol HCl**, hitting the **same H₂ plateau** — but **2.00 M** rises **steeper** and finishes sooner!",
+     "who": "aaron"
+    },
+    {
+     "id": "coll",
+     "start": 215.099,
+     "end": 229.776,
+     "cap": "**Orbital:** Lock in **F-E-O**! Effective collisions need **E ≥ E_a** AND correct **steric orientation**. Higher concentration, pressure, or surface area raises the **frequency of successful collisions** — always write **frequency**!",
+     "who": "orbital"
+    },
+    {
+     "id": "tjump",
+     "start": 230.056,
+     "end": 242.152,
+     "cap": "**Delta-G:** Heating **300 K → 310 K** raises average **E_k** by just **3.3%** and speed by **1.6%**, yet rate **doubles** — because the exponential tail past **E_a** explodes!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mb1",
+     "start": 242.432,
+     "end": 254.784,
+     "cap": "**Dr Siva:** Four **Maxwell–Boltzmann** marks: starts at **(0, 0)**, peak at **E_mp** (mean right), asymptotic tail (never touches x-axis), constant **area**. Higher **T₂ > T₁** shifts the peak **lower and right**, swelling area past **E_a**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "mb2",
+     "start": 255.064,
+     "end": 266.52,
+     "cap": "**Orbital:** A **catalyst** leaves the curve **unchanged** and never alters **ΔH** — it offers a **lower-E_a pathway**, shifting the vertical **E_a** line **left**! Think **Pt/Pd/Rh catalytic converters** and **enzymes** (**40–100 kJ mol⁻¹** lower, **>10⁶×** faster)!",
+     "who": "orbital"
+    }
+   ]
+  },
+  {
+   "id": "ratelaws",
+   "title": "R2.2 Rate equations & mechanisms",
+   "short": "R2.2 Rate Laws (HL)",
+   "card": true,
+   "start": 267.42,
+   "end": 350.179,
+   "lines": [
+    {
+     "id": "law1",
+     "start": 269.22,
+     "end": 280.036,
+     "cap": "**Dr Siva:** **[HL]** **rate = k[A]^m[B]^n** has overall order **p = m + n**. Exponents **m, n** come strictly from **experiment** — NEVER balanced coefficients! And **k** changes ONLY with **temperature** or a **catalyst**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "kunit",
+     "start": 280.316,
+     "end": 293.5,
+     "cap": "**Delta-G:** **[HL]** Units of **k** follow **mol^(1−p) dm^(3p−3) s⁻¹**: 0th **mol dm⁻³ s⁻¹**; 1st **s⁻¹**; 2nd **dm³ mol⁻¹ s⁻¹**; 3rd **dm⁶ mol⁻² s⁻¹**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "graphs",
+     "start": 293.78,
+     "end": 304.361,
+     "cap": "**Orbital:** **[HL]** Order graphs: **0th** gives straight downward **[A] vs t** and flat **rate vs [A]**; **1st** gives **constant half-life t₁/₂ = ln 2 / k** and linear **rate**; **2nd** gives doubling **t₁/₂** and a parabola!",
+     "who": "orbital"
+    },
+    {
+     "id": "table",
+     "start": 304.641,
+     "end": 315.393,
+     "cap": "**Aaron:** **[HL]** **2NO + O₂ → 2NO₂** at 298 K: doubling **[NO]** quadruples rate (**2nd**); doubling **[O₂]** doubles rate (**1st**) → **rate = k[NO]²[O₂]**! Trial 1: **k = 7.1×10⁻⁶ / (0.010² × 0.010) = 7.1 dm⁶ mol⁻² s⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "mech1",
+     "start": 315.673,
+     "end": 327.3,
+     "cap": "**Arrow:** **[HL]** Mechanisms are **elementary steps** (uni-, bi-, rare termolecular). An **intermediate** is made then consumed (NEVER in rate law); a **catalyst** is consumed then regenerated (CAN appear in rate law)!",
+     "who": "mech"
+    },
+    {
+     "id": "rds1",
+     "start": 327.58,
+     "end": 338.439,
+     "cap": "**Arrow:** **[HL]** Case 1 (Slow Step 1 = **RDS**): in **2NO₂ + F₂ → 2NO₂F**, slow **NO₂ + F₂ → NO₂F + F•** sets **rate = k[NO₂][F₂]**. The second **NO₂** reacts after the bottleneck!",
+     "who": "mech"
+    },
+    {
+     "id": "rds2",
+     "start": 338.719,
+     "end": 349.279,
+     "cap": "**Dr Siva:** **[HL]** Case 2 (Fast pre-equilibrium + Slow Step 2): **2NO ⇌ N₂O₂** gives **[N₂O₂] = K₁[NO]²**. Substitute into slow **N₂O₂ + O₂ → 2NO₂**: **rate = k₂K₁[NO]²[O₂] = k[NO]²[O₂]** — no 3-body collision!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "arrhenius",
+   "title": "R2.2 The Arrhenius equation",
+   "short": "R2.2 Arrhenius (HL)",
+   "card": true,
+   "start": 350.179,
+   "end": 433.873,
+   "lines": [
+    {
+     "id": "exp1",
+     "start": 351.979,
+     "end": 367.829,
+     "cap": "**Delta-G:** **[HL]** **k = A e^(−E_a / RT)** links **k** to **T** in **Kelvin**! **A** is the **pre-exponential factor** (frequency × orientation, same units as **k**); **R = 8.31 J K⁻¹ mol⁻¹**, **E_a** in **J mol⁻¹**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "lin1",
+     "start": 368.109,
+     "end": 380.632,
+     "cap": "**Dr Siva:** **[HL]** Take natural logs for **y = mx + c**: **ln k = −(E_a / R)(1/T) + ln A**! Plotting **ln k** against **1/T (K⁻¹)** gives a straight downward line.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "plot",
+     "start": 380.912,
+     "end": 396.784,
+     "cap": "**Orbital:** **[HL]** Off the graph: **gradient = −E_a / R** (**E_a = −R × gradient**) and **y-intercept = ln A**! A catalyst gives a **gentler slope**. Gradient **−6500 K** → **E_a = 6500 × 8.31 = 54.0 kJ mol⁻¹**!",
+     "who": "orbital"
+    },
+    {
+     "id": "twoT",
+     "start": 397.064,
+     "end": 407.24,
+     "cap": "**Arrow:** **[HL]** Two temperatures cancel **A**: **ln(k₂ / k₁) = (E_a / R)(1/T₁ − 1/T₂)**! Check **T₂ > T₁** pairs with **k₂ > k₁** so both sides stay positive.",
+     "who": "mech"
+    },
+    {
+     "id": "calc",
+     "start": 407.52,
+     "end": 422.901,
+     "cap": "**Aaron:** **[HL]** **k₁ = 1.20×10⁻³** (**300 K**), **k₂ = 9.60×10⁻³ s⁻¹** (**330 K**): **ln(8) = 2.0794**; **1/300 − 1/330 = 3.0303×10⁻⁴ K⁻¹** → **E_a = 57,025 J = 57.0 kJ mol⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "check",
+     "start": 423.181,
+     "end": 432.973,
+     "cap": "**Dr Siva:** **[HL]** Sanity check: covalent **E_a** sits between **30 and 250 kJ mol⁻¹**! Getting **0.057 kJ mol⁻¹** screams you missed **÷ 1000** or inverted **1/T**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "equilib",
+   "title": "R2.3 Equilibrium & Le Chatelier",
+   "short": "R2.3 Equilibrium",
+   "card": true,
+   "start": 433.873,
+   "end": 522.669,
+   "lines": [
+    {
+     "id": "dyn1",
+     "start": 435.673,
+     "end": 444.015,
+     "cap": "**Dr Siva:** In a **closed system**, **dynamic equilibrium** means forward and reverse **rates are equal** while macroscopic concentrations stay **constant** — NOT necessarily equal!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "kc1",
+     "start": 444.295,
+     "end": 459.057,
+     "cap": "**Delta-G:** **K_c = ([C]^c [D]^d) / ([A]^a [B]^b)** — omit pure **(s)** and **(l)**! **K_c ≫ 1** favours products; **K_c ≪ 1** favours reactants. Reverse ⇒ **1/K_c**; ×n ⇒ **(K_c)^n**; add ⇒ **K₁ × K₂**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "lechat",
+     "start": 459.337,
+     "end": 472.031,
+     "cap": "**Arrow:** **Le Chatelier's Principle**: disturbed equilibrium shifts to **partially oppose** the change! Injecting **N₂** into **N₂ + 3H₂ ⇌ 2NH₃** spikes **[N₂]** at **t₁**, shifting right (**−x, −3x, +2x**) to the **same K_c**!",
+     "who": "mech"
+    },
+    {
+     "id": "press",
+     "start": 472.311,
+     "end": 482.273,
+     "cap": "**Orbital:** Higher **pressure** (smaller V) shifts to **fewer moles of gas** — count ONLY **(g)**! An **inert gas** at fixed volume causes **no shift**, and pressure NEVER changes **K_c**.",
+     "who": "orbital"
+    },
+    {
+     "id": "trex",
+     "start": 482.553,
+     "end": 496.868,
+     "cap": "**Delta-G:** Cue **T-Rex Controls K**! Higher **T** shifts **endothermic** (lowers **K_c** if exo, raises **K_c** if endo) — **ONLY temperature changes K_c!** A **catalyst** speeds both rates **equally**: faster equilibrium, **no shift**, **same K_c**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "haber",
+     "start": 497.148,
+     "end": 512.188,
+     "cap": "**Aaron:** **Haber–Bosch** (**N₂ + 3H₂ ⇌ 2NH₃**, **ΔH⊖ = −92 kJ mol⁻¹**) balances yield vs rate! Low T boosts **K_c** but the **N≡N** triple bond stalls kinetics — so plants run **450 °C, 20 MPa**, **Fe catalyst**, liquefy **NH₃**, and recycle gases!",
+     "who": "aaron"
+    },
+    {
+     "id": "hb",
+     "start": 512.468,
+     "end": 521.769,
+     "cap": "**Dr Siva:** Even blood obeys Le Chatelier: **Hb + 4O₂ ⇌ Hb(O₂)₄**! High **O₂** in lung alveoli shifts **right** to load oxygen; low **O₂** in respiring muscle shifts **left** to release it!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "icegibbs",
+   "title": "R2.3 Q, ICE tables & ΔG⊖ = −RT ln K",
+   "short": "R2.3 ICE & ΔG (HL)",
+   "card": true,
+   "start": 522.669,
+   "end": 605.553,
+   "lines": [
+    {
+     "id": "qvs",
+     "start": 524.469,
+     "end": 535.52,
+     "cap": "**Arrow:** **[HL]** **Reaction quotient Q** uses the **K_c** formula at any instant. **Alphabetical Pac-Man**: **Q < K_c** shifts **right**; **Q = K_c** equilibrium; **Q > K_c** shifts **left**!",
+     "who": "mech"
+    },
+    {
+     "id": "ice1",
+     "start": 535.8,
+     "end": 546.637,
+     "cap": "**Dr Siva:** **[HL]** Build an **ICE table** (**I**nitial, **C**hange in **x**, **E**quilibrium) — ALWAYS divide **c = n / V** when **V ≠ 1.00 dm³**! Below **K_c < 10⁻⁴**, test small-x (**x / c₀ < 5%**).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "ice2",
+     "start": 546.917,
+     "end": 562.811,
+     "cap": "**Aaron:** **[HL]** **H₂ + I₂ ⇌ 2HI** (**700 K, K_c = 49.0**): **0.400 mol** each in **2.00 dm³** → **0.200 M**! **49.0 = (2x)² / (0.200 − x)²** → √: **7.00 = 2x / (0.200 − x)** → **9x = 1.40** → **x = 0.1556** → **[HI]_eq = 0.311 mol dm⁻³**!",
+     "who": "aaron"
+    },
+    {
+     "id": "gibbs1",
+     "start": 563.091,
+     "end": 576.787,
+     "cap": "**Delta-G:** **[HL]** Bridge thermodynamics and equilibrium: **ΔG⊖ = −RT ln K**! Use **R = 8.31 J K⁻¹ mol⁻¹**, **T** in **Kelvin**, and multiply **ΔG⊖** (**kJ**) by **1000** into **J mol⁻¹**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "signs",
+     "start": 577.067,
+     "end": 589.611,
+     "cap": "**Orbital:** **[HL]** **ΔG⊖ < 0 ⇔ K > 1** (products); **ΔG⊖ = 0 ⇔ K = 1**; **ΔG⊖ > 0 ⇔ 0 < K < 1** (reactants)! At equilibrium, instantaneous **ΔG = 0**, while standard **ΔG⊖** sets **K**!",
+     "who": "orbital"
+    },
+    {
+     "id": "gibbs2",
+     "start": 589.891,
+     "end": 604.653,
+     "cap": "**Delta-G:** **[HL]** At **298 K**, **ΔG⊖ = −16.5 kJ mol⁻¹ = −16,500 J mol⁻¹**: **ln K = 16,500 / (8.31 × 298) = 6.663** → **K = e^(6.663) = 783**! Negative **ΔG⊖**, **K > 1** — verified!",
+     "who": "enthalpy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 605.553,
+   "end": 684.389,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 607.353,
+     "end": 614.159,
+     "cap": "**Dr Siva:** Four Reactivity 2 memory hooks and six IB examiner traps — protect every SL and HL mark.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hooks",
+     "start": 614.439,
+     "end": 627.708,
+     "cap": "**Aaron:** **M-D-S** (Moles, Divide, Smallest)! **F-E-O** (Frequency, Energy ≥ E_a, Orientation)! **T-Rex Controls K** (ONLY T changes K_c)! And **Alphabetical Pac-Man** (**Q < K → right**, **Q > K → left**)!",
+     "who": "aaron"
+    },
+    {
+     "id": "t1",
+     "start": 627.988,
+     "end": 635.497,
+     "cap": "**Dr Siva:** Trap 1 [SL]: comparing raw grams instead of **n / coeff**, forgetting **cm³ ÷ 1000**, or averaging non-concordant titres (**> 0.10 cm³** apart)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t2",
+     "start": 635.777,
+     "end": 645.612,
+     "cap": "**Orbital:** Trap 2 [SL]: omitting **frequency of successful collisions**, or drawing a hotter Maxwell–Boltzmann peak taller, touching the x-axis, or shifted by a catalyst!",
+     "who": "orbital"
+    },
+    {
+     "id": "t3",
+     "start": 645.892,
+     "end": 654.169,
+     "cap": "**Arrow:** Trap 3 **[HL]**: reading orders from balanced equations, saying concentration changes **k**, or leaving an **intermediate** in a rate law!",
+     "who": "mech"
+    },
+    {
+     "id": "t4",
+     "start": 654.449,
+     "end": 663.516,
+     "cap": "**Delta-G:** Trap 4 **[HL]**: using **°C** instead of **Kelvin** in Arrhenius, or mixing **J** and **kJ** for **E_a** with **R = 8.31**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t5",
+     "start": 663.796,
+     "end": 672.564,
+     "cap": "**Delta-G:** Trap 5 [SL]: saying concentrations are **equal** at equilibrium (they're **constant**!), or claiming pressure or a catalyst changes **K_c** or yield!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t6",
+     "start": 672.844,
+     "end": 683.489,
+     "cap": "**Dr Siva:** Trap 6 **[HL]**: plugging **moles** instead of **c = n/V** into ICE **K_c**, or forgetting **× 1000** (**kJ → J**) in **ΔG⊖ = −RT ln K**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 684.389,
+   "end": 819.723,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 686.189,
+     "end": 692.355,
+     "cap": "**Aaron:** Five rapid Reactivity 2 questions! Say each answer out loud before the timer ring closes.",
+     "who": "aaron"
+    },
+    {
+     "id": "q1",
+     "start": 692.635,
+     "end": 699.035,
+     "cap": "**Dr Siva:** Question 1 [SL]: Why does ethene hydration (**CH₂=CH₂ + H₂O → CH₃CH₂OH**) have **100% atom economy** even at **80% yield**?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a1",
+     "start": 703.315,
+     "end": 712.445,
+     "cap": "**Aaron:** It's an **addition reaction** making one product (**zero co-products** = 100% atom economy); **80% yield** tracks practical losses separately!",
+     "who": "aaron"
+    },
+    {
+     "id": "q2",
+     "start": 712.725,
+     "end": 718.4,
+     "cap": "**Orbital:** Question 2 [SL]: How does a **catalyst** change a **Maxwell–Boltzmann** curve, **ΔH**, and **K_c**?",
+     "who": "orbital"
+    },
+    {
+     "id": "a2",
+     "start": 722.68,
+     "end": 729.656,
+     "cap": "**Orbital:** Curve **unchanged**; only the vertical **E_a** line shifts **left** — **ΔH** and **K_c** stay identical!",
+     "who": "orbital"
+    },
+    {
+     "id": "q3",
+     "start": 729.936,
+     "end": 737.125,
+     "cap": "**Arrow:** Question 3 **[HL]**: For **rate = k[X][Y]²**, state the **overall order** and **units of k**.",
+     "who": "mech"
+    },
+    {
+     "id": "a3",
+     "start": 741.405,
+     "end": 747.144,
+     "cap": "**Aaron:** Overall order = **1 + 2 = 3** (third order); units of **k** = **dm⁶ mol⁻² s⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "q4",
+     "start": 747.424,
+     "end": 759.563,
+     "cap": "**Delta-G:** Question 4 **[HL]**: An Arrhenius plot (**ln k vs 1/T**) has gradient **−6500 K**. Using **R = 8.31**, find **E_a** in **kJ mol⁻¹**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a4",
+     "start": 763.843,
+     "end": 771.331,
+     "cap": "**Delta-G:** Gradient = **−E_a / R** → **E_a = 6500 × 8.31 = 54,015 J = 54.0 kJ mol⁻¹**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "q5",
+     "start": 771.611,
+     "end": 781.765,
+     "cap": "**Dr Siva:** Question 5 [SL/HL]: For exothermic **N₂ + 3H₂ ⇌ 2NH₃**, raising **T** shifts which way, changes **K_c** how — and **ΔG⊖ < 0** means **K > 1** or **K < 1**?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a5",
+     "start": 786.045,
+     "end": 794.984,
+     "cap": "**Aaron:** Shifts **left (endothermic)**, **K_c decreases** (**T-Rex Controls K**!), and **ΔG⊖ < 0** always means **K > 1**!",
+     "who": "aaron"
+    },
+    {
+     "id": "outro",
+     "start": 795.264,
+     "end": 802.709,
+     "cap": "**Dr Siva:** Sharp quantitative chemistry. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "sting1",
+     "start": 802.989,
+     "end": 810.221,
+     "cap": "**Delta-G:** Five out of five, Aaron! Welcome to the **T-Rex Controls K Club** — not a single catalyst touched **K_c**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "sting2",
+     "start": 810.501,
+     "end": 818.523,
+     "cap": "**Aaron:** YES! I checked **M-D-S**, divided **cm³ by 1000**, and left the **Maxwell–Boltzmann curve** strictly where I found it!",
+     "who": "aaron"
+    }
+   ]
+  }
+ ],
+ "total": 819.723
+}

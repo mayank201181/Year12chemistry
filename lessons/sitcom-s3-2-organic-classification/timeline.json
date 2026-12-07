@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Wrong Side of the Ester",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 59.641,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 5.699,
+     "cap": "IB Chem Lab C1, Singapore. Episode 4 tackles **Structure 3.2: Functional Groups & Organic Analysis**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 5.979,
+     "end": 15.877,
+     "cap": "**Aaron:** Grade this, Dr Siva! **CH₃CH₂COOCH₃** is propyl ethanoate, **(CH₃)₃CNH₂** is tertiary, oxygen subtracts in **IHD**, and **−CH₂−** splits into a triplet!",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 16.157,
+     "end": 20.573,
+     "cap": "**Dr Siva:** Four lethal IB traps in one breath, Aaron. That is zero out of four — put down the model kit.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "mech1",
+     "start": 20.853,
+     "end": 29.792,
+     "cap": "**Arrow:** Slice after **C=O**: **CH₃CH₂C(=O) | O−CH₃** is **methyl propanoate** — alkyl first, alkanoate second! And **(CH₃)₃CNH₂** has **1 C** on N, so it is a **1° primary amine**!",
+     "who": "mech"
+    },
+    {
+     "id": "orbital1",
+     "start": 30.072,
+     "end": 40.184,
+     "cap": "**Orbital:** **IHD** ignores divalent oxygen! And at **HL**, cis does NOT always mean **(Z)**, while mirror-image **enantiomers** smell like caraway versus spearmint!",
+     "who": "orbital"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 40.464,
+     "end": 49.125,
+     "cap": "**Delta-G:** In **HL ¹H NMR**, **n + 1** counts **adjacent** carbons, never the same C — so **−O−CH₂−CH₃** gives a **4.1 ppm quartet** that solves the ester swap!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "aaron2",
+     "start": 49.405,
+     "end": 54.077,
+     "cap": "**Aaron:** My Paper 2 mock is tomorrow! Can we rebuild Structure 3.2 right now?",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 54.357,
+     "end": 57.941,
+     "cap": "**ENTROPY CENTRAL** — Episode 4: Wrong Side of the Ester.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "groups",
+   "title": "S3.2 Homologous series & IUPAC naming",
+   "short": "S3.2 Functional groups",
+   "card": true,
+   "start": 59.641,
+   "end": 169.261,
+   "lines": [
+    {
+     "id": "ethanol",
+     "start": 61.441,
+     "end": 72.684,
+     "cap": "**Dr Siva:** Compare **C₂H₆O** isomers (**46 g mol⁻¹**): **ethanol** (**78 °C**, water-miscible) versus **methoxymethane** (**−24 °C**, gas). Over **100 °C** apart because ethanol's **hydroxyl (−OH)** forms strong **hydrogen bonds**, unlike an ether!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "homolog",
+     "start": 72.964,
+     "end": 88.708,
+     "cap": "**Delta-G:** A **homologous series** shares a **general formula** and **functional group**, stepping by **−CH₂−** (**14.03 g mol⁻¹**). Longer chains raise bp (**LDFs**); **branching lowers bp** (**138 °C** vs **102 °C**); water solubility drops past **C3**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "reps",
+     "start": 88.988,
+     "end": 100.871,
+     "cap": "**Arrow:** Five views of **butan-2-ol**: **empirical** (**C₄H₁₀O**), **molecular**, **condensed** (**CH₃CH(OH)CH₂CH₃**), **full structural**, and **skeletal** (vertices = C, C−H omitted — ALWAYS draw H on **−OH, −NH₂, −CHO**!).",
+     "who": "mech"
+    },
+    {
+     "id": "classes",
+     "start": 101.151,
+     "end": 113.161,
+     "cap": "**Dr Siva:** IB splits **class** from **functional group**! Alkene (**alkenyl**), alkyne (**alkynyl**), halogenoalkane (**halogeno**), alcohol (**hydroxyl**), ether (**alkoxy**), amine (**amino**), amide (**amido**), nitrile (**−C≡N**), and arene (**phenyl**).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "carbonyl",
+     "start": 113.441,
+     "end": 128.012,
+     "cap": "**Orbital:** Four **carbonyl (C=O)** classes: **aldehyde** (terminal **−CHO**, **-al**, C-1), **ketone** (internal **-one**, min C3), **carboxylic acid** (**carboxyl**, **-oic acid**), and **ester** (**R−COO−R'**). Count the carbonyl C — **CH₃CN** is **ethanenitrile** (2 C)!",
+     "who": "orbital"
+    },
+    {
+     "id": "deg",
+     "start": 128.292,
+     "end": 141.241,
+     "cap": "**Arrow:** Watch **1° / 2° / 3°**! **Alcohols and halogenoalkanes** count carbons on the **α-carbon**: **(CH₃)₃COH** is **3° tertiary**. **Amines** count carbons directly on **nitrogen**: **(CH₃)₃CNH₂** has **1 C** on N → **1° primary amine**!",
+     "who": "mech"
+    },
+    {
+     "id": "iupac",
+     "start": 141.521,
+     "end": 154.705,
+     "cap": "**Aaron:** IUPAC order: principal group (**acid > ester > amide > nitrile > aldehyde > ketone > alcohol > amine > alkene**), longest chain (**meth–hex**), lowest locants, alphabetical substituents! **CH₃CH(Br)CH(CH₂CH₃)CH₂CH₃** bends to 5-C **pentane**, locants **2, 3** → **2-bromo-3-ethylpentane**!",
+     "who": "aaron"
+    },
+    {
+     "id": "ester",
+     "start": 154.985,
+     "end": 168.361,
+     "cap": "**Dr Siva:** Slice esters **R−C(=O) | O−R'**: **alkyl** from alcohol first, **alkanoate** from acid (with **C=O**) second! **CH₃CH₂COOCH₃** = **methyl propanoate**; **CH₃COOCH₂CH₂CH₃** = **propyl ethanoate**; **CH₃CH₂COOCH(CH₃)₂** = **propan-2-yl propanoate** (banana & pineapple aromas!).",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "isomers",
+   "title": "S3.2 Structural & stereoisomerism [HL]",
+   "short": "S3.2 Isomers (HL)",
+   "card": true,
+   "start": 169.261,
+   "end": 283.02,
+   "lines": [
+    {
+     "id": "struct",
+     "start": 171.061,
+     "end": 185.099,
+     "cap": "**Dr Siva:** **Structural isomers** [SL/HL] share a molecular formula with **different connectivity**: **chain** (butane vs 2-methylpropane), **position** (propan-1-ol vs propan-2-ol), and **functional pairs**: **alcohol ↔ ether**, **aldehyde ↔ ketone**, **acid ↔ ester**, **alkene ↔ cycloalkane**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "config",
+     "start": 185.379,
+     "end": 198.904,
+     "cap": "**Orbital:** **[HL]** **Configurational stereoisomers** share connectivity yet differ in **3D space** and cannot interconvert without breaking a bond. **E/Z** requires (1) **restricted rotation** (**C=C π bond**, ~260 kJ mol⁻¹, or a **ring**) AND (2) **two different groups on EACH carbon**!",
+     "who": "orbital"
+    },
+    {
+     "id": "cip",
+     "start": 199.184,
+     "end": 212.56,
+     "cap": "**Arrow:** **[HL]** **CIP** rules rank each C=C carbon's two groups by **atomic number (Z)** of the **directly bonded atom** (**I > Br > Cl > S > F > O > N > C > H**) — NOT molar mass! **−OH (O = 8)** beats propyl **(C = 6)**! Same side = **(Z)** (zusammen); opposite = **(E)** (entgegen). Cis ≠ **(Z)**!",
+     "who": "mech"
+    },
+    {
+     "id": "cipwork",
+     "start": 212.84,
+     "end": 225.427,
+     "cap": "**Aaron:** **[HL]** Tie-breaker on **HOCH₂(CH₃)C=C(Cl)CH₂CH₃** (**−CH₂OH** and **−Cl** same side)! Left C ties on C (6), so step outward: **−CH₂OH** is **(O, H, H)**, beating **−CH₃** **(H, H, H)** (double bonds count twice: **−CHO** = **(O, O, H)**). Right C: **−Cl (17) > C (6)** → **(Z)**!",
+     "who": "aaron"
+    },
+    {
+     "id": "chiral",
+     "start": 225.707,
+     "end": 239.829,
+     "cap": "**Orbital:** **[HL]** A **chiral carbon (C∗)** is an **sp³** carbon with **four different groups** — cross out −CH₃, −CH₂−, and sp² carbons! **(+)-Carvone** (caraway) and **(−)-carvone** (spearmint) are **non-superimposable mirror images** (**enantiomers**) fitting chiral nose receptors differently!",
+     "who": "orbital"
+    },
+    {
+     "id": "chiralwork",
+     "start": 240.109,
+     "end": 252.76,
+     "cap": "**Dr Siva:** **[HL]** In **C₄H₉Cl**, only **2-chlorobutane** (**CH₃−C∗H(Cl)−CH₂CH₃**) has four distinct groups (**−H, −Cl, −CH₃, −CH₂CH₃**), like **butan-2-ol**. Max stereoisomers = **2^(n+m)**: **pent-3-en-2-ol** has **2 × 2 = 4** (symmetric meso-2,3-dichlorobutane has only 3)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "enprop",
+     "start": 253.04,
+     "end": 271.152,
+     "cap": "**Delta-G:** **[HL]** **Enantiomers** share **identical physical properties** (same bp, mp, solubility, IR, NMR — NO distillation!) and achiral reactions, yet rotate **plane-polarized light** equally in opposite directions (**+/−**) and differ with **chiral** receptors (**thalidomide**). A **50:50 racemic mixture** is **optically inactive**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "diast",
+     "start": 271.432,
+     "end": 282.12,
+     "cap": "**Dr Siva:** **[HL]** **Diastereomers** are stereoisomers that are **NOT mirror images** (including **E/Z** and partial multi-chiral inversions). Unlike enantiomers, **diastereomers have DIFFERENT physical properties**, so distillation or recrystallization CAN separate them!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "ihdms",
+   "title": "S3.2 IHD & mass spectrometry [HL]",
+   "short": "S3.2 IHD & MS",
+   "card": true,
+   "start": 283.02,
+   "end": 376.36,
+   "lines": [
+    {
+     "id": "ihddef",
+     "start": 284.82,
+     "end": 297.812,
+     "cap": "**Delta-G:** Every ring or π bond removes **2 H** from **CₙH₂ₙ₊₂**. **IHD = (2C + 2 + N − H − X) / 2** counts **rings + π bonds**! **O is invisible, N adds, X subtracts** — divalent **O/S** does not change H count, halogen **X** replaces 1 H, and trivalent **N** adds 1 H!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "ihdtab",
+     "start": 298.092,
+     "end": 309.463,
+     "cap": "**Aaron:** Contributions: **ring = +1**, **double bond = +1**, **triple bond = +2**, **benzene ring (C₆H₆) = +4** (1 ring + 3 π bonds). Check **paracetamol (C₈H₉NO₂)**: **IHD = (2×8 + 2 + 1 − 9) / 2 = 5** (benzene 4 + amide C=O 1; O ignored!)",
+     "who": "aaron"
+    },
+    {
+     "id": "msmech",
+     "start": 309.743,
+     "end": 323.759,
+     "cap": "**Dr Siva:** **[HL]** In **Mass Spectrometry (MS)**, **M(g) + e⁻ → M⁺•(g) + 2e⁻**. The **molecular ion peak (M⁺)** gives **M_r** (ignore tiny **M+1** from 1.1% ¹³C). **M⁺•** breaks into a **positively charged fragment ion** (detected) + neutral **radical** (undetected); tallest 100% peak = **base peak**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "msfrags",
+     "start": 324.039,
+     "end": 338.289,
+     "cap": "**Arrow:** **[HL]** Key **m/z** clues: loss **15** (CH₃•), **17** (OH•), **18** (H₂O), **28** (CO/C₂H₄), **29** (C₂H₅•/CHO•), **31** (CH₃O•); peaks **43** (**CH₃CO⁺/C₃H₇⁺**), **45** (**COOH⁺/C₂H₅O⁺**), **57** (**C₂H₅CO⁺/C₄H₉⁺**), **77** (**C₆H₅⁺** phenyl) — powers Olympic **GC–MS**!",
+     "who": "mech"
+    },
+    {
+     "id": "mswork1",
+     "start": 338.569,
+     "end": 352.5,
+     "cap": "**Delta-G:** **[HL]** Split **butanone** and **butanal** (both **M⁺ = 72**, IR **1720 cm⁻¹**)! In **butanone** (**CH₃COCH₂CH₃**), carbonyl cleavage gives prominent **m/z = 57** (**C₂H₅CO⁺**, **72 − 15**) AND base peak **m/z = 43** (**CH₃CO⁺**, **72 − 29**)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mswork2",
+     "start": 352.78,
+     "end": 366.241,
+     "cap": "**Orbital:** **[HL]** **Butanal** (**CH₃CH₂CH₂CHO**) gives **43** (**C₃H₇⁺**), **29** (**CHO⁺**), and strong **44** (**M − 28**, McLafferty), without favoured **57**! Bonus halogen clue: **³⁵Cl : ³⁷Cl = 3 : 1** (**50, 52**); **⁷⁹Br : ⁸¹Br = 1 : 1** (**94, 96**)!",
+     "who": "orbital"
+    },
+    {
+     "id": "mscharge",
+     "start": 366.521,
+     "end": 375.46,
+     "cap": "**Aaron:** **[HL]** Paper 2 rule: subtract **m/z** from **M⁺** to catch neutral losses, AND NEVER drop the **+** sign on fragment ions — write **CH₃CO⁺**, NEVER bare CH₃CO!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "irspec",
+   "title": "S3.2 Infrared spectroscopy [HL]",
+   "short": "S3.2 IR Spec (HL)",
+   "card": true,
+   "start": 376.36,
+   "end": 466.113,
+   "lines": [
+    {
+     "id": "irrule",
+     "start": 378.16,
+     "end": 395.76,
+     "cap": "**Orbital:** **[HL]** **IR radiation (400–4000 cm⁻¹)** excites **bond stretching and bending** — stronger bonds and lighter atoms absorb higher. **Selection rule**: vibration must cause a **change in dipole moment**! **N₂, O₂, H₂** are IR-inactive, while **CO₂, H₂O, CH₄** drive the greenhouse effect!",
+     "who": "orbital"
+    },
+    {
+     "id": "iroh",
+     "start": 396.04,
+     "end": 409.139,
+     "cap": "**Dr Siva:** **[HL]** Transmittance dips **downward**! **Alcohol O−H**: strong **broad** U-shape at **3200–3600 cm⁻¹** (H-bonding). **Carboxylic acid O−H**: **very broad** ragged trough at **2500–3000 cm⁻¹**, overlapping **C−H** (**2850–3090 cm⁻¹**)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "irco",
+     "start": 409.419,
+     "end": 421.749,
+     "cap": "**Arrow:** **[HL]** Hunt **C=O** (**aldehydes, ketones, acids, esters**): **very strong, sharp** spike at **1700–1750 cm⁻¹**! Also spot narrower **N−H** (**3300–3500**), triple bonds **C≡C / C≡N** (**2100–2260**), and **C=C** (**1620–1680 cm⁻¹**).",
+     "who": "mech"
+    },
+    {
+     "id": "irfp",
+     "start": 422.029,
+     "end": 438.179,
+     "cap": "**Delta-G:** **[HL]** Below **1500 cm⁻¹** sits the unique **fingerprint region**, matched to a library. Always cite **presence AND absence** — sharp **C=O** with NO broad **O−H** rules out acids! (Police IR breathalysers track ethanol's **C−H ~2950** and **C−O ~1050 cm⁻¹**.)",
+     "who": "enthalpy"
+    },
+    {
+     "id": "compx1",
+     "start": 438.459,
+     "end": 451.024,
+     "cap": "**Aaron:** **[HL]** Compound **X** (**C₃H₆O₂**)! **IHD = (2×3 + 2 − 6) / 2 = 1**. IR shows sharp **1740 cm⁻¹ (C=O)** and **1240 cm⁻¹ (C−O)**, with **NO broad peak above 2500 cm⁻¹** — ruling out propanoic acid → **X MUST be an ester**!",
+     "who": "aaron"
+    },
+    {
+     "id": "compx2",
+     "start": 451.304,
+     "end": 465.213,
+     "cap": "**Dr Siva:** **[HL]** Two **C₃H₆O₂** esters: **methyl ethanoate** vs **ethyl methanoate**. MS shows **M⁺ = 74**, **59** (loss **15**, CH₃•), and **43** = **CH₃CO⁺** (loss **31**, CH₃O•)! Ethyl methanoate gives **45** and **29**, not 43 → **X = methyl ethanoate**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "nmr",
+   "title": "S3.2 ¹H NMR & combined elucidation [HL]",
+   "short": "S3.2 ¹H NMR (HL)",
+   "card": true,
+   "start": 466.113,
+   "end": 578.507,
+   "lines": [
+    {
+     "id": "tms",
+     "start": 467.913,
+     "end": 482.228,
+     "cap": "**Dr Siva:** **[HL]** **¹H NMR** uses **radio waves** in a magnetic field **B₀** (same physics as hospital **MRI**!). **TMS (Si(CH₃)₄)** sets **δ = 0.0 ppm**: **12 equivalent H** give one sharp peak, low-χ silicon is **strongly shielded** (far right), **inert**, and **volatile (bp 27 °C)**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "pillars",
+     "start": 482.508,
+     "end": 495.671,
+     "cap": "**Orbital:** **[HL]** Four pillars: **signal count** (check symmetry!), **integration** (relative H ratio), **chemical shift δ**, and **n + 1 splitting**! Environments: **propanone** = **1**, **ethoxyethane** = **2**, **ethanol** = **3**, **butanone** = **3**!",
+     "who": "orbital"
+    },
+    {
+     "id": "shift",
+     "start": 495.951,
+     "end": 509.455,
+     "cap": "**Arrow:** **[HL]** **D-D-L: Deshielded → Downfield → Left (higher δ)**! Key shifts: **R−CH₃ (0.9–1.0)**, **−COCHₙ (2.0–2.7)**, **R−O−CHₙ (3.3–3.7)**, ester **−COO−CH₂− (3.7–4.8)**, **Ar−H (6.9–9.0)**, **−CHO (9.4–10.0)**, **−COOH (9.0–13.0)**, variable **−OH (1.0–6.0)**!",
+     "who": "mech"
+    },
+    {
+     "id": "split",
+     "start": 509.735,
+     "end": 526.204,
+     "cap": "**Delta-G:** **[HL]** **n + 1 rule**: **n** non-equivalent protons on **adjacent carbons** split a signal into **n + 1** sub-peaks in **Pascal's triangle** ratios (**singlet, doublet, triplet, quartet, septet**)! Equivalent H NEVER split (**ClCH₂−CH₂Cl** = 1 singlet), and **−OH/−NH** stay broad **singlets**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "motifs",
+     "start": 526.484,
+     "end": 540.201,
+     "cap": "**Aaron:** **[HL]** Two golden motifs! **Ethyl (−CH₂CH₃)** = **3H triplet + 2H quartet**; **isopropyl (−CH(CH₃)₂)** = **6H doublet + 1H septet**! In **C₃H₈O**, **propan-2-ol** gives **3 signals**: **6H doublet (1.2)**, **1H septet (4.0)**, **1H broad −OH singlet (2.4 ppm)**!",
+     "who": "aaron"
+    },
+    {
+     "id": "compy1",
+     "start": 540.481,
+     "end": 551.127,
+     "cap": "**Dr Siva:** **[HL]** Full 5-step solve on **Compound Y**: empirical **C₂H₄O** (mass **44**) + **M⁺ = 88** → **88 / 44 = 2** → **C₄H₈O₂**. **IHD = 1**. IR **1740 cm⁻¹ (C=O)** + NO broad **O−H** → **ester**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "compy2",
+     "start": 551.407,
+     "end": 566.297,
+     "cap": "**Delta-G:** **[HL]** **Y's ¹H NMR** (**2 : 3 : 3**, 8 H): **2H quartet at 4.1 ppm** (**−O−CH₂−**) + **3H triplet at 1.25 ppm** proves **−O−CH₂CH₃**! The **3H singlet at 2.0 ppm** sits on **C=O** (**CH₃−CO−**). MS **m/z = 43** (**CH₃CO⁺**, loss **45**) confirms **ethyl ethanoate**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "esterswap",
+     "start": 566.577,
+     "end": 577.607,
+     "cap": "**Arrow:** **[HL]** Solve the ester swap in three seconds! **Ethyl ethanoate** puts the **2H quartet** at **4.1 ppm** and **3H singlet** at **2.0 ppm**. **Methyl propanoate** SWAPS them: **3H singlet (−O−CH₃)** at **3.7 ppm** and **2H quartet (−CH₂CO−)** at **2.3 ppm**!",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 578.507,
+   "end": 657.215,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 580.307,
+     "end": 584.808,
+     "cap": "**Dr Siva:** Four Structure 3.2 memory hooks and six IB examiner traps — protect every SL and HL mark.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hooks",
+     "start": 585.088,
+     "end": 596.075,
+     "cap": "**Aaron:** **Alkyl from Alcohol First, Alkanoate from Acid Second**! **O is invisible, N adds, X subtracts**! **Z = Zame Zide · E = Enemies**! And **D-D-L: Deshielded → Downfield → Left**!",
+     "who": "aaron"
+    },
+    {
+     "id": "t1",
+     "start": 596.355,
+     "end": 606.275,
+     "cap": "**Arrow:** Trap 1 [SL]: writing **class** ('alcohol') instead of **functional group** ('hydroxyl'), skipping the carbonyl C (**CH₃CN** = ethanenitrile), or dropping H on **−OH/−NH₂** in skeletal formulas!",
+     "who": "mech"
+    },
+    {
+     "id": "t2",
+     "start": 606.555,
+     "end": 615.173,
+     "cap": "**Dr Siva:** Trap 2 [SL]: calling **(CH₃)₃CNH₂** tertiary (1 C on **N** → **1° amine**!) OR reversing esters (**CH₃CH₂COOCH₃** = **methyl propanoate**, never propyl ethanoate)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t3",
+     "start": 615.453,
+     "end": 625.224,
+     "cap": "**Orbital:** Trap 3 [HL]: ranking CIP by **molar mass** instead of **atomic number Z** (**−OH** beats propyl!), assuming cis = **(Z)**, or distilling enantiomers!",
+     "who": "orbital"
+    },
+    {
+     "id": "t4",
+     "start": 625.504,
+     "end": 634.848,
+     "cap": "**Delta-G:** Trap 4 [SL/HL]: subtracting **O** in **IHD** (oxygen is excluded!), OR dropping the **+** charge on MS fragment ions (write **CH₃CO⁺**, NEVER CH₃CO)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t5",
+     "start": 635.128,
+     "end": 644.408,
+     "cap": "**Dr Siva:** Trap 5 [HL]: calling **1720 + 2950 cm⁻¹** an acid without the **very broad 2500–3000 cm⁻¹ O−H trough** — always cite **wavenumber + bond** AND **absent** peaks!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t6",
+     "start": 644.688,
+     "end": 656.315,
+     "cap": "**Arrow:** Trap 6 [HL]: counting protons on the **same carbon** for **n + 1** (adjacent carbons only!), splitting symmetric **ClCH₂−CH₂Cl**, or omitting shift, integration, or splitting!",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 657.215,
+   "end": 796.793,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 659.015,
+     "end": 665.607,
+     "cap": "**Aaron:** Five rapid Structure 3.2 questions! Say each answer out loud before the timer ring closes.",
+     "who": "aaron"
+    },
+    {
+     "id": "q1",
+     "start": 665.887,
+     "end": 672.479,
+     "cap": "**Arrow:** Question 1 [SL]: Name **CH₃CH₂COOCH₃**, AND classify **(CH₃)₃CNH₂** as 1°, 2°, or 3°.",
+     "who": "mech"
+    },
+    {
+     "id": "a1",
+     "start": 676.759,
+     "end": 682.455,
+     "cap": "**Arrow:** **Methyl propanoate** (**−O−CH₃** first, 3-C acid second) — and **primary (1°) amine** (1 C on N)!",
+     "who": "mech"
+    },
+    {
+     "id": "q2",
+     "start": 682.735,
+     "end": 690.991,
+     "cap": "**Delta-G:** Question 2 [SL]: Find the **IHD** of paracetamol, **C₈H₉NO₂**, and explain why oxygen is absent.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a2",
+     "start": 695.271,
+     "end": 704.849,
+     "cap": "**Delta-G:** **IHD = (2×8 + 2 + 1 − 9) / 2 = 5** (benzene 4 + C=O 1)! Divalent **O** does not alter saturated H count!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "q3",
+     "start": 705.129,
+     "end": 714.985,
+     "cap": "**Orbital:** Question 3 **[HL]**: In CIP, which outranks which — **−OH** or **−CH₂CH₂CH₃**? And how many stereoisomers does **pent-3-en-2-ol** have?",
+     "who": "orbital"
+    },
+    {
+     "id": "a3",
+     "start": 719.265,
+     "end": 728.439,
+     "cap": "**Aaron:** **−OH** beats propyl (**O = 8 > C = 6**)! And **pent-3-en-2-ol** (1 E/Z + 1 C∗) has **2 × 2 = 4** stereoisomers!",
+     "who": "aaron"
+    },
+    {
+     "id": "q4",
+     "start": 728.719,
+     "end": 741.028,
+     "cap": "**Dr Siva:** Question 4 **[HL]**: Unknown **C₃H₆O₂** has sharp IR **1740 cm⁻¹**, NO broad **O−H** above 2500, and MS **74, 59, 43**. Identify it and the **43** ion!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a4",
+     "start": 745.308,
+     "end": 750.193,
+     "cap": "**Dr Siva:** **Methyl ethanoate** (**CH₃COOCH₃**), and **m/z = 43** is **CH₃CO⁺** (keep the **+** charge)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "q5",
+     "start": 750.473,
+     "end": 758.751,
+     "cap": "**Delta-G:** Question 5 **[HL]**: How does **¹H NMR** distinguish **ethyl ethanoate** from **methyl propanoate**?",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a5",
+     "start": 763.031,
+     "end": 773.996,
+     "cap": "**Aaron:** Check **3.7–4.8 ppm** (**−O−CHₙ**)! **Ethyl ethanoate** puts the **2H quartet** at **4.1 ppm**; **methyl propanoate** puts the **3H singlet** at **3.7 ppm**!",
+     "who": "aaron"
+    },
+    {
+     "id": "outro",
+     "start": 774.276,
+     "end": 780.569,
+     "cap": "**Dr Siva:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "sting1",
+     "start": 780.849,
+     "end": 789.66,
+     "cap": "**Arrow:** Five out of five, Aaron! You finally sliced on the **right side of the ester** — **methyl propanoate** certified, and **CH₃CO⁺** still wearing its plus sign!",
+     "who": "mech"
+    },
+    {
+     "id": "sting2",
+     "start": 789.94,
+     "end": 795.593,
+     "cap": "**Aaron:** YES! Now if only my left hand could tell **(+)-carvone** from **(−)-carvone** before tomorrow's Paper 2!",
+     "who": "aaron"
+    }
+   ]
+  }
+ ],
+ "total": 796.793
+}

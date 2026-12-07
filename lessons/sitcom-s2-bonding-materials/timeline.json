@@ -1,0 +1,650 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Lone Pairs Push Hardest",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 59.748,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.491,
+     "cap": "IB Chem Lab C1, Singapore. Every property in **Structure 2** starts with **electrostatic attraction**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 7.771,
+     "end": 16.987,
+     "cap": "**Aaron:** Easy 7, Dr Siva! Molten NaCl has free electrons, boiling breaks O–H bonds, CO₂ is polar, and AlCl₃ is 100% ionic.",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 17.267,
+     "end": 22.323,
+     "cap": "**Dr Siva:** Four Structure 2 traps in one breath, Aaron. Zero out of four before Paper 2 starts.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "orbital1",
+     "start": 22.603,
+     "end": 31.477,
+     "cap": "**Orbital:** **CO₂** is **linear 180°**, cancelling dipoles — non-polar! In water, **lone pairs push hardest**, squeezing to **104.5°**!",
+     "who": "orbital"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 31.757,
+     "end": 42.019,
+     "cap": "**Delta-G:** Molten salt conducts via **mobile ions**, never free electrons — and boiling water overcomes **hydrogen bonds**, leaving O–H covalent bonds intact!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mech1",
+     "start": 42.299,
+     "end": 50.021,
+     "cap": "**Arrow:** Bonding is a **continuum** on the **Van Arkel–Ketelaar triangle** — **AlCl₃** (Δχ = 1.6) sits **polar covalent**!",
+     "who": "mech"
+    },
+    {
+     "id": "aaron2",
+     "start": 50.301,
+     "end": 53.992,
+     "cap": "**Aaron:** My Paper 2 mock is tomorrow! Rebuild Structure 2 right now!",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 54.272,
+     "end": 58.048,
+     "cap": "**ENTROPY CENTRAL** — Episode 2: Lone Pairs Push Hardest.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ionic",
+   "title": "S2.1 & S2.3 Ionic & metallic lattices",
+   "short": "S2.1 & S2.3 Lattices",
+   "card": true,
+   "start": 59.748,
+   "end": 152.603,
+   "lines": [
+    {
+     "id": "def1",
+     "start": 61.548,
+     "end": 69.185,
+     "cap": "**Dr Siva:** In **S2.1**, electron transfer forms smaller **cations** and larger **anions** in a giant **3D ionic crystal lattice** — never a molecule.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "poly1",
+     "start": 69.465,
+     "end": 82.372,
+     "cap": "**Arrow:** Know the seven **polyatomic ions**: **NH₄⁺**, **OH⁻**, **NO₃⁻**, **HCO₃⁻**, **CO₃²⁻**, **SO₄²⁻**, **PO₄³⁻**. Balance **Al³⁺** and **SO₄²⁻** to **Al₂(SO₄)₃**; **Ca₃(PO₄)₂** has **5 ions**!",
+     "who": "mech"
+    },
+    {
+     "id": "coul1",
+     "start": 82.652,
+     "end": 95.537,
+     "cap": "**Delta-G:** By Coulomb's law (**F ∝ |q₊·q₋| / r²**), **lattice enthalpy** depends on **charge first**, then **radius**: **NaCl** (801 °C) < **NaF** (993 °C) << **MgO** (2852 °C, 2+/2−)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "cond1",
+     "start": 95.817,
+     "end": 104.329,
+     "cap": "**Dr Siva:** Solid salts insulate; **molten** or **aqueous** salts conduct via **mobile ions**, never free electrons. Water hydrates ions, unlike hexane.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "brittle1",
+     "start": 104.609,
+     "end": 111.116,
+     "cap": "**Aaron:** Salt shatters when hit because shifting a plane aligns **like charges** (+ faces +, − faces −), cleaving the crystal!",
+     "who": "aaron"
+    },
+    {
+     "id": "metal1",
+     "start": 111.396,
+     "end": 120.868,
+     "cap": "**Arrow:** In **S2.3**, **metallic bonding** attracts **cations** to a sea of **delocalized valence electrons** — non-directional, so metals stay **malleable**, **ductile**, and conductive.",
+     "who": "mech"
+    },
+    {
+     "id": "mtrend1",
+     "start": 121.148,
+     "end": 132.391,
+     "cap": "**Delta-G:** Higher cation charge and smaller radius raise melting point: **Na** (1 e⁻, 98 °C) → **Al** (3 e⁻, 660 °C), while Group 1 falls **Li → Cs**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "dblock1",
+     "start": 132.671,
+     "end": 145.407,
+     "cap": "**Orbital:** **[HL]** Transition metals like **Fe** (1538 °C vs Ca 842 °C) delocalize **4s** and unpaired **3d** electrons; full-3d¹⁰ **Zn** melts at **420 °C**.",
+     "who": "orbital"
+    },
+    {
+     "id": "wrap1",
+     "start": 145.687,
+     "end": 151.703,
+     "cap": "**Dr Siva:** Always name the carrier: **mobile ions** in molten or aqueous salts, **delocalized electrons** in metals.",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "vsepr",
+   "title": "S2.2 Covalent, VSEPR (2–4) & polarity",
+   "short": "S2.2 VSEPR & Shape",
+   "card": true,
+   "start": 152.603,
+   "end": 248.743,
+   "lines": [
+    {
+     "id": "cov1",
+     "start": 154.403,
+     "end": 164.579,
+     "cap": "**Dr Siva:** A **covalent bond** shares an electron pair between nuclei. In a **coordinate (dative)** bond, one atom supplies both — like **NH₃ → H⁺** forming **NH₄⁺** — identical once formed.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "order1",
+     "start": 164.859,
+     "end": 174.501,
+     "cap": "**Arrow:** Higher bond order is shorter and stronger: C−C (**154 pm, 346**) → C=C (**134 pm, 614**) → C≡C (**120 pm, 839 kJ mol⁻¹**).",
+     "who": "mech"
+    },
+    {
+     "id": "vrule1",
+     "start": 174.781,
+     "end": 184.019,
+     "cap": "**Orbital:** In **VSEPR**, any single, double, or triple bond counts as **one** domain, and each lone pair is **one**: **LP–LP > LP–BP > BP–BP**!",
+     "who": "orbital"
+    },
+    {
+     "id": "dom23",
+     "start": 184.299,
+     "end": 194.667,
+     "cap": "**Orbital:** **2 domains** give **linear 180°** (CO₂, HCN). **3 domains** give **trigonal planar 120°** (BF₃, CO₃²⁻), or **2:1 bent ~117°** (SO₂, O₃).",
+     "who": "orbital"
+    },
+    {
+     "id": "dom4",
+     "start": 194.947,
+     "end": 207.768,
+     "cap": "**Orbital:** **4 domains** stay **tetrahedral** in electron geometry, while lone pairs compress angles: **CH₄** (**109.5°**) → **NH₃** (trig. pyramidal, **107°**) → **H₂O** (bent, **104.5°**)!",
+     "who": "orbital"
+    },
+    {
+     "id": "pcl3",
+     "start": 208.048,
+     "end": 218.288,
+     "cap": "**Arrow:** Check **PCl₃**: **26 valence e⁻** give 3 bonds + **1 lone pair** → **trigonal pyramidal** (~107°). With **Δχ = 1.0**, asymmetry makes it **polar**!",
+     "who": "mech"
+    },
+    {
+     "id": "pol1",
+     "start": 218.568,
+     "end": 224.584,
+     "cap": "**Dr Siva:** A molecule is **polar** only with **polar bonds** (Δχ > 0) AND an **asymmetric** 3D shape so dipoles don't cancel.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "co2h2o",
+     "start": 224.864,
+     "end": 238.517,
+     "cap": "**Delta-G:** Linear **CO₂** (180°) cancels dipoles — **non-polar** (−78.5 °C), like **BF₃** and **CCl₄**. Bent **H₂O** (104.5°) sums to a large dipole (**+100 °C**)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "edtrap",
+     "start": 238.797,
+     "end": 247.843,
+     "cap": "**Aaron:** Electron domain geometry counts lone pairs; molecular geometry counts atoms only — water is tetrahedral in domains, **bent** in shape!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "imfs",
+   "title": "S2.2 IMFs, carbon allotropes & TLC",
+   "short": "S2.2 IMFs & Networks",
+   "card": true,
+   "start": 248.743,
+   "end": 346.203,
+   "lines": [
+    {
+     "id": "break1",
+     "start": 250.543,
+     "end": 257.071,
+     "cap": "**Dr Siva:** Boiling a molecular liquid overcomes **intermolecular forces** — it NEVER breaks strong **covalent bonds** inside molecules!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "ldf1",
+     "start": 257.351,
+     "end": 270.919,
+     "cap": "**Delta-G:** **London dispersion forces** act in **all** molecules via instantaneous dipoles, rising with **electrons** and **surface area** — pentane > branched, geckos cling, solid **I₂** beats **HCl**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "dd1",
+     "start": 271.199,
+     "end": 280.393,
+     "cap": "**Arrow:** **Dipole–dipole attractions** pull permanent δ⁺ and δ⁻ ends of polar molecules (**HCl**, **propanone**) at **similar molar mass**.",
+     "who": "mech"
+    },
+    {
+     "id": "hbond1",
+     "start": 280.673,
+     "end": 297.057,
+     "cap": "**Orbital:** **Hydrogen bonding** obeys **H loves FON**: H directly on **F, O, or N** to a neighbouring lone pair. **H₂O** forms **4 H-bonds** (100 °C, floating ice); propanone cannot self-H-bond!",
+     "who": "orbital"
+    },
+    {
+     "id": "bplad",
+     "start": 297.337,
+     "end": 310.159,
+     "cap": "**Delta-G:** At ~58–60 g mol⁻¹: **butane** (−1 °C, LDF) < **propanal** (49 °C, dipole–dipole) < **propan-1-ol** (97 °C, **H-bonding**)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "diam1",
+     "start": 310.439,
+     "end": 323.068,
+     "cap": "**Dr Siva:** **Covalent networks** break covalent bonds to melt: **diamond** (4 C) and **SiO₂** insulate; **graphite** (3 C, 120°, 1 delocalized e⁻/C) conducts along sliding layers; **graphene** is a monolayer.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "c60",
+     "start": 323.348,
+     "end": 334.057,
+     "cap": "**Aaron:** **Buckminsterfullerene C₆₀** is NOT a giant network — it's discrete 60-C **molecules** held by weak London forces (lower m.p., semiconductor)!",
+     "who": "aaron"
+    },
+    {
+     "id": "tlc1",
+     "start": 334.337,
+     "end": 345.303,
+     "cap": "**Arrow:** **Paper or TLC** separates via polar **stationary phase** vs **mobile solvent**: **R_f = d_spot / d_solvent** (0 to 1).",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "expanded",
+   "title": "S2.2 [HL] Expanded octets & formal charge",
+   "short": "S2.2 HL 5-6 Dom & FC",
+   "card": true,
+   "start": 346.203,
+   "end": 434.895,
+   "lines": [
+    {
+     "id": "exp1",
+     "start": 348.003,
+     "end": 357.667,
+     "cap": "**Dr Siva:** **[HL]** Period 3+ elements expand to **10 or 12 valence e⁻** (5–6 domains). Period 2 caps at 8 — **SF₆** exists, **OF₆** cannot!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "dom5",
+     "start": 357.947,
+     "end": 372.411,
+     "cap": "**Orbital:** **[HL]** In **5 domains** (TBP), **Equatorial is Spacious** (two 90° neighbours)! LPs go equatorial: **5:0 TBP** (PCl₅), **4:1 seesaw** (SF₄), **3:2 T-shaped** (ClF₃), **2:3 linear** (XeF₂).",
+     "who": "orbital"
+    },
+    {
+     "id": "dom6",
+     "start": 372.691,
+     "end": 385.107,
+     "cap": "**Orbital:** **[HL]** In **6 domains** (octahedral, 90°): **6:0 octahedral** (SF₆), **5:1 square pyramidal** (BrF₅), and **4:2 square planar** (XeF₄, trans LPs → **non-polar**)!",
+     "who": "orbital"
+    },
+    {
+     "id": "fcdef",
+     "start": 385.387,
+     "end": 394.901,
+     "cap": "**Arrow:** **[HL]** Choose the best Lewis structure with **formal charge**: **FC = V − N − ½B** (**Valence − Dots − Sticks**), summing to overall charge!",
+     "who": "mech"
+    },
+    {
+     "id": "n2o1",
+     "start": 395.181,
+     "end": 407.171,
+     "cap": "**Arrow:** **[HL]** Test **N₂O** (16 e⁻): **Structure A** (:N≡N−O:) gives **0, +1, −1**; **Structure B** (:N=N=O:) gives **−1, +1, 0**.",
+     "who": "mech"
+    },
+    {
+     "id": "n2o2",
+     "start": 407.451,
+     "end": 419.141,
+     "cap": "**Delta-G:** **[HL]** Minimize |FC|, then put negative FC on the **most electronegative** atom. O (**χ = 3.4**) > N (**χ = 3.0**) → **Structure A** wins!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "so4",
+     "start": 419.421,
+     "end": 427.357,
+     "cap": "**Aaron:** **[HL]** In sulfate **SO₄²⁻** (two S=O, two S−O): **FC(S) = 6 − 0 − 6 = 0**!",
+     "who": "aaron"
+    },
+    {
+     "id": "fcox",
+     "start": 427.637,
+     "end": 433.995,
+     "cap": "**Dr Siva:** **[HL]** **Formal charge** splits bonds equally; **oxidation state** gives all bonding e⁻ to the more electronegative atom.",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "resonance",
+   "title": "S2.2 [HL] Resonance, ozone & hybridization",
+   "short": "S2.2 HL Resonance",
+   "card": true,
+   "start": 434.895,
+   "end": 529.112,
+   "lines": [
+    {
+     "id": "res1",
+     "start": 436.695,
+     "end": 449.239,
+     "cap": "**Orbital:** **[HL]** **CO₃²⁻** never flips! Delocalized π electrons form one **resonance hybrid** (**BO = 4/3 = 1.33**, all C–O **129 pm**), just like **NO₃⁻**!",
+     "who": "orbital"
+    },
+    {
+     "id": "res2",
+     "start": 449.519,
+     "end": 461.636,
+     "cap": "**Orbital:** **[HL]** **O₃** and **RCOO⁻** have **BO = 1.5**; **benzene C₆H₆** spreads 9 pairs over 6 links (**BO = 1.5**, **139 pm**, ~152 kJ mol⁻¹ stable → substitution)!",
+     "who": "orbital"
+    },
+    {
+     "id": "oz1",
+     "start": 461.916,
+     "end": 475.292,
+     "cap": "**Delta-G:** **[HL]** Stronger **O₂** (**BO 2.0**, 498 kJ mol⁻¹) absorbs shorter-λ UV (**<242 nm**); weaker **O₃** (**BO 1.5**, ~364) absorbs longer-λ **UV-B (<330 nm)**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "oz2",
+     "start": 475.572,
+     "end": 485.705,
+     "cap": "**Delta-G:** **[HL]** CFC **Cl•** and **NO•** radicals catalyse ozone loss: **Cl• + O₃ → ClO• + O₂**, then **ClO• + O• → Cl• + O₂** — regenerating Cl•!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "sigpi",
+     "start": 485.985,
+     "end": 498.06,
+     "cap": "**Arrow:** **[HL]** **Sigma (σ)** = head-on axial overlap (free rotation); **Pi (π)** = sideways parallel p orbitals (restricts rotation!). Single = **1 σ**, double = **1 σ + 1 π**, triple = **1 σ + 2 π**.",
+     "who": "mech"
+    },
+    {
+     "id": "hyb1",
+     "start": 498.34,
+     "end": 511.844,
+     "cap": "**Orbital:** **[HL]** **Hybridization** matches domains (LPs included): **4 → sp³** (CH₄, H₂O, diamond); **3 → sp²** (C₂H₄, C₆H₆, graphite); **2 → sp** (C₂H₂, CO₂).",
+     "who": "orbital"
+    },
+    {
+     "id": "acry1",
+     "start": 512.124,
+     "end": 524.049,
+     "cap": "**Arrow:** **[HL]** Check acrylonitrile **CH₂=CH−C≡N**: expand all 3 **C−H** bonds → **6 σ and 3 π bonds**; carbons left to right are **sp², sp², sp**!",
+     "who": "mech"
+    },
+    {
+     "id": "chtrap",
+     "start": 524.329,
+     "end": 528.212,
+     "cap": "**Aaron:** **[HL]** Always sketch hidden **C−H σ bonds** in condensed formulas!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "title": "S2.4 Bonding triangle, alloys & polymers",
+   "short": "S2.4 Materials",
+   "card": true,
+   "start": 529.112,
+   "end": 623.308,
+   "lines": [
+    {
+     "id": "tri1",
+     "start": 530.912,
+     "end": 541.856,
+     "cap": "**Dr Siva:** In **S2.4**, the **Van Arkel–Ketelaar triangle** plots **χ_avg** horizontally against **Δχ** vertically. Δχ alone fails — **Cs** and **F₂** both have Δχ = 0!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "tri2",
+     "start": 542.136,
+     "end": 556.173,
+     "cap": "**Delta-G:** Check four plots: **MgO** (2.35, 2.1) is **ionic**; **SiO₂** (2.65, 1.5) and **AlCl₃** (**2.4, 1.6**, Al₂Cl₆ dimers) are **polar covalent**; **CuZn** brass (1.75, 0.3) is **metallic**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "alloy1",
+     "start": 556.453,
+     "end": 567.952,
+     "cap": "**Dr Siva:** **Alloys** are homogeneous **mixtures** where foreign atoms of different radii block cation-layer slip: **substitutional** (brass, bronze, stainless steel) vs **interstitial** (C in Fe = carbon steel).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "add1",
+     "start": 568.232,
+     "end": 579.773,
+     "cap": "**Arrow:** **Addition polymers** open alkene **C=C** bonds with **100% atom economy**: **poly(ethene)** (**HDPE** vs **LDPE**), **poly(propene)**, **PVC**, and **PTFE**.",
+     "who": "mech"
+    },
+    {
+     "id": "add2",
+     "start": 580.053,
+     "end": 590.528,
+     "cap": "**Arrow:** Draw alkenes in an **H-shape** with **extension bonds** through brackets **−[ ... ]−**! Backwards, **−[CH(CH₃)−CHCl]−** gives **1-chloroprop-1-ene**. Inert C−C chains are **non-biodegradable**.",
+     "who": "mech"
+    },
+    {
+     "id": "cond1",
+     "start": 590.808,
+     "end": 602.733,
+     "cap": "**Dr Siva:** **[HL]** **Condensation polymers** eliminate **H₂O** (or HCl): **polyesters** form **ester (−COO−)** links (**PET**), **polyamides** form **amide (−CONH−)** links (**nylon-6,6**, **Kevlar** with inter-chain **H-bonds**)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hyd1",
+     "start": 603.013,
+     "end": 614.533,
+     "cap": "**Delta-G:** **[HL]** Ester and amide links cleave by **hydrolysis** (+H₂O): snip nylon-6,6's **C−N** bond to recover **hexanedioic acid** and **hexane-1,6-diamine**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "matwrap",
+     "start": 614.813,
+     "end": 622.408,
+     "cap": "**Aaron:** From 2852 °C MgO furnaces to Kevlar armour — every material flows from electrostatic bonding!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 623.308,
+   "end": 680.531,
+   "lines": [
+    {
+     "id": "mnem",
+     "start": 625.108,
+     "end": 634.943,
+     "cap": "**Orbital:** Four hooks: **H loves FON**; **Lonely Pairs Push Hardest**; **[HL] FC = Valence − Dots − Sticks**; **[HL] Equatorial is Spacious**!",
+     "who": "orbital"
+    },
+    {
+     "id": "trap1",
+     "start": 635.223,
+     "end": 645.911,
+     "cap": "**Delta-G:** Trap one: molten salts conduct via **mobile ions**, never free electrons — and never write IMFs for NaCl, Mg, or SiO₂!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "trap2",
+     "start": 646.191,
+     "end": 654.383,
+     "cap": "**Orbital:** Trap two: never give **electron domain geometry** for **molecular geometry** of NH₃ or H₂O — and always draw outer **lone pairs**!",
+     "who": "orbital"
+    },
+    {
+     "id": "trap3",
+     "start": 654.663,
+     "end": 662.471,
+     "cap": "**Dr Siva:** Trap three: boiling water overcomes **hydrogen bonds**, never covalent O–H bonds — and **C₆₀** is molecular, not giant covalent!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "trap4",
+     "start": 662.751,
+     "end": 670.836,
+     "cap": "**Arrow:** Trap four **[HL]**: put 5-domain LPs **equatorial**; resonance is one **hybrid**, never flipping; sketch every **C−H σ bond**!",
+     "who": "mech"
+    },
+    {
+     "id": "trap5",
+     "start": 671.116,
+     "end": 677.431,
+     "cap": "**Dr Siva:** Trap five: **alloys** are **mixtures**, never compounds — and polymer repeat units MUST show **extension bonds** through brackets!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "ready",
+     "start": 677.711,
+     "end": 679.631,
+     "cap": "**Aaron:** Zero myths left — bring on the quiz!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 680.531,
+   "end": 800.611,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 682.331,
+     "end": 686.683,
+     "cap": "Quick-fire quiz! Say every IB answer out loud before it appears.",
+     "who": "narr"
+    },
+    {
+     "id": "q1",
+     "start": 686.963,
+     "end": 694.173,
+     "cap": "**Delta-G:** Question 1: Why does **MgO** (2852 °C) melt higher than **NaCl** (801 °C), and what conducts in molten NaCl?",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a1",
+     "start": 698.453,
+     "end": 706.539,
+     "cap": "**Delta-G:** **MgO** has 2+/2− ions and smaller radii (stronger attraction); molten NaCl conducts via **mobile ions**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "q2",
+     "start": 706.819,
+     "end": 713.581,
+     "cap": "**Orbital:** Question 2: State the electron domain geometry, molecular shape, bond angle, and polarity of **NH₃**.",
+     "who": "orbital"
+    },
+    {
+     "id": "a2",
+     "start": 717.861,
+     "end": 724.517,
+     "cap": "**Orbital:** 4 domains (3 BP, 1 LP): **tetrahedral** domains, **trigonal pyramidal** shape, **107°**, **polar**!",
+     "who": "orbital"
+    },
+    {
+     "id": "q3",
+     "start": 724.797,
+     "end": 730.216,
+     "cap": "**Dr Siva:** Question 3: Rank **butane** (−1 °C), **propanal** (49 °C), and **propan-1-ol** (97 °C) by strongest IMF.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a3",
+     "start": 734.496,
+     "end": 741.621,
+     "cap": "**Dr Siva:** Similar mass: butane (**LDF**) < propanal (**dipole–dipole**) < propan-1-ol (**hydrogen bonding**)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "q4",
+     "start": 741.901,
+     "end": 747.555,
+     "cap": "**Arrow:** Question 4 **[HL]**: Give the bond orders of **O₃** and **CO₃²⁻**, and the molecular shape of **SF₄**.",
+     "who": "mech"
+    },
+    {
+     "id": "a4",
+     "start": 751.835,
+     "end": 757.211,
+     "cap": "**Arrow:** **O₃ = 1.5**, **CO₃²⁻ = 1.33**, and **SF₄** puts its equatorial lone pair to form a **seesaw**!",
+     "who": "mech"
+    },
+    {
+     "id": "q5",
+     "start": 757.491,
+     "end": 766.429,
+     "cap": "**Dr Siva:** Question 5: With χ_Al = 1.6 and χ_Cl = 3.2, classify **AlCl₃** — and **[HL]** how do condensation polymers differ from addition?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a5",
+     "start": 770.709,
+     "end": 781.184,
+     "cap": "**Dr Siva:** **AlCl₃** (χ_avg 2.4, Δχ 1.6) is **polar covalent**; **[HL]** condensation eliminates **H₂O** to form hydrolysable **ester** or **amide** links!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "outro",
+     "start": 781.464,
+     "end": 787.8,
+     "cap": "Brilliant work! Head to **Practise** for **Structure 2: Models of Bonding & Structure** to lock in your IB Grade 7.",
+     "who": "narr"
+    },
+    {
+     "id": "sting1",
+     "start": 788.08,
+     "end": 794.288,
+     "cap": "**Aaron:** If lone pairs push hardest, does eating lunch alone give me a spacious 120° equatorial waist?",
+     "who": "aaron"
+    },
+    {
+     "id": "sting2",
+     "start": 794.568,
+     "end": 799.411,
+     "cap": "**Dr Siva:** Only if you stop telling Paper 2 that molten salt conducts via free electrons, Aaron.",
+     "who": "dr_siva"
+    }
+   ]
+  }
+ ],
+ "total": 800.611
+}

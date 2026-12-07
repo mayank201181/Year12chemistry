@@ -1,0 +1,622 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "4s Leaves First",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 61.177,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.771,
+     "cap": "IB Chem Lab C1, Singapore. IB DP Chemistry 2025 opens with **Structure 1: Particulate Matter**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 9.051,
+     "end": 21.168,
+     "cap": "**Aaron:** Grade this, Dr Siva! Melting ice warms up, Fe²⁺ is [Ar] 3d⁴ 4s², lines converge at red, and STP is 22.4 dm³. Easy 7?",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 21.448,
+     "end": 27.016,
+     "cap": "**Dr Siva:** Four classic IB traps in one breath, Aaron. Zero out of four before Paper 1 starts.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "orbital1",
+     "start": 27.296,
+     "end": 34.869,
+     "cap": "**Orbital:** **4s leaves first!** Fe²⁺ is **[Ar] 3d⁶**, and spectra converge at **high frequency**, never red!",
+     "who": "orbital"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 35.149,
+     "end": 44.365,
+     "cap": "**Delta-G:** Melting plateaus stay flat while **potential energy** rises — and IB STP is **22.7 dm³ mol⁻¹** at 273 K, 100 kPa!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mech1",
+     "start": 44.645,
+     "end": 52.091,
+     "cap": "**Arrow:** Plus lock every unit box — **kPa with dm³**, **kelvin**, and mandatory **(g)** on ionization equations!",
+     "who": "mech"
+    },
+    {
+     "id": "aaron2",
+     "start": 52.371,
+     "end": 55.037,
+     "cap": "**Aaron:** Can we wipe the board before my IA check-in?",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 55.317,
+     "end": 59.477,
+     "cap": "**ENTROPY CENTRAL** — Episode 1: 4s Leaves First.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "matter",
+   "title": "S1.1 Matter, separation & heating curves",
+   "short": "S1.1 Matter & KMT",
+   "card": true,
+   "start": 61.177,
+   "end": 134.613,
+   "lines": [
+    {
+     "id": "class1",
+     "start": 62.977,
+     "end": 73.132,
+     "cap": "**Dr Siva:** **Pure substances** have fixed composition and sharp melting points: **elements** have one atom type (same **Z**); **compounds** chemically bond elements in a fixed ratio with new properties.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "mix1",
+     "start": 73.412,
+     "end": 84.164,
+     "cap": "**Arrow:** **Mixtures** combine physically in variable proportions. **Homogeneous** mixtures have one phase (NaCl(aq), dry air, brass); **heterogeneous** mixtures show phase boundaries (sand in water, oil and water).",
+     "who": "mech"
+    },
+    {
+     "id": "sep1",
+     "start": 84.444,
+     "end": 95.175,
+     "cap": "**Arrow:** Separate by physical property: **filtration** (sand/NaCl(aq)), **crystallization** (CuSO₄·5H₂O), **simple distillation** (seawater), **fractional distillation** (ethanol 78 °C / water 100 °C), and **chromatography** (**R_f**).",
+     "who": "mech"
+    },
+    {
+     "id": "kmt1",
+     "start": 95.455,
+     "end": 104.735,
+     "cap": "**Delta-G:** In **kinetic theory**, **solids** vibrate in fixed lattices, **liquids** stay packed yet slide, and **gases** zip rapidly with huge empty spaces.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "kelvin1",
+     "start": 105.015,
+     "end": 114.273,
+     "cap": "**Delta-G:** **Kelvin** tracks **average kinetic energy**: **T(K) = t(°C) + 273.15** (or +273). Never add 273 to a temperature **change ΔT** — ΔT is identical in K and °C!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "heat1",
+     "start": 114.553,
+     "end": 122.34,
+     "cap": "**Aaron:** Wait — heating crushed ice at **100 kPa** pumps in thousands of joules, yet the thermometer stalls flat at **0.0 °C**! Where did the energy go?",
+     "who": "aaron"
+    },
+    {
+     "id": "heat2",
+     "start": 122.62,
+     "end": 133.713,
+     "cap": "**Delta-G:** Into **potential energy**! Melting and boiling energy overcomes intermolecular attractions while **average kinetic energy** — and temperature — stays flat on the plateau.",
+     "who": "enthalpy"
+    }
+   ]
+  },
+  {
+   "id": "isotopes",
+   "title": "S1.2 Nuclear atom, isotopes & mass spec",
+   "short": "S1.2 Isotopes & MS",
+   "card": true,
+   "start": 134.613,
+   "end": 222.836,
+   "lines": [
+    {
+     "id": "sub1",
+     "start": 136.413,
+     "end": 148.083,
+     "cap": "**Dr Siva:** In **S1.2**, a dense **nucleus** holds **protons** (mass 1, **+1**) and **neutrons** (mass 1, **0**), while **electrons** (mass **1/1836**, **−1**) occupy energy levels.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "nuc1",
+     "start": 148.363,
+     "end": 159.072,
+     "cap": "**Arrow:** For **ᴬ_Z X^q**: protons = **Z**, neutrons = **A − Z**, electrons = **Z − q**. So **Al³⁺** has **13 − 3 = 10 e⁻**; **S²⁻** has **16 − (−2) = 18 e⁻**!",
+     "who": "mech"
+    },
+    {
+     "id": "iso1",
+     "start": 159.352,
+     "end": 172.749,
+     "cap": "**Orbital:** **Isotopes** share the same proton number (**Z**) but differ in **neutrons**. Identical electron configurations mean **identical chemical properties**; mass shifts **physical properties** like density and diffusion rate.",
+     "who": "orbital"
+    },
+    {
+     "id": "ar1",
+     "start": 173.029,
+     "end": 186.192,
+     "cap": "**Dr Siva:** **Relative atomic mass (A_r)** is the weighted mean isotope mass relative to **1/12 of ¹²C** (unitless). **[HL]** A **mass spectrometer** ionizes atoms to **X⁺** and separates them by **m/z**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "boron",
+     "start": 186.472,
+     "end": 195.603,
+     "cap": "**Delta-G:** Boron has **19.9% ¹⁰B** and **80.1% ¹¹B**: **(10×19.9 + 11×80.1) / 100 = (199.0 + 881.1) / 100 = 10.80** — four-fifths of the way to 11!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "peaks",
+     "start": 195.883,
+     "end": 202.581,
+     "cap": "**Arrow:** Trap check: if arbitrary peak heights are **30** and **10**, divide by the **sum (40)**, NEVER blindly by 100!",
+     "who": "mech"
+    },
+    {
+     "id": "clrev",
+     "start": 202.861,
+     "end": 214.381,
+     "cap": "**Aaron:** Reverse **A_r** for chlorine (**35.45**): **35x + 37(1 − x) = 35.45** → **2x = 1.55** → **x = 0.775**, so **77.5% ³⁵Cl** and **22.5% ³⁷Cl**!",
+     "who": "aaron"
+    },
+    {
+     "id": "cl2hl",
+     "start": 214.661,
+     "end": 221.936,
+     "cap": "**Dr Siva:** **[HL]** For **Cl₂** (~3 : 1), molecular peaks at **m/z = 70, 72, 74** sit in a **9 : 6 : 1** ratio because BOTH **³⁵Cl–³⁷Cl** and **³⁷Cl–³⁵Cl** give 72!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "orbitals",
+   "title": "S1.3 Spectra & electron configurations",
+   "short": "S1.3 Orbitals (SL)",
+   "card": true,
+   "start": 222.836,
+   "end": 310.312,
+   "lines": [
+    {
+     "id": "spec1",
+     "start": 224.636,
+     "end": 234.3,
+     "cap": "**Orbital:** Sunlight makes a **continuous rainbow**, yet excited hydrogen emits only **four sharp visible lines** (**656, 486, 434, 410 nm**). With **c = fλ** (**3.00 × 10⁸ m s⁻¹**), electron energies are **quantized**!",
+     "who": "orbital"
+    },
+    {
+     "id": "emabs",
+     "start": 234.58,
+     "end": 243.071,
+     "cap": "**Dr Siva:** **Emission** gives bright lines when electrons **fall** and release photons (**ΔE = hf = hc/λ**). **Absorption** gives dark lines when electrons **jump up**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "series",
+     "start": 243.351,
+     "end": 254.679,
+     "cap": "**Orbital:** Remember **L-B-P = 1-2-3 = U-V-I**: **Lyman** drops to **n = 1** (**UV**), **Balmer** to **n = 2** (**visible**), **Paschen** to **n = 3** (**IR**)!",
+     "who": "orbital"
+    },
+    {
+     "id": "conv",
+     "start": 254.959,
+     "end": 263.876,
+     "cap": "**Orbital:** Lines **converge at high frequency / short wavelength** toward **n = ∞** (energy scales as **−1/n²**). So **5 → 2** has **higher frequency** (blue); **3 → 2** has **longer wavelength** (red, 656 nm)!",
+     "who": "orbital"
+    },
+    {
+     "id": "shells",
+     "start": 264.156,
+     "end": 275.079,
+     "cap": "**Dr Siva:** Shell **n** holds **2n²** electrons (**2, 8, 18, 32**). Each **orbital** holds max **2**: **s** (1 sphere, 2), **p** (3 dumbbells, 6), **d** (5, 10), **f** (7, 14). Sublevel ≠ orbital!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "rules",
+     "start": 275.359,
+     "end": 286.196,
+     "cap": "**Orbital:** Three filling rules (Z = 1–36): **Aufbau** fills lowest energy (**4s before 3d**); **Pauli** pairs **opposite spins (↑↓)**; **Hund** fills degenerate orbitals **singly with parallel spins** first.",
+     "who": "orbital"
+    },
+    {
+     "id": "excep",
+     "start": 286.476,
+     "end": 297.676,
+     "cap": "**Aaron:** Two IB exceptions: **Cr (Z = 24) = [Ar] 3d⁵ 4s¹** (half-filled 3d, **6 unpaired e⁻**) and **Cu (Z = 29) = [Ar] 3d¹⁰ 4s¹** (full 3d)!",
+     "who": "aaron"
+    },
+    {
+     "id": "fifo",
+     "start": 297.956,
+     "end": 309.412,
+     "cap": "**Orbital:** **FIFO-4s** — First In, First Out! For **Fe ([Ar] 3d⁶ 4s²)**, strip **4s first**: **Fe²⁺ = [Ar] 3d⁶** (4 unpaired), **Fe³⁺ = [Ar] 3d⁵** (5 unpaired), and **Cu²⁺ = [Ar] 3d⁹**!",
+     "who": "orbital"
+    }
+   ]
+  },
+  {
+   "id": "ionization",
+   "title": "S1.3 Convergence & ionization energy",
+   "short": "S1.3 Ionization (HL)",
+   "card": true,
+   "start": 310.312,
+   "end": 409.607,
+   "lines": [
+    {
+     "id": "phot1",
+     "start": 312.112,
+     "end": 320.581,
+     "cap": "**Dr Siva:** **[HL]** Photon energy is **E = hf = hc/λ** (**h = 6.63 × 10⁻³⁴ J s**, **c = 3.00 × 10⁸ m s⁻¹**). Always convert **nm to m (× 10⁻⁹)** first!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "limit",
+     "start": 320.861,
+     "end": 336.051,
+     "cap": "**Delta-G:** **[HL]** Only the **Lyman convergence limit** (**n = 1 → ∞**) gives **IE₁**! At **f = 3.29 × 10¹⁵ s⁻¹**, **E = 2.181 × 10⁻¹⁸ J**; **× N_A (6.02 × 10²³) ÷ 1000 = 1310 kJ mol⁻¹** (Data Booklet 1312)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "iedef",
+     "start": 336.331,
+     "end": 346.891,
+     "cap": "**Dr Siva:** **[HL]** **First ionization energy (IE₁)** removes 1 mol electrons from 1 mol **gaseous** atoms: **X(g) → X⁺(g) + e⁻**. Omit **(g)** and the mark is gone!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "trend",
+     "start": 347.171,
+     "end": 359.288,
+     "cap": "**Orbital:** **[HL]** Across Period 2 (**Li 520 → Ne 2081 kJ mol⁻¹**), **IE₁** climbs as nuclear charge **Z** rises in the **same shell** with constant shielding and smaller radius.",
+     "who": "orbital"
+    },
+    {
+     "id": "dip1",
+     "start": 359.568,
+     "end": 372.197,
+     "cap": "**Orbital:** **[HL]** **Dip 1: Be (900) → B (801 kJ mol⁻¹)** (and Mg → Al). Boron's outer electron enters the higher-energy **2p** sublevel, further out and shielded by **2s²**.",
+     "who": "orbital"
+    },
+    {
+     "id": "dip2",
+     "start": 372.477,
+     "end": 383.656,
+     "cap": "**Dr Siva:** **[HL]** **Dip 2: N (1402) → O (1314 kJ mol⁻¹)** (and P → S). Never say 'half-filled stability' alone — cite **paired electrons in one 2p orbital** causing **extra electron–electron repulsion**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "succ",
+     "start": 383.936,
+     "end": 396.245,
+     "cap": "**Delta-G:** **[HL]** **Successive IEs** always rise; plotting **log₁₀(IE)** for aluminium (**578** to **>220,000**) shows shells **3, 8, 2** and a huge **3 → 4** jump: **3 valence e⁻ → Group 13**, NOT Group 3!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mgratio",
+     "start": 396.525,
+     "end": 408.707,
+     "cap": "**Aaron:** **[HL]** Compare **ratios**! Period 3 element X (**738, 1451, 7733…**) jumps **5.33×** between **IE₂** and **IE₃** → **2 valence e⁻** → Group 2 → **magnesium (Mg)**!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "moles",
+   "title": "S1.4 Moles, formulas & solutions",
+   "short": "S1.4 Moles & conc.",
+   "card": true,
+   "start": 409.607,
+   "end": 492.792,
+   "lines": [
+    {
+     "id": "hub",
+     "start": 411.407,
+     "end": 424.356,
+     "cap": "**Delta-G:** Meet the **Mole Hub (S1.4)**: **1 mol = 6.02 × 10²³** particles (**N = n × N_A**). Every measurement meets at **n**: mass (**m/M**), solutions (**cV**), and gases (**pV/RT** or **V/22.7**).",
+     "who": "enthalpy"
+    },
+    {
+     "id": "emp1",
+     "start": 424.636,
+     "end": 437.884,
+     "cap": "**Arrow:** **Empirical** = simplest ratio; **molecular** = actual molecule (**k = M/M_emp**). Chant: **Percent to Mass → Mass to Mole → Divide by Small → Multiply 'til Whole** (scale 1.33 by 3!).",
+     "who": "mech"
+    },
+    {
+     "id": "gluc",
+     "start": 438.164,
+     "end": 450.601,
+     "cap": "**Aaron:** **40.00% C, 6.71% H, 53.29% O** (**M = 180.18**): divide by **A_r** → **3.331 : 6.644 : 3.331** → **CH₂O** (**30.03**). Then **180.18 / 30.03 = 6** → **C₆H₁₂O₆**!",
+     "who": "aaron"
+    },
+    {
+     "id": "comb",
+     "start": 450.881,
+     "end": 458.817,
+     "cap": "**Arrow:** In **combustion analysis**: get **C** from **CO₂** (**12.01/44.01**), **H** from **H₂O** (**2.02/18.02**), and find **O** by subtracting **m_C + m_H** from sample mass!",
+     "who": "mech"
+    },
+    {
+     "id": "conc",
+     "start": 459.097,
+     "end": 468.228,
+     "cap": "**Dr Siva:** **Molarity c = n/V** (**mol dm⁻³**) — divide **cm³ by 1000** every time! **Mass concentration** is **ρ = m/V = c × M** (**g dm⁻³**).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "std",
+     "start": 468.508,
+     "end": 477.468,
+     "cap": "**Arrow:** **Standard solution**: weigh primary standard, dissolve in a beaker, transfer **with rinsings** to a **volumetric flask**, set the **bottom of the meniscus** on the mark, stopper, and invert.",
+     "who": "mech"
+    },
+    {
+     "id": "dil",
+     "start": 477.748,
+     "end": 491.892,
+     "cap": "**Aaron:** **Dilution c₁V₁ = c₂V₂** — **V₂** is **total volume**! Diluting **25.0 cm³** of **2.00 mol dm⁻³** HCl to **0.500** gives **V₂ = 100.0 cm³**, so water added = **75.0 cm³**!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "title": "S1.5 Ideal gases & real gas deviations",
+   "short": "S1.5 Ideal gases",
+   "card": true,
+   "start": 492.792,
+   "end": 590.975,
+   "lines": [
+    {
+     "id": "ball",
+     "start": 494.592,
+     "end": 509.845,
+     "cap": "**Delta-G:** Two **22.7 dm³** balloons at **273 K, 100 kPa** hold **2.02 g H₂** vs **44.01 g CO₂**. Same **1.00 mol (6.02 × 10²³)** by **Avogadro's law** AND **same average KE** — H₂ just moves faster!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "stp",
+     "start": 510.125,
+     "end": 523.459,
+     "cap": "**Dr Siva:** IB 2025 **STP** is **273 K, 100 kPa** → **V_m = 22.7 dm³ mol⁻¹** (retire 22.4!). For fixed gas moles, **p₁V₁/T₁ = p₂V₂/T₂** (Boyle, Charles, Gay-Lussac) with **T in kelvin**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "pvunit",
+     "start": 523.739,
+     "end": 533.893,
+     "cap": "**Arrow:** **pV = nRT** (**R = 8.31 J K⁻¹ mol⁻¹**): pair **(Pa, m³, K)** OR **(kPa, dm³, K)** — since **1 kPa × 1 dm³ = 1 J**! Never mix kPa with cm³ or °C!",
+     "who": "mech"
+    },
+    {
+     "id": "molar",
+     "start": 534.173,
+     "end": 548.488,
+     "cap": "**Aaron:** Molar mass **M = mRT/(pV)**: **0.880 g** fills **0.496 dm³** at **298.15 K, 100.0 kPa** → **n = 49.6 / 2477.63 = 0.02002 mol** → **M = 44.0 g mol⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "ideal",
+     "start": 548.768,
+     "end": 560.757,
+     "cap": "**Delta-G:** **Ideal gases** assume **negligible particle volume** and **zero intermolecular forces**. Real gases act most ideally under **PLIGHT**: **Pressure Low, Ideal Gas, High Temperature**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "real1",
+     "start": 561.037,
+     "end": 576.163,
+     "cap": "**Orbital:** Real gases **deviate most** at **high pressure** and **low temperature**. At low T, **intermolecular attractions** pull molecules inward so **pV/nRT < 1** — strongest for polar **NH₃** and **CO₂**!",
+     "who": "orbital"
+    },
+    {
+     "id": "real2",
+     "start": 576.443,
+     "end": 590.075,
+     "cap": "**Delta-G:** At **very high pressure**, **finite particle volume** makes gases less compressible so **pV/nRT > 1** — why deep-sea divers use **Trimix** with tiny, non-polar **helium**!",
+     "who": "enthalpy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 590.975,
+   "end": 671.667,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 592.775,
+     "end": 599.409,
+     "cap": "**Dr Siva:** Four Structure 1 memory hooks and six IB examiner traps — protect every SL and HL mark.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hooks",
+     "start": 599.689,
+     "end": 613.279,
+     "cap": "**Aaron:** **L-B-P = 1-2-3 = U-V-I**! **FIFO-4s**! **Percent → Mass → Mole → Small → Whole**! And **PLIGHT** — Pressure Low, Ideal Gas, High Temperature!",
+     "who": "aaron"
+    },
+    {
+     "id": "t1",
+     "start": 613.559,
+     "end": 622.113,
+     "cap": "**Dr Siva:** Trap 1 [HL]: omitting **(g)** in ionization equations! Always write **X(g) → X⁺(g) + e⁻**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t2",
+     "start": 622.393,
+     "end": 630.372,
+     "cap": "**Orbital:** Trap 2 [SL]: stripping 3d before 4s! **Fe²⁺ = [Ar] 3d⁶** — plus memorize **Cr ([Ar] 3d⁵ 4s¹)** and **Cu ([Ar] 3d¹⁰ 4s¹)**!",
+     "who": "orbital"
+    },
+    {
+     "id": "t3",
+     "start": 630.652,
+     "end": 642.684,
+     "cap": "**Delta-G:** Trap 3 [SL]: writing **22.4** instead of IB's **22.7 dm³ mol⁻¹**, or forgetting **÷ 1000** from **cm³ to dm³**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t4",
+     "start": 642.964,
+     "end": 652.841,
+     "cap": "**Orbital:** Trap 4 [SL]: saying spectra converge at red, or swapping emission and absorption! Converge at **high frequency**, and **emission = electrons fall**!",
+     "who": "orbital"
+    },
+    {
+     "id": "t5",
+     "start": 653.121,
+     "end": 661.697,
+     "cap": "**Arrow:** Trap 5 [SL/HL]: adding 273 to **ΔT**, or skipping **nm → m (× 10⁻⁹)** and **÷ 1000** in **IE₁ = hcN_A/(1000λ)**!",
+     "who": "mech"
+    },
+    {
+     "id": "t6",
+     "start": 661.977,
+     "end": 670.767,
+     "cap": "**Dr Siva:** Trap 6 [SL/HL]: for **N → O**, cite **paired-orbital repulsion**; write **Group 13** (not 3); and **water added = V₂ − V₁**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 671.667,
+   "end": 801.581,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 673.467,
+     "end": 679.419,
+     "cap": "**Aaron:** Five rapid Structure 1 questions! Say each answer out loud before the timer ring closes.",
+     "who": "aaron"
+    },
+    {
+     "id": "q1",
+     "start": 679.699,
+     "end": 687.336,
+     "cap": "**Delta-G:** Question 1: Why does pure melting ice stay flat at **0.0 °C** while heat is steadily supplied?",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a1",
+     "start": 691.616,
+     "end": 698.485,
+     "cap": "**Delta-G:** Added heat raises **potential energy** (breaking attractions) while **average kinetic energy** stays constant!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "q2",
+     "start": 698.765,
+     "end": 706.829,
+     "cap": "**Orbital:** Question 2: Write the condensed electron configuration of **Fe²⁺** (Z = 26) and **Cr** (Z = 24).",
+     "who": "orbital"
+    },
+    {
+     "id": "a2",
+     "start": 711.109,
+     "end": 719.109,
+     "cap": "**Orbital:** **Fe²⁺ = [Ar] 3d⁶** (remove **4s² first**!) and **Cr = [Ar] 3d⁵ 4s¹** (half-filled 3d exception)!",
+     "who": "orbital"
+    },
+    {
+     "id": "q3",
+     "start": 719.389,
+     "end": 724.957,
+     "cap": "**Dr Siva:** Question 3 **[HL]**: Why is oxygen's **IE₁** (**1314**) lower than nitrogen's (**1402 kJ mol⁻¹**)?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a3",
+     "start": 729.237,
+     "end": 736.107,
+     "cap": "**Dr Siva:** Oxygen (**2p⁴**) has **paired electrons in one 2p orbital**, creating extra **electron–electron repulsion**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "q4",
+     "start": 736.387,
+     "end": 744.109,
+     "cap": "**Arrow:** Question 4: How much water must be added to dilute **25.0 cm³** of **2.00 mol dm⁻³** HCl to **0.500 mol dm⁻³**?",
+     "who": "mech"
+    },
+    {
+     "id": "a4",
+     "start": 748.389,
+     "end": 756.88,
+     "cap": "**Aaron:** **V₂ = 100.0 cm³** total, so water added = **100.0 − 25.0 = 75.0 cm³**!",
+     "who": "aaron"
+    },
+    {
+     "id": "q5",
+     "start": 757.16,
+     "end": 764.669,
+     "cap": "**Delta-G:** Question 5: When do real gases act **most ideally**, and what is IB's STP molar volume?",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a5",
+     "start": 768.949,
+     "end": 777.483,
+     "cap": "**Aaron:** **Low pressure, high temperature** (**PLIGHT**!) — and IB STP molar volume is **22.7 dm³ mol⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "outro",
+     "start": 777.763,
+     "end": 784.056,
+     "cap": "**Dr Siva:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "sting1",
+     "start": 784.336,
+     "end": 791.355,
+     "cap": "**Orbital:** Five out of five, Aaron! Welcome to the **FIFO-4s Club** — zero 3d electrons harmed!",
+     "who": "orbital"
+    },
+    {
+     "id": "sting2",
+     "start": 791.635,
+     "end": 800.381,
+     "cap": "**Aaron:** YES! Celebrating with **22.4** — wait, **22.7 dm³** of helium, **gaseous state symbol included**!",
+     "who": "aaron"
+    }
+   ]
+  }
+ ],
+ "total": 801.581
+}

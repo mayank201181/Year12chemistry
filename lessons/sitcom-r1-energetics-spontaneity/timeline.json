@@ -1,0 +1,608 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Divide by a Thousand",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.401,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.709,
+     "cap": "IB Chem Lab C1, Singapore. IB DP Chemistry 2025 enters **Reactivity 1: Energetics, Energy Cycles & Spontaneity**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 9.989,
+     "end": 23.984,
+     "cap": "**Aaron:** Mark this, Dr Siva! Warming NaOH means ΔH > 0, combustion is P − R, MgCl₂ doubles E(Cl−Cl), and limestone gives ΔG = −47,800!",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 24.264,
+     "end": 28.211,
+     "cap": "**Dr Siva:** Four Reactivity 1 traps in one breath, Aaron. Zero out of four before Paper 1 starts.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 28.491,
+     "end": 39.2,
+     "cap": "**Delta-G:** **Divide ΔS by 1000**! **+161 J** becomes **+0.161 kJ**, giving **ΔG = +130 kJ mol⁻¹** — non-spontaneous!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mech1",
+     "start": 39.48,
+     "end": 46.221,
+     "cap": "**Arrow:** Combustion arrows point **down** (**Reactants − Products**) — and one **Cl−Cl** bond already makes **two Cl atoms**!",
+     "who": "mech"
+    },
+    {
+     "id": "orbital1",
+     "start": 46.501,
+     "end": 53.925,
+     "cap": "**Orbital:** The thermometer measures the **surroundings**! Warming water means heat **left** the system — **exothermic**, **ΔH < 0**!",
+     "who": "orbital"
+    },
+    {
+     "id": "aaron2",
+     "start": 54.205,
+     "end": 59.837,
+     "cap": "**Aaron:** My whole energetics sheet is upside down — rebuild **R1.1 to R1.4** fast!",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 60.117,
+     "end": 63.701,
+     "cap": "**ENTROPY CENTRAL** — Episode 5: Divide by a Thousand.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "calorimetry",
+   "title": "R1.1 Enthalpy & calorimetry",
+   "short": "R1.1 Calorimetry",
+   "card": true,
+   "start": 65.401,
+   "end": 173.677,
+   "lines": [
+    {
+     "id": "sys1",
+     "start": 67.201,
+     "end": 79.703,
+     "cap": "**Dr Siva:** Split **system** (reacting bonds) from **surroundings** (solution, cup, thermometer). Dissolving 4.00 g NaOH warms water **22.0 → 32.5 °C**: heat left the system, so **ΔH < 0**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "prof1",
+     "start": 79.983,
+     "end": 91.801,
+     "cap": "**Delta-G:** **Enthalpy (H)** is heat content at constant pressure; **ΔH = H(P) − H(R)**. **Exothermic (ΔH < 0)** products sit lower (**more stable**); **endothermic (ΔH > 0)** products sit higher and cool surroundings.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "std1",
+     "start": 92.081,
+     "end": 106.14,
+     "cap": "**Dr Siva:** Standard (**⊖**): **298 K, 100 kPa, 1.00 mol dm⁻³**. Per mole: **ΔH_c⊖** burns 1 mol; **ΔH_f⊖** forms 1 mol from elements (**elements = 0**); **ΔH_neut⊖** forms 1 mol H₂O (**~−57.3**, weak CH₃COOH **~−55**).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "qform",
+     "start": 106.42,
+     "end": 116.468,
+     "cap": "**Arrow:** Use **q = m c ΔT** (**c = 4.18 J g⁻¹ K⁻¹**, density **1.00 g cm⁻³**, ΔT identical in °C or K). Convert **J → kJ (÷ 1000)**, divide by **limiting moles**, and apply **ΔH = −q / n**!",
+     "who": "mech"
+    },
+    {
+     "id": "neut1",
+     "start": 116.748,
+     "end": 134.668,
+     "cap": "**Delta-G:** Combine **50.0 cm³** of **1.00 M HCl** and **50.0 cm³** of **1.20 M NaOH** (**ΔT = +6.8 K**): **m = 100.0 g** (BOTH volumes!), **q = 2.8424 kJ**, limiting **n = 0.0500 mol** → **ΔH = −56.8 kJ mol⁻¹**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "burn1",
+     "start": 134.948,
+     "end": 150.159,
+     "cap": "**Aaron:** Spirit burner: **0.920 g** ethanol (**M = 46.08**) heats **200.0 g** water by **25.0 K** — NEVER put fuel mass in **q = mcΔT**! **q = 20.90 kJ**, **n = 0.019965 mol** → **ΔH_c = −1050** (Data Booklet **−1367**).",
+     "who": "aaron"
+    },
+    {
+     "id": "cool1",
+     "start": 150.439,
+     "end": 159.825,
+     "cap": "**Dr Siva:** Because heat leaks during mixing, record T every 30 s and **extrapolate the linear cooling line back to t_mix** for theoretical **T_max** and a larger, more accurate **ΔT**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "err1",
+     "start": 160.105,
+     "end": 172.777,
+     "cap": "**Arrow:** Never write 'human error' in Paper 1B! Cite **heat loss** to air/can, **incomplete combustion** (soot C, CO), **wick evaporation**, and **non-standard conditions** — all reducing **|ΔH_c|**.",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "hess",
+   "title": "R1.2 Hess's Law & bond enthalpies",
+   "short": "R1.2 Hess & bonds",
+   "card": true,
+   "start": 173.677,
+   "end": 254.303,
+   "lines": [
+    {
+     "id": "hess1",
+     "start": 175.477,
+     "end": 187.936,
+     "cap": "**Delta-G:** **Hess's Law**: total **ΔH** is **independent of route**. Both C (**−394**) and CO (**−283**) burn to CO₂, so **C → CO** gives **−394 − (−283) = −111 kJ mol⁻¹**! Reverse ⇒ flip sign; scale ⇒ multiply.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "cyc1",
+     "start": 188.216,
+     "end": 199.224,
+     "cap": "**Arrow:** Watch the arrow flip! **Formation** points **UP** from elements: **ΣΔH_f⊖(P) − ΣΔH_f⊖(R)** (**P − R**). **Combustion** points **DOWN** to CO₂ + H₂O: **ΣΔH_c⊖(R) − ΣΔH_c⊖(P)** (**R − P**)!",
+     "who": "mech"
+    },
+    {
+     "id": "eth1",
+     "start": 199.504,
+     "end": 211.28,
+     "cap": "**Aaron:** Ethanol formation (**2C + 3H₂ + ½O₂ → C₂H₅OH**) from **ΔH_c⊖** (**C = −394, H₂ = −286, ethanol = −1367, O₂ = 0**): **2(−394) + 3(−286) = −1646** → **−1646 − (−1367) = −279 kJ mol⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "bond1",
+     "start": 211.56,
+     "end": 221.011,
+     "cap": "**Orbital:** **Bond enthalpy** breaks **1 mol gaseous covalent bonds** — always **endothermic (+)**! Lock in **BENDO** (Breaking = Endo) and **MEXO** (Making = Exo): **ΔH ≈ ΣE(broken) − ΣE(formed)** (**B − F**)!",
+     "who": "orbital"
+    },
+    {
+     "id": "ethn1",
+     "start": 221.291,
+     "end": 232.512,
+     "cap": "**Arrow:** Ethene hydrogenation (**C₂H₄ + H₂ → C₂H₆**): draw structures (watch **CO₂ = 2× C=O**!). Cancel 4 C−H: broken **614 + 436 = 1050**; formed **346 + 2(414) = 1174** → **−124 kJ mol⁻¹**!",
+     "who": "mech"
+    },
+    {
+     "id": "lim1",
+     "start": 232.792,
+     "end": 242.52,
+     "cap": "**Dr Siva:** Two IB bond-enthalpy limits: (1) **average values** across compounds (except diatomics), and (2) **gases only** — ignoring condensation if **H₂O(l)** forms (~44 kJ mol⁻¹ more exothermic per mol!).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "benz1",
+     "start": 242.8,
+     "end": 253.403,
+     "cap": "**Orbital:** Bonus proof: benzene hydrogenates at **−208 kJ mol⁻¹** vs 3× cyclohexene (**−360**) — proving **152 kJ mol⁻¹** stabilisation from π-electron delocalisation!",
+     "who": "orbital"
+    }
+   ]
+  },
+  {
+   "id": "fuels",
+   "title": "R1.3 Fuels, energy density & fuel cells",
+   "short": "R1.3 Fuels & cells",
+   "card": true,
+   "start": 254.303,
+   "end": 334.843,
+   "lines": [
+    {
+     "id": "comb1",
+     "start": 256.103,
+     "end": 266.791,
+     "cap": "**Dr Siva:** In **R1.3**, **complete combustion** (excess O₂) gives **CO₂ + H₂O** and max heat. **Incomplete combustion** gives less heat plus toxic **CO(g)** (binds haemoglobin) and **C(s) soot**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "spec1",
+     "start": 267.071,
+     "end": 279.615,
+     "cap": "**Delta-G:** **Specific energy** is energy per **mass** (**|ΔH_c| / M**, **kJ g⁻¹**). Hydrogen hits **~142 kJ g⁻¹** vs jet fuel **~46 kJ g⁻¹** — unbeatable for rockets and aviation!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "dens1",
+     "start": 279.895,
+     "end": 291.223,
+     "cap": "**Arrow:** **Energy density** is energy per **volume** (**Specific energy × ρ**, **kJ dm⁻³**). Liquid petrol beats compressed H₂ gas by volume — why H₂ needs cryogenic or **70 MPa** tanks!",
+     "who": "mech"
+    },
+    {
+     "id": "foss1",
+     "start": 291.503,
+     "end": 300.889,
+     "cap": "**Dr Siva:** **Fossil fuels** (coal, oil, natural gas) are non-renewable ancient carbon. **Methane** emits less CO₂ per kJ than coal thanks to a higher **H : C ratio**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "bio1",
+     "start": 301.169,
+     "end": 312.156,
+     "cap": "**Aaron:** **Biofuels** (**bioethanol** from sugars, **biodiesel** from oils) absorb CO₂ via photosynthesis so are closer to **carbon neutral**, yet land use, fertilisers, and food-vs-fuel cut sustainability.",
+     "who": "aaron"
+    },
+    {
+     "id": "fc1",
+     "start": 312.436,
+     "end": 323.295,
+     "cap": "**Orbital:** **Fuel cells** (H₂–O₂ PEM, alkaline, methanol) convert chemical energy **directly to electricity** at **~50–60%** efficiency vs **~25–30%** for engines — with **water** as the only exhaust for H₂!",
+     "who": "orbital"
+    },
+    {
+     "id": "fceq",
+     "start": 323.575,
+     "end": 333.943,
+     "cap": "**Arrow:** Acidic **PEM fuel cell** half-equations: **Anode (ox): H₂(g) → 2H⁺(aq) + 2e⁻**; **Cathode (red): O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)**!",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "bornhaber",
+   "title": "R1.2 Born–Haber, lattice & solution",
+   "short": "R1.2 Born–Haber (HL)",
+   "card": true,
+   "start": 334.843,
+   "end": 440.068,
+   "lines": [
+    {
+     "id": "lat1",
+     "start": 336.643,
+     "end": 346.541,
+     "cap": "**Dr Siva:** **[HL]** IB **lattice enthalpy (ΔH_lat⊖)** is strictly **endothermic dissociation**: **MX(s) → M⁺(g) + X⁻(g)** (**ΔH_lat⊖ > 0**). Going down to solid uses **−ΔH_lat⊖**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "bh1",
+     "start": 346.821,
+     "end": 361.285,
+     "cap": "**Delta-G:** **[HL]** A **Born–Haber cycle** links **ΔH_f⊖** to **ΔH_lat⊖** via atomisation, IE, and EA — include **(s)**, **(g)**, and electrons! NaCl: **+108 + 121 + 496 − 349 − ΔH_lat = −411** → **ΔH_lat = +787 kJ mol⁻¹**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mgo1",
+     "start": 361.565,
+     "end": 377.693,
+     "cap": "**Orbital:** **[HL]** For **MgO(s)**, add **IE₁ (+738) + IE₂ (+1451)** and note **EA₂(O) = +753** is **endothermic** (O⁻ repels e⁻)! Gaseous ions **+3197 − (−602) = +3799 kJ mol⁻¹**!",
+     "who": "orbital"
+    },
+    {
+     "id": "cacl1",
+     "start": 377.973,
+     "end": 390.176,
+     "cap": "**Arrow:** **[HL]** Double-halide trap for **CaCl₂(s)**: **E(Cl−Cl) = +242** already makes **2 Cl(g)** — do NOT double it! DO double **EA₁(Cl)**: **2(−349) = −698** → **1457 − 2255 = −798 kJ mol⁻¹**!",
+     "who": "mech"
+    },
+    {
+     "id": "coul1",
+     "start": 390.456,
+     "end": 402.595,
+     "cap": "**Dr Siva:** **[HL]** By Coulomb's law, **ΔH_lat ∝ (q₊ × q₋) / (r₊ + r₋)**. Higher charges (**MgO +3791** vs **NaF +930**) and smaller radii (**LiF > NaF > KF > RbF**) boost lattice enthalpy.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "cov1",
+     "start": 402.875,
+     "end": 415.227,
+     "cap": "**Orbital:** **[HL]** NaCl and KF match pure-ionic theory within ~1%, yet **AgI** has far larger experimental **ΔH_lat⊖** because **Ag⁺ polarises** soft **I⁻**, adding **covalent character**!",
+     "who": "orbital"
+    },
+    {
+     "id": "sol1",
+     "start": 415.507,
+     "end": 426.941,
+     "cap": "**Delta-G:** **[HL]** Why does NaCl (**+790**) dissolve in cold water? **ΔH_sol⊖ = ΔH_lat⊖ + ΣΔH_hyd⊖**! Exothermic **hydration** (**−424 − 359 = −783**) pays back almost everything, leaving **+7 kJ mol⁻¹**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "sol2",
+     "start": 427.221,
+     "end": 439.168,
+     "cap": "**Aaron:** **[HL]** For **MgCl₂**, count TWO Cl⁻: **+2540 − 1963 + 2(−359) = −141 kJ mol⁻¹**! Higher charge density gives stronger hydration — anhydrous **CuSO₄** (**−66**) beats **CuSO₄·5H₂O** (**+11**)!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "entropy",
+   "title": "R1.4 Entropy & Gibbs free energy",
+   "short": "R1.4 Entropy (HL)",
+   "card": true,
+   "start": 440.068,
+   "end": 521.333,
+   "lines": [
+    {
+     "id": "coldpk",
+     "start": 441.868,
+     "end": 449.441,
+     "cap": "**Aaron:** **[HL]** Melting ice (**+6.0**) and cold-pack **NH₄NO₃** (**+25.7 kJ mol⁻¹**) are **endothermic**, yet spontaneous! What pushes them uphill?",
+     "who": "aaron"
+    },
+    {
+     "id": "ent1",
+     "start": 449.721,
+     "end": 460.537,
+     "cap": "**Dr Siva:** **[HL]** **Entropy (S)** measures energy and matter dispersal in **J K⁻¹ mol⁻¹**; **ΔS⊖ = ΣS(P) − ΣS(R)**. Crucial contrast: elements have **S⊖ > 0** at 298 K (0 only at **0 K**)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "pred1",
+     "start": 460.817,
+     "end": 471.74,
+     "cap": "**Orbital:** **[HL]** Predict **ΔS⊖**: **Δn_gas dominates** (**CaCO₃ → CaO + CO₂** ⇒ **ΔS > 0**; Haber **4 → 2** ⇒ **ΔS < 0**); **S(g) ≫ S(l) > S(s)**; dissolving and heating raise S.",
+     "who": "orbital"
+    },
+    {
+     "id": "gibbs1",
+     "start": 472.02,
+     "end": 485.204,
+     "cap": "**Delta-G:** **[HL]** From the Second Law (**−TΔS_univ = ΔH − TΔS**): **ΔG⊖ = ΔH⊖ − TΔS⊖**! **ΔG < 0** spontaneous, **ΔG > 0** non-spontaneous, **ΔG = 0** equilibrium at **T = ΔH / ΔS**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "unit1",
+     "start": 485.484,
+     "end": 495.489,
+     "cap": "**Delta-G:** **[HL]** Number-one HL trap: **ΔH** is **kJ**, **ΔS** is **J**, and **T** is **kelvin (°C + 273)**! Chant: **Good Honey Tastes Sweet — and Divide S by 1000!**",
+     "who": "enthalpy"
+    },
+    {
+     "id": "lime1",
+     "start": 495.769,
+     "end": 509.103,
+     "cap": "**Aaron:** **[HL]** Limestone (**ΔH = +178**): **ΔS = (40 + 214) − 93 = +161 J** → **+0.161 kJ**. At 298 K: **178 − 47.98 = +130 kJ mol⁻¹**! Crossover **T = 178 / 0.161 = 1106 K ≈ 1110 K** (833 °C)!",
+     "who": "aaron"
+    },
+    {
+     "id": "dgf1",
+     "start": 509.383,
+     "end": 520.433,
+     "cap": "**Arrow:** **[HL]** From **ΔG_f⊖**, use **ΣΔG_f⊖(P) − ΣΔG_f⊖(R)** (elements = **0**!). For **CH₄ + 2O₂ → CO₂ + 2H₂O(l)**: **[−394 + 2(−237)] − (−51) = −817 kJ mol⁻¹**!",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "spontaneity",
+   "title": "R1.4 Spontaneity, graphs & kinetics",
+   "short": "R1.4 Graphs (HL)",
+   "card": true,
+   "start": 521.333,
+   "end": 589.711,
+   "lines": [
+    {
+     "id": "reg1",
+     "start": 523.133,
+     "end": 536.317,
+     "cap": "**Delta-G:** **[HL]** Four regimes! **(−, +)** **always** (**2H₂O₂ → 2H₂O + O₂**); **(+, −)** **never** (**3O₂ → 2O₃**); **(−, −)** **LOW T** (Haber); **(+, +)** **HIGH T** (limestone)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "graph1",
+     "start": 536.597,
+     "end": 546.581,
+     "cap": "**Dr Siva:** **[HL]** Plot **ΔG** vs **T** as **y = c + m x**: **y-intercept = ΔH⊖**, **gradient = −ΔS⊖**, and x-intercept (**ΔG = 0**) gives crossover **T = ΔH⊖ / ΔS⊖**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "grad1",
+     "start": 546.861,
+     "end": 554.904,
+     "cap": "**Arrow:** **[HL]** Graph trap: gradient is **−ΔS**, so **downward** slope means **ΔS > 0** and **upward** means **ΔS < 0** — and a **phase change** (H₂O boiling at 373 K) kinks the line!",
+     "who": "mech"
+    },
+    {
+     "id": "haber1",
+     "start": 555.184,
+     "end": 565.403,
+     "cap": "**Aaron:** **[HL]** Haber (**ΔH = −92.0**, **ΔS = −0.198 kJ**): at 298 K, **ΔG = −33.0 kJ mol⁻¹**! Spontaneous below **~465 K** — yet plants run **~700 K** with an iron catalyst for rate!",
+     "who": "aaron"
+    },
+    {
+     "id": "kin1",
+     "start": 565.683,
+     "end": 576.093,
+     "cap": "**Orbital:** **[HL]** **ΔG < 0** predicts **feasibility**, NOT rate! Diamond → graphite (**−2.9**) and **H₂ + ½O₂ → H₂O** (**−237**) stay **kinetically stable** due to high **E_a**!",
+     "who": "orbital"
+    },
+    {
+     "id": "real1",
+     "start": 576.373,
+     "end": 588.811,
+     "cap": "**Delta-G:** From **NH₄NO₃** cold packs to sodium ethanoate hand warmers and **MRE Mg + 2H₂O** heaters (**−353 kJ mol⁻¹**), chemistry balances enthalpy, entropy, and activation energy!",
+     "who": "enthalpy"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 589.711,
+   "end": 658.157,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 591.511,
+     "end": 596.993,
+     "cap": "**Dr Siva:** Four Reactivity 1 memory hooks and six IB examiner traps — protect every mark.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hooks",
+     "start": 597.273,
+     "end": 608.58,
+     "cap": "**Aaron:** **BENDO & MEXO**! **B − F = Broken − Formed**! **Formation = P − R, Combustion = R − P**! And **Good Honey Tastes Sweet — Divide S by 1000!**",
+     "who": "aaron"
+    },
+    {
+     "id": "t1",
+     "start": 608.86,
+     "end": 616.007,
+     "cap": "**Dr Siva:** Trap 1 [SL]: fuel mass in **q = mcΔT**, forgetting **both solution volumes**, or dividing by **excess** instead of **limiting** moles!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t2",
+     "start": 616.287,
+     "end": 622.943,
+     "cap": "**Arrow:** Trap 2 [SL]: using **P − R** on a **combustion cycle**! Arrows point **down** → **ΣΔH_c(R) − ΣΔH_c(P)** with brackets!",
+     "who": "mech"
+    },
+    {
+     "id": "t3",
+     "start": 623.223,
+     "end": 631.415,
+     "cap": "**Orbital:** Trap 3 [SL]: missing **CO₂ = 2× C=O** or forgetting bond enthalpies are **average gaseous** values (ignoring **H₂O(l)**)!",
+     "who": "orbital"
+    },
+    {
+     "id": "t4",
+     "start": 631.695,
+     "end": 641.551,
+     "cap": "**Delta-G:** Trap 4 [HL]: flipping IB's **endothermic ΔH_lat⊖ > 0**, or doubling **E(Cl−Cl)** in MgCl₂ instead of **EA₁(Cl)** and **ΔH_hyd(Cl⁻)**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t5",
+     "start": 641.831,
+     "end": 649.724,
+     "cap": "**Delta-G:** Trap 5 [HL]: forgetting **ΔS ÷ 1000**, forgetting **kelvin**, or writing **S⊖ = 0** for elements at 298 K!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t6",
+     "start": 650.004,
+     "end": 657.257,
+     "cap": "**Dr Siva:** Trap 6 [HL]: misreading **ΔG vs T** (**gradient = −ΔS**!) or thinking negative **ΔG** means fast — rate needs **E_a**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 658.157,
+   "end": 788.008,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 659.957,
+     "end": 665.355,
+     "cap": "**Aaron:** Five rapid Reactivity 1 questions! Say each answer before the timer ring closes.",
+     "who": "aaron"
+    },
+    {
+     "id": "q1",
+     "start": 665.635,
+     "end": 676.515,
+     "cap": "**Dr Siva:** Question 1 [SL]: Mix **25.0 cm³** acid with **25.0 cm³** alkali; T rises **13.5 °C**. What **m** goes in **q = mcΔT**, and what is the sign of **ΔH**?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a1",
+     "start": 680.795,
+     "end": 684.293,
+     "cap": "**Dr Siva:** **m = 50.0 g** (both volumes!) and **ΔH < 0** (negative — heat left the system)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "q2",
+     "start": 684.573,
+     "end": 693.341,
+     "cap": "**Arrow:** Question 2 [SL]: Given **H−H = 436**, **Cl−Cl = 242**, **H−Cl = 431**, find **ΔH** for **H₂ + Cl₂ → 2HCl**.",
+     "who": "mech"
+    },
+    {
+     "id": "a2",
+     "start": 697.621,
+     "end": 702.997,
+     "cap": "**Aaron:** Broken **678** minus formed **862** = **−184 kJ mol⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "q3",
+     "start": 703.277,
+     "end": 709.72,
+     "cap": "**Delta-G:** Question 3 [SL]: Distinguish **specific energy** from **energy density** — which does hydrogen dominate?",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a3",
+     "start": 714.0,
+     "end": 723.259,
+     "cap": "**Delta-G:** **Specific energy** is per **mass** — won by **H₂ (~142 kJ g⁻¹)**! **Energy density** is per **volume** — won by liquid hydrocarbons!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "q4",
+     "start": 723.539,
+     "end": 732.221,
+     "cap": "**Orbital:** Question 4 **[HL]**: In a Born–Haber cycle for **MgCl₂**, do you double **E(Cl−Cl)**, **EA₁(Cl)**, or both?",
+     "who": "orbital"
+    },
+    {
+     "id": "a4",
+     "start": 736.501,
+     "end": 742.219,
+     "cap": "**Aaron:** Double **EA₁(Cl)** ONLY! One **Cl−Cl** bond already makes **2 Cl(g)** atoms!",
+     "who": "aaron"
+    },
+    {
+     "id": "q5",
+     "start": 742.499,
+     "end": 752.291,
+     "cap": "**Delta-G:** Question 5 **[HL]**: When is **ΔH > 0, ΔS > 0** spontaneous — and does **ΔG = −500** mean it explodes instantly?",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a5",
+     "start": 756.571,
+     "end": 764.891,
+     "cap": "**Aaron:** Spontaneous at **HIGH T** (**T > ΔH/ΔS**)! And **NO** — high **E_a** keeps it **kinetically stable**!",
+     "who": "aaron"
+    },
+    {
+     "id": "outro",
+     "start": 765.171,
+     "end": 772.147,
+     "cap": "**Dr Siva:** Crisp thermodynamics. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "sting1",
+     "start": 772.427,
+     "end": 779.488,
+     "cap": "**Delta-G:** Five out of five, Aaron! Welcome to the **Divide-by-1000 Club** — zero joules left unconverted!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "sting2",
+     "start": 779.768,
+     "end": 786.808,
+     "cap": "**Aaron:** YES! Celebrating at **298 K** — and don't worry, Dr Siva, I checked the **gradient is −ΔS**!",
+     "who": "aaron"
+    }
+   ]
+  }
+ ],
+ "total": 788.008
+}

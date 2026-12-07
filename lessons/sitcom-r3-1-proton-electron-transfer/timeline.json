@@ -1,0 +1,594 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "An Ox, Red Cat",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 68.269,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.299,
+     "cap": "IB Chem Lab C1, Singapore. Reactivity 3.1 and 3.2 run on two transfers: **protons (H⁺)** and **electrons (e⁻)**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 7.559,
+     "end": 19.121,
+     "cap": "**Aaron:** Easy 7, Dr Siva! Hot water at pH 6.63 is acidic, weak acid needs less NaOH, electrons cross the salt bridge, and doubling Ag⁺ doubles E⊖ to +1.60 V!",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 19.381,
+     "end": 24.075,
+     "cap": "**Dr Siva:** Four transfer disasters in one breath, Aaron. Zero out of four before Paper 2 starts.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 24.335,
+     "end": 36.196,
+     "cap": "**Delta-G:** **[HL]** **E⊖** is **intensive** (J C⁻¹) — **NEVER multiply E⊖**, it stays **+0.80 V**! And hot pure water has **[H⁺] = [OH⁻]**, strictly **neutral**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mech1",
+     "start": 36.456,
+     "end": 46.227,
+     "cap": "**Arrow:** **An Ox, Red Cat** holds in every cell, yet electrolytic cells flip polarity (**PANIC**: anode is **+**)! And only **ions** cross a salt bridge — never electrons!",
+     "who": "mech"
+    },
+    {
+     "id": "orbital1",
+     "start": 46.487,
+     "end": 56.684,
+     "cap": "**Orbital:** Plus 25.0 cm³ of 0.100 M **HCl** and weak **CH₃COOH** need the exact same **25.0 cm³ NaOH** — Le Chatelier pulls dissociation forward!",
+     "who": "orbital"
+    },
+    {
+     "id": "aaron2",
+     "start": 56.944,
+     "end": 62.981,
+     "cap": "**Aaron:** Every proton and electron on my sheet is backwards — rebuild **R3.1 and R3.2** right now!",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 63.241,
+     "end": 66.569,
+     "cap": "**ENTROPY CENTRAL** — Episode 7: An Ox, Red Cat.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "acids",
+   "title": "R3.1 Brønsted–Lowry, pH & strength",
+   "short": "R3.1 Acids & pH",
+   "card": true,
+   "start": 68.269,
+   "end": 166.951,
+   "lines": [
+    {
+     "id": "bl1",
+     "start": 70.069,
+     "end": 81.952,
+     "cap": "**Dr Siva:** A **Brønsted–Lowry acid** donates **H⁺**; a **base** accepts **H⁺**. **Conjugate pairs** ALWAYS differ by **one H⁺** — **CH₃COOH / CH₃COO⁻** and **H₂O / H₃O⁺**, NEVER H₂CO₃ / CO₃²⁻!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "amph1",
+     "start": 82.212,
+     "end": 96.825,
+     "cap": "**Orbital:** **Amphiprotic** species both donate and accept **H⁺** (**H₂O, HCO₃⁻, HSO₄⁻, H₂PO₄⁻**). **Amphoteric** is broader: reacts with acids and bases — **Al₂O₃** and **ZnO** are amphoteric, NOT amphiprotic!",
+     "who": "orbital"
+    },
+    {
+     "id": "kw1",
+     "start": 97.085,
+     "end": 110.717,
+     "cap": "**Delta-G:** Endothermic **autoionization** (**H₂O ⇌ H⁺ + OH⁻**) gives **K_w = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴** at **298 K**. **pH = −log₁₀[H⁺]**, **pH + pOH = 14.00**, and **−1 pH** = **10× [H⁺]**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "hot1",
+     "start": 110.977,
+     "end": 123.756,
+     "cap": "**Aaron:** At **323 K (50 °C)**, **K_w = 5.48 × 10⁻¹⁴**: **[H⁺] = √K_w = 2.341 × 10⁻⁷** → **pH = 6.63** — still strictly **neutral** because **[H⁺] = [OH⁻]**!",
+     "who": "aaron"
+    },
+    {
+     "id": "baoh1",
+     "start": 124.016,
+     "end": 136.176,
+     "cap": "**Arrow:** Diprotic **Ba(OH)₂** (**0.0250 M**) yields **2 × 0.0250 = 0.0500 M OH⁻**! **pOH = 1.301**, **pH = 14.00 − 1.301 = 12.70** (2 d.p.!). Strong bases: **LiOH, NaOH, KOH, Ba(OH)₂**; weak: **NH₃**, amines.",
+     "who": "mech"
+    },
+    {
+     "id": "str1",
+     "start": 136.436,
+     "end": 150.9,
+     "cap": "**Dr Siva:** Strength is **dissociation**, NOT concentration! At **0.10 M**, strong **HCl** (~100%) beats weak **CH₃COOH** (< 5%) on **pH** (1.00 vs 2.88), **conductivity**, **Mg fizzing**, and **ΔH_neut⊖** (−57.3 kJ mol⁻¹) — yet BOTH need **25.0 cm³ NaOH**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "rain1",
+     "start": 151.16,
+     "end": 166.051,
+     "cap": "**Orbital:** Natural rain is **pH ≈ 5.6** (**CO₂ → H₂CO₃**). **Acid rain** is **pH < 5.6** from **SO₂/SO₃** (**H₂SO₄**) and **NO/NO₂** (**HNO₃**). Extra **CO₂** drives **ocean acidification**, starving corals of **CO₃²⁻**!",
+     "who": "orbital"
+    }
+   ]
+  },
+  {
+   "id": "buffers",
+   "title": "R3.1 [HL] Ka, Kb, salts & buffers",
+   "short": "R3.1 Buffers (HL)",
+   "card": true,
+   "start": 166.951,
+   "end": 265.291,
+   "lines": [
+    {
+     "id": "kakb1",
+     "start": 168.751,
+     "end": 180.932,
+     "cap": "**Dr Siva:** **[HL]** Weak equilibria use **K_a = [H⁺][A⁻]/[HA]** and **K_b = [BH⁺][OH⁻]/[B]** (**larger K_a = smaller pK_a = stronger weak acid**). At 298 K, conjugate pairs obey **K_a × K_b = K_w** and **pK_a + pK_b = 14.00**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "weak1",
+     "start": 181.192,
+     "end": 196.253,
+     "cap": "**Delta-G:** **[HL]** For **0.200 M CH₃COOH** (**K_a = 1.74 × 10⁻⁵**), assume **[H⁺] = [A⁻]** and **< 5% dissociated**: **x = √(K_a c) = 1.865 × 10⁻³ M** (0.93% valid!) → **pH = 2.73**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "salt1",
+     "start": 196.513,
+     "end": 210.38,
+     "cap": "**Orbital:** **[HL]** **Salt hydrolysis** sets pH! **NaCl** → **pH 7**; weak acid + strong base (**CH₃COONa** → **OH⁻**) → **basic**; strong acid + weak base (**NH₄Cl**) or high-charge **Fe³⁺ / Al³⁺** (**[Fe(H₂O)₆]³⁺**) → **acidic**!",
+     "who": "orbital"
+    },
+    {
+     "id": "buf1",
+     "start": 210.64,
+     "end": 222.011,
+     "cap": "**Arrow:** **[HL]** A **buffer** resists pH shifts! In **CH₃COOH / CH₃COO⁻**, conjugate base mops up **H⁺** (**→ CH₃COOH**) and weak acid neutralises **OH⁻** (**→ CH₃COO⁻ + H₂O**). Basic **NH₃ / NH₄Cl** mirrors this!",
+     "who": "mech"
+    },
+    {
+     "id": "hh1",
+     "start": 222.271,
+     "end": 235.967,
+     "cap": "**Delta-G:** **[HL]** **Henderson–Hasselbalch**: **pH = pK_a + log₁₀([A⁻]/[HA])** (volume cancels — use **moles**!). Max capacity sits at **[HA] = [A⁻]** (**pH = pK_a**), spanning **pK_a ± 1**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "part1",
+     "start": 236.227,
+     "end": 253.229,
+     "cap": "**Aaron:** **[HL]** Partial neutralisation! **40.0 cm³ 0.250 M CH₃COOH** (**0.0100 mol**, pK_a 4.76) + **20.0 cm³ 0.200 M NaOH** (**0.00400 mol**) → **0.00600 HA**, **0.00400 A⁻** → **4.76 − 0.176 = 4.58**!",
+     "who": "aaron"
+    },
+    {
+     "id": "blood1",
+     "start": 253.489,
+     "end": 264.391,
+     "cap": "**Dr Siva:** **[HL]** Real-world proof: human arterial blood stays at **pH 7.35–7.45** via an open **H₂CO₃ / HCO₃⁻** buffer — lungs exhale **CO₂** while kidneys tune **HCO₃⁻**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "titrations",
+   "title": "R3.1 [HL] Titration curves & indicators",
+   "short": "R3.1 Curves (HL)",
+   "card": true,
+   "start": 265.291,
+   "end": 333.931,
+   "lines": [
+    {
+     "id": "curve1",
+     "start": 267.091,
+     "end": 275.816,
+     "cap": "**Dr Siva:** **[HL]** Titrate **25.0 cm³ 0.100 M HCl** with **0.100 M NaOH**: starts at **pH 1.00**, jumps sharply (**pH 3 → 11**), and hits equivalence at **pH = 7.00**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "half1",
+     "start": 276.076,
+     "end": 289.729,
+     "cap": "**Delta-G:** **[HL]** Weak **CH₃COOH** (**pK_a = 4.76**) starts at **pH 2.88**, flattens in the **buffer zone**, and at **half-equivalence (12.5 cm³)** where **[HA] = [A⁻]**, **pH = pK_a = 4.76** — **HALF = pKₐ**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "eq1",
+     "start": 289.989,
+     "end": 301.979,
+     "cap": "**Orbital:** **[HL]** At equivalence (**25.0 cm³**), **CH₃COONa** hydrolyses water, lifting equivalence to **pH = 8.73 (> 7)** (jump **7 → 10.5**)! Trap: divide moles by **COMBINED volume (V_acid + V_base)**!",
+     "who": "orbital"
+    },
+    {
+     "id": "four1",
+     "start": 302.239,
+     "end": 313.652,
+     "cap": "**Arrow:** **[HL]** Four curves: Strong + Strong (**eq = 7**); Weak acid + Strong base (**eq > 7**); Strong acid + Weak base (**HCl + NH₃, eq = 5.28 < 7**); Weak + Weak (**no sharp jump** — use a **pH meter**!).",
+     "who": "mech"
+    },
+    {
+     "id": "ind1",
+     "start": 313.912,
+     "end": 322.509,
+     "cap": "**Dr Siva:** **[HL]** An **indicator** is a weak acid **HIn ⇌ H⁺ + In⁻** whose two forms have distinct colours, switching across **pK_In ± 1**. That ENTIRE band MUST lie inside the vertical jump!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "pick1",
+     "start": 322.769,
+     "end": 333.031,
+     "cap": "**Aaron:** **[HL]** Strong + Strong accepts both! Weak acid + Strong base needs **phenolphthalein (8.3–10.0)**, NOT methyl orange! Strong acid + Weak base needs **methyl orange (3.1–4.4)** or **methyl red (4.4–6.2)**!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "redox",
+   "title": "R3.2 Oxidation states, half-eqs & BOD",
+   "short": "R3.2 Redox & BOD",
+   "card": true,
+   "start": 333.931,
+   "end": 435.556,
+   "lines": [
+    {
+     "id": "oil1",
+     "start": 335.731,
+     "end": 346.141,
+     "cap": "**Dr Siva:** Enter **R3.2** with **OIL RIG**: **Oxidation Is Loss** of electrons (ox. state ↑) → **reducing agent**. **Reduction Is Gain** (ox. state ↓) → the **oxidising agent** is ITSELF **reduced**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "oxr1",
+     "start": 346.401,
+     "end": 362.529,
+     "cap": "**Orbital:** Oxidation-state exceptions: elements **0**; **F = −1**; **O = −2** EXCEPT **−1 in peroxides (H₂O₂)** and **+2 in OF₂**; **H = +1** EXCEPT **−1 in metal hydrides (NaH, LiAlH₄)**. Use Roman numerals: iron(III), manganate(VII).",
+     "who": "orbital"
+    },
+    {
+     "id": "half1",
+     "start": 362.789,
+     "end": 375.973,
+     "cap": "**Arrow:** Acidic half-equations for **MnO₄⁻ + Fe²⁺**: balance Mn, **+ 4H₂O**, **+ 8H⁺**, **+ 5e⁻** (+7 → +2). Add **5(Fe²⁺ → Fe³⁺ + e⁻)** → **MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O**! (**Cr₂O₇²⁻** gains **6e⁻**!)",
+     "who": "mech"
+    },
+    {
+     "id": "disp1",
+     "start": 376.233,
+     "end": 388.649,
+     "cap": "**Delta-G:** Reactive metals displace less reactive ions: **Zn + Cu²⁺ → Zn²⁺ + Cu**. Down Group 17, halogen oxidising power falls **Cl₂ > Br₂ > I₂** — **Cl₂** oxidises **Br⁻** and **I⁻**, never backwards!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "wink1",
+     "start": 388.909,
+     "end": 402.093,
+     "cap": "**Dr Siva:** In Singapore reservoirs, the **Winkler method** tracks dissolved **O₂** and **BOD** (**[O₂]_day 0 − [O₂]_day 5**). Three redox steps lock in **1 O₂ : 2 MnO₂ : 2 I₂ : 4 S₂O₃²⁻** → **n(O₂) = ¼ n(S₂O₃²⁻)**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "wink2",
+     "start": 402.353,
+     "end": 419.697,
+     "cap": "**Aaron:** Worked Winkler! **50.0 cm³** river water uses **11.20 cm³** of **0.00500 M Na₂S₂O₃** (**5.60 × 10⁻⁵ mol**) → **÷ 4** = **1.40 × 10⁻⁵ mol O₂** → **÷ 0.0500 dm³** × **32.00 × 1000 = 8.96 mg dm⁻³ (ppm)**!",
+     "who": "aaron"
+    },
+    {
+     "id": "org1",
+     "start": 419.957,
+     "end": 434.656,
+     "cap": "**Arrow:** SL organic redox: acidified **K₂Cr₂O₇** (**orange Cr(VI) → green Cr(III)**) oxidises **1° alcohols** to **aldehydes** (distil) or **carboxylic acids** (reflux), **2°** to **ketones**; **3°** resist. **NaBH₄ / LiAlH₄** reduces back!",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "cells",
+   "title": "R3.2 Voltaic vs electrolytic cells",
+   "short": "R3.2 Cells",
+   "card": true,
+   "start": 435.556,
+   "end": 508.74,
+   "lines": [
+    {
+     "id": "dan1",
+     "start": 437.356,
+     "end": 449.324,
+     "cap": "**Dr Siva:** A **Daniell voltaic cell** separates **Zn / Zn²⁺** and **Cu / Cu²⁺**, generating **+1.10 V**: **Zn anode (−)** oxidises (**Zn → Zn²⁺ + 2e⁻**); **Cu cathode (+)** reduces (**Cu²⁺ + 2e⁻ → Cu**).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "saltb1",
+     "start": 449.584,
+     "end": 464.261,
+     "cap": "**Delta-G:** Lift the **KNO₃(aq) salt bridge** and voltage dies instantly! **NO₃⁻ anions → anode**, **K⁺ cations → cathode**. **Electrons NEVER swim through solution!** (Avoid NaCl with Ag⁺ — **AgCl** precipitates!)",
+     "who": "enthalpy"
+    },
+    {
+     "id": "not1",
+     "start": 464.521,
+     "end": 473.631,
+     "cap": "**Arrow:** Read **cell notation** alphabetically — **A**node left, **C**athode right: **Zn(s) | Zn²⁺(aq) || Cu²⁺(aq) | Cu(s)**! Single **|** = phase boundary; double **||** = salt bridge.",
+     "who": "mech"
+    },
+    {
+     "id": "elec1",
+     "start": 473.891,
+     "end": 488.525,
+     "cap": "**Orbital:** Flip to a driven **electrolytic cell** with **molten PbBr₂(l)**! Solid salts insulate; melting frees ions. **PANIC**: **Positive Anode** oxidises **2Br⁻ → Br₂ + 2e⁻**; **Negative Cathode** reduces **Pb²⁺ + 2e⁻ → Pb**!",
+     "who": "orbital"
+    },
+    {
+     "id": "comp1",
+     "start": 488.785,
+     "end": 496.423,
+     "cap": "**Dr Siva:** **SAME** in every cell: **An Ox, Red Cat** and external **e⁻ flow (anode → cathode)**! **FLIPS**: spontaneous vs driven energy, and electrode polarity (voltaic anode **−**, electrolytic anode **+**).",
+     "who": "dr_siva"
+    },
+    {
+     "id": "bat1",
+     "start": 496.683,
+     "end": 507.84,
+     "cap": "**Aaron:** Real-world cells: **primary** (one-way), **secondary rechargeable** (Li-ion, lead-acid — discharging is **voltaic**, charging is **electrolytic**!), and **H₂ fuel cells** running continuously with clean **H₂O** exhaust!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "potentials",
+   "title": "R3.2 [HL] SHE, E⊖, ΔG⊖ & Faraday",
+   "short": "R3.2 E⊖ & Laws (HL)",
+   "card": true,
+   "start": 508.74,
+   "end": 625.943,
+   "lines": [
+    {
+     "id": "she1",
+     "start": 510.54,
+     "end": 524.087,
+     "cap": "**Dr Siva:** **[HL]** We only measure potential **difference**, so the **Standard Hydrogen Electrode (SHE)** is **0.00 V** (**2H⁺ + 2e⁻ ⇌ H₂**). Quote ALL FOUR conditions: **1.0 mol dm⁻³ H⁺**, **100 kPa H₂(g)**, **298 K**, **platinised Pt**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "series1",
+     "start": 524.347,
+     "end": 537.253,
+     "cap": "**Orbital:** **[HL]** Data Booklet half-cells are **reductions**. **More positive E⊖** → stronger **oxidising agent** on the left (**MnO₄⁻, Cl₂, F₂**); **more negative E⊖** → stronger **reducing agent** on the right (**Li, Mg, Zn**). **E⊖_cell = E⊖_cat − E⊖_an**!",
+     "who": "orbital"
+    },
+    {
+     "id": "int1",
+     "start": 537.513,
+     "end": 552.148,
+     "cap": "**Delta-G:** **[HL]** Worked **Zn / Ag⁺** (**−0.76 V**, **+0.80 V**): balanced **Zn + 2Ag⁺ → Zn²⁺ + 2Ag** has **n = 2**, yet **NEVER double +0.80 V**! **E⊖_cell = (+0.80) − (−0.76) = +1.56 V**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "gibbs1",
+     "start": 552.408,
+     "end": 569.219,
+     "cap": "**Delta-G:** **[HL]** **ΔG⊖ = −n F E⊖_cell** (**F = 96 500 C mol⁻¹**): **−(2)(96 500)(1.56) = −301 080 J** → **÷ 1000 = −301 kJ mol⁻¹**! **E⊖_cell > 0 ⇔ ΔG⊖ < 0 ⇔ K_c > 1** (unless high **E_a** stalls kinetics!).",
+     "who": "enthalpy"
+    },
+    {
+     "id": "aq1",
+     "start": 569.479,
+     "end": 581.575,
+     "cap": "**Arrow:** **[HL]** In **aqueous electrolysis**, **H₂O** competes! Cathode reduces **most positive E⊖**: **Cu²⁺ (+0.34 V)** beats water, whereas **Na⁺ (−2.71 V)** loses to water (**−0.83 V**), giving **H₂(g) + OH⁻** — NEVER sodium metal!",
+     "who": "mech"
+    },
+    {
+     "id": "brine1",
+     "start": 581.835,
+     "end": 597.109,
+     "cap": "**Orbital:** **[HL]** Anode selectivity: **conc. NaCl(aq)** evolves **Cl₂(g)** (high [Cl⁻] + **O₂ overpotential**), while **dilute** evolves **O₂(g)**. In **CuSO₄(aq)**, inert Pt gives **O₂** (blue fades), while **active Cu** dissolves (**Cu → Cu²⁺ + 2e⁻**) for **electrorefining**!",
+     "who": "orbital"
+    },
+    {
+     "id": "far1",
+     "start": 597.369,
+     "end": 610.041,
+     "cap": "**Dr Siva:** **[HL]** **Faraday's Laws**: **Q = I × t** (**t in SECONDS!**), **n(e⁻) = Q / F** (**96 500**), and **n(M) = n(e⁻) / z** (z = 1 Ag, 2 Cu, 3 Al, 4 O₂). **Cells in series** obey **n₁ z₁ = n₂ z₂** (**2 mol Ag : 1 mol Cu**)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "far2",
+     "start": 610.301,
+     "end": 625.043,
+     "cap": "**Aaron:** **[HL]** Electroplating **CuSO₄(aq)**: **2.50 A** for **32.0 min** → **t = 1920 s**, **Q = 4800 C**, **n(e⁻) = 0.04974 mol**, **z = 2** → **n(Cu) = 0.02487 mol** → **× 63.55 = 1.58 g Cu**!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 625.943,
+   "end": 689.727,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 627.743,
+     "end": 631.647,
+     "cap": "**Dr Siva:** Four Reactivity 3.1–3.2 hooks and six IB examiner traps — protect every SL and HL mark.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hooks",
+     "start": 631.907,
+     "end": 639.032,
+     "cap": "**Aaron:** **OIL RIG**! **AN OX · RED CAT** in EVERY cell! **PANIC** for electrolytic polarity! And **[HL] HALF = pKₐ** at half-equivalence!",
+     "who": "aaron"
+    },
+    {
+     "id": "t1",
+     "start": 639.292,
+     "end": 648.188,
+     "cap": "**Dr Siva:** Trap 1 [SL]: calling hot water (pH 6.63) acidic, saying weak acid needs less NaOH, forgetting **2 × [Ba(OH)₂]**, or pairing **H₂CO₃ / CO₃²⁻**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "t2",
+     "start": 648.448,
+     "end": 656.235,
+     "cap": "**Orbital:** Trap 2 **[HL]**: thinking equivalence is always **pH 7.00** (salt hydrolysis shifts it!) — or forgetting **COMBINED volume (V_acid + V_base)**!",
+     "who": "orbital"
+    },
+    {
+     "id": "t3",
+     "start": 656.495,
+     "end": 663.236,
+     "cap": "**Arrow:** Trap 3 [SL]: calling an **oxidising agent** 'the species oxidised' (it is ITSELF **reduced**!) — or dropping **¼** in Winkler BOD (**1 O₂ : 4 S₂O₃²⁻**)!",
+     "who": "mech"
+    },
+    {
+     "id": "t4",
+     "start": 663.496,
+     "end": 670.749,
+     "cap": "**Delta-G:** Trap 4 [SL]: putting electrons in the **salt bridge** (only **ions**!) — or claiming anodes are always negative (**PANIC**: electrolytic anode is **+**!)",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t5",
+     "start": 671.009,
+     "end": 680.353,
+     "cap": "**Delta-G:** Trap 5 **[HL]**: multiplying **E⊖** by coefficients, dropping minus or **÷ 1000** in **ΔG⊖ = −nFE⊖**, or missing any **SHE** condition!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t6",
+     "start": 680.613,
+     "end": 688.827,
+     "cap": "**Dr Siva:** Trap 6 **[HL]**: predicting **Na(s)** from aqueous **NaCl(aq)** (**H₂** wins!) — or plugging **minutes** into **Q = I × t** instead of **seconds**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 689.727,
+   "end": 828.768,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 691.527,
+     "end": 695.964,
+     "cap": "**Aaron:** Five rapid R3.1–R3.2 questions! Say each answer out loud before the timer ring closes.",
+     "who": "aaron"
+    },
+    {
+     "id": "q1",
+     "start": 696.224,
+     "end": 706.848,
+     "cap": "**Dr Siva:** Question 1 [SL]: Pure water at 50 °C has pH 6.63 — acidic, basic, or neutral? And find the pH of **0.0250 M Ba(OH)₂** at 298 K.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a1",
+     "start": 711.108,
+     "end": 719.663,
+     "cap": "**Dr Siva:** Strictly **neutral** (**[H⁺] = [OH⁻]**)! And **[OH⁻] = 0.0500 M** → **pOH = 1.301** → **pH = 12.70**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "q2",
+     "start": 719.923,
+     "end": 732.36,
+     "cap": "**Orbital:** Question 2 **[HL]**: Titrating weak **CH₃COOH (pK_a = 4.76)** with **NaOH**, give the half-equivalence pH, why equivalence pH > 7, and the indicator.",
+     "who": "orbital"
+    },
+    {
+     "id": "a2",
+     "start": 736.62,
+     "end": 743.809,
+     "cap": "**Aaron:** Half-equivalence **pH = 4.76**; **CH₃COO⁻** hydrolyses water forming **OH⁻** (eq 8.73); pick **phenolphthalein (8.3–10.0)**!",
+     "who": "aaron"
+    },
+    {
+     "id": "q3",
+     "start": 744.069,
+     "end": 751.365,
+     "cap": "**Arrow:** Question 3 [SL]: State the **Winkler BOD** ratio **O₂ : S₂O₃²⁻** — and what carries charge inside a **salt bridge**?",
+     "who": "mech"
+    },
+    {
+     "id": "a3",
+     "start": 755.625,
+     "end": 760.831,
+     "cap": "**Arrow:** **1 : 4** (**n(O₂) = ¼ n(S₂O₃²⁻)**)! Inside the salt bridge, **migrating ions** carry charge — NEVER electrons!",
+     "who": "mech"
+    },
+    {
+     "id": "q4",
+     "start": 761.091,
+     "end": 766.488,
+     "cap": "**Dr Siva:** Question 4 [SL]: Compare **voltaic** vs **electrolytic** cells — what stays **SAME**, and what **FLIPS**?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a4",
+     "start": 770.748,
+     "end": 777.511,
+     "cap": "**Aaron:** **SAME**: **An Ox, Red Cat** and external **e⁻** anode → cathode! **FLIPS**: spontaneous vs driven, and polarity (voltaic anode **−**, electrolytic anode **+** via **PANIC**)!",
+     "who": "aaron"
+    },
+    {
+     "id": "q5",
+     "start": 777.771,
+     "end": 792.576,
+     "cap": "**Delta-G:** Question 5 **[HL]**: For **Zn + 2Ag⁺ → Zn²⁺ + 2Ag** (**−0.76 V**, **+0.80 V**, **F = 96 500**), find **E⊖_cell** and **ΔG⊖** in **kJ mol⁻¹**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a5",
+     "start": 796.836,
+     "end": 806.969,
+     "cap": "**Aaron:** Never double +0.80 V! **E⊖_cell = +1.56 V**; **n = 2** → **ΔG⊖ = −(2)(96 500)(1.56) ÷ 1000 = −301 kJ mol⁻¹**!",
+     "who": "aaron"
+    },
+    {
+     "id": "outro",
+     "start": 807.229,
+     "end": 813.267,
+     "cap": "**Dr Siva:** Crisp proton and electron mastery. Open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "sting1",
+     "start": 813.527,
+     "end": 820.033,
+     "cap": "**Arrow:** Five out of five, Aaron! Certified **An Ox, Red Cat** champion — zero electrons caught swimming in the salt bridge!",
+     "who": "mech"
+    },
+    {
+     "id": "sting2",
+     "start": 820.293,
+     "end": 827.568,
+     "cap": "**Aaron:** YES! And if anyone asks me to multiply **E⊖** by two again, I'm hitting **PANIC** and running straight to the **SHE**!",
+     "who": "aaron"
+    }
+   ]
+  }
+ ],
+ "total": 828.768
+}

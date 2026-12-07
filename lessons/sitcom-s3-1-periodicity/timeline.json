@@ -1,0 +1,584 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Zinc Is Not Invited",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 67.641,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.789,
+     "cap": "IB Chem Lab C1, Singapore. Episode 3 tackles **Structure 3.1: The Periodic Table**.",
+     "who": "narr"
+    },
+    {
+     "id": "aaron1",
+     "start": 8.069,
+     "end": 17.883,
+     "cap": "**Aaron:** Grade this, Dr Siva! Chlorine beats sodium in size, Al₂O₃ is neutral, zinc is a transition metal, and copper solutions emit blue light!",
+     "who": "aaron"
+    },
+    {
+     "id": "siva1",
+     "start": 18.163,
+     "end": 23.731,
+     "cap": "**Dr Siva:** Four lethal IB traps in one breath, Aaron. Zero marks out of four — put down the highlighter.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "orbital1",
+     "start": 24.011,
+     "end": 33.76,
+     "cap": "**Orbital:** Chlorine shrinks to **100 pm** versus sodium's **160 pm**! And **Zinc is NOT invited** to the transition club — **Zn** and **Zn²⁺** are both full **3d¹⁰**!",
+     "who": "orbital"
+    },
+    {
+     "id": "enthalpy1",
+     "start": 34.04,
+     "end": 45.325,
+     "cap": "**Delta-G:** **Al₂O₃** is **amphoteric** and **SiO₂** is **acidic** — just insoluble in water! And blue copper ions **absorb** orange and **transmit** blue, never emit!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "mech1",
+     "start": 45.605,
+     "end": 56.293,
+     "cap": "**Arrow:** Plus **[Co(en)₃]³⁺** has **CN = 6**, not 3, because **en** is bidentate — and oxidation states put the sign **first**: **+6**, never 6+!",
+     "who": "mech"
+    },
+    {
+     "id": "aaron2",
+     "start": 56.573,
+     "end": 61.373,
+     "cap": "**Aaron:** My Paper 2 mock is tomorrow! Can we rebuild the Periodic Table right now?",
+     "who": "aaron"
+    },
+    {
+     "id": "title",
+     "start": 61.653,
+     "end": 65.941,
+     "cap": "**ENTROPY CENTRAL** — Episode 3: Zinc Is Not Invited.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "trends",
+   "title": "S3.1 Nuclear charge & periodic trends",
+   "short": "S3.1 Trends & Z_eff",
+   "card": true,
+   "start": 67.641,
+   "end": 185.52,
+   "lines": [
+    {
+     "id": "blocks",
+     "start": 69.441,
+     "end": 79.148,
+     "cap": "**Dr Siva:** The table orders elements by **atomic number (Z)** into **s, p, d, f blocks**. **Periods** match the highest shell **n**; **groups** share valence electrons and reactivity.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "zeff",
+     "start": 79.428,
+     "end": 91.012,
+     "cap": "**Orbital:** Track **effective nuclear charge**, **Z_eff ≈ Z − S**, where **S** is inner-shell **shielding**. Across a period, **Z** rises in the **same shell** with nearly constant **S**, so **Z_eff rises**!",
+     "who": "orbital"
+    },
+    {
+     "id": "rad",
+     "start": 91.292,
+     "end": 104.391,
+     "cap": "**Orbital:** By Coulomb's law (**F ∝ Z_eff / r²**), Period 3 radius shrinks **Na (160) → Cl (100 pm)**. Down a group, new shells expand radius; across **3d** metals, inner **3d** shielding keeps radius flat!",
+     "who": "orbital"
+    },
+    {
+     "id": "ions",
+     "start": 104.671,
+     "end": 117.62,
+     "cap": "**Dr Siva:** **Cations** lose a shell (**Na 160→102 pm**); **anions** expand (**Al³⁺ 54 → P³⁻ 212 pm**). **Isoelectronic** 10 e⁻: **Al³⁺ < Mg²⁺ < Na⁺ < F⁻ < O²⁻ < N³⁻**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "ie1",
+     "start": 117.9,
+     "end": 131.084,
+     "cap": "**Delta-G:** **First ionization energy (IE₁)** is **X(g) → X⁺(g) + e⁻**. Across Period 3 it rises **Na (496) → Ar (1521 kJ mol⁻¹)** as **Z_eff** rises; down a group it falls.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "dip1",
+     "start": 131.364,
+     "end": 144.463,
+     "cap": "**Orbital:** **[HL]** **Dip 1: Mg (738) → Al (578 kJ mol⁻¹)** (and **Be 900 → B 801**). Aluminium's outer electron sits in higher-energy **3p¹**, partially shielded by filled **3s²**!",
+     "who": "orbital"
+    },
+    {
+     "id": "dip2",
+     "start": 144.743,
+     "end": 157.351,
+     "cap": "**Dr Siva:** **[HL]** **Dip 2: P (1012) → S (1000 kJ mol⁻¹)** (and **N → O**). Sulfur's **3p⁴** electron pairs in one orbital — **spin–pair repulsion** lowers IE₁ below unpaired **3p³**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "ea1",
+     "start": 157.631,
+     "end": 174.036,
+     "cap": "**Delta-G:** **First electron affinity**, **X(g) + e⁻ → X⁻(g)**, gets more exothermic across — EXCEPT **F (−328)** is less exothermic than **Cl (−349 kJ mol⁻¹)** due to tiny **2p** repulsion! **Second EA** is always **endothermic**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "chi",
+     "start": 174.316,
+     "end": 184.62,
+     "cap": "**Arrow:** **Electronegativity (χ)** — pulling a shared bond pair — rises across and falls down, peaking at **F = 4.0**. **Metallic character** runs opposite: strongest at **Cs**, weakest at **F**!",
+     "who": "mech"
+    }
+   ]
+  },
+  {
+   "id": "groups",
+   "title": "S3.1 Groups 1, 17 & oxidation states",
+   "short": "S3.1 Groups & OS",
+   "card": true,
+   "start": 185.52,
+   "end": 285.689,
+   "lines": [
+    {
+     "id": "dir",
+     "start": 187.32,
+     "end": 198.179,
+     "cap": "**Dr Siva:** Reactivity **increases** down Group 1 yet **decreases** down Group 17! Opposite directions: Group 1 metals **lose** an electron (easier down); Group 17 halogens **gain** one (harder as shielding grows)!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "g1",
+     "start": 198.459,
+     "end": 211.664,
+     "cap": "**Delta-G:** Group 1 + water: **2M(s) + 2H₂O(l) → 2MOH(aq) + H₂(g)** (**pH 12–14**). Reactivity climbs **Li < Na < K < Rb < Cs** (K burns lilac), while melting point **falls** as larger **M⁺** weakens metallic bonding.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "g17phys",
+     "start": 211.944,
+     "end": 224.083,
+     "cap": "**Arrow:** At 298 K: **F₂** (pale yellow gas) → **Cl₂** (pale green gas) → **Br₂** (red-brown liquid) → **I₂** (grey-black solid, violet vapour). Boiling point **rises** down Group 17 with stronger **London dispersion forces**.",
+     "who": "mech"
+    },
+    {
+     "id": "g17disp",
+     "start": 224.363,
+     "end": 236.907,
+     "cap": "**Aaron:** Oxidizing power falls **F₂ > Cl₂ > Br₂ > I₂**: **Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂** (orange); **Cl₂ + 2I⁻ → 2Cl⁻ + I₂** (brown aq, violet in hexane); **I₂ + 2Br⁻ → NO REACTION**!",
+     "who": "aaron"
+    },
+    {
+     "id": "osrules",
+     "start": 237.187,
+     "end": 249.773,
+     "cap": "**Dr Siva:** **Oxidation states**: uncombined elements = **0**; monoatomic ion = charge; sum = **0** or ion charge. Fixed rules: Group 1 = **+1**, Group 2 = **+2**, Al = **+3**, **F = −1 ALWAYS**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "oserr",
+     "start": 250.053,
+     "end": 260.315,
+     "cap": "**Arrow:** Three overrides! **H = −1** in metal hydrides (**NaH, CaH₂**); **O = −1** in peroxides (**H₂O₂, Na₂O₂**); and **O = +2** in **OF₂** because fluorine beats oxygen!",
+     "who": "mech"
+    },
+    {
+     "id": "oswork",
+     "start": 260.595,
+     "end": 274.483,
+     "cap": "**Aaron:** Three solves! **S₂O₃²⁻**: **2x + 3(−2) = −2** → **S = +2**! Peroxide **Na₂O₂**: **2(+1) + 2y = 0** → **O = −1**! **Cr₂O₇²⁻**: **2x + 7(−2) = −2** → **Cr = +6**!",
+     "who": "aaron"
+    },
+    {
+     "id": "iupac",
+     "start": 274.763,
+     "end": 284.789,
+     "cap": "**Dr Siva:** Sign **before** digit for oxidation states (**+6, −2**); **after** for ionic charges (**2+, 3−**). Use Roman numerals: **K₂Cr₂O₇** is **potassium dichromate(VI)**; **FeCl₃** is **iron(III) chloride**.",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "oxides",
+   "title": "S3.1 Period 3 oxides & acid rain",
+   "short": "S3.1 Period 3 oxides",
+   "card": true,
+   "start": 285.689,
+   "end": 376.64,
+   "lines": [
+    {
+     "id": "spec",
+     "start": 287.489,
+     "end": 299.671,
+     "cap": "**Delta-G:** Across Period 3, oxides shift **giant ionic → giant covalent → simple molecular** and **basic → amphoteric → acidic**! Chant: **Nice Metals Are Suddenly Producing Strong Acids**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "basic",
+     "start": 299.951,
+     "end": 315.908,
+     "cap": "**Delta-G:** Basic oxides release ionic **O²⁻** (**O²⁻ + H₂O → 2OH⁻**): **Na₂O + H₂O → 2NaOH** (**pH 13–14**) and sparingly soluble **MgO + H₂O → Mg(OH)₂** (**pH 9–10**).",
+     "who": "enthalpy"
+    },
+    {
+     "id": "insol",
+     "start": 316.188,
+     "end": 328.241,
+     "cap": "**Dr Siva:** Both **Al₂O₃** and **SiO₂** are **insoluble in water** (pH 7), NEVER neutral! Giant covalent **SiO₂** is **acidic**, reacting with hot conc. alkali: **SiO₂ + 2NaOH → Na₂SiO₃ + H₂O**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "amph",
+     "start": 328.521,
+     "end": 340.34,
+     "cap": "**Arrow:** **Al₂O₃** is **amphoteric**! Acid: **Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O**. Alkali: **Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄** (2 Al, 2 Na, 8 O, 8 H)!",
+     "who": "mech"
+    },
+    {
+     "id": "phos",
+     "start": 340.62,
+     "end": 349.687,
+     "cap": "**Aaron:** Write molecular **P₄O₁₀**, NEVER P₂O₅! **P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)** (**pH 1–2**) — 4 P, 12 H, and 16 O balanced!",
+     "who": "aaron"
+    },
+    {
+     "id": "sox",
+     "start": 349.967,
+     "end": 362.447,
+     "cap": "**Delta-G:** Sulfur oxides: **SO₂ + H₂O ⇌ H₂SO₃** (weak, **pH 2–3**, S = **+4**) versus **SO₃ + H₂O → H₂SO₄** (strong, **pH 0–1**, S = **+6** — more oxygens weaken O–H!).",
+     "who": "enthalpy"
+    },
+    {
+     "id": "rain",
+     "start": 362.727,
+     "end": 375.74,
+     "cap": "**Dr Siva:** Natural rain is **pH ≈ 5.6** (**CO₂ → H₂CO₃**). **Acid rain (pH < 5.6)** comes from coal **SO₂/SO₃** and engine **NO₂** (**2NO₂ + H₂O → HNO₂ + HNO₃**); scrubbers neutralize **SO₂** with **CaO/CaCO₃** into gypsum!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "transition",
+   "title": "S3.1 Transition metals & complexes [HL]",
+   "short": "S3.1 d-Block (HL)",
+   "card": true,
+   "start": 376.64,
+   "end": 496.567,
+   "lines": [
+    {
+     "id": "def",
+     "start": 378.44,
+     "end": 388.979,
+     "cap": "**Dr Siva:** **[HL]** By the **IB definition**, a **transition element** has an **incomplete d sublevel** in its atom, or forms **cations with an incomplete d sublevel (d¹–d⁹)**.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "znsc",
+     "start": 389.259,
+     "end": 401.995,
+     "cap": "**Orbital:** **[HL]** **Zinc is NOT invited!** **Zn (3d¹⁰ 4s²)** and **Zn²⁺ (3d¹⁰)** are both full, and **Sc³⁺** is empty **3d⁰** (colourless, diamagnetic). Yet **Cu IS invited** via **Cu²⁺ ([Ar] 3d⁹)**!",
+     "who": "orbital"
+    },
+    {
+     "id": "fifo",
+     "start": 402.275,
+     "end": 415.8,
+     "cap": "**Orbital:** **[HL]** **FIFO-4s** — **4s** leaves BEFORE **3d**! Exceptions: **Cr = [Ar] 3d⁵ 4s¹ → Cr³⁺ 3d³**; **Fe = 3d⁶ 4s² → Fe²⁺ 3d⁶ → Fe³⁺ 3d⁵**; **Cu = 3d¹⁰ 4s¹ → Cu²⁺ 3d⁹**!",
+     "who": "orbital"
+    },
+    {
+     "id": "varos",
+     "start": 416.08,
+     "end": 430.181,
+     "cap": "**Delta-G:** **[HL]** Because **4s** and **3d** are close in energy, successive IEs rise smoothly — giving **variable oxidation states**! Unlike calcium's **3p** cliff, **Ti–Cu** all show **+2**, peaking at **Mn (+7)** in **MnO₄⁻**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "cat",
+     "start": 430.461,
+     "end": 444.627,
+     "cap": "**Arrow:** **[HL]** Catalysts lower **E_a**: **heterogeneous** catalysts adsorb gases via **3d** orbitals (**Fe** Haber, **V₂O₅** Contact, **Ni**, **Pt/Pd/Rh**, **MnO₂**); **homogeneous** ones cycle oxidation states (**Fe²⁺/Fe³⁺**, haemoglobin, B₁₂)!",
+     "who": "mech"
+    },
+    {
+     "id": "mag",
+     "start": 444.907,
+     "end": 458.261,
+     "cap": "**Orbital:** **[HL]** **Diamagnetic** (all paired: **Sc³⁺, Cu⁺, Zn²⁺**); **paramagnetic** (peaks at **d⁵**: **Mn²⁺/Fe³⁺** 5, **Cr** 6); **ferromagnetic** uniquely in **Fe, Co, Ni**!",
+     "who": "orbital"
+    },
+    {
+     "id": "lewis",
+     "start": 458.541,
+     "end": 469.101,
+     "cap": "**Dr Siva:** **[HL]** In a **complex ion**, the metal cation (**Lewis acid**) forms **coordinate bonds** with **ligands** (**Lewis bases**). **CN** counts **coordinate bonds**, NOT ligand count!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "dent",
+     "start": 469.381,
+     "end": 483.163,
+     "cap": "**Arrow:** **[HL]** Mono (**H₂O, NH₃, Cl⁻**), bi (**en, C₂O₄²⁻**), hexa **EDTA⁴⁻** (**CN 6**, chelate 2→7!). **CN 6** octahedral (90°), **CN 4** tetrahedral / sq planar, **CN 2** linear.",
+     "who": "mech"
+    },
+    {
+     "id": "crwork",
+     "start": 483.443,
+     "end": 495.667,
+     "cap": "**Aaron:** **[HL]** Check **[Cr(en)₂Cl₂]⁺**! **CN = 2(2) + 2(1) = 6** (octahedral). Charge balance **x + 2(0) + 2(−1) = +1** → **Cr = +3** → **Cr³⁺ = [Ar] 3d³**!",
+     "who": "aaron"
+    }
+   ]
+  },
+  {
+   "id": "colour",
+   "title": "S3.1 d-Orbital splitting & colour [HL]",
+   "short": "S3.1 Colour (HL)",
+   "card": true,
+   "start": 496.567,
+   "end": 611.563,
+   "lines": [
+    {
+     "id": "cucase",
+     "start": 498.367,
+     "end": 510.143,
+     "cap": "**Aaron:** **[HL]** Lab puzzle! **[Cu(H₂O)₆]²⁺** is **pale blue**; excess **NH₃** makes **deep royal blue** (**[Cu(NH₃)₄(H₂O)₂]²⁺**); conc. **HCl** turns it **yellow-green** (**[CuCl₄]²⁻**) — while **Zn²⁺** stays **colourless**!",
+     "who": "aaron"
+    },
+    {
+     "id": "split",
+     "start": 510.423,
+     "end": 524.353,
+     "cap": "**Orbital:** **[HL]** Five free-ion **3d** orbitals are **degenerate**. Six octahedral ligands repel **e_g** (**d_x²−y², d_z²**) upward and leave **t_2g** (**d_xy, d_xz, d_yz**) lower, creating **ΔE**!",
+     "who": "orbital"
+    },
+    {
+     "id": "dd",
+     "start": 524.633,
+     "end": 536.943,
+     "cap": "**Dr Siva:** **[HL]** 4 steps: (1) **incomplete d (d¹–d⁹)**; (2) ligands **split d (ΔE)**; (3) e⁻ **absorbs** visible light (**ΔE = hc/λ**, **d–d**); (4) **complementary colour** is **transmitted** — NEVER emitted!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "nocol",
+     "start": 537.223,
+     "end": 549.959,
+     "cap": "**Orbital:** **[HL]** So **d⁰** (**Sc³⁺, Ti⁴⁺**) and **d¹⁰** (**Cu⁺, Zn²⁺**) are **colourless** — no d–d jump possible! (Bonus: **KMnO₄** is purple despite **3d⁰** via ligand-to-metal charge transfer!)",
+     "who": "orbital"
+    },
+    {
+     "id": "wheel",
+     "start": 550.239,
+     "end": 561.183,
+     "cap": "**Arrow:** **[HL]** **IB Colour Wheel**: **Red ↔ Green** (647–700 / 491–575) · **Orange ↔ Blue** (585–647 / 424–491) · **Yellow ↔ Violet**! Absorb **610 nm orange** → see **blue**!",
+     "who": "mech"
+    },
+    {
+     "id": "tiwork",
+     "start": 561.463,
+     "end": 578.977,
+     "cap": "**Delta-G:** **[HL]** Purple **[Ti(H₂O)₆]³⁺** absorbs green at **510 nm** (**5.10×10⁻⁷ m**). **E = hc/λ = 3.90 × 10⁻¹⁹ J**; **× N_A (6.02×10²³) ÷ 1000 = 235 kJ mol⁻¹**! Quick check: **119,700 / 510 = 235**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "specser",
+     "start": 579.257,
+     "end": 595.513,
+     "cap": "**Orbital:** **[HL]** **Larger ΔE ↔ shorter absorbed λ**! **Spectrochemical series**: **I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CO ≈ CN⁻**. Stronger **NH₃** widens **ΔE**, absorbing shorter yellow-orange **λ** → **deep royal blue**!",
+     "who": "orbital"
+    },
+    {
+     "id": "factors",
+     "start": 595.793,
+     "end": 610.663,
+     "cap": "**Dr Siva:** **[HL]** Four **ΔE** factors: (1) **ligand**; (2) **OS** (**Fe²⁺/Fe³⁺**); (3) **metal** (**Mn²⁺/Ni²⁺/Cu²⁺**; ruby/emerald **Cr³⁺**); (4) **geometry** — pink octahedral **[Co(H₂O)₆]²⁺** vs blue **[CoCl₄]²⁻**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 611.563,
+   "end": 691.209,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 613.363,
+     "end": 618.184,
+     "cap": "**Dr Siva:** Four Structure 3.1 memory hooks and six IB examiner traps — protect every SL and HL mark.",
+     "who": "dr_siva"
+    },
+    {
+     "id": "hooks",
+     "start": 618.464,
+     "end": 628.789,
+     "cap": "**Aaron:** **Nice Metals Are Suddenly Producing Strong Acids**! **FIFO-4s**! **Red↔Green · Orange↔Blue · Yellow↔Violet**! And **Halides Wash Ammonia Clean**!",
+     "who": "aaron"
+    },
+    {
+     "id": "t1",
+     "start": 629.069,
+     "end": 636.835,
+     "cap": "**Orbital:** Trap 1 [SL]: writing 'nuclear charge rises' across a period WITHOUT **constant shielding / same shell** — IB needs BOTH halves!",
+     "who": "orbital"
+    },
+    {
+     "id": "t2",
+     "start": 637.115,
+     "end": 648.229,
+     "cap": "**Delta-G:** Trap 2 [SL]: calling **Al₂O₃/SiO₂** neutral, forgetting **2NaOH** in **Na₂O + H₂O → 2NaOH**, or writing P₂O₅ instead of **P₄O₁₀ + 6H₂O → 4H₃PO₄**!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "t3",
+     "start": 648.509,
+     "end": 657.939,
+     "cap": "**Arrow:** Trap 3 [SL]: writing **6+** instead of **+6** for oxidation states, dropping Roman numerals, or forgetting **O = −1** (peroxides), **+2** (**OF₂**), and **H = −1** (hydrides)!",
+     "who": "mech"
+    },
+    {
+     "id": "t4",
+     "start": 658.219,
+     "end": 669.312,
+     "cap": "**Orbital:** Trap 4 [HL]: citing 'half-filled magic' for **P → S** without **spin–pair repulsion**, stripping 3d before **4s**, or calling **Zn (3d¹⁰)** a transition metal!",
+     "who": "orbital"
+    },
+    {
+     "id": "t5",
+     "start": 669.592,
+     "end": 679.832,
+     "cap": "**Arrow:** Trap 5 [HL]: counting ligands instead of **coordinate bonds**! Both **[Co(en)₃]³⁺** and **[Fe(EDTA)]⁻** have **CN = 6**!",
+     "who": "mech"
+    },
+    {
+     "id": "t6",
+     "start": 680.112,
+     "end": 690.309,
+     "cap": "**Dr Siva:** Trap 6 [HL]: writing **emits** colour (write **absorbs + transmits complementary**!), mixing absorbed vs observed, or thinking larger **ΔE** means longer **λ**!",
+     "who": "dr_siva"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 691.209,
+   "end": 830.233,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 693.009,
+     "end": 699.452,
+     "cap": "**Aaron:** Five rapid Structure 3.1 questions! Say each answer out loud before the timer ring closes.",
+     "who": "aaron"
+    },
+    {
+     "id": "q1",
+     "start": 699.732,
+     "end": 708.479,
+     "cap": "**Orbital:** Question 1: Order isoelectronic **Mg²⁺, O²⁻, F⁻, Na⁺** by **increasing** ionic radius, and explain why.",
+     "who": "orbital"
+    },
+    {
+     "id": "a1",
+     "start": 712.759,
+     "end": 720.609,
+     "cap": "**Orbital:** **Mg²⁺ < Na⁺ < F⁻ < O²⁻**! All have **10 e⁻**, so higher nuclear charge (**Z**) pulls the shell closer!",
+     "who": "orbital"
+    },
+    {
+     "id": "q2",
+     "start": 720.889,
+     "end": 728.399,
+     "cap": "**Delta-G:** Question 2: Balance **P₄O₁₀** with water, AND classify **Al₂O₃** and **SiO₂**.",
+     "who": "enthalpy"
+    },
+    {
+     "id": "a2",
+     "start": 732.679,
+     "end": 742.087,
+     "cap": "**Delta-G:** **P₄O₁₀ + 6H₂O → 4H₃PO₄**! **Al₂O₃** is **amphoteric** and **SiO₂** is **acidic** (both insoluble in water)!",
+     "who": "enthalpy"
+    },
+    {
+     "id": "q3",
+     "start": 742.367,
+     "end": 750.815,
+     "cap": "**Arrow:** Question 3: Find the oxidation state of sulfur in **S₂O₃²⁻** and oxygen in **Na₂O₂**.",
+     "who": "mech"
+    },
+    {
+     "id": "a3",
+     "start": 755.095,
+     "end": 762.007,
+     "cap": "**Aaron:** **S = +2** in **S₂O₃²⁻** (**2x − 6 = −2**), and **O = −1** in peroxide **Na₂O₂** — sign **before** the digit!",
+     "who": "aaron"
+    },
+    {
+     "id": "q4",
+     "start": 762.287,
+     "end": 771.119,
+     "cap": "**Dr Siva:** Q4 **[HL]**: Why is **Cu** a transition element (not **Zn**), and **CN** of **[Cr(en)₂Cl₂]⁺**?",
+     "who": "dr_siva"
+    },
+    {
+     "id": "a4",
+     "start": 775.399,
+     "end": 783.207,
+     "cap": "**Dr Siva:** **Cu²⁺** is **3d⁹** (incomplete d), whereas **Zn** and **Zn²⁺** are full **3d¹⁰**! And **CN = 2(2) + 2(1) = 6**!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "q5",
+     "start": 783.487,
+     "end": 792.617,
+     "cap": "**Orbital:** Question 5 **[HL]**: Absorbing **610 nm orange** shows what colour — and how does absorbed **λ** shift when **NH₃** replaces **H₂O**?",
+     "who": "orbital"
+    },
+    {
+     "id": "a5",
+     "start": 796.897,
+     "end": 805.111,
+     "cap": "**Aaron:** Complementary **blue** (transmitted, NEVER emitted)! Stronger **NH₃** widens **ΔE**, shifting absorption to **shorter λ**!",
+     "who": "aaron"
+    },
+    {
+     "id": "outro",
+     "start": 805.391,
+     "end": 811.684,
+     "cap": "**Dr Siva:** Sharp work. Now open **Practise** for the Quick check, flashcards, drills, and AI-marked IB exam questions!",
+     "who": "dr_siva"
+    },
+    {
+     "id": "sting1",
+     "start": 811.964,
+     "end": 820.924,
+     "cap": "**Orbital:** Full marks, Aaron! Welcome past the velvet rope of the **Incomplete-d VIP Lounge** — sorry Zinc, still full at **3d¹⁰**!",
+     "who": "orbital"
+    },
+    {
+     "id": "sting2",
+     "start": 821.204,
+     "end": 829.033,
+     "cap": "**Aaron:** YES! Holding the door with **amphoteric Al₂O₃** and a **blue copper solution** that definitely **transmits**, never emits!",
+     "who": "aaron"
+    }
+   ]
+  }
+ ],
+ "total": 830.233
+}
