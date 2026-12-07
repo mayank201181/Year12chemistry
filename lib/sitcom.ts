@@ -140,6 +140,66 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "chapters": [],
     "pauses": [],
     "youtubeId": "L2oUnXKS6K0"
+  },
+  {
+    "num": 9,
+    "topicId": "ep1-ia-investigation",
+    "topicShort": "Year 13 · Internal Assessment (Scientific Investigation)",
+    "title": "Titration Station",
+    "logline": "Dad urges Vani to pad her Chemistry IA to five thousand words and blame human error for low calorimetry numbers — so Atom and the Examiner unpack the FA2025 four-criterion rubric, three-thousand-word cap, burette and ΔT uncertainty propagation, and systematic heat-loss evaluation.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/2KgEGQ3zaSM/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 504,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "2KgEGQ3zaSM",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 10,
+    "topicId": "ep2-paper1-technique",
+    "topicShort": "Year 13 · Paper 1A & 1B Technique",
+    "title": "Moles On The Clock",
+    "logline": "Dad confiscates Vani's calculator and Data Booklet for Paper One and warns of negative marking — so Atom and the Examiner reveal the FA2025 Paper One A and One B time split, Data Booklet shortcuts, limiting-reagent elimination, concordant titre rules, and doubled ΔT uncertainty propagation.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/TsIf6DgfePg/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 493,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "TsIf6DgfePg",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 11,
+    "topicId": "ep3-paper2-technique",
+    "topicShort": "Year 13 · Paper 2 Command Terms",
+    "title": "State, Explain, Deduce",
+    "logline": "Dad tells Vani to save time on Paper Two by listing only differences for compare-and-contrast, blaming covalent bonds for boiling points, and hiding calculation steps — so Atom and the Examiner drill the forty-four-percent Paper Two command-term playbook.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/kzR2PwQXdow/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 488,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "kzR2PwQXdow",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 12,
+    "topicId": "ep4-exam-day-plan",
+    "topicShort": "Year 13 · Final Revision & Exam Day Plan",
+    "title": "Reaction Ready",
+    "logline": "Dad hands Vani four hundred flashcards of Data Booklet tables to cram all night before May exams — so Atom and the Examiner lay out the six-week Structure-and-Reactivity revision blueprint, Data Booklet speed audit, five-minute reading-time plan, and final mark-scheme phrasing audit.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/rwnGlRRhPes/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 450,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "rwnGlRRhPes",
+    "yearLabel": "Year 13"
   }
 ];
 
