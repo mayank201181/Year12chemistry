@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r1-energetics-spontaneity-m1",
-    title: "MCQ Paper 1 · Calorimetry, Hess's Law & Fuels (SL)",
+    title: "MCQ Set 1 · Calorimetry, Hess's Law & Fuels (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -499,7 +499,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r1-energetics-spontaneity-m2",
-    title: "MCQ Paper 2 · Cycles, Born–Haber & Entropy (SL & HL)",
+    title: "MCQ Set 2 · Cycles, Born–Haber & Entropy (SL & HL)",
     level: "HL",
     questions: [
       {
@@ -1500,7 +1500,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r1-energetics-spontaneity-m4",
-    title: "MCQ Paper 4 · Calorimetry, Enthalpy Profiles & Experimental Design (SL)",
+    title: "MCQ Set 4 · Calorimetry, Enthalpy Profiles & Experimental Design (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -1992,7 +1992,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r1-energetics-spontaneity-m5",
-    title: "MCQ Paper 5 · Bond Enthalpies, Hess's Law & Fuels (SL)",
+    title: "MCQ Set 5 · Bond Enthalpies, Hess's Law & Fuels (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -2484,7 +2484,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r1-energetics-spontaneity-m6",
-    title: "MCQ Paper 6 · Born–Haber Cycles, Hydration & Spontaneity (HL)",
+    title: "MCQ Set 6 · Born–Haber Cycles, Hydration & Spontaneity (HL)",
     level: "HL",
     questions: [
       {

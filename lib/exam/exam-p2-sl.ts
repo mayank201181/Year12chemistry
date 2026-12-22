@@ -79,7 +79,7 @@ export const paper: ExamPaper = {
       commandTerm: "Calculate",
       strategy: "Sum (relative isotopic mass × percentage abundance) / 100 across all three isotopes",
       question:
-        "A mass spectrum of natural silicon shows three isotopes: `²⁸Si` (relative isotopic mass `28.00`, abundance `92.23%`), `²⁹Si` (`29.00`, `4.68%`), and `³⁰Si` (`30.00`, `3.09%`). Calculate the relative atomic mass `A_r` of silicon to 2 decimal places.",
+        "Natural silicon consists of three isotopes: `²⁸Si` (relative isotopic mass `28.00`, abundance `92.23%`), `²⁹Si` (`29.00`, `4.68%`), and `³⁰Si` (`30.00`, `3.09%`). Calculate the relative atomic mass `A_r` of silicon to 2 decimal places.",
       answer: { type: "number", value: 28.11, tolerance: 0.005, display: "28.11" },
       traps: [
         {
@@ -154,7 +154,7 @@ export const paper: ExamPaper = {
           keywords: ["n = 2", "n=2", "fall back", "drop"],
         },
         {
-          point: "The energy (or frequency) of each photon equals the difference between the two levels, so each transition gives one line.",
+          point: "The energy of each photon (E = hf) equals the difference between the two levels, so each transition gives one line of one frequency.",
           keywords: ["difference between the two","energy gap","e = hf","one frequency"],
         },
         {

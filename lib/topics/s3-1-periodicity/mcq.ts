@@ -184,7 +184,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "`Rb` sits directly below `K` in Group 1, so it has one extra occupied electron shell, a larger atomic radius, stronger shielding, and lower `IE₁`. Consequently, `Rb` loses its outer `5s¹` electron more easily and reacts more vigorously with water (while its melting point is lower and its electronegativity is no higher: both are about `0.8`).",
+          "`Rb` sits directly below `K` in Group 1, so it has one extra occupied electron shell, a larger atomic radius, stronger shielding, and lower `IE₁`. Consequently, `Rb` loses its outer `5s¹` electron more easily and reacts more vigorously with water (its melting point is lower, and its electronegativity is about the same as that of `K`, `0.8`).",
         hints: [
           "Locate `K` (Period 4) and `Rb` (Period 5) in Group 1.",
           "How do radius, shielding, `IE₁`, and reactivity with water change going down Group 1?",
@@ -1524,7 +1524,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-m4",
-    title: "MCQ Paper 4 · SL Periodicity, Groups & Oxidation States",
+    title: "MCQ Set 4 · SL Periodicity, Groups & Oxidation States",
     level: "SL",
     questions: [
       {
@@ -2064,7 +2064,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-m5",
-    title: "MCQ Paper 5 · SL–HL Synthesis: Trends, Oxides & Complexes",
+    title: "MCQ Set 5 · SL–HL Synthesis: Trends, Oxides & Complexes",
     level: "HL",
     questions: [
       {
@@ -2536,7 +2536,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-m6",
-    title: "MCQ Paper 6 · HL Transition Metals, Catalysis & Colour",
+    title: "MCQ Set 6 · HL Transition Metals, Catalysis & Colour",
     level: "HL",
     questions: [
       {

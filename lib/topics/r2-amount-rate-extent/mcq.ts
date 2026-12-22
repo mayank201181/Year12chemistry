@@ -1347,7 +1347,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "r2-amount-rate-extent-m4",
-    title: "MCQ Paper 4 — Stoichiometry, Solutions & Collision Kinetics (SL)",
+    title: "MCQ Set 4 — Stoichiometry, Solutions & Collision Kinetics (SL)",
     level: "SL",
     questions: [
       {
@@ -1785,7 +1785,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "r2-amount-rate-extent-m5",
-    title: "MCQ Paper 5 — Dynamic Equilibrium, Kinetics & Stoichiometry (SL)",
+    title: "MCQ Set 5 — Dynamic Equilibrium, Kinetics & Stoichiometry (SL)",
     level: "SL",
     questions: [
       {
@@ -2240,7 +2240,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "r2-amount-rate-extent-m6",
-    title: "MCQ Paper 6 — HL Rate Laws, Arrhenius, ICE & Gibbs–Equilibrium",
+    title: "MCQ Set 6 — HL Rate Laws, Arrhenius, ICE & Gibbs–Equilibrium",
     level: "HL",
     questions: [
       {

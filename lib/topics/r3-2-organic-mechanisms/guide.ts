@@ -58,7 +58,7 @@ Free-radical substitution is notoriously unselective for laboratory synthesis:
 - **Positional isomers**: In longer alkanes like propane (CH₃CH₂CH₃), H abstraction can occur at either a terminal or middle carbon, yielding a mixture of 1-chloropropane and 2-chloropropane.
 
 ### Distinguishing Alkanes from Alkenes with Bromine
-- **Alkane + Br₂(in hexane/organic solvent)**: stays **orange-brown in the dark**; slowly **decolourizes in UV light** with release of acidic HBr gas (turns damp blue litmus red).
+- **Alkane + Br₂(in an inert organic solvent)**: stays **orange-brown in the dark**; slowly **decolourizes in UV light** with release of acidic HBr gas (turns damp blue litmus red).
 - **Alkene + Br₂(aq) or Br₂(in organic solvent)**: **decolourizes rapidly in the dark** at room temperature via electrophilic addition (no HBr produced).`,
       diagram: `<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of homolytic fission with fish-hook half-arrows forming two free radicals versus heterolytic fission with a full curly arrow forming ions, alongside the three stages of methane chlorination">
   <rect x="8" y="8" width="624" height="254" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
@@ -203,7 +203,18 @@ The C=C double bond consists of one strong **σ bond** and one weaker, exposed *
 2. **Hydrohalogenation (+ HX)**: CH₂=CH₂ + HBr → CH₃CH₂Br (bromoethane). Room temp.
 3. **Hydrogenation (+ H₂)**: CH₂=CH₂ + H₂ → CH₃CH₃ (ethane). **Ni catalyst, 150 °C** (or Pt/Pd at room temp). Used industrially to harden vegetable oils into margarine.
 4. **Hydration (+ H₂O steam)**: CH₂=CH₂ + H₂O(g) → CH₃CH₂OH (ethanol). **H₃PO₄ catalyst (on SiO₂), 300 °C, 60–70 atm** (or lab two-step: conc. H₂SO₄ then warm with H₂O).
-5. **Addition polymerization**: n CH₂=CH₂ → −(CH₂−CH₂)ₙ− (poly(ethene)).`,
+5. **Addition polymerization**: n CH₂=CH₂ → −(CH₂−CH₂)ₙ− (poly(ethene)).
+
+### Core SL Reaction 3: Oxidation and Reduction (R3.2.9, R3.2.10)
+In these equations [O] is oxygen from an oxidizing agent such as acidified potassium dichromate(VI), K₂Cr₂O₇/H⁺. As it reacts, orange Cr₂O₇²⁻ (Cr is +6) is reduced to green Cr³⁺ (+3).
+- **1° alcohol → aldehyde → carboxylic acid**: CH₃CH₂OH + [O] → CH₃CHO + H₂O, then CH₃CHO + [O] → CH₃COOH.
+- **Distillation stops at the aldehyde.** It has no O−H bond, so its molecules cannot hydrogen-bond to each other. It boils first and is collected before it can be oxidized again.
+- **Reflux with excess oxidizing agent gives the carboxylic acid.** The condenser turns the vapour back to liquid, so any aldehyde runs back into the flask and is oxidized too.
+- **2° alcohol → ketone**: CH₃CH(OH)CH₃ + [O] → CH₃COCH₃ + H₂O. A ketone is not oxidized further.
+- **3° alcohols are not oxidized** (the mixture stays orange), because the C−OH carbon has no H atom to lose.
+- **Reduction goes back the other way**: carboxylic acid → aldehyde → 1° alcohol, and ketone → 2° alcohol. A reducing agent such as NaBH₄ (for aldehydes and ketones) supplies **hydride ions, H⁻**, which add to the δ⁺ carbon of C=O. With [H] for the hydrogen added: CH₃COCH₃ + 2[H] → CH₃CH(OH)CH₃.
+
+The names and formulas of these oxidizing and reducing agents will not be assessed, but the questions here use them.`,
       diagram: `<svg viewBox="0 0 640 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Curly arrow diagrams comparing nucleophilic substitution of bromoethane by hydroxide ion and electrophilic addition of bromine to ethene">
   <rect x="8" y="8" width="624" height="249" rx="14" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/>
   <text x="320" y="32" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">Curly-Arrow Mastery: Nucleophilic Substitution vs Electrophilic Addition</text>
@@ -447,8 +458,8 @@ Although benzene (C₆H₆) has three double bonds in its Kekulé formula, its s
         },
       ],
       keyPoints: [
-        "1° RX → SN2 (1 step, 5-coordinate TS, rate = k[RX][Nu⁻], Walden inversion, polar aprotic solvent).",
-        "3° RX → SN1 (2 steps, planar R₃C⁺ intermediate, rate = k[RX], racemic mixture, polar protic solvent).",
+        "1° RX → SN2 (1 step, 5-coordinate TS, rate = k[RX][Nu⁻], Walden inversion).",
+        "3° RX → SN1 (2 steps, planar R₃C⁺ intermediate, rate = k[RX], racemic mixture).",
         "Leaving-group rate order is ALWAYS R−I > R−Br > R−Cl > R−F because weaker C−X bonds cleave faster.",
         "Markovnikov's rule arises because 3° > 2° > 1° carbocations are stabilized by the +I inductive effect of alkyl groups.",
         "Benzene nitration uses conc. HNO₃ + conc. H₂SO₄ at 50 °C to generate NO₂⁺ and proceeds via an arenium ion to preserve aromatic delocalization.",
@@ -478,7 +489,7 @@ Although benzene (C₆H₆) has three double bonds in its Kekulé formula, its s
           "Use **retrosynthesis** (working backwards)! Propanone comes from oxidizing **propan-2-ol**. Where does propan-2-ol come from? **Markovnikov hydration** (or HBr addition then NaOH(aq) hydrolysis) of **propene**! And propene comes from **dehydrating propan-1-ol** with hot conc. H₂SO₄! Walking backwards unlocks a clean 3-step isomer-switching highway: propan-1-ol → propene → propan-2-ol → propanone.",
       },
       body: `### What Is Retrosynthesis?
-**What the 2025 guide asks for:** it has no separate statement on synthetic routes, and the names and formulas of specific oxidizing or reducing agents will not be assessed (R3.2.9, R3.2.10). What you do need, at SL and HL, is what each redox reaction does: 1° alcohol → aldehyde → carboxylic acid, 2° alcohol → ketone, and the reductions back again. Use the routes here as practice in linking reactions.
+**What the 2025 guide asks for:** it has no separate statement on synthetic routes, and the names and formulas of specific oxidizing or reducing agents will not be assessed (R3.2.9, R3.2.10). What you do need, at SL and HL, is what each redox reaction does: 1° alcohol → aldehyde → carboxylic acid, 2° alcohol → ketone, 3° alcohols not oxidized, and the reductions back again, where hydride ions (H⁻) do the reducing. You also need to explain the set-ups for **distillation** and **reflux**. Use the routes here as practice in linking reactions.
 
 Rather than guessing blindly forward from a starting material, synthetic chemists start at the **target molecule (TM)** and work **backwards** using open **retrosynthetic arrows (⇒)** to identify a **precursor** one functional-group interconversion away. Repeating this up to 4 steps bridges the target back to the given starting material.
 
@@ -735,7 +746,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
       "[HL] Leaving-group hydrolysis speed is ALWAYS R−I > R−Br > R−Cl > R−F (C−X bond enthalpy controls the rate).",
       "[HL] Carbocation stability 3° > 2° > 1° (+I inductive effect) explains BOTH SN1 preference and Markovnikov's major product.",
       "[HL] Benzene undergoes electrophilic substitution (NOT addition) to preserve its delocalized π electron system (~150 kJ mol⁻¹ resonance stability).",
-      "1° alcohol oxidation: K₂Cr₂O₇/H⁺ + distillation → aldehyde; excess K₂Cr₂O₇/H⁺ + reflux → carboxylic acid. Carboxylic acid reduction requires LiAlH₄ in dry ether (then H⁺(aq)), NOT NaBH₄.",
+      "1° alcohol oxidation: **distil** the product off → aldehyde; heat under **reflux** with excess oxidizing agent → carboxylic acid. 2° alcohol → ketone; 3° alcohols are not oxidized. Reduction (by hydride ions, H⁻) goes back: carboxylic acid → aldehyde → 1° alcohol, and ketone → 2° alcohol. (The names of the agents, such as K₂Cr₂O₇/H⁺ and LiAlH₄, will not be assessed.)",
     ],
     misconceptions: [
       {
@@ -776,7 +787,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
     ],
     examMistakes: [
       "Drawing double-headed curly arrows instead of single-headed fish-hook arrows when showing homolytic cleavage in free-radical initiation.",
-      "Starting a curly arrow in the wrong place. In IB Paper 2 mechanisms it must start at a lone pair, a negative charge or a bond (never at the H of OH⁻) and end at the atom being attacked. Add partial charges (Cδ⁺−Brδ⁻, Hδ⁺−Brδ⁻) to show why.",
+      "Starting a curly arrow in the wrong place. In IB Paper 2 mechanisms it must start at a lone pair, a negative charge or a bond (never at the H of OH⁻) and point to the atom that takes the electron pair. Add partial charges (Cδ⁺−Brδ⁻, Hδ⁺−Brδ⁻) to show why.",
       "Forgetting to draw square brackets and the overall negative charge `[HO···C···Br]⁻` on the SN2 transition state (or drawing solid lines instead of dotted partial bonds).",
       "Drawing the SN1 carbocation as tetrahedral instead of **trigonal planar (120°)** — examiners require planarity to explain racemic 50:50 attack from both sides.",
       "Drawing the benzene arenium-ion horseshoe pointing the wrong way (the open end MUST face the tetrahedral sp³ carbon bonded to H and NO₂) or closing it into a full circle.",

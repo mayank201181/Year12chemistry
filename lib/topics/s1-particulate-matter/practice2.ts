@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-p3",
-    title: "Written Paper 3 — SL Particulate Matter, Spectra & Stoichiometry",
+    title: "Written Set 3 — SL Particulate Matter, Spectra & Stoichiometry",
     level: "SL",
     questions: [
       {
@@ -115,7 +115,7 @@ export const morePapers: Paper[] = [
             keywords: ["carbon-12", "1/12", "weighted average"],
           },
           {
-            point: "Sums the relative amounts to 166.4 and sets up the weighted numerator (69 × 100.0 + 71 × 66.4 = 11 614.4).",
+            point: "Weights each isotope by its relative amount and divides by the total: (69 × 100.0 + 71 × 66.4) / 166.4 (or uses the percentages 60.1% and 39.9%).",
             keywords: ["166.4", "11 614.4", "11614.4"],
           },
           {
@@ -234,13 +234,13 @@ export const morePapers: Paper[] = [
           {
             band: "1–2",
             marks: [1, 2],
-            descriptor: "States one or two configurations accurately, or correctly identifies the unpaired ion without justifying the neutral exception or 4s-first rule.",
+            descriptor: "States one or two configurations accurately, or correctly identifies the unpaired ion without justifying the neutral exception.",
             indicators: ["Writes 3d⁹ 4s² for Cu or removes 3d before 4s", "Incomplete justification of filled 3d¹⁰ stability"],
           },
           {
             band: "3–4",
             marks: [3, 4],
-            descriptor: "Accurately states all three condensed configurations, explains the filled 3d¹⁰ exception and 4s-first removal, and correctly identifies 1 unpaired electron in Cu²⁺ vs 0 in Cu⁺.",
+            descriptor: "Accurately states all three condensed configurations, explains the filled 3d¹⁰ exception, and correctly identifies 1 unpaired electron in Cu²⁺ vs 0 in Cu⁺.",
             indicators: ["All three configurations correct", "Clear 3d¹⁰ stability explanation", "Accurate unpaired counts for both ions"],
           },
         ],
@@ -456,7 +456,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-p4",
-    title: "Written Paper 4 — HL Ionization Energies, Convergence & Synthesis",
+    title: "Written Set 4 — HL Ionization Energies, Convergence & Synthesis",
     level: "HL",
     questions: [
       {

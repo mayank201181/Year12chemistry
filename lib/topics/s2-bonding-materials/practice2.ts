@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "s2-bonding-materials-p3",
-    title: "Written Paper 3",
+    title: "Written Set 3",
     level: "SL",
     questions: [
       {
@@ -491,7 +491,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "s2-bonding-materials-p4",
-    title: "Written Paper 4",
+    title: "Written Set 4",
     level: "HL",
     questions: [
       {

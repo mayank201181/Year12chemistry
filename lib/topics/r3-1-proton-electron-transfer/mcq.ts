@@ -45,10 +45,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Write the complete dissociation equation for Ba(OH)₂(aq) — how many moles of OH⁻ form per mole of base?",
-          "Find [OH⁻] = 2 × 0.0050 mol dm⁻³, calculate pOH = −log₁₀[OH⁻], then subtract from 14.00.",
+          "Find [OH⁻] = 2 × 0.0050 mol dm⁻³, then [H⁺] = K_w / [OH⁻], then pH = −log₁₀[H⁺].",
         ],
         explanation:
-          "Ba(OH)₂ dissociates completely to give [OH⁻] = 2 × 0.0050 = 0.010 mol dm⁻³ = 1.0 × 10⁻² mol dm⁻³. Therefore pOH = 2.00 and pH = 14.00 − 2.00 = 12.00. Forgetting the stoichiometry factor of 2 gives the trap value 11.70, while 2.00 is the pOH rather than pH.",
+          "Ba(OH)₂ dissociates completely to give [OH⁻] = 2 × 0.0050 = 0.010 mol dm⁻³. So [H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.010 = 1.0 × 10⁻¹² mol dm⁻³ and pH = 12.00. (HL shortcut: pOH = 2.00, so pH = 14.00 − 2.00 = 12.00.) Forgetting the factor of 2 gives 11.70, while 2.00 is −log₁₀[OH⁻] (the pOH), not the pH.",
       },
       {
         id: "r3-1-proton-electron-transfer-m1-q03",
@@ -1442,7 +1442,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-m4",
-    title: "MCQ Paper 4 — Brønsted–Lowry, pH & Weak Acid–Base Equilibria (SL/HL)",
+    title: "MCQ Set 4 — Brønsted–Lowry, pH & Weak Acid–Base Equilibria (SL/HL)",
     level: "HL",
     questions: [
       {
@@ -1525,10 +1525,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Calculate initial moles of H⁺ (0.00200 mol) and OH⁻ (0.00300 mol), then find excess moles of OH⁻.",
-          "Divide excess n(OH⁻) by the combined total volume of 50.0 cm³ (0.0500 dm³), compute pOH, and subtract from 14.00.",
+          "Divide excess n(OH⁻) by the combined total volume of 50.0 cm³ (0.0500 dm³) to get [OH⁻], then use [H⁺] = K_w / [OH⁻].",
         ],
         explanation:
-          "Excess n(OH⁻) = 0.00300 − 0.00200 = 0.00100 mol in a combined volume of 0.0500 dm³, giving [OH⁻] = 0.0200 mol dm⁻³. Thus pOH = −log₁₀(0.0200) = 1.70 and pH = 14.00 − 1.70 = 12.30. Reporting 1.70 forgets to convert pOH into pH, while 12.52 uses 30.0 cm³ instead of the combined 50.0 cm³ volume.",
+          "Excess n(OH⁻) = 0.00300 − 0.00200 = 0.00100 mol in a combined volume of 0.0500 dm³, giving [OH⁻] = 0.0200 mol dm⁻³. So [H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.0200 = 5.00 × 10⁻¹³ mol dm⁻³ and pH = 12.30. (HL shortcut: pOH = 1.70, so pH = 14.00 − 1.70 = 12.30.) Reporting 1.70 stops at −log₁₀[OH⁻], while 12.52 uses 30.0 cm³ instead of the combined 50.0 cm³ volume.",
       },
       {
         id: "r3-1-proton-electron-transfer-m4-q05",
@@ -1876,7 +1876,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-m5",
-    title: "MCQ Paper 5 — Redox Stoichiometry, Winkler BOD & Electrochemical Cells (SL/HL)",
+    title: "MCQ Set 5 — Redox Stoichiometry, Winkler BOD & Electrochemical Cells (SL/HL)",
     level: "HL",
     questions: [
       {
@@ -2325,7 +2325,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-m6",
-    title: "MCQ Paper 6 — HL Synthesis, Thermodynamics & Exam Mastery (SL/HL)",
+    title: "MCQ Set 6 — HL Synthesis, Thermodynamics & Exam Mastery (SL/HL)",
     level: "HL",
     questions: [
       {
@@ -2366,7 +2366,7 @@ export const mcqPapers: Paper[] = [
           "A 100-fold decrease in [OH⁻] shifts the pH of a strong base by 2.00 units TOWARD 7.00.",
         ],
         explanation:
-          "Initially pOH = 2.00 ([OH⁻] = 10⁻² mol dm⁻³). A 100-fold dilution lowers [OH⁻] to 10⁻⁴ mol dm⁻³, giving pOH = 4.00 and pH = 14.00 − 4.00 = 10.00. Adding 2.00 to get 14.00 applies the acid-dilution direction in reverse — diluting any strong base lowers pH toward 7.00.",
+          "At pH 12.00, [H⁺] = 10⁻¹² mol dm⁻³, so [OH⁻] = K_w / [H⁺] = 10⁻² mol dm⁻³. A 100-fold dilution lowers [OH⁻] to 10⁻⁴ mol dm⁻³, so [H⁺] = K_w / [OH⁻] = 10⁻¹⁰ mol dm⁻³ and pH = 10.00. (HL shortcut: pOH rises from 2.00 to 4.00, so pH = 14.00 − 4.00 = 10.00.) Adding 2.00 to get 14.00 applies the acid-dilution direction in reverse — diluting any strong base lowers pH toward 7.00.",
       },
       {
         id: "r3-1-proton-electron-transfer-m6-q03",

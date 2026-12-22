@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-2-organic-mechanisms-p3",
-    title: "Written Paper 3: Free-Radical Chains, Core Additions & Nucleophilic Pathways [SL]",
+    title: "Written Set 3: Free-Radical Chains, Core Additions & Nucleophilic Pathways [SL]",
     level: "SL",
     questions: [
       {
@@ -317,11 +317,11 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Shows energetically that forming two strong C−Br σ bonds (570 kJ mol⁻¹) releases more energy than breaking the π and Br−Br bonds (461 kJ mol⁻¹), giving ΔH ≈ −109 kJ mol⁻¹ (exothermic).",
-            keywords: ["-109", "−109", "570", "exothermic"],
+            keywords: ["-109","570","exothermic","more energy is released","more energy is given out","releases more energy","gives out more energy"],
           },
           {
             point: "Explains 100% atom economy because all reactant atoms combine into one single product with no byproducts.",
-            keywords: ["single", "no byproducts", "zero waste", "sole product"],
+            keywords: ["single product","single saturated","one product","only product","sole product","no byproducts","no by-products","no waste","zero waste","nothing is wasted","all the atoms","all atoms","every atom"],
           },
         ],
         commonError:
@@ -421,7 +421,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-2-organic-mechanisms-p4",
-    title: "Written Paper 4: HL Mechanisms, Stereochemistry & Multi-Step Retrosynthesis [HL]",
+    title: "Written Set 4: HL Mechanisms, Stereochemistry & Multi-Step Retrosynthesis [HL]",
     level: "HL",
     questions: [
       {
@@ -482,7 +482,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "States Cδ⁺−Iδ⁻ polarity and a curly arrow from a lone pair (or the negative charge) on O of OH⁻ to Cδ⁺. (Backside attack is good detail but is not needed for the mark.)",
-            keywords: ["backside", "180°", "lone pair on oxygen", "cδ+"],
+            keywords: ["backside","180°","lone pair","cδ+","delta+","delta +","negative charge on o","negative charge of o"],
           },
           {
             point: "States simultaneous curly arrow from C−I bond onto Iδ⁻ (heterolytic cleavage) forming propan-1-ol and I⁻.",
@@ -490,7 +490,7 @@ export const morePapers: Paper[] = [
           },
           {
             point: "Describes the 5-coordinate transition state with dotted partial bonds, square brackets, and an overall −1 charge.",
-            keywords: ["5-coordinate", "dotted partial", "square brackets", "overall negative"],
+            keywords: ["5-coordinate","five-coordinate","five groups","5 groups","dotted","dashed","square brackets","in brackets","overall negative"],
           },
           {
             point: "States potential energy profile has one single peak and no intermediate energy well.",

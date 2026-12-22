@@ -38,7 +38,7 @@ Pure water undergoes slight endothermic autoionization: \`H₂O(l) ⇌ H⁺(aq) 
 
 - \`K_w = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴\` at **298 K** (25 °C), giving \`pK_w = 14.00\`.
 - Logarithmic definitions: \`pH = −log₁₀[H⁺]\` and \`[H⁺] = 10^(−pH)\`. For a base, find \`[H⁺] = K_w / [OH⁻]\` first, then take \`−log₁₀\`.
-- **HL only:** \`pOH = −log₁₀[OH⁻]\` and \`pH + pOH = pK_w = 14.00\` (at 298 K). This is a shortcut to the same pH, so worked solutions here use it, but pOH itself is not in the SL syllabus.
+- **HL only:** \`pOH = −log₁₀[OH⁻]\` and \`pH + pOH = pK_w = 14.00\` (at 298 K). This is a shortcut to the same pH. pOH is not in the SL syllabus, so at SL use the \`K_w\` route; solutions to SL questions give the shortcut only as an extra.
 - Because the scale is base-10 logarithmic, a **decrease of 1.0 pH unit** means a **10× increase** in \`[H⁺]\`; a decrease of 2.0 pH units means a **100× increase** in \`[H⁺]\`.
 - **Temperature trap:** Raising temperature increases \`K_w\`, so \`[H⁺] = [OH⁻] = √K_w\` rises and **neutral pH falls below 7.00**, yet the water remains neutral because \`[H⁺] = [OH⁻]\`.
 
@@ -116,8 +116,8 @@ Natural unpolluted rainwater is slightly acidic (**pH ≈ 5.6**) because atmosph
           steps: [
             "Write the complete dissociation equation: Ba(OH)₂(aq) → Ba²⁺(aq) + 2OH⁻(aq).",
             "Multiply concentration by 2 because each formula unit yields two hydroxide ions: [OH⁻] = 2 × 0.0250 = 0.0500 mol dm⁻³.",
-            "Calculate pOH: pOH = −log₁₀(0.0500) = 1.301.",
-            "At 298 K, pH = 14.00 − pOH = 14.00 − 1.301 = 12.699 → 12.70. (SL route, without pOH: [H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.0500 = 2.00 × 10⁻¹³ mol dm⁻³, so pH = 12.70.)",
+            "Use K_w to find [H⁺]: [H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.0500 = 2.00 × 10⁻¹³ mol dm⁻³.",
+            "pH = −log₁₀(2.00 × 10⁻¹³) = 12.699 → 12.70. (HL shortcut: pOH = −log₁₀(0.0500) = 1.301, so pH = 14.00 − 1.301 = 12.70.)",
           ],
           answer: "pH = 12.70",
           yourTurn: {
@@ -125,7 +125,7 @@ Natural unpolluted rainwater is slightly acidic (**pH ≈ 5.6**) because atmosph
               "Calculate the pH of a 0.00400 mol dm⁻³ aqueous solution of Ba(OH)₂(aq) at 298 K (K_w = 1.00 × 10⁻¹⁴). Give your answer to 2 decimal places.",
             answer: { type: "number", value: 11.9, tolerance: 0.02, display: "11.90" },
             solution:
-              "[OH⁻] = 2 × 0.00400 = 0.00800 mol dm⁻³. pOH = −log₁₀(0.00800) = 2.097, so pH = 14.00 − 2.097 = 11.90.",
+              "[OH⁻] = 2 × 0.00400 = 0.00800 mol dm⁻³. [H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.00800 = 1.25 × 10⁻¹² mol dm⁻³, so pH = 11.90. (HL shortcut: pOH = 2.097, so pH = 14.00 − 2.097 = 11.90.)",
           },
         },
         {
@@ -687,7 +687,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
       "Diprotic strong base Ba(OH)₂ produces 2 mol OH⁻ per mole of base: always double its concentration to get [OH⁻] first!",
       "[HL] Weak acid approximation: [H⁺] ≈ √(K_a × c); conjugate pairs satisfy pK_a + pK_b = 14.00 at 298 K.",
       "[HL] Henderson–Hasselbalch: pH = pK_a + log₁₀([A⁻]/[HA]); at half-equivalence [A⁻] = [HA] so pH = pK_a.",
-      "[HL] Salt hydrolysis: weak acid + strong base salt → basic (pH > 7); strong acid + weak base salt or Fe³⁺/Al³⁺ salt → acidic (pH < 7).",
+      "[HL] Salt hydrolysis: weak acid + strong base salt → basic (pH > 7); strong acid + weak base salt → acidic (pH < 7). *Extension:* Fe³⁺ and Al³⁺ salts are acidic too.",
       "In ALL electrochemical cells, oxidation happens at the anode and reduction happens at the cathode (An Ox, Red Cat).",
       "In a voltaic cell, electrons flow through the external wire from anode (−) to cathode (+), while ions flow through the salt bridge (anions to anode, cations to cathode).",
       "[HL] E⊖_cell = E⊖_cathode − E⊖_anode (never multiply E⊖!); ΔG⊖ = −nFE⊖_cell (divide J mol⁻¹ by 1000 for kJ mol⁻¹).",

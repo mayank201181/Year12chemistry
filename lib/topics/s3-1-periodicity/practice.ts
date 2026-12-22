@@ -368,7 +368,7 @@ export const practice: TopicPractice = {
           answer: { type: "number", value: 13.0, tolerance: 0.1, display: "13.0" },
           traps: [
             { spec: { type: "number", value: 12.7, tolerance: 0.08 }, feedback: "Don't forget the 1:2 stoichiometry: `1 mol Na₂O` produces `2 mol NaOH` (`[OH⁻] = 0.100 mol dm⁻³`, not `0.050`)." },
-            { spec: { type: "number", value: 1.0, tolerance: 0.1 }, feedback: "`1.0` is the `pOH`! Subtract from `14.0` to get `pH = 13.0`." },
+            { spec: { type: "number", value: 1.0, tolerance: 0.1 }, feedback: "`1.0` is `−log₁₀[OH⁻]`, not the `pH`. First find `[H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹³ mol dm⁻³`, which gives `pH = 13.0`." },
           ],
           solution: [
             "Moles of `Na₂O`: {{n(Na_2O) = 1.24 / 61.98 = 0.0200}} `mol`.",
@@ -655,7 +655,7 @@ export const practice: TopicPractice = {
           question:
             "Discuss why fluorine (`F`) has the highest Pauling electronegativity (`4.0`) of all elements, yet a LESS exothermic first electron affinity (`−328 kJ mol⁻¹`) than chlorine (`−349 kJ mol⁻¹`). [4]",
           modelAnswer:
-            "Electronegativity measures an atom's ability to attract a shared bonding pair of electrons in a covalent bond. Fluorine combines a high effective nuclear charge with a very small covalent radius (`n = 2`, only `2` core shielding electrons), so it attracts bonding electrons more strongly than any other element (`χ = 4.0`). First electron affinity measures the enthalpy change when an isolated gaseous atom accepts a free electron (`X(g) + e⁻ → X⁻(g)`). Because fluorine's `2p` valence sublevel is extremely small and already holds seven densely packed electrons, an incoming electron experiences strong inter-electronic repulsion that partially offsets nuclear attraction, making `EA₁(F)` less exothermic than in chlorine's larger `3p` shell.",
+            "Electronegativity measures an atom's ability to attract a shared bonding pair of electrons in a covalent bond. Fluorine combines a high effective nuclear charge with a very small covalent radius (`n = 2`, only `2` core shielding electrons), so it attracts bonding electrons more strongly than any other element (`χ = 4.0`). First electron affinity measures the enthalpy change when an isolated gaseous atom accepts a free electron (`X(g) + e⁻ → X⁻(g)`). Because fluorine's `n = 2` valence shell is extremely small and already holds seven densely packed electrons, an incoming electron experiences strong inter-electronic repulsion that partially offsets nuclear attraction, making `EA₁(F)` less exothermic than in chlorine's larger `3p` shell.",
           markScheme: [
             {
               point: "Defines electronegativity as attraction for a shared pair of electrons in a covalent bond.",

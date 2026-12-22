@@ -1133,11 +1133,11 @@ export const practice: TopicPractice = {
               keywords: ["v is smaller", "volume v is smaller", "underestimate", "smaller than"],
             },
             {
-              point: "Experimental error 1: incomplete vaporization or condensation in syringe lowers V, raising M.",
+              point: "Gives one valid experimental error that makes M too high, e.g. incomplete vaporization, or vapour condensing in the syringe (V too small).",
               keywords: ["incomplete", "condens", "fails to vaporize"],
             },
             {
-              point: "Experimental error 2: gas leakage past plunger / liquid lost during transfer / oven temperature lower than thermometer reading.",
+              point: "Gives a second, different valid error that makes M too high, e.g. vapour leaking past the plunger, liquid lost after weighing (m too large), the vapour being cooler than the thermometer reads (T too high), or the pressure being recorded too low.",
               keywords: ["leak", "plunger", "drips", "syringe tip"],
             },
             {
@@ -1156,7 +1156,7 @@ export const practice: TopicPractice = {
             {
               band: "3–4",
               marks: [3, 4],
-              descriptor: "Clearly connects two valid experimental errors AND real-gas intermolecular attractions directly to a smaller measured V in M = mRT/(pV), accurately predicting a higher M.",
+              descriptor: "Clearly connects two valid experimental errors AND real-gas intermolecular attractions to V (or to p, m or T) in M = mRT/(pV), accurately predicting a higher M.",
               indicators: ["Two distinct valid errors linked to V or m", "Correct mathematical direction on M = mRT/(pV)", "Correct real-gas attraction effect on V and M"],
             },
           ],

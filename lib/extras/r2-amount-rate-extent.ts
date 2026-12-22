@@ -29,7 +29,7 @@ export const extras: TopicExtras = {
         "[HL] Take `1/t` as a proxy for `k` and plug into the two-temperature Arrhenius equation to estimate the effective activation energy `E_a` of the reaction!",
       ],
       maths:
-        "`E_a ≈` {{ (R * ln(t_1 / t_2)) / (1/T_1 - 1/T_2) }} (using `R = 8.31 J K⁻¹ mol⁻¹` and `T` in Kelvin). Notice `k₂ / k₁ ≈ t₁ / t₂` because rate is inversely proportional to completion time!",
+        "[HL] `E_a ≈` {{ (R * ln(t_1 / t_2)) / (1/T_1 - 1/T_2) }} (using `R = 8.31 J K⁻¹ mol⁻¹` and `T` in Kelvin). Notice `k₂ / k₁ ≈ t₁ / t₂` because rate is inversely proportional to completion time!",
     },
     {
       title: "The Coin-Transfer Dynamic Equilibrium Game",

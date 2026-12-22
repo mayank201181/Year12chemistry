@@ -37,7 +37,7 @@ export const guide: TopicGuide = {
         "| Enthalpy of combustion **[HL]** | ΔH_c⊖ | Enthalpy change when **1 mole of a substance** is burned completely in excess oxygen under standard conditions. |\n" +
         "| Enthalpy of formation **[HL]** | ΔH_f⊖ | Enthalpy change when **1 mole of a compound** is formed from its elements in their standard states under standard conditions. (ΔH_f⊖ of any element in its standard state = **0 kJ mol⁻¹**.) |\n" +
         "| Enthalpy of neutralisation | ΔH_neut⊖ | Enthalpy change when **1 mole of water** is formed by the reaction of an acid with a base under standard conditions (~−57.3 kJ mol⁻¹ for strong acid + strong base). |\n\n" +
-        "**SL or HL?** Everyone works out ΔH from a temperature change (R1.1.4), including for a burning fuel. The formal definitions of ΔH_c⊖ and ΔH_f⊖, and calculations from tables of them, are **HL only** (R1.2.3–R1.2.4).\n\n### Calorimetry: Measuring q and Molar ΔH\n\n" +
+        "**SL or HL?** Everyone works out ΔH from a temperature change (R1.1.4), including for a burning fuel. The formal definitions of ΔH_c⊖ and ΔH_f⊖, and Hess's Law calculations from tables of them, are **HL only** (R1.2.3–R1.2.4). At SL you can still be given a fuel's ΔH_c⊖ and asked how much energy it releases per gram (R1.3.3).\n\n### Calorimetry: Measuring q and Molar ΔH\n\n" +
         "In a **coffee-cup (solution) calorimeter** or **spirit-burner calorimeter**, heat transferred to or from the water/solution is calculated using:\n\n" +
         "{{q = m c ΔT}}\n\n" +
         "where **m** is the mass of the substance whose temperature changes (in g; for dilute aqueous solutions, assume density = 1.00 g cm⁻³ so 1 cm³ = 1 g), **c = 4.18 J g⁻¹ K⁻¹** is the specific heat capacity of water, and **ΔT = T_final − T_initial** (identical in °C or K because a 1 °C interval equals 1 K).\n\n" +
@@ -182,7 +182,7 @@ export const guide: TopicGuide = {
         "{{ΔH_r = Σ ΔH_f(products) - Σ ΔH_f(reactants)}}\n" +
         "3. **[HL] From standard enthalpies of combustion (ΔH_c⊖)** (arrows point **DOWN from reactants and products** to CO₂ + H₂O):\n" +
         "{{ΔH_r = Σ ΔH_c(reactants) - Σ ΔH_c(products)}}\n\n" +
-        "**Methods 2 and 3 are HL only** (R1.2.3–R1.2.4). At SL you need method 1 and average bond enthalpies.\n\nNotice the crucial reversal! Formation cycles take **Products − Reactants**; combustion cycles take **Reactants − Products**. Never guess — sketch the two arrows so the vector head-to-tail sum tells you the sign automatically.\n\n" +
+        "**Methods 2 and 3 are HL only** (R1.2.3–R1.2.4). At SL you need method 1 and average bond enthalpies.\n\n**[HL]** Notice the crucial reversal! Formation cycles take **Products − Reactants**; combustion cycles take **Reactants − Products**. Never guess — sketch the two arrows so the vector head-to-tail sum tells you the sign automatically.\n\n" +
         "### Average Bond Enthalpies\n\n" +
         "**Bond enthalpy** is the enthalpy change when **1 mole of covalent bonds** is broken homolytically in the **gaseous state** (always **endothermic**, > 0). Breaking bonds costs energy (+); forming bonds releases energy (−):\n\n" +
         "{{ΔH ≈ Σ E(bonds broken) - Σ E(bonds formed)}}\n\n" +
@@ -197,7 +197,7 @@ export const guide: TopicGuide = {
         "- **Biofuels** (bioethanol from fermented sugars, biodiesel from transesterified vegetable oils) absorb CO₂ during photosynthesis so are closer to **carbon neutral**, though land use, fertiliser energy, and food-vs-fuel competition reduce net sustainability.\n" +
         "- **Fuel cells** (e.g. H₂–O₂ PEM or alkaline fuel cell, and direct methanol fuel cell) convert chemical energy **directly to electrical energy** at higher efficiency (~50–60%) than combustion engines (~25–30%), with water as the only exhaust for H₂ cells:\n" +
         "  - Acidic PEM anode (oxidation): H₂(g) → 2H⁺(aq) + 2e⁻\n" +
-        "  - Acidic PEM cathode (reduction): O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)\n  - For the exam, learn the half-equations. How the proton exchange membrane (PEM) itself works is not assessed (R1.3.5).",
+        "  - Acidic PEM cathode (reduction): O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)\n  - For the exam, be able to work out the half-equations for hydrogen **and** methanol fuel cells. Methanol anode (acidic): CH₃OH(aq) + H₂O(l) → CO₂(g) + 6H⁺(aq) + 6e⁻. Its cathode half-equation is the same as for hydrogen. How the proton exchange membrane (PEM) itself works is not assessed (R1.3.5).",
       diagram:
         `<svg viewBox="0 0 680 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hess Law enthalpy cycles using enthalpies of formation and combustion side by side with arrow directions" style="width:100%;height:auto;display:block">` +
         `<rect x="0" y="0" width="680" height="260" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>` +

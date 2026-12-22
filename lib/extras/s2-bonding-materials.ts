@@ -23,7 +23,7 @@ export const extras: TopicExtras = {
         "Turn the tap on very gently until a steady, narrow laminar stream (about 2 mm wide) flows smoothly downwards.",
         "Rub the plastic comb briskly through dry hair or against a wool jumper for 10 seconds to build up a negative static charge.",
         "Slowly bring the charged comb within 1–2 cm of the side of the falling water stream (without touching the water) and watch the stream curve sharply toward the comb!",
-        "Think like an IB chemist (thought experiment only: hexane is highly flammable and a static spark could ignite it): what would happen to a thin stream of non-polar hexane (C₆H₁₄)?",
+        "Think like an IB chemist (thought experiment only: hexane is highly flammable and a static spark could ignite it): what would the charged comb do to a thin stream of non-polar hexane (C₆H₁₄)?",
       ],
       maths:
         "Because H₂O has a bent 104.5° geometry (2 BP, 2 LP) and polar O−H bonds ({{Δχ = 3.4 - 2.2 = 1.2}}), each molecule carries a permanent dipole ({{δ^+}} on H, {{δ^-}} on O). The negatively charged comb rotates water dipoles so their {{δ^+}} hydrogens face the comb, creating a net attractive electrostatic force! Non-polar hexane ({{Δχ_\"C-H\" = 0.4}}, symmetric) passes straight down undeflected.",

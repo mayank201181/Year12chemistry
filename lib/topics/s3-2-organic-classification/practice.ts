@@ -238,7 +238,7 @@ export const practice: TopicPractice = {
       ],
       modelAnswer:
         "Any three of these. First, all 12 protons are chemically equivalent, producing one strong, sharp singlet even in tiny concentration. Second, silicon is less electronegative than carbon, leaving the protons strongly shielded so the reference resonates upfield of almost all organic peaks. Third, TMS is chemically unreactive (inert), so it does not react with the sample. Fourth, it is volatile (low boiling point of 27 °C), so it is easily evaporated afterwards. Fifth, it is soluble in most organic solvents.",
-      markScheme: [{"point":"All 12 H atoms are equivalent, so TMS gives one strong, sharp signal.","keywords":["12","equivalent","single"]},{"point":"Silicon is less electronegative than carbon, so the H atoms are strongly shielded and the signal lies upfield of almost all organic signals.","keywords":["shielded","upfield","electronegative"]},{"point":"It is chemically inert, so it does not react with the sample.","keywords":["inert","unreactive"]},{"point":"It is volatile (boils at about 27 °C), so it is easily removed afterwards.","keywords":["volatile","evaporated"]},{"point":"It dissolves in most organic solvents.","keywords":["soluble","dissolves"]}],
+      markScheme: [{"point":"All 12 H atoms are equivalent, so TMS gives one strong, sharp signal.","keywords":["12","equivalent","single","one peak","one signal","one sharp"]},{"point":"Silicon is less electronegative than carbon, so the H atoms are strongly shielded and the signal lies upfield of almost all organic signals.","keywords":["shielded","upfield","electronegative","away from","outside the range"]},{"point":"It is chemically inert, so it does not react with the sample.","keywords":["inert","unreactive","not react","doesn't react"]},{"point":"It is volatile (boils at about 27 °C), so it is easily removed afterwards.","keywords":["volatile","evaporat","low boiling point","easy to remove","easily removed"]},{"point":"It dissolves in most organic solvents.","keywords":["soluble","dissolve"]}],
     },
   ],
 
@@ -609,7 +609,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Mole ratio C : H : O = 54.5/12 : 9.1/1 : 36.4/16 = 4.54 : 9.10 : 2.275, dividing by 2.275 gives 2 : 4 : 1, so the empirical formula is C₂H₄O (mass 44). Since M⁺ = 88, the multiplier is 88/44 = 2, giving molecular formula C₄H₈O₂ with IHD = (2×4 + 2 − 8)/2 = 1. The sharp 1715 cm⁻¹ (C=O) and very broad 2500–3000 cm⁻¹ (O−H) IR absorptions confirm a carboxyl functional group (carboxylic acid: butanoic or 2-methylpropanoic acid). The m/z = 45 peak corresponds to the COOH⁺ fragment ion (loss of C₃H₇• = 43; and m/z = 73 is M − 15, loss of CH₃•).",
-          markScheme: [{"point":"Calculates empirical formula C₂H₄O from % composition.","keywords":["c2h4o","c₂h₄o","44"]},{"point":"Deduces molecular formula C₄H₈O₂ (88/44 = 2).","keywords":["c4h8o2","c₄h₈o₂"]},{"point":"Calculates IHD = 1.","keywords":["ihd = (2×4","ihd = 1"]},{"point":"Identifies carboxyl functional group / carboxylic acid from IR C=O and broad acid O−H.","keywords":["carboxyl","carboxylic acid"]},{"point":"Identifies the m/z = 45 fragment ion as COOH⁺ (with positive charge).","keywords":["cooh+","cooh⁺"]}],
+          markScheme: [{"point":"Calculates empirical formula C₂H₄O from % composition.","keywords":["c2h4o","c₂h₄o","44"]},{"point":"Deduces molecular formula C₄H₈O₂ (88/44 = 2).","keywords":["c4h8o2","c₄h₈o₂"]},{"point":"Calculates IHD = 1.","keywords":["ihd = (2×4","ihd = 1","ihd is 1","ihd of 1","ihd: 1"]},{"point":"Identifies carboxyl functional group / carboxylic acid from IR C=O and broad acid O−H.","keywords":["carboxyl","carboxylic acid"]},{"point":"Identifies the m/z = 45 fragment ion as COOH⁺ (with positive charge).","keywords":["cooh+","cooh⁺"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid formula or spectroscopic deductions." },
             { band: "1–2", marks: [1, 2], descriptor: "Finds empirical or molecular formula correctly, or identifies carboxylic acid from IR without completing calculations." },
@@ -651,7 +651,7 @@ export const practice: TopicPractice = {
           commandTerm: "Identify",
           guideRef: "homologous-series-iupac",
           strategy: "Identify official IB functional group names, assign C-1 to −CHO, then sum atoms",
-          marks: 3,
+          marks: 4,
           question:
             "Consider the organic compound with condensed structural formula `CH₃CH₂CH(Br)CH₂CHO`. (a) State the official IB names of the **two functional groups** present. (b) Deduce its systematic **IUPAC name**. (c) Write its **molecular formula** and **empirical formula**.",
           hints: [
@@ -660,26 +660,13 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "(a) The two functional groups present are the halogeno (bromo) group and the carbonyl group, here at the end of the chain, so the compound is an aldehyde. (b) Taking the aldehyde carbon as C-1 gives a 5-carbon parent chain (pentanal) with a bromo substituent at C-3, so the IUPAC name is 3-bromopentanal. (c) Counting atoms across CH₃CH₂CH(Br)CH₂CHO gives 5 C, 9 H, 1 Br, and 1 O, so the molecular formula is C₅H₉BrO; because 5, 9, 1, and 1 share no common factor greater than 1, its empirical formula is also C₅H₉BrO.",
-          markScheme: [
-            {
-              point: "States both functional group names: halogeno (accept bromo) and carbonyl (accept aldehyde).",
-              keywords: ["halogeno", "bromo", "aldehyde"],
-            },
-            {
-              point: "Deduces the correct systematic IUPAC name: 3-bromopentanal.",
-              keywords: ["3-bromopentanal"],
-            },
-            {
-              point: "Writes C₅H₉BrO for both the molecular formula and the empirical formula.",
-              keywords: ["c₅h₉bro", "c5h9bro"],
-            },
-          ],
+          markScheme: [{"point":"(a) Names the halogeno group (accept bromo).","keywords":["halogeno","bromo group","bromo and","and bromo","bromo,","bromo;","(bromo)"]},{"point":"(a) Names the carbonyl group (accept aldehyde).","keywords":["carbonyl","aldehyde"]},{"point":"(b) Deduces the correct systematic IUPAC name: 3-bromopentanal.","keywords":["3-bromopentanal"]},{"point":"(c) Writes C₅H₉BrO for both the molecular formula and the empirical formula.","keywords":["c5h9bro","c5h9obr"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No correct functional group, IUPAC name, or formula." },
             { band: "1–2", marks: [1, 2], descriptor: "Correctly answers one or two parts, e.g. misses the aldehyde carbon in chain numbering or miscounts hydrogen atoms." },
-            { band: "3", marks: [3, 3], descriptor: "Accurately names both functional groups, deduces 3-bromopentanal, and gives C₅H₉BrO for both formulas." },
+            { band: "3–4", marks: [3, 4], descriptor: "Names the functional groups, deduces 3-bromopentanal and gives C₅H₉BrO for both formulas, with at most one slip." },
           ],
-          commonError: "Naming the compound `3-bromobutanal` by forgetting to count the `−CHO` carbon in the 5-carbon parent chain, or writing `ketone` instead of `aldehyde`.",
+          commonError: "Naming the compound `3-bromobutanal` by forgetting to count the `−CHO` carbon in the 5-carbon parent chain, or calling the `−CHO` group `carboxyl` (that is `−COOH`).",
         },
         {
           id: "s3-2-organic-classification-p1-q17",
@@ -698,7 +685,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "The three acyclic carbonyl structural isomers of C₄H₈O are: (1) CH₃CH₂CH₂CHO — butanal (aldehyde), (2) (CH₃)₂CHCHO — 2-methylpropanal (aldehyde), and (3) CH₃COCH₂CH₃ — butanone (or butan-2-one, ketone). Butanal and 2-methylpropanal are chain isomers because they share the same aldehyde functional group and differ only in carbon-skeleton branching. Butanone is a functional-group isomer of both butanal and 2-methylpropanal because it contains an internal ketone group rather than a terminal aldehyde group.",
-          markScheme: [{"point":"Correct formula and name: CH₃CH₂CH₂CHO, butanal.","keywords":["butanal"]},{"point":"Correct formula and name: (CH₃)₂CHCHO, 2-methylpropanal.","keywords":["2-methylpropanal"]},{"point":"Correct formula and name: CH₃COCH₂CH₃, butanone (accept butan-2-one).","keywords":["butanone","butan-2-one"]},{"point":"States that butanal and 2-methylpropanal are the chain isomers.","keywords":["branching"]},{"point":"States that butanone is a functional-group isomer of both aldehydes.","keywords":["ketone group","terminal aldehyde"]}],
+          markScheme: [{"point":"Correct formula and name: CH₃CH₂CH₂CHO, butanal.","keywords":["butanal"]},{"point":"Correct formula and name: (CH₃)₂CHCHO, 2-methylpropanal.","keywords":["2-methylpropanal"]},{"point":"Correct formula and name: CH₃COCH₂CH₃, butanone (accept butan-2-one).","keywords":["butanone","butan-2-one"]},{"point":"States that butanal and 2-methylpropanal are the chain isomers.","keywords":["branching","2-methylpropanal are chain","butanal are chain","aldehydes are chain","chain isomers: butanal","chain isomers are butanal","chain isomers: 2-methylpropanal","chain isomers are 2-methylpropanal","chain isomer of"]},{"point":"States that butanone is a functional-group isomer of both aldehydes.","keywords":["ketone group","terminal aldehyde","functional-group isomer of","functional group isomer of","group isomers: butanone","group isomers are butanone","butanone is a functional","butanone with"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "Fails to draw valid C₄H₈O carbonyl structures." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies two of the three isomers or omits clear isomerism classifications." },
@@ -738,7 +725,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Explains why butan-1-ol boils higher than butan-2-ol: greater surface contact area (stronger London dispersion forces), or less steric hindrance around the terminal −OH group, so stronger hydrogen bonding. Either reason earns the mark.",
-              keywords: ["surface", "steric", "london dispersion"],
+              keywords: ["surface","steric","hindered","contact","stronger london","stronger dispersion","less branched","more branched","packs"],
             },
           ],
           markbands: [
@@ -972,7 +959,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Enantiomers are non-superimposable mirror images of each other, whereas diastereomers are stereoisomers that are not mirror images. Enantiomers share identical physical properties (melting point, boiling point, solubility) and identical reactivity with achiral reagents, whereas diastereomers have different physical properties. Pure enantiomers rotate plane-polarized light by equal angles in opposite directions and react differently with other chiral molecules such as enzymes. A racemic mixture contains an equimolar (50:50) blend of both enantiomers, so their equal and opposite rotations cancel out, rendering it optically inactive.",
-          markScheme: [{"point":"Enantiomers are non-superimposable mirror images; diastereomers are non-mirror-image stereoisomers.","keywords":["mirror image","non-superimposable"]},{"point":"Enantiomers have identical physical properties, whereas diastereomers have different physical properties.","keywords":["identical physical","different physical"]},{"point":"Enantiomers rotate plane-polarized light by equal angles in opposite directions.","keywords":["opposite directions"]},{"point":"Enantiomers behave differently with other chiral molecules, such as enzymes.","keywords":["enzymes","other chiral molecules"]},{"point":"Racemic mixture is 50:50 / equimolar so equal and opposite optical rotations cancel out.","keywords":["equimolar","50:50","cancel"]}],
+          markScheme: [{"point":"Enantiomers are non-superimposable mirror images; diastereomers are non-mirror-image stereoisomers.","keywords":["mirror image","non-superimposable"]},{"point":"Enantiomers have identical physical properties, whereas diastereomers have different physical properties.","keywords":["identical physical","different physical","same physical","same melting","same boiling","different melting","different boiling","identical melting","identical boiling"]},{"point":"Enantiomers rotate plane-polarized light by equal angles in opposite directions.","keywords":["opposite direction"]},{"point":"Enantiomers behave differently with other chiral molecules, such as enzymes.","keywords":["enzyme","other chiral","chiral environment","differently with chiral","different with chiral","differently towards chiral"]},{"point":"Racemic mixture is 50:50 / equimolar so equal and opposite optical rotations cancel out.","keywords":["equimolar","50:50","cancel"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate stereochemical comparison." },
             { band: "1–2", marks: [1, 2], descriptor: "States basic definition of enantiomers or racemic mixture without contrasting diastereomers clearly." },
@@ -1039,7 +1026,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Propanone is completely symmetrical and gives only 1 signal—a 6H singlet around δ = 2.0–2.2 ppm because all six methyl protons are chemically equivalent with no adjacent protons. In contrast, propanal gives 3 signals with integration ratio 1 : 2 : 3. Propanal features a highly diagnostic aldehyde (−CHO) signal far downfield at δ = 9.4–10.0 ppm (1H, triplet or narrow multiplet), alongside a −CH₂− signal near 2.2–2.7 ppm (2H, quartet/multiplet) and a −CH₃ triplet near 0.9–1.2 ppm (3H).",
-          markScheme: [{"point":"Propanone gives only 1 signal, because all six H atoms are equivalent.","keywords":["1 signal","6h singlet"]},{"point":"That signal is a singlet near 2.1 ppm (accept any value from 2.0 to 2.7 ppm).","keywords":["2.0","2.2"]},{"point":"Propanal gives 3 signals (integration 1 : 2 : 3, in any order).","keywords":["3 signals","1 : 2 : 3","3:2:1"]},{"point":"Propanal has an aldehyde −CHO signal at 9.4–10.0 ppm, which propanone lacks.","keywords":["9.4","10.0","aldehyde"]},{"point":"Propanal's −CH₃ and −CH₂− signals are split (triplet; quartet or multiplet).","keywords":["triplet","quartet"]}],
+          markScheme: [{"point":"Propanone gives only 1 signal, because all six H atoms are equivalent.","keywords":["1 signal","one signal","1 peak","one peak","single peak","single signal","6h singlet"]},{"point":"That signal is a singlet near 2.1 ppm (accept any value from 2.0 to 2.7 ppm).","keywords":["2.0","2.1","2.2"]},{"point":"Propanal gives 3 signals (integration 1 : 2 : 3, in any order).","keywords":["3 signals","three signals","3 peaks","three peaks","1 : 2 : 3","3:2:1"]},{"point":"Propanal has an aldehyde −CHO signal at 9.4–10.0 ppm, which propanone lacks.","keywords":["aldehyde","cho","9.4","9.5","9.6","9.7","9.8","9.9","10.0"]},{"point":"Propanal's −CH₃ and −CH₂− signals are split (triplet; quartet or multiplet).","keywords":["triplet","quartet"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid NMR distinction." },
             { band: "1–2", marks: [1, 2], descriptor: "States difference in number of peaks (1 vs 3) without chemical shifts or splitting." },
@@ -1068,7 +1055,7 @@ export const practice: TopicPractice = {
           markScheme: [
             {
               point: "Deduces an ester from the IR C=O band (1740 cm⁻¹) and the absence of an O−H band. (IHD may be used but is not needed.)",
-              keywords: ["ihd = 1", "ester"],
+              keywords: ["ester"],
             },
             {
               point: "Assigns 3H singlet at 3.7 ppm to −O−CH₃ (deshielded by single-bonded ester oxygen).",
@@ -1113,8 +1100,8 @@ export const practice: TopicPractice = {
             "IHD = (2×3 + 2 − 8)/2 = 0, so C is saturated with no rings or π bonds. The strong broad IR band at 3350 cm⁻¹ (with no C=O) confirms an alcohol hydroxyl (−OH) group, ruling out methoxyethane. In ¹H NMR, the 1H broad singlet at 2.3 ppm that vanishes with D₂O confirms the exchangeable −OH proton. The 6H doublet (1.2 ppm) coupled to a 1H septet (4.0 ppm, deshielded by −OH) is the unmistakable signature of an isopropyl group, −CH(CH₃)₂, proving C is propan-2-ol ((CH₃)₂CHOH) rather than propan-1-ol (which would show 4 signals). In MS, loss of a methyl radical (60 − 45 = 15, CH₃•) forms the stabilized CH₃CHOH⁺ base peak at m/z = 45.",
           markScheme: [
             {
-              point: "Identifies an alcohol from the broad O−H band at 3350 cm⁻¹, which rules out the ether. (IHD may be used but is not needed.)",
-              keywords: ["ihd = 0", "alcohol", "hydroxyl"],
+              point: "Identifies an alcohol from the broad O−H band at 3350 cm⁻¹. (Adding that this rules out the ether, or using IHD, is fine but is not needed.)",
+              keywords: ["alcohol","hydroxyl"],
             },
             {
               point: "Assigns 2.3 ppm broad singlet disappearing with D₂O to the exchangeable −OH proton.",
@@ -1126,7 +1113,7 @@ export const practice: TopicPractice = {
             },
             {
               point: "Explains MS base peak m/z = 45 as loss of CH₃• (15) forming CH₃CHOH⁺.",
-              keywords: ["ch3choh+", "loss of a methyl", "15"],
+              keywords: ["ch3choh+","loss of a methyl","loss of methyl","loss of ch3","loses ch3","lost ch3","ch3 lost","15"],
             },
             {
               point: "Identifies C unambiguously as propan-2-ol ((CH₃)₂CHOH).",
@@ -1158,32 +1145,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "1. Empirical & molecular formula: C : H : O = 70.6/12 : 5.9/1 : 23.5/16 = 5.88 : 5.90 : 1.47; dividing by 1.47 gives 4 : 4 : 1, so the empirical formula is C₄H₄O (mass 68). Since M⁺ = 136, multiplier = 136/68 = 2, giving molecular formula C₈H₈O₂.\n2. IHD = (2×8 + 2 − 8)/2 = 5, consistent with one benzene ring (IHD = 4) plus one carbonyl C=O double bond (IHD = 1).\n3. IR: strong sharp C=O at 1725 cm⁻¹ and C−O at 1280 cm⁻¹ with complete absence of broad O−H (2500–3600 cm⁻¹) proves an ester.\n4. ¹H NMR: the 5H multiplet at 7.4–8.1 ppm confirms a monosubstituted phenyl ring (C₆H₅−), while the strongly deshielded 3H singlet at 3.9 ppm proves a methoxy ester group (−O−CH₃) with no adjacent protons.\n5. MS confirmation: loss of CH₃O• (136 − 105 = 31) generates the benzoyl acylium ion C₆H₅CO⁺ at m/z = 105, which loses CO (28) to yield the phenyl cation C₆H₅⁺ at m/z = 77.\n6. Therefore D is methyl benzoate (C₆H₅COOCH₃).",
-          markScheme: [
-            {
-              point: "Determines empirical formula C₄H₄O (68) and molecular formula C₈H₈O₂ (from M⁺ = 136).",
-              keywords: ["c4h4o", "c₄h₄o", "c8h8o2", "c₈h₈o₂"],
-            },
-            {
-              point: "Accounts for the unsaturation: a benzene ring plus one C=O (IHD = 5).",
-              keywords: ["ihd = 5", "benzene ring"],
-            },
-            {
-              point: "Deduces ester functional group from IR C=O (1725 cm⁻¹) and absence of O−H.",
-              keywords: ["ester", "absence"],
-            },
-            {
-              point: "Assigns ¹H NMR: 5H at 7.4–8.1 ppm = monosubstituted phenyl (C₆H₅−) and 3H singlet at 3.9 ppm = −O−CH₃.",
-              keywords: ["phenyl", "-o-ch3", "−o−ch₃"],
-            },
-            {
-              point: "Assigns MS peaks: m/z = 105 as C₆H₅CO⁺ (loss of CH₃O• = 31) and m/z = 77 as C₆H₅⁺.",
-              keywords: ["c6h5co+", "c₆h₅co⁺", "c6h5+", "c₆h₅⁺"],
-            },
-            {
-              point: "Correctly names and writes methyl benzoate (C₆H₅COOCH₃).",
-              keywords: ["methyl benzoate", "c6h5cooch3", "c₆h₅cooch₃"],
-            },
-          ],
+          markScheme: [{"point":"Determines empirical formula C₄H₄O (68) and molecular formula C₈H₈O₂ (from M⁺ = 136).","keywords":["c4h4o","c₄h₄o","c8h8o2","c₈h₈o₂"]},{"point":"Deduces an ester from the IR C=O band (1725 cm⁻¹) and the absence of an O−H band. (IHD may be used but is not needed.)","keywords":["ester"]},{"point":"NMR: assigns the 5H multiplet at 7.4–8.1 ppm to a benzene ring with one group attached, C₆H₅−.","keywords":["phenyl","benzene ring","monosubstituted","c6h5 group"]},{"point":"NMR: assigns the 3H singlet at 3.9 ppm to −O−CH₃.","keywords":["-o-ch3","o-ch3","methoxy","och3 group","is och3","= och3","an och3",", och3",": och3","-och3","next to oxygen","bonded to oxygen","attached to oxygen"]},{"point":"MS: assigns m/z = 105 to C₆H₅CO⁺ (loss of CH₃O•, 31) and/or m/z = 77 to C₆H₅⁺.","keywords":["c6h5co+","c6h5+","loss of ch3o","loses ch3o","loss of och3","loses och3","31"]},{"point":"Correctly names and writes methyl benzoate (C₆H₅COOCH₃).","keywords":["methyl benzoate","c6h5cooch3","c₆h₅cooch₃"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No coherent spectroscopic deduction." },
             { band: "1–2", marks: [1, 2], descriptor: "Finds empirical/molecular formula or identifies benzene ring without assembling the ester." },
@@ -1364,7 +1326,7 @@ export const practice: TopicPractice = {
       markScheme: [
         {
           point: "Deduces an ester from the IR C=O band (1740 cm⁻¹) and the lack of an O−H band. (IHD may be used but is not needed.)",
-          keywords: ["ihd = 1", "ester"],
+          keywords: ["ester"],
         },
         {
           point: "Identifies isopropyl group −CH(CH₃)₂ from 6H doublet (1.25 ppm) + 1H septet.",
@@ -1412,7 +1374,7 @@ export const practice: TopicPractice = {
       ],
       modelAnswer:
         "1. Formula & IHD: C : H : O = 40.0/12 : 6.7/1 : 53.3/16 = 3.33 : 6.70 : 3.33 = 1 : 2 : 1, giving empirical formula CH₂O (mass 30). Since M⁺ = 90, multiplier = 90/30 = 3 → molecular formula C₃H₆O₃ with IHD = (2×3 + 2 − 6)/2 = 1.\n2. Functional groups (IR + NMR): sharp C=O at 1720 cm⁻¹ plus broad acid O−H and the 1H broad singlet at 11.5 ppm confirm a carboxyl group (−COOH, using the IHD of 1). The extra D₂O-exchangeable 1H broad singlet at 3.6 ppm (and IR band extending to 3500 cm⁻¹) confirms an alcohol hydroxyl group (−OH).\n3. Carbon skeleton (¹H NMR): the 3H doublet (1.4 ppm, adjacent to 1 H) coupled to the 1H quartet at 4.3 ppm (deshielded by −OH and −COOH, adjacent to 3 H) uniquely establishes the CH₃−CH(OH)− fragment.\n4. MS confirmation: C−C cleavage between C-1 and C-2 splits the molecule cleanly in half to yield both COOH⁺ and CH₃CHOH⁺ at m/z = 45.\n5. Identity & chirality: F is 2-hydroxypropanoic acid (lactic acid), CH₃C*H(OH)COOH. Carbon-2 is the chiral centre, bonded to four different groups (−H, −OH, −CH₃, and −COOH), accounting for its optical activity.",
-      markScheme: [{"point":"Finds the molecular formula C₃H₆O₃ (empirical formula CH₂O, mass 30; M⁺ = 90). (IHD may be used but is not needed.)","keywords":["ch2o","ch₂o","c3h6o3","c₃h₆o₃"]},{"point":"Identifies −COOH from 1720 cm⁻¹ IR, broad acid O−H, and/or 11.5 ppm 1H singlet.","keywords":["carboxyl","11.5","-cooh","−cooh"]},{"point":"Identifies alcohol −OH from the 3.6 ppm D₂O-exchangeable singlet and/or the IR band reaching 3500 cm⁻¹.","keywords":["hydroxyl","3.6","exchangeable"]},{"point":"Assigns 3H doublet (1.4 ppm) + 1H quartet (4.3 ppm) to CH₃−CH(OH)−.","keywords":["quartet","doublet","4.3"]},{"point":"Accounts for m/z = 45 via COOH⁺ and/or CH₃CHOH⁺ cleavage ions.","keywords":["cooh+","cooh⁺","ch3choh+","ch₃choh⁺"]},{"point":"Names F as 2-hydroxypropanoic acid (accept lactic acid).","keywords":["2-hydroxypropanoic acid","lactic acid"]},{"point":"Identifies C-2 as the chiral carbon, bonded to −H, −OH, −CH₃ and −COOH.","keywords":["carbon-2","chiral centre"]}],
+      markScheme: [{"point":"Finds the molecular formula C₃H₆O₃ (empirical formula CH₂O, mass 30; M⁺ = 90). (IHD may be used but is not needed.)","keywords":["ch2o","ch₂o","c3h6o3","c₃h₆o₃"]},{"point":"Identifies −COOH from 1720 cm⁻¹ IR, broad acid O−H, and/or 11.5 ppm 1H singlet.","keywords":["carboxyl","11.5","-cooh","cooh group","a cooh","show cooh","shows cooh","so cooh","acid group"]},{"point":"Identifies alcohol −OH from the 3.6 ppm D₂O-exchangeable singlet and/or the IR band reaching 3500 cm⁻¹.","keywords":["hydroxyl","3.6","exchangeable"]},{"point":"Assigns 3H doublet (1.4 ppm) + 1H quartet (4.3 ppm) to CH₃−CH(OH)−.","keywords":["quartet","doublet","4.3"]},{"point":"Accounts for m/z = 45 via COOH⁺ and/or CH₃CHOH⁺ cleavage ions.","keywords":["cooh+","cooh⁺","ch3choh+","ch₃choh⁺"]},{"point":"Names F as 2-hydroxypropanoic acid. (The common name, lactic acid, may be added but is not the IUPAC name.)","keywords":["2-hydroxypropanoic acid"]},{"point":"Identifies C-2, the carbon that carries the −OH group, as the chiral carbon. (Listing its four different groups is good detail but is not needed.)","keywords":["carbon-2","carbon 2","c-2","c2 is","is c2","c2,","c2 (","second carbon","middle carbon","with the oh","bonded to the oh","attached to the oh"]}],
       markbands: [
         { band: "0", marks: [0, 0], descriptor: "No valid molecular formula or structural analysis." },
         { band: "1–2", marks: [1, 2], descriptor: "Determines C₃H₆O₃ or identifies −COOH without assembling the full hydroxyacid." },
@@ -1438,7 +1400,7 @@ export const practice: TopicPractice = {
       ],
       modelAnswer:
         "1. IHD = (2×9 + 2 − 10)/2 = 5, corresponding to one benzene ring (4) plus one ester C=O bond (1, confirmed by sharp 1720 cm⁻¹ and C−O at 1275 cm⁻¹ with no O−H).\n2. ¹H NMR: the 5H multiplet at 7.4–8.1 ppm proves a monosubstituted phenyl ring (C₆H₅−). The 2H quartet at 4.4 ppm coupled to the 3H triplet at 1.4 ppm proves an ethyl group attached directly to the single-bonded ester oxygen (−O−CH₂CH₃), because −O−CH₂− is strongly deshielded into the 3.7–4.8 ppm window.\n3. MS confirmation: loss of C₂H₅O• (150 − 105 = 45) generates the benzoyl cation C₆H₅CO⁺ at m/z = 105, which loses CO (28) to give C₆H₅⁺ at m/z = 77.\n4. Thus G is ethyl benzoate (C₆H₅COOCH₂CH₃).\n5. Refuting isomers: phenyl propanoate (CH₃CH₂COOC₆H₅) would place its 2H quartet upfield near 2.5 ppm (−CH₂−C=O) and form C₂H₅CO⁺ at m/z = 57 instead of m/z = 105. Benzyl ethanoate (CH₃COOCH₂C₆H₅) lacks any ethyl triplet/quartet—it would instead show a 2H singlet (~5.1 ppm) and a 3H singlet (~2.1 ppm), plus m/z = 43 (CH₃CO⁺) and m/z = 91 (C₇H₇⁺).",
-      markScheme: [{"point":"Deduces an ester from IR: C=O at 1720 cm⁻¹, C−O at 1275 cm⁻¹ and no broad O−H. (IHD may be used but is not needed.)","keywords":["ester","ihd = 5"]},{"point":"Assigns 5H at 7.4–8.1 ppm to monosubstituted phenyl ring (C₆H₅−).","keywords":["monosubstituted","phenyl"]},{"point":"Assigns 2H quartet at 4.4 ppm + 3H triplet at 1.4 ppm specifically to −O−CH₂CH₃ (deshielded by O).","keywords":["-o-ch2ch3","−o−ch₂ch₃","4.4"]},{"point":"Assigns MS m/z = 105 as C₆H₅CO⁺ (loss of C₂H₅O• = 45) and m/z = 77 as C₆H₅⁺.","keywords":["c6h5co+","c₆h₅co⁺","c6h5+","c₆h₅⁺"]},{"point":"Identifies G as ethyl benzoate (C₆H₅COOCH₂CH₃).","keywords":["ethyl benzoate","c6h5cooch2ch3","c₆h₅cooch₂ch₃"]},{"point":"Rules out phenyl propanoate: its quartet would be near 2.5 ppm, or it would give m/z = 57.","keywords":["2.5 ppm","m/z = 57"]},{"point":"Rules out benzyl ethanoate: it has no ethyl group, so it would show two singlets (2H and 3H) and no triplet or quartet.","keywords":["2h singlet","lacks any ethyl"]}],
+      markScheme: [{"point":"Deduces an ester from IR: C=O at 1720 cm⁻¹, C−O at 1275 cm⁻¹ and no broad O−H. (IHD may be used but is not needed.)","keywords":["c=o","carbonyl"]},{"point":"Assigns 5H at 7.4–8.1 ppm to monosubstituted phenyl ring (C₆H₅−).","keywords":["monosubstituted","phenyl ring","phenyl group","benzene ring","c6h5 group"]},{"point":"Assigns 2H quartet at 4.4 ppm + 3H triplet at 1.4 ppm specifically to −O−CH₂CH₃ (deshielded by O).","keywords":["-o-ch2ch3","−o−ch₂ch₃","4.4"]},{"point":"Assigns MS m/z = 105 as C₆H₅CO⁺ (loss of C₂H₅O• = 45) and/or m/z = 77 as C₆H₅⁺.","keywords":["c6h5co+","c₆h₅co⁺","c6h5+","c₆h₅⁺"]},{"point":"Identifies G as ethyl benzoate (C₆H₅COOCH₂CH₃).","keywords":["ethyl benzoate","c6h5cooch2ch3","c₆h₅cooch₂ch₃"]},{"point":"Rules out phenyl propanoate: its quartet would be near 2.5 ppm, or it would give m/z = 57.","keywords":["2.5","57"]},{"point":"Rules out benzyl ethanoate: it has no ethyl group, so it would give two singlets (2H and 3H) and no triplet or quartet; or its mass spectrum would show m/z = 43 (CH₃CO⁺) or 91, not 105.","keywords":["two singlets","2 singlets","2h singlet","no ethyl","lacks any ethyl","lacks an ethyl","not have an ethyl","no triplet","no quartet","not have a triplet","only singlets","91","43"]}],
       markbands: [
         { band: "0", marks: [0, 0], descriptor: "No valid identification or isomer comparison." },
         { band: "1–2", marks: [1, 2], descriptor: "Identifies benzene + ethyl group without proving connectivity or ruling out isomers." },

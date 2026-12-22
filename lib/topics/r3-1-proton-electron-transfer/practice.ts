@@ -62,17 +62,17 @@ export const practice: TopicPractice = {
         },
         {
           spec: { type: "number", value: 1.52, tolerance: 0.02 },
-          feedback: "1.52 is the pOH — subtract from 14.00 at 298 K to get pH.",
+          feedback: "1.52 is −log₁₀[OH⁻] (the pOH), not the pH. Find [H⁺] = K_w / [OH⁻] first, or subtract 1.52 from 14.00.",
         },
       ],
       hints: [
         "Each formula unit of Ba(OH)₂ releases 2 OH⁻ ions into solution.",
-        "Compute pOH = −log₁₀[OH⁻], then use pH = 14.00 − pOH.",
+        "Find [H⁺] = K_w / [OH⁻], then pH = −log₁₀[H⁺]. (HL shortcut: pOH = −log₁₀[OH⁻], then pH = 14.00 − pOH.)",
       ],
       solution: [
         "Ba(OH)₂(aq) → Ba²⁺(aq) + 2OH⁻(aq), so [OH⁻] = 2 × 0.0150 = 0.0300 mol dm⁻³.",
-        "pOH = −log₁₀(0.0300) = 1.523.",
-        "pH = 14.00 − 1.523 = 12.48.",
+        "[H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.0300 = 3.33 × 10⁻¹³ mol dm⁻³.",
+        "pH = −log₁₀(3.33 × 10⁻¹³) = 12.48. (HL shortcut: pOH = 1.523, so pH = 14.00 − 1.523 = 12.48.)",
       ],
     },
     {
@@ -256,15 +256,15 @@ export const practice: TopicPractice = {
           traps: [
             {
               spec: { type: "number", value: 3.6, tolerance: 0.02 },
-              feedback: "3.60 is the pOH — subtract from 14.00 to find pH.",
+              feedback: "3.60 is −log₁₀[OH⁻] (the pOH), not the pH. Find [H⁺] = K_w / [OH⁻] first, or subtract 3.60 from 14.00.",
             },
           ],
           hints: [
-            "Calculate pOH = −log₁₀(2.50 × 10⁻⁴), then subtract from 14.00.",
+            "Find [H⁺] = K_w / [OH⁻], then pH = −log₁₀[H⁺]. (HL shortcut: pOH = −log₁₀[OH⁻], then pH = 14.00 − pOH.)",
           ],
           solution: [
-            "pOH = −log₁₀(2.50 × 10⁻⁴) = 3.602.",
-            "pH = 14.00 − 3.602 = 10.40.",
+            "[H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / (2.50 × 10⁻⁴) = 4.00 × 10⁻¹¹ mol dm⁻³.",
+            "pH = −log₁₀(4.00 × 10⁻¹¹) = 10.40. (HL shortcut: pOH = 3.602, so pH = 14.00 − 3.602 = 10.40.)",
           ],
         },
         {
@@ -356,19 +356,19 @@ export const practice: TopicPractice = {
           markScheme: [
             {
               point: "Links distinction to complete vs partial dissociation giving different [H⁺]",
-              keywords: ["dissociates completely", "partially", "higher hydrogen ion"],
+              keywords: ["dissociates completely","completely dissociat","fully dissociat","completely ionis","completely ioniz","fully ionis","fully ioniz","partially","partly","higher hydrogen ion"],
             },
             {
               point: "Valid experimental test 1 with expected result (e.g. lower pH for HCl)",
-              keywords: ["lower value", "ph meter", "1.00", "2.88"],
+              keywords: ["ph meter","ph probe","universal indicator","lower ph","ph is lower","lower value","measure the ph","measure ph","1.00","2.88"],
             },
             {
               point: "Valid experimental test 2 with expected result (higher electrical conductivity or faster Mg/CaCO₃ reaction)",
-              keywords: ["higher electrical conductivity", "mobile ions", "vigorous effervescence", "reacts faster"],
+              keywords: ["conductivity","conducts better","conducts more","mobile ions","vigorous","reacts faster","react faster","faster reaction","magnesium"],
             },
             {
-              point: "Explains identical equivalence volume via equal moles of acid and Le Chatelier shift to complete reaction",
-              keywords: ["le chatelier", "identical total moles", "equilibrium forward", "all un-ionised"],
+              point: "Explains the identical equivalence volume: equal moles of acid need equal moles of NaOH (the weak acid keeps ionising as its H⁺ is used up).",
+              keywords: ["le chatelier","identical total moles","equilibrium forward","all un-ionised","same moles","same number of moles","same amount","equal moles","equal amounts"],
             },
           ],
           markbands: [
@@ -623,7 +623,7 @@ export const practice: TopicPractice = {
           level: "HL",
           commandTerm: "Analyse",
           guideRef: "weak-acids-buffers-titrations-hl",
-          marks: 5,
+          marks: 6,
           question:
             "Describe the four key features of the titration curve obtained when 25.0 cm³ of 0.100 mol dm⁻³ CH₃COOH (`pK_a = 4.76`) is titrated with 0.100 mol dm⁻³ NaOH(aq), and justify why phenolphthalein (range 8.3–10.0) is suitable whereas methyl orange (range 3.1–4.4) is not.",
           hints: [
@@ -632,33 +632,12 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "First, the curve starts around pH 2.9 (higher than strong HCl because ethanoic acid only dissociates partially). Second, between roughly 5 and 20 cm³ of NaOH, the slope flattens across the buffer region, passing through the half-equivalence point at 12.5 cm³ where [CH₃COOH] = [CH₃COO⁻] and pH = pK_a = 4.76. Third, a sharp vertical inflection occurs at the equivalence volume of 25.0 cm³ spanning roughly pH 7 to 10.5, with an alkaline equivalence pH (~8.7) caused by ethanoate hydrolysis (CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻). Fourth, beyond equivalence the pH levels off asymptotically near 13 as excess strong base dominates. Phenolphthalein (8.3–10.0) is suitable because its entire transition interval falls within the steep vertical jump, giving a sharp end-point, whereas methyl orange (3.1–4.4) changes colour gradually inside the acidic buffer zone well before equivalence.",
-          markScheme: [
-            {
-              point: "Notes starting pH around 2.9 due to partial dissociation (or, if this is missing, that the pH levels off near 13 once NaOH is in excess)",
-              keywords: ["2.9", "partial", "starts around"],
-            },
-            {
-              point: "Identifies buffer region and half-equivalence at 12.5 cm³ where pH = pK_a = 4.76",
-              keywords: ["half-equivalence", "12.5", "buffer region", "ph = pk_a"],
-            },
-            {
-              point: "Identifies basic equivalence point (pH > 7 / ~8.7 at 25.0 cm³) due to CH₃COO⁻ hydrolysis",
-              keywords: ["8.7", "hydrolysis", "alkaline equivalence", "vertical inflection"],
-            },
-            {
-              point: "Justifies phenolphthalein: its transition interval lies cleanly within the steep vertical jump",
-              keywords: ["vertical jump", "steep vertical", "sharp end-point", "transition interval"],
-            },
-            {
-              point: "Rejects methyl orange: changes colour early inside the buffer zone before equivalence",
-              keywords: ["before equivalence", "buffer zone", "gradually", "early"],
-            },
-          ],
+          markScheme: [{"point":"Start: the pH is about 3 (calculated 2.9). No reason is needed.","keywords":["2.9","2.88","about ph 3","around ph 3","starts at ph 3","begins at ph 3","ph of about 3","ph of around 3","ph of 3","partial","partly"]},{"point":"Buffer region: the pH rises slowly, passing the half-equivalence point (12.5 cm³), where pH = pK_a = 4.76. Naming either is enough.","keywords":["half-equivalence","half equivalence","12.5","buffer region","ph = pk_a"]},{"point":"Equivalence point (25.0 cm³): the pH is above 7 (about 8.7). The reason, CH₃COO⁻ ions reacting with water to form OH⁻, is a bonus detail.","keywords":["8.7","hydrolysis","alkaline equivalence","above 7","greater than 7","higher than 7","ph > 7"]},{"point":"After equivalence: the pH levels off near 13 (accept 12–13), as NaOH is now in excess.","keywords":["levels off","near 13","about 13","around 13","ph 13","excess strong base","excess naoh","excess oh","naoh is in excess"]},{"point":"Phenolphthalein is suitable: its range lies within the steep part of the curve.","keywords":["vertical jump","steep vertical","sharp end-point","transition interval","steep part","steep section","steep rise","steep region","within the steep"]},{"point":"Methyl orange is not suitable: it changes colour before the equivalence point.","keywords":["before equivalence","before the equivalence","buffer zone","gradually","too early","too soon"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate description of titration curve landmarks or indicator choice." },
             { band: "1–2", marks: [1, 2], descriptor: "Mentions basic equivalence pH or phenolphthalein choice without quantitative landmarks or hydrolysis reasoning." },
             { band: "3–4", marks: [3, 4], descriptor: "Covers most curve landmarks (buffer, half-equivalence, basic equivalence) and compares indicator ranges accurately." },
-            { band: "5", marks: [5, 5], descriptor: "Fully analyses all four regions with exact volumes/pH = pK_a, salt hydrolysis equation, and rigorous indicator justification." },
+            { band: "5–6", marks: [5,6], descriptor: "Describes all four features of the curve with volumes and pH values, and justifies both indicator choices." },
           ],
         },
       ],

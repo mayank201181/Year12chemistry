@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-p3",
-    title: "Written Paper 3 — Proton Transfer, Weak Equilibria, Buffers & Titrations (SL/HL)",
+    title: "Written Set 3 — Proton Transfer, Weak Equilibria, Buffers & Titrations (SL/HL)",
     level: "HL",
     questions: [
       {
@@ -55,23 +55,23 @@ export const morePapers: Paper[] = [
         question:
           "Exactly `20.0 cm³` of `0.150 mol dm⁻³ HCl(aq)` is mixed with `30.0 cm³` of `0.120 mol dm⁻³ Ba(OH)₂(aq)` at 298 K (`K_w = 1.00 × 10⁻¹⁴`). Calculate the pH of the resulting aqueous mixture to 2 decimal places, showing full working.",
         modelAnswer:
-          "First find initial moles of protons from strong acid HCl: n(H⁺) = 0.0200 dm³ × 0.150 mol dm⁻³ = 0.00300 mol. Since each formula unit of Ba(OH)₂ dissociates completely into two hydroxide ions, n(OH⁻) = 2 × 0.0300 dm³ × 0.120 mol dm⁻³ = 0.00720 mol. Neutralisation consumes all 0.00300 mol of H⁺, leaving excess n(OH⁻) = 0.00720 − 0.00300 = 0.00420 mol in a combined total volume of 50.0 cm³ (0.0500 dm³). Thus [OH⁻] = 0.00420 / 0.0500 = 0.0840 mol dm⁻³, giving pOH = −log₁₀(0.0840) = 1.076 and pH = 14.00 − 1.076 = 12.92.",
+          "First find initial moles of protons from strong acid HCl: n(H⁺) = 0.0200 dm³ × 0.150 mol dm⁻³ = 0.00300 mol. Since each formula unit of Ba(OH)₂ dissociates completely into two hydroxide ions, n(OH⁻) = 2 × 0.0300 dm³ × 0.120 mol dm⁻³ = 0.00720 mol. Neutralisation consumes all 0.00300 mol of H⁺, leaving excess n(OH⁻) = 0.00720 − 0.00300 = 0.00420 mol in a combined total volume of 50.0 cm³ (0.0500 dm³). Thus [OH⁻] = 0.00420 / 0.0500 = 0.0840 mol dm⁻³, so [H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.0840 = 1.19 × 10⁻¹³ mol dm⁻³ and pH = 12.92. (HL shortcut: pOH = 1.076, so pH = 14.00 − 1.076 = 12.92.)",
         markScheme: [
           {
             point: "Calculates n(H⁺) = 0.00300 mol and doubles Ba(OH)₂ moles to get n(OH⁻) = 0.00720 mol.",
-            keywords: ["0.00300", "0.00720", "two hydroxide"],
+            keywords: ["0.0072","7.20 × 10⁻³","7.2 × 10⁻³","two hydroxide"],
           },
           {
             point: "Determines excess hydroxide moles n(OH⁻) = 0.00420 mol.",
-            keywords: ["0.00420", "excess n(oh⁻)"],
+            keywords: ["0.0042","4.20 × 10⁻³","4.2 × 10⁻³"],
           },
           {
             point: "Divides excess moles by the combined total volume (0.0500 dm³) to obtain [OH⁻] = 0.0840 mol dm⁻³.",
-            keywords: ["0.0500", "0.0840", "combined total volume"],
+            keywords: ["0.084","8.40 × 10⁻²","8.4 × 10⁻²"],
           },
           {
             point: "Obtains pH = 12.92, either via pOH = 1.08 (1.076) and 14.00 − pOH, or via [H⁺] = K_w / [OH⁻] = 1.19 × 10⁻¹³ mol dm⁻³.",
-            keywords: ["1.076", "12.92", "14.00"],
+            keywords: ["12.92"],
           },
         ],
         markbands: [
@@ -81,7 +81,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Remember that Ba(OH)₂(aq) → Ba²⁺(aq) + 2OH⁻(aq) supplies TWO moles of OH⁻ per mole of solute.",
-          "After subtracting limiting H⁺ from OH⁻, divide by the combined total volume (20.0 + 30.0 = 50.0 cm³) before calculating pOH and pH.",
+          "After subtracting limiting H⁺ from OH⁻, divide by the combined total volume (20.0 + 30.0 = 50.0 cm³) before calculating the pH.",
         ],
         commonError:
           "Forgetting to multiply n(Ba(OH)₂) by 2 (obtaining excess 0.00060 mol OH⁻ and pH 12.08) or forgetting to subtract pOH from 14.00.",
@@ -434,7 +434,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-p4",
-    title: "Written Paper 4 — Redox Stoichiometry, Electrode Potentials & Electrolysis (SL/HL)",
+    title: "Written Set 4 — Redox Stoichiometry, Electrode Potentials & Electrolysis (SL/HL)",
     level: "HL",
     questions: [
       {
@@ -573,19 +573,19 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Contrasts sealed finite reactants in secondary batteries with continuous external supply of fuel (H₂) and oxidant (O₂) in fuel cells.",
-            keywords: ["fixed quantity", "fed externally", "continuously"],
+            keywords: ["fixed quantity","fed externally","continuously","sealed inside","stored inside","inside the battery","supplied with","supplied from outside","external supply"],
           },
           {
             point: "States secondary battery acts as a voltaic cell on discharge and an electrolytic cell reversing reactions on recharge.",
-            keywords: ["voltaic cell", "electrolytic cell", "reversing the redox"],
+            keywords: ["voltaic","galvanic","electrolytic","reversing the redox"],
           },
           {
             point: "Writes both balanced acidic PEM fuel-cell half-equations: anode H₂ → 2H⁺ + 2e⁻ and cathode O₂ + 4H⁺ + 4e⁻ → 2H₂O.",
-            keywords: ["h₂(g) → 2h⁺", "o₂(g) + 4h⁺(aq) + 4e⁻", "2h₂o(l)"],
+            keywords: ["2h⁺ + 2e⁻","2h⁺(aq) + 2e⁻","4h⁺ + 4e⁻","4h⁺(aq) + 4e⁻"],
           },
           {
             point: "States an environmental advantage: only H₂O is produced at point of use (zero CO₂/NOₓ). High efficiency is a bonus detail, not required.",
-            keywords: ["only water", "zero tailpipe", "thermodynamic efficiency"],
+            keywords: ["only water","only h₂o","water is the only","only product is water","only product of the fuel cell is water","zero tailpipe","no co₂","zero co₂","no carbon dioxide"],
           },
         ],
         markbands: [

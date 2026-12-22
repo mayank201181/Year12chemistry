@@ -1787,7 +1787,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-2-organic-classification-m4",
-    title: "MCQ Paper 4 · Formulas, IUPAC & Isomerism Mastery [SL]",
+    title: "MCQ Set 4 · Formulas, IUPAC & Isomerism Mastery [SL]",
     level: "SL",
     questions: [
       {
@@ -2268,7 +2268,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-2-organic-classification-m5",
-    title: "MCQ Paper 5 · IHD, Mass Spec & IR Spectroscopy [SL/HL]",
+    title: "MCQ Set 5 · IHD, Mass Spec & IR Spectroscopy [SL/HL]",
     level: "SL",
     questions: [
       {
@@ -2818,7 +2818,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Alkynyl and ketone",
           "Alkenyl and carboxyl",
-          "Alkenyl and carbonyl (aldehyde)",
+          "Alkenyl and carbonyl",
           "Alkoxy and aldehyde",
         ],
         answerIndex: 2,
@@ -3083,7 +3083,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-2-organic-classification-m6",
-    title: "MCQ Paper 6 · Stereochemistry, ¹H NMR & Combined Elucidation [HL]",
+    title: "MCQ Set 6 · Stereochemistry, ¹H NMR & Combined Elucidation [HL]",
     level: "HL",
     questions: [
       {

@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "r2-amount-rate-extent-p3",
-    title: "Written Paper 3 — SL Stoichiometry, Kinetics & Equilibrium",
+    title: "Written Set 3 — SL Stoichiometry, Kinetics & Equilibrium",
     level: "SL",
     questions: [
       {
@@ -22,7 +22,7 @@ export const morePapers: Paper[] = [
           "Distinguish between **percentage yield** and **percentage atom economy**, explain how a synthesis can achieve a near-100% yield yet a low atom economy, and state which general class of organic reaction achieves `100%` atom economy.",
         modelAnswer:
           "Percentage yield measures practical experimental efficiency as the ratio of experimental yield to theoretical yield multiplied by 100%, reflecting losses from incomplete conversion, side reactions, or purification. Atom economy measures theoretical green-chemistry efficiency directly from the balanced equation as the total molar mass of the desired product divided by the total molar mass of all reactants times 100%. Even if every mole of limiting reagent converts completely (100% yield), heavy stoichiometric co-products such as carbon dioxide or halide salts waste reactant mass and depress atom economy. Addition reactions form a single product with zero waste co-products and therefore achieve 100% atom economy.",
-        markScheme: [{"point":"Defines percentage yield as practical efficiency: (experimental yield / theoretical yield) × 100%.","keywords":["experimental yield","theoretical yield","practical experimental"]},{"point":"Defines atom economy from the balanced equation: (molar mass of desired product / molar mass of all reactants) × 100%, coefficients included.","keywords":["molar mass of all reactants"]},{"point":"Explains that co-products in the balanced equation carry away reactant mass even when all the limiting reactant is converted, so the atom economy can be low when the yield is near 100%.","keywords":["co-products","waste reactant mass"]},{"point":"Identifies addition reactions (a single product) as having 100% atom economy.","keywords":["addition reactions","single product"]}],
+        markScheme: [{"point":"Defines percentage yield as practical efficiency: (experimental yield / theoretical yield) × 100%.","keywords":["experimental yield","theoretical yield","practical experimental","actual yield","actual mass","theoretical mass"]},{"point":"Defines atom economy from the balanced equation: (molar mass of desired product / molar mass of all reactants) × 100%.","keywords":["mass of all reactants","mass of all the reactants","mass of the reactants","mass of reactants","mass of the desired","mass of desired","mr of desired","mr of the desired","mr of the reactants","mr of all"]},{"point":"Explains that co-products in the balanced equation carry away reactant mass even when all the limiting reactant is converted, so the atom economy can be low when the yield is near 100%.","keywords":["co-product","by-product","byproduct","by product","waste reactant mass","waste product","unwanted product"]},{"point":"Identifies addition reactions (a single product) as having 100% atom economy.","keywords":["addition reaction","is addition","addition.","single product","one product"]}],
         hints: [
           "Compare the two formulas: one uses lab-measured mass, while the other uses only molar masses from the balanced equation.",
           "Think about a substitution or fermentation reaction that runs to complete conversion yet still makes a heavy by-product.",
@@ -129,7 +129,7 @@ export const morePapers: Paper[] = [
           "Butane undergoes complete combustion: `2C₄H₁₀(g) + 13O₂(g) → 8CO₂(g) + 10H₂O(l)`. A gaseous mixture of `40.0 cm³` of `C₄H₁₀(g)` and `300.0 cm³` of `O₂(g)` is ignited and cooled back to room temperature and pressure (where water condenses to liquid). Identify the limiting gas using Avogadro's Law, calculate the volumes of `CO₂(g)` formed and unreacted excess gas remaining, state the total cooled gas volume, and state the final volume if the cooled gases are bubbled through concentrated `NaOH(aq)` (which absorbs `CO₂`).",
         modelAnswer:
           "By Avogadro's Law at constant temperature and pressure, gas volume ratios equal mole ratios (2 : 13 : 8). Comparing volume divided by coefficient gives 40.0 / 2 = 20.0 for butane and 300.0 / 13 = 23.1 for oxygen, so butane is limiting. Consuming 40.0 cm³ of butane requires (13/2) × 40.0 = 260.0 cm³ of oxygen, leaving 300.0 − 260.0 = 40.0 cm³ of unreacted excess oxygen, and produces (8/2) × 40.0 = 160.0 cm³ of carbon dioxide. Because liquid water has negligible gas volume, the total cooled gas volume is 160.0 + 40.0 = 200.0 cm³. Passing this mixture through concentrated alkali removes all 160.0 cm³ of acidic carbon dioxide, leaving 40.0 cm³ of unreacted oxygen gas.",
-        markScheme: [{"point":"Applies Avogadro's Law (volume ratio = mole ratio) and identifies butane as limiting (40.0/2 = 20.0 < 300.0/13 = 23.1).","keywords":["volume ratios equal mole ratios","20.0","23.1","butane is limiting"]},{"point":"Calculates the O₂ consumed (260.0 cm³) and so the unreacted O₂ remaining (40.0 cm³).","keywords":["260.0","40.0 cm³ of unreacted","excess oxygen"]},{"point":"Calculates the volume of CO₂ formed: 160.0 cm³.","keywords":["160.0"]},{"point":"States the total volume of cooled gas: 160.0 + 40.0 = 200.0 cm³ (the liquid water takes up negligible volume).","keywords":["200.0","negligible"]},{"point":"States that NaOH(aq) absorbs all the CO₂, leaving 40.0 cm³ of oxygen.","keywords":["removes all","leaving 40.0","unreacted oxygen gas"]}],
+        markScheme: [{"point":"Applies Avogadro's Law (volume ratio = mole ratio) and identifies butane as limiting (40.0/2 = 20.0 < 300.0/13 = 23.1).","keywords":["volume ratios equal mole ratios","20.0","23.1","butane is limiting","butane is the limiting","butane limiting","limiting reactant is butane","limiting reagent is butane","limiting gas is butane"]},{"point":"Calculates the O₂ consumed (260.0 cm³) and so the unreacted O₂ remaining (40.0 cm³).","keywords":["260.0","260","40.0 cm³ of unreacted","40 cm³ of unreacted"]},{"point":"Calculates the volume of CO₂ formed: 160.0 cm³.","keywords":["160.0","160"]},{"point":"States the total volume of cooled gas: 160.0 + 40.0 = 200.0 cm³ (the liquid water takes up negligible volume).","keywords":["200.0","200"]},{"point":"States that NaOH(aq) absorbs all the CO₂, leaving 40.0 cm³ of oxygen.","keywords":["leaving 40","leaves 40","removes all","unreacted oxygen gas","only oxygen","only the oxygen","only o₂","oxygen is left","oxygen remains","oxygen left"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid application of Avogadro's Law or gas stoichiometry." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies limiting reactant or calculates CO₂ volume, but omits excess oxygen or alkali absorption step." },
@@ -158,15 +158,15 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Explains higher concentration puts more reactant particles per unit volume, raising the frequency of successful collisions.",
-            keywords: ["per unit volume", "frequency of successful collisions", "frequency of collisions"],
+            keywords: ["per unit volume","in the same volume","frequency of successful collisions","frequency of collisions","more frequent collisions","more frequent successful","more frequently","more often"],
           },
           {
             point: "Explains smaller volume raises gas pressure/particle density, increasing the frequency of effective collisions.",
-            keywords: ["gas pressure", "effective collisions", "more reactant molecules"],
+            keywords: ["gas pressure","effective collisions","more reactant molecules","smaller volume","closer together","less space"],
           },
           {
             point: "States that the kinetic energy distribution per molecule (the Maxwell–Boltzmann curve) is unchanged because the temperature is constant.",
-            keywords: ["average molecular kinetic energy", "maxwell–boltzmann", "distribution shape", "fraction of particles"],
+            keywords: ["average molecular kinetic energy","distribution shape","fraction of particles","unchanged","does not change","doesn't change","stays the same","remains the same","no change","not affected"],
           },
         ],
         hints: [
@@ -227,16 +227,16 @@ export const morePapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "collision-theory-kinetics",
         strategy: "Maxwell–Boltzmann curve features and effect of cooling",
-        marks: 5,
+        marks: 6,
         question:
           "State three geometric features that every valid Maxwell–Boltzmann kinetic energy distribution must satisfy, and explain how the curve and the rate of reaction change when a fixed sample of reacting gas is **cooled** from `330 K` to `290 K`.",
         modelAnswer:
           "Every valid Maxwell–Boltzmann curve starts at the origin (0, 0) because zero molecules have zero kinetic energy, displays an asymmetric peak at the most probable energy with the mean energy to its right, and approaches the horizontal energy axis asymptotically at high energy without ever touching it. When the fixed sample is cooled from 330 K to 290 K, average kinetic energy drops so the peak shifts to the left (lower energy) and rises taller in order to conserve total area under the curve (constant particle number). Simultaneously, the high-energy tail shrinks sharply, greatly reducing the proportion of particles possessing energy equal to or greater than E_a (and slightly lowering collision frequency), so the frequency of successful collisions falls and the reaction slows markedly.",
-        markScheme: [{"point":"States any two valid features of the curve, e.g. it starts at the origin; it is asymmetric, with the mean energy to the right of the peak; it approaches the energy axis at high energy but never touches it.","keywords":["origin","asymmetric"]},{"point":"States a third valid feature of the curve.","keywords":["asymptotically"]},{"point":"Explains cooling shifts the peak leftward (lower energy) AND makes the peak taller.","keywords":["shifts to the left","rises taller","taller"]},{"point":"Notes total area under the curve stays constant (fixed number of particles).","keywords":["conserve total area","constant particle number","total area"]},{"point":"Links the smaller tail past E_a to a sharply smaller fraction of particles with E ≥ E_a and lower frequency of successful collisions.","keywords":["tail shrinks","proportion of particles","frequency of successful collisions","slows"]}],
+        markScheme: [{"point":"States any two valid features of the curve, e.g. it starts at the origin; it is asymmetric, with the mean energy to the right of the peak; it approaches the energy axis at high energy but never touches it.","keywords":["origin","(0, 0)","asymmetric","not symmetrical","skewed"]},{"point":"States a third valid feature of the curve.","keywords":["asymptot","never touch","not touch","never meet","not meet","never reaches"]},{"point":"On cooling, the peak moves to the left (to lower energy).","keywords":["to the left","moves left","shifts left","lower energy"]},{"point":"On cooling, the peak becomes taller.","keywords":["taller","gets higher","becomes higher","peak is higher","higher peak","peak rises"]},{"point":"The total area under the curve stays the same (same number of particles).","keywords":["total area","same area","area under","constant particle number"]},{"point":"Fewer particles have E ≥ E_a, so successful collisions are less frequent and the reaction is slower.","keywords":["tail shrinks","proportion of particles","frequency of successful collisions","slows","slower","fewer successful","smaller fraction","smaller proportion","fewer particles","fewer molecules","rate decreases","rate falls","rate goes down"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No accurate Maxwell–Boltzmann features or cooling explanation." },
           { band: "1–2", marks: [1, 2], descriptor: "States one or two curve features or notes slower rate on cooling, but draws a shorter cooled peak or omits area conservation." },
-          { band: "3–5", marks: [3,5], descriptor: "Accurate three curve features plus complete cooling analysis (leftward taller peak, conserved area, smaller reactive fraction past E_a, slower rate)." },
+          { band: "3–6", marks: [3,6], descriptor: "Accurate three curve features plus complete cooling analysis (leftward taller peak, conserved area, smaller reactive fraction past E_a, slower rate)." },
         ],
         hints: [
           "Recall how a curve starts at `(0, 0)`, behaves at infinite energy, and where `E_mp` lies relative to the mean.",
@@ -287,16 +287,16 @@ export const morePapers: Paper[] = [
         commandTerm: "Predict",
         guideRef: "equilibrium-ice-gibbs-hl",
         strategy: "Le Chatelier predictions in aqueous complex-ion equilibrium",
-        marks: 5,
+        marks: 6,
         question:
           "Aqueous cobalt(II) ions establish the endothermic equilibrium:\n`[Co(H₂O)₆]²⁺(aq) [pink] + 4Cl⁻(aq) ⇌ [CoCl₄]²⁻(aq) [blue] + 6H₂O(l)` (`ΔH⊖ > 0`).\nPredict and justify the observed colour change AND any effect on `K_c` when: (a) concentrated `HCl(aq)` is added at constant temperature; (b) the test tube is chilled in an ice-water bath; and (c) aqueous `AgNO₃(aq)` is added (precipitating insoluble `AgCl(s)`).",
         modelAnswer:
           "(a) Concentrated hydrochloric acid supplies extra chloride reactant ions, so by Le Chatelier's Principle the equilibrium shifts right to partially consume Cl⁻, turning the solution deeper blue while K_c stays unchanged at fixed temperature. (b) Chilling removes thermal energy, favouring the exothermic reverse direction so the position shifts left and the solution turns pink. Because cooling shifts this endothermic forward reaction left, K_c decreases. (c) Silver ions precipitate AgCl(s), lowering [Cl⁻] on the reactant side, which shifts the equilibrium left so the solution turns pink while K_c remains unchanged.",
-        markScheme: [{"point":"(a) Extra Cl⁻ shifts the equilibrium right, so the solution turns (deeper) blue.","keywords":["shifts right","deeper blue"]},{"point":"(b) Cooling favours the exothermic reverse reaction, so the equilibrium shifts left and the solution turns pink.","keywords":["exothermic reverse"]},{"point":"(b) States that K_c decreases on cooling, because the forward reaction is endothermic.","keywords":["k_c decreases"]},{"point":"(c) Ag⁺ removes Cl⁻ as AgCl(s), so the equilibrium shifts left and the solution turns pink.","keywords":["lowering [cl⁻]","precipitate agcl"]},{"point":"(a) and (c) States that K_c is unchanged, because the temperature is constant.","keywords":["k_c stays unchanged","k_c remains unchanged"]}],
+        markScheme: [{"point":"(a) Extra Cl⁻ shifts the equilibrium right, so the solution turns (deeper) blue.","keywords":["deeper blue","shifts right","to the right","turns blue","goes blue","becomes blue","more blue"]},{"point":"(a) States that K_c is unchanged (the temperature is constant).","keywords":["k_c is unchanged","k_c unchanged","k_c stays","k_c remains","k_c is constant","k_c does not change","k_c doesn't change","k_c is not affected","no effect on k_c","no change in k_c","no change to k_c"]},{"point":"(b) Cooling favours the exothermic reverse reaction, so the equilibrium shifts left and the solution turns pink.","keywords":["exothermic reverse","exothermic direction","reverse reaction is exothermic","backward reaction is exothermic","shifts left","to the left","turns pink","goes pink","becomes pink"]},{"point":"(b) States that K_c decreases (the forward reaction is endothermic).","keywords":["k_c decreases","k_c will decrease","k_c falls","k_c drops","k_c goes down","k_c gets smaller","k_c is smaller","k_c becomes smaller","k_c is lower","lower k_c","smaller k_c"]},{"point":"(c) Ag⁺ removes Cl⁻ as AgCl(s), so the equilibrium shifts left and the solution turns pink.","keywords":["lowering [cl⁻]","lowers [cl⁻]","removes cl","cl⁻ is removed","cl⁻ ions are removed","removes chloride","chloride ions are removed","less cl","fewer cl","precipitate agcl","to make agcl","forms agcl","as a precipitate"]},{"point":"(c) States that K_c is unchanged (the temperature is constant).","keywords":["k_c is unchanged","k_c unchanged","k_c stays","k_c remains","k_c is constant","k_c does not change","k_c doesn't change","k_c is not affected","no effect on k_c","no change in k_c","no change to k_c"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid Le Chatelier or K_c prediction." },
           { band: "1–2", marks: [1, 2], descriptor: "Predicts colours for one or two stresses without justifying exothermic reverse shift or K_c behaviour." },
-          { band: "3–5", marks: [3,5], descriptor: "Accurate colour predictions, Le Chatelier justifications (including Cl⁻ removal by Ag⁺), and exact K_c changes across all three stresses." },
+          { band: "3–6", marks: [3,6], descriptor: "Accurate colour predictions, Le Chatelier justifications (including Cl⁻ removal by Ag⁺), and exact K_c changes across all three stresses." },
         ],
         hints: [
           "Remember that ONLY temperature alters `K_c`; concentration changes (adding `Cl⁻` or removing `Cl⁻` as `AgCl`) leave `K_c` unchanged.",
@@ -318,7 +318,7 @@ export const morePapers: Paper[] = [
           "Industrial methanol is manufactured from synthesis gas via `CO(g) + 2H₂(g) ⇌ CH₃OH(g)` (`ΔH⊖ = −91 kJ mol⁻¹`) at `250 °C` and `5–10 MPa` over a `Cu/ZnO/Al₂O₃` catalyst, with exit cooling to condense liquid methanol and continuous gas recycling. Evaluate these operating conditions in terms of reaction rate, equilibrium yield, economic/safety compromises, and atom economy.",
         modelAnswer:
           "Because the forward synthesis is exothermic, low temperatures maximise equilibrium yield and K_c, yet too low a temperature makes the reaction rate uneconomically slow; 250 °C is therefore a kinetic–thermodynamic compromise that gives adequate speed without severely collapsing yield. Because 3 mol of reactant gas form 1 mol of gaseous methanol, high pressure increases both equilibrium yield (shifting right toward fewer gas moles) and collision frequency (faster rate). However, pressure is capped at 5–10 MPa because extreme pressures demand expensive thick-walled steel reactors, heavy compression energy costs, and heightened safety risks. The Cu/ZnO/Al₂O₃ catalyst provides an alternative pathway with a lower activation energy, accelerating both forward and reverse rates equally so equilibrium is reached rapidly at a moderate 250 °C without altering K_c. Finally, condensing liquid methanol removes product to drive conversion forward while recycling unreacted CO and H₂ achieves high overall utilisation, and since only one product forms, the synthesis boasts 100% theoretical atom economy.",
-        markScheme: [{"point":"Explains the 250 °C temperature compromise: exothermic reaction favours low T for high K_c/yield, but higher T is needed for acceptable kinetic speed.","keywords":["compromise","uneconomically slow","adequate speed"]},{"point":"Explains pressure benefit: 3 mol gas → 1 mol gas means high pressure boosts BOTH equilibrium yield and collision frequency.","keywords":["3 mol","1 mol","fewer gas moles","collision frequency"]},{"point":"Justifies capping pressure at 5–10 MPa due to thick-walled reactor capital costs, compressor energy, and safety risks.","keywords":["thick-walled","energy costs","safety risks","expensive"]},{"point":"Explains catalyst lowers activation energy to reach equilibrium rapidly at 250 °C without altering K_c or position.","keywords":["lower activation energy","without altering k_c","alternative pathway"]},{"point":"Explains that condensing out the methanol and recycling the unreacted CO and H₂ give a high overall conversion.","keywords":["removes product","recycling unreacted"]},{"point":"Notes the 100% atom economy (methanol is the only product).","keywords":["100% theoretical","only one product"]}],
+        markScheme: [{"point":"Explains the 250 °C temperature compromise: exothermic reaction favours low T for high K_c/yield, but higher T is needed for acceptable kinetic speed.","keywords":["compromise","uneconomically slow","adequate speed","too slow"]},{"point":"Explains the benefit of high pressure: 3 mol of gas form 1 mol, so the equilibrium yield is higher (the rate is higher too).","keywords":["3 mol","1 mol","fewer gas","fewer moles","collision frequency"]},{"point":"Justifies capping pressure at 5–10 MPa due to thick-walled reactor capital costs, compressor energy, and safety risks.","keywords":["thick-walled","energy costs","safety risks","expensive"]},{"point":"Explains catalyst lowers activation energy to reach equilibrium rapidly at 250 °C without altering K_c or position.","keywords":["lower activation energy","lowers activation energy","lowers the activation energy","lowers e_a","lower e_a","alternative pathway","alternative route","without altering k_c"]},{"point":"Explains that condensing out the methanol and/or recycling the unreacted CO and H₂ raises the overall conversion.","keywords":["removes product","removes the product","removes methanol","removing the methanol","condensing","takes it out","recycled","recycling unreacted","unreacted gases"]},{"point":"Notes the 100% atom economy (methanol is the only product).","keywords":["100%","only one product","only product","single product","one product"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No relevant equilibrium, kinetic, or economic evaluation." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies Le Chatelier directions for temperature or pressure without explaining compromises or catalyst role." },
@@ -340,7 +340,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "r2-amount-rate-extent-p4",
-    title: "Written Paper 4 — HL Kinetics, Arrhenius, ICE & Gibbs–Equilibrium",
+    title: "Written Set 4 — HL Kinetics, Arrhenius, ICE & Gibbs–Equilibrium",
     level: "HL",
     questions: [
       {
@@ -435,16 +435,16 @@ export const morePapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "rate-laws-mechanisms-arrhenius-hl",
         strategy: "Unimolecular RDS mechanism and two-step energy profile",
-        marks: 5,
+        marks: 7,
         question:
           "Hydrolysis of 2-bromo-2-methylpropane (`(CH₃)₃CBr + OH⁻ → (CH₃)₃COH + Br⁻`) follows a two-step mechanism:\nStep 1 (slow): `(CH₃)₃CBr → (CH₃)₃C⁺ + Br⁻`\nStep 2 (fast): `(CH₃)₃C⁺ + OH⁻ → (CH₃)₃COH`\nVerify the overall equation and identify the intermediate, state the molecularity of each elementary step, deduce the rate law explaining why `[OH⁻]` is absent, and describe the key features of its potential energy profile.",
         modelAnswer:
           "Adding Step 1 and Step 2 cancels the reactive carbocation intermediate (CH₃)₃C⁺ (formed in Step 1 and consumed in Step 2), regenerating the overall equation (CH₃)₃CBr + OH⁻ → (CH₃)₃COH + Br⁻. Step 1 involves a single dissociating molecule and is unimolecular, whereas Step 2 involves two colliding species and is bimolecular. Because Step 1 is the slow rate-determining step, rate = k[(CH₃)₃CBr]; hydroxide is zero order and absent from the rate law because it reacts only after the slow bond-breaking step has finished. On a potential energy profile, this two-step pathway displays two energy maxima (transition states) separated by a local energy valley corresponding to the carbocation intermediate, with the first activation barrier much taller than the second because Step 1 is rate-determining.",
-        markScheme: [{"point":"Shows that adding the two steps cancels (CH₃)₃C⁺ and gives the overall equation.","keywords":["cancels","regenerating the overall equation"]},{"point":"Identifies (CH₃)₃C⁺ (a carbocation) as the intermediate.","keywords":["carbocation intermediate"]},{"point":"Identifies Step 1 as unimolecular and Step 2 as bimolecular.","keywords":["unimolecular","bimolecular"]},{"point":"Deduces rate = k[(CH₃)₃CBr] from the slow Step 1 and explains that OH⁻ is absent because it reacts only after the rate-determining step.","keywords":["k[(ch₃)₃cbr]","zero order","after the slow"]},{"point":"Describes two transition-state peaks separated by a local minimum (the intermediate), with the first peak giving the larger activation energy.","keywords":["two energy maxima","transition states","valley","first activation barrier"]}],
+        markScheme: [{"point":"Shows that adding the two steps cancels (CH₃)₃C⁺ and gives the overall equation.","keywords":["cancel","regenerating the overall equation","gives the overall equation","give the overall equation"]},{"point":"Identifies (CH₃)₃C⁺ (a carbocation) as the intermediate.","keywords":["carbocation","is the intermediate","is an intermediate","as the intermediate","intermediate is (ch₃)₃c","intermediate: (ch₃)₃c"]},{"point":"Identifies Step 1 as unimolecular and Step 2 as bimolecular.","keywords":["unimolecular","bimolecular"]},{"point":"Deduces rate = k[(CH₃)₃CBr] from the slow Step 1.","keywords":["k[(ch₃)₃cbr]"]},{"point":"Explains why OH⁻ is absent: it reacts only after the slow (rate-determining) step.","keywords":["zero order","after the slow","after the rate","not in the slow step","not involved in the slow","only in the fast step","only in step 2","not in step 1","not involved in step 1"]},{"point":"Energy profile: two peaks (transition states) with a dip between them for the intermediate.","keywords":["two energy maxima","two peaks","two maxima","two humps","two transition states","valley","dip","local minimum"]},{"point":"Energy profile: the first peak has the larger activation energy, because Step 1 is slow.","keywords":["first activation barrier","first barrier","first peak","first hump","first maximum","first activation energy","first e_a","larger activation energy","higher activation energy","bigger activation energy"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid mechanistic or energy-profile analysis." },
-          { band: "1–2", marks: [1, 2], descriptor: "Identifies intermediate or rate law, but omits molecularities or energy-profile details." },
-          { band: "3–5", marks: [3,5], descriptor: "Complete analysis: carbocation intermediate, unimolecular + bimolecular steps, first-order rate law excluding OH⁻, and two-peak energy profile with taller first barrier." },
+          { band: "1–3", marks: [1, 3], descriptor: "Identifies intermediate or rate law, but omits molecularities or energy-profile details." },
+          { band: "4–7", marks: [4,7], descriptor: "Complete analysis: carbocation intermediate, unimolecular + bimolecular steps, first-order rate law excluding OH⁻, and two-peak energy profile with taller first barrier." },
         ],
         hints: [
           "Count how many reactant particles appear on the left side of each elementary step to state its molecularity.",
@@ -509,7 +509,7 @@ export const morePapers: Paper[] = [
           "Thermal decomposition of `N₂O(g)` produces two linear Arrhenius equations (`ln k` vs `1/T` in `K⁻¹`, `R = 8.31 J K⁻¹ mol⁻¹`):\n- Uncatalysed: `ln k = −28,900(1/T) + 25.0`\n- Gold-catalysed: `ln k = −14,450(1/T) + 18.0`\nCalculate `E_a` (in `kJ mol⁻¹`) for both pathways, state the reduction `ΔE_a`, and explain physically why the catalysed line shows BOTH a gentler negative gradient AND a lower y-intercept.",
         modelAnswer:
           "Since the gradient of ln k against 1/T equals −E_a / R, the uncatalysed activation energy is E_a(uncat) = 28,900 × 8.31 / 1000 = 240 kJ mol⁻¹ (240.2 kJ mol⁻¹). The gold-catalysed activation energy is E_a(cat) = 14,450 × 8.31 / 1000 = 120 kJ mol⁻¹ (120.1 kJ mol⁻¹), representing a reduction ΔE_a of 120 kJ mol⁻¹ (halving the barrier). The gold catalyst provides an alternative surface reaction pathway with half the activation energy, producing a gentler (less steep) negative slope. Meanwhile, the smaller y-intercept (ln A = 18.0 vs 25.0) reflects a smaller pre-exponential factor A because reactant molecules must adsorb onto a limited number of active sites with stricter orientation requirements on the solid gold surface.",
-        markScheme: [{"point":"Calculates the uncatalysed E_a = 28,900 × 8.31 / 1000 = 240 kJ mol⁻¹.","keywords":["240 kj","240.2"]},{"point":"Calculates the gold-catalysed E_a = 14,450 × 8.31 / 1000 = 120 kJ mol⁻¹.","keywords":["120.1"]},{"point":"States the reduction ΔE_a = 120 kJ mol⁻¹.","keywords":["δe_a of 120","halving"]},{"point":"Links the gentler (less steep) negative slope to the lower activation energy of the alternative catalytic pathway.","keywords":["less steep","alternative surface","half the activation energy"]},{"point":"Links the smaller y-intercept (ln A) to a smaller pre-exponential factor A, e.g. a limited number of surface active sites or a stricter orientation requirement.","keywords":["active sites","orientation","smaller pre-exponential"]}],
+        markScheme: [{"point":"Calculates the uncatalysed E_a = 28,900 × 8.31 / 1000 = 240 kJ mol⁻¹.","keywords":["240.2","240"]},{"point":"Calculates the gold-catalysed E_a = 14,450 × 8.31 / 1000 = 120 kJ mol⁻¹.","keywords":["120.1","120.08","= 120","is 120","120 kj"]},{"point":"States the reduction ΔE_a = 120 kJ mol⁻¹.","keywords":["δe_a of 120","δe_a = 120","halving","halved","reduction is 120","reduction of 120","reduction = 120","reduced by 120","lowered by 120","lower by 120","decrease of 120","difference is 120","240 − 120","240.2 − 120.1"]},{"point":"Links the gentler (less steep) negative slope to the lower activation energy of the alternative catalytic pathway.","keywords":["less steep","alternative surface","half the activation energy","lower e_a","lower activation energy","shallower","flatter"]},{"point":"Links the smaller y-intercept (ln A) to a smaller pre-exponential factor A, e.g. a limited number of surface active sites or a stricter orientation requirement.","keywords":["active sites","orientation","smaller pre-exponential"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid Arrhenius slope calculation or physical interpretation." },
           { band: "1–2", marks: [1, 2], descriptor: "Calculates one or both E_a values without interpreting slope steepness or y-intercept." },
@@ -710,27 +710,27 @@ export const morePapers: Paper[] = [
         markScheme: [
           {
             point: "Calculates ΔG⊖(400 K) = −8.31 × 400 × ln(1.50 × 10⁴) = −32.0 kJ mol⁻¹.",
-            keywords: ["−32.0", "-32.0", "31,963", "9.6158"],
+            keywords: ["-32.0","-32 kj","31,963","31963","9.6158"],
           },
           {
             point: "Distinguishes thermodynamic favourability (negative ΔG⊖, large K) from kinetic stability (high E_a makes rate negligible).",
-            keywords: ["kinetically trapped", "thermodynamics gives no information", "high activation energy"],
+            keywords: ["kinetically trapped","kinetically stable","thermodynamics gives no information","high activation energy","activation energy is high","activation energy is too high","large activation energy","too slow","very slow"],
           },
           {
             point: "Uses Arrhenius k = A e^(−E_a / RT) to explain lowering E_a exponentially enlarges e^(−E_a / RT), multiplying k by 10⁵.",
-            keywords: ["boltzmann factor", "exponentially enlarges", "alternative catalytic pathway"],
+            keywords: ["boltzmann factor","exponential","e^(−e_a/rt)","lowers e_a","lowering e_a","lowers the activation energy","alternative catalytic pathway"],
           },
           {
             point: "Explains catalyst lowers forward and reverse barriers equally, leaving ΔG⊖, K_c, and final equilibrium yield unchanged.",
-            keywords: ["exact same amount", "rates increase equally", "without altering δg⊖"],
+            keywords: ["exact same amount","equally","by the same amount","by the same factor","without altering δg⊖"],
           },
           {
             point: "Accounts for lower K_c at 600 K: heating this exothermic synthesis favours the endothermic reverse reaction, shifting left.",
-            keywords: ["endothermic reverse", "shifting equilibrium left"],
+            keywords: ["endothermic reverse","endothermic direction","reverse reaction is endothermic","exothermic","equilibrium left","shifts left","to the left"],
           },
           {
             point: "Recommends integrated reactor strategy: moderate temperature (~400 K) + catalyst, elevated pressure (2 mol → 1 mol gas, cost-balanced), and continuous product removal/recycling.",
-            keywords: ["2 mol gas", "recycling", "continuously removes", "moderate temperature"],
+            keywords: ["2 mol gas","fewer moles","recycling","continuously removes","moderate temperature","high pressure","higher pressure","remove c","removing c"],
           },
         ],
         markbands: [

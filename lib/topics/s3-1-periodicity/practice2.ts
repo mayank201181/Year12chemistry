@@ -6,7 +6,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-p3",
-    title: "Written Paper 3 · SL Periodic Trends, Groups & Period 3 Oxides",
+    title: "Written Set 3 · SL Periodic Trends, Groups & Period 3 Oxides",
     level: "SL",
     questions: [
       {
@@ -488,7 +488,7 @@ export const morePapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-p4",
-    title: "Written Paper 4 · HL Transition Metals, Complexes & Crystal Field",
+    title: "Written Set 4 · HL Transition Metals, Complexes & Crystal Field",
     level: "HL",
     questions: [
       {

@@ -50,7 +50,7 @@ export const guide: TopicGuide = {
         "| Ar | 18 | `3s² 3p⁶` | — (no covalent bond) | — | 1521 | — |",
         "",
         "### Five Essential Trends to Explain with Electrostatic Language",
-        "1. **Atomic radius:** Decreases across a period (increasing `Z_eff`, same shell) and increases down a group (more occupied shells, greater shielding). Noble gases do not normally form covalent bonds, so a covalent radius cannot be measured for them (where a data table prints one, about `101 pm` for `Ar`, it is an estimate).",
+        "1. **Atomic radius:** Decreases across a period (increasing `Z_eff`, same shell) and increases down a group (more occupied shells, greater shielding). Argon does not normally form covalent bonds, so a covalent radius cannot be measured for it (the `101 pm` printed for `Ar` in section 10 of the data booklet is an estimate).",
         "2. **Ionic radius & isoelectronic series:**",
         "   - **Cations are smaller than their parent atoms** because losing the entire valence shell removes one energy level, and the remaining electrons experience a higher proton-to-electron ratio (`Na` `160 pm` → `Na⁺` `102 pm`).",
         "   - **Anions are larger than their parent atoms** because added electrons increase inter-electronic repulsion in the valence shell while `Z` stays unchanged (`Cl` `100 pm` → `Cl⁻` `181 pm`).",
@@ -112,7 +112,7 @@ export const guide: TopicGuide = {
   <text x="453" y="262" text-anchor="middle" font-size="9.5" fill="#475569">General rise across Period 3 with sublevel anomalies</text>
 </svg>`,
       diagramCaption:
-        "Across Period 3, rising effective nuclear charge contracts atomic radius while generally increasing first ionization energy — interrupted only by small dips at Al and S ([HL]: the 3p¹ sublevel jump at Al and 3p⁴ spin–pair repulsion at S).",
+        "Across Period 3, rising effective nuclear charge contracts atomic radius while generally increasing first ionization energy — interrupted only by dips at Al and S ([HL]: the 3p¹ sublevel jump at Al and 3p⁴ spin–pair repulsion at S).",
       workedExamples: [
         {
           title: "Explaining an Isoelectronic Radius Order",

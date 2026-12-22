@@ -72,7 +72,7 @@ export const guide: TopicGuide = {
         "  - 2° amine: `R₂NH` (2 C on N, e.g. `N`-methylmethanamine)",
         "  - 3° amine: `R₃N` (3 C on N, e.g. `N,N`-dimethylmethanamine)",
         "",
-        "### Systematic IUPAC Naming Checklist (C1–C6)\n**What the 2025 guide asks you to name (S3.2.5):** straight-chain and branched compounds, saturated or mono-unsaturated, with up to six carbons in the main chain and one type of group from halogeno, hydroxyl, carbonyl and carboxyl. You must also recognise ethers, esters, amines and amides as classes (S3.2.3), but naming them, or naming a compound with two different groups, goes further than the guide asks.\n",
+        "### Systematic IUPAC Naming Checklist (C1–C6)\n**What the 2025 guide asks you to name (S3.2.5):** straight-chain and branched compounds, saturated or mono-unsaturated, with up to six carbons in the main chain and one type of group from halogeno, hydroxyl, carbonyl and carboxyl. You must also recognize ethers, esters, amines and amides as classes (S3.2.3), but naming them, or naming a compound with two different groups, goes further than the guide asks.\n",
         "1. **Find the principal functional group** (highest priority sets the suffix: carboxylic acid > ester > amide > nitrile > aldehyde > ketone > alcohol > amine > alkene/alkyne > halogeno/alkyl).",
         "2. **Choose the longest continuous carbon chain** containing the principal functional group (and multiple bonds where present). Roots: `meth-` (1), `eth-` (2), `prop-` (3), `but-` (4), `pent-` (5), `hex-` (6).",
         "3. **Number the chain** so the principal functional group gets the **lowest possible locant** (for aldehydes, carboxylic acids, amides, and nitriles, that carbon is automatically C-1 and `1` is omitted).",
@@ -168,7 +168,7 @@ export const guide: TopicGuide = {
         "1. **Restricted rotation** (a `C=C` π bond or a **cyclic ring** such as 1,2-dichlorocyclopropane), **AND**",
         "2. **Two different groups attached to each** of the two carbons involved.",
         "",
-        "**What the 2025 guide leaves out (S3.2.7):** names using the E–Z system will not be assessed, so the CIP rules below are background. You do need *cis*–*trans* itself: explain why it happens, and recognise it in non-cyclic alkenes and in rings of 3 or 4 carbons. The terms to know are *chiral*, *optical activity*, *enantiomer* and *racemic mixture*; *diastereomer*, *meso* and *conformational* go further than the guide.\n\nWhen all four substituents around `C=C` differ (so *cis*/*trans* becomes ambiguous), use **Cahn–Ingold–Prelog (CIP) priority rules**:",
+        "**What the 2025 guide leaves out (S3.2.7):** names using the E–Z system will not be assessed, so the CIP rules below are background. You do need *cis*–*trans* itself: explain why it happens, and recognize it in non-cyclic alkenes and in rings of 3 or 4 carbons. The terms to know are *chiral*, *optical activity*, *enantiomer* and *racemic mixture*; *diastereomer*, *meso* and *conformational* go further than the guide.\n\nWhen all four substituents around `C=C` differ (so *cis*/*trans* becomes ambiguous), use **Cahn–Ingold–Prelog (CIP) priority rules**:",
         "1. Compare the **atomic number (`Z`)** of the atoms directly bonded to each `C=C` carbon: higher `Z` = **higher priority** (`I > Br > Cl > S > F > O > N > C > H`).",
         "2. If the first atoms tie (e.g. `−CH₂CH₃` vs `−CH₃`), move outward to compare the list of atoms bonded to each tied atom in decreasing `Z` order (`−CH₂Cl` beats `−CH₂OH` beats `−CH₂CH₃` beats `−CH₃`). Double bonds count the bonded atom twice (`−CHO` has `C` bonded to `(O, O, H)`, beating `−CH₂OH` which is `(O, H, H)`).",
         "3. If the two higher-priority groups lie on the **same side** of the `C=C` plane → **`Z`** (*zusammen*, together). If on **opposite sides** → **`E`** (*entgegen*, opposite).",
@@ -329,14 +329,14 @@ export const guide: TopicGuide = {
         {
           title: "Distinguishing Butanal and Butanone by Mass Spectrometry",
           problem:
-            "Both butanal (`CH₃CH₂CH₂CHO`) and butanone (`CH₃COCH₂CH₃`) have `M_r = 72` and an IR peak near `1720 cm⁻¹`. Explain how peaks at `m/z = 43` and `m/z = 57` distinguish them (Use `C = 12, H = 1, O = 16`).",
+            "Both butanal (`CH₃CH₂CH₂CHO`) and butanone (`CH₃COCH₂CH₃`) have `M_r = 72` and an IR peak near `1720 cm⁻¹`. Explain how their mass spectra tell them apart, looking at the peaks at `m/z = 43`, `44` and `57` (Use `C = 12, H = 1, O = 16`).",
           steps: [
             "Both molecules have `M⁺` at `m/z = 72` (`4×12 + 8×1 + 16 = 72`).",
             "In **butanone** (`CH₃−CO−CH₂CH₃`), cleavage next to the carbonyl produces **`CH₃CO⁺` (`m/z = 43`)** (loss of `C₂H₅• = 29`) AND **`CH₃CH₂CO⁺` (`m/z = 57`)** (loss of `CH₃• = 15`).",
             "In **butanal** (`CH₃CH₂CH₂−CHO`), cleavage next to `CHO` produces **`C₃H₇⁺` (`m/z = 43`)** and **`CHO⁺` (`m/z = 29`)**, plus `M − 28` (`m/z = 44`, McLafferty rearrangement), whereas any `m/z = 57` ion it gives (loss of the end `CH₃•`) does not come from breaking the bond next to `C=O`.",
-            "So **butanone** gives BOTH acylium ions: the base peak at **`m/z = 43`** (`CH₃CO⁺`, `72 − 29`) and a smaller peak at **`m/z = 57`** (`C₂H₅CO⁺`, `72 − 15`), because the larger group `C₂H₅•` is lost more easily than `CH₃•`. Butanal stands out by its strong **`m/z = 44`** peak and `m/z = 29` (`CHO⁺`).",
+            "So **butanone** gives BOTH acylium ions: the base peak at **`m/z = 43`** (`CH₃CO⁺`, `72 − 29`) and a smaller peak at **`m/z = 57`** (`C₂H₅CO⁺`, `72 − 15`), because the larger group `C₂H₅•` is lost more easily than `CH₃•`. Butanal stands out by its strong **`m/z = 44`** peak (`72 − 28`), which butanone does not give. A peak at `m/z = 29` does not settle it: it is `CHO⁺` from butanal, but `C₂H₅⁺` from butanone.",
           ],
-          answer: "Butanone shows a base peak at m/z = 43 (CH₃CO⁺, M−29) and a smaller peak at m/z = 57 (C₂H₅CO⁺, M−15); butanal shows a strong m/z = 44 and m/z = 29 (CHO⁺).",
+          answer: "Butanone shows a base peak at m/z = 43 (CH₃CO⁺, M−29) and a smaller peak at m/z = 57 (C₂H₅CO⁺, M−15); butanal shows a strong peak at m/z = 44 (M−28), which butanone lacks.",
         },
       ],
       keyPoints: [
@@ -463,7 +463,7 @@ export const guide: TopicGuide = {
         "Always distinguish isomeric esters (`RCOOR'`) by checking which group (`CH₂` or `CH₃`) sits downfield near `3.7–4.8 ppm` (attached to `−O−`) vs `2.0–2.7 ppm` (attached to `C=O`).",
       ],
       whyItWorks:
-        "Surrounding valence electrons circulate in the applied magnetic field `B₀` and generate a small opposing local field that shields the proton nucleus. Electronegative neighbours (O, Cl, C=O) withdraw electron density, reducing shielding so the proton feels a stronger net field and resonates at a higher radio frequency—appearing further left (higher `δ` in ppm). Meanwhile, the up/down spin states of `n` neighbouring protons create `n + 1` slightly different local fields in binomial (Pascal's triangle) ratios, splitting the resonance into a multiplet.",
+        "Surrounding valence electrons circulate in the applied magnetic field `B₀` and generate a small opposing local field that shields the proton nucleus. Electronegative atoms (O, Cl) and C=O groups withdraw electron density, reducing shielding so the proton feels a stronger net field and resonates at a higher radio frequency—appearing further left (higher `δ` in ppm). Meanwhile, the up/down spin states of `n` neighbouring protons create `n + 1` slightly different local fields in binomial (Pascal's triangle) ratios, splitting the resonance into a multiplet.",
       strategies: [
         "**Check symmetry first**: draw the full molecule and test whether rotating or reflecting maps one `−CH₃` or `−CH₂−` onto another before counting signals.",
         "**Pair every multiplet**: a quartet usually has a matching triplet partner (`−CH₂CH₃`; a `CH₃−CH` unit instead gives a quartet with a doublet), and a septet usually has a matching doublet partner (`−CH(CH₃)₂`).",
@@ -555,7 +555,7 @@ export const guide: TopicGuide = {
       "[HL] `IHD = (2C + 2 + N − H − X) / 2` counts rings + π bonds (oxygen is excluded; benzene = `IHD 4`).",
       "[HL] IR big four: alcohol `O−H` broad `3200–3600 cm⁻¹`; carboxylic acid `O−H` very broad `2500–3000 cm⁻¹`; sharp `C=O` `1700–1750 cm⁻¹`; fingerprint region `< 1500 cm⁻¹`.",
       "[HL] MS `M⁺` gives `M_r`; always write `+` charges on detected fragment ions (`CH₃CO⁺` at `m/z = 43`, `C₂H₅⁺`/`CHO⁺` at `m/z = 29`, `C₆H₅⁺` at `m/z = 77`).",
-      "[HL, background: E–Z naming will not be assessed] CIP E/Z priority uses **atomic number (`Z`)** of the directly bonded atom—not overall molar mass; `Z` = same side, `E` = opposite sides.",
+      "[HL] *Cis*–*trans* isomers need **restricted rotation** (a `C=C` bond or a ring) AND **two different groups on each** of the two carbons. (E–Z names and the CIP rules are background: they will not be assessed.)",
       "[HL] A chiral carbon has 4 *different* groups, giving enantiomers (non-superimposable mirror images); a 50:50 racemic mixture is optically inactive.",
       "[HL] ¹H NMR gives environments (number of signals), deshielding (`δ` in ppm relative to TMS = 0), H ratio (integration), and adjacent non-equivalent H count (`n + 1` splitting).",
       "[HL] Rapidly exchanging `−OH` and `−NH` protons normally appear as broad singlets and do not cause splitting.",
@@ -652,7 +652,7 @@ export const guide: TopicGuide = {
       {
         title: "Infrared Breath Testers at Police Stations",
         detail:
-          "The evidential breath testers at police stations (hand-held roadside ones usually use a fuel cell instead) pass IR radiation through exhaled breath and measure absorption by ethanol's `C−H` (`~2950 cm⁻¹`) and `C−O` (`~1050 cm⁻¹`) stretching bands using the Beer–Lambert law, delivering instant quantitative blood-alcohol readings.",
+          "The evidential breath testers at police stations (hand-held roadside ones usually use a fuel cell instead) pass IR radiation through exhaled breath and measure absorption by ethanol's `C−H` (`~2950 cm⁻¹`) and `C−O` (`~1050 cm⁻¹`) stretching bands using the Beer–Lambert law, giving an instant reading of the alcohol in the breath.",
         emoji: "🚔",
       },
       {

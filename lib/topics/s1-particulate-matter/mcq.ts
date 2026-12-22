@@ -1527,7 +1527,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-m4",
-    title: "MCQ Paper 4 — Matter, Mass Spectrometry & Electronic Structure",
+    title: "MCQ Set 4 — Matter, Mass Spectrometry & Electronic Structure",
     level: "SL",
     questions: [
       {
@@ -2027,7 +2027,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-m5",
-    title: "MCQ Paper 5 — Stoichiometry, Solutions & Gas Laws",
+    title: "MCQ Set 5 — Stoichiometry, Solutions & Gas Laws",
     level: "SL",
     questions: [
       {
@@ -2468,7 +2468,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-m6",
-    title: "MCQ Paper 6 — HL Ionization Energies & Integrated Synthesis",
+    title: "MCQ Set 6 — HL Ionization Energies & Integrated Synthesis",
     level: "HL",
     questions: [
       {

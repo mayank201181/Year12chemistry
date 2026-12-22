@@ -655,7 +655,7 @@ export const practice: TopicPractice = {
             "Check 3.9 / 2.",
           ],
           solution: [
-            "{{χ_\"avg\" = (1.9 + 2.0) / 2 = 3.9 / 2 = 1.95}} (with Δχ = 0.1, placing bronze in the metallic region).",
+            "{{χ_\"avg\" = (1.9 + 2.0) / 2 = 3.9 / 2 = 1.95}}. Bronze is an alloy of two metals, so its bonding is metallic, although the point (1.95, 0.1) falls just outside the metallic corner of the booklet's triangle: its borders are only a guide.",
           ],
         },
         {

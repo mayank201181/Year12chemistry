@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-2-organic-mechanisms-m1",
-    title: "MCQ Paper 1: Free-Radical Substitution & Core Mechanisms [SL]",
+    title: "MCQ Set 1: Free-Radical Substitution & Core Mechanisms [SL]",
     level: "SL",
     questions: [
       {
@@ -476,8 +476,8 @@ export const mcqPapers: Paper[] = [
         options: [
           "ΔH ≈ +109 kJ mol⁻¹; breaking the strong C−C σ bond absorbs more energy than forming two C−Br bonds.",
           "ΔH ≈ −109 kJ mol⁻¹; forming two strong C−Br σ bonds releases more energy than breaking the π and Br−Br bonds.",
-          "ΔH ≈ −174 kJ mol⁻¹; only the Br−Br bond breaks while the alkene π bond remains intact in the product.",
-          "ΔH ≈ +174 kJ mol⁻¹; breaking the C=C π bond is endothermic and drives spontaneous bromine substitution.",
+          "ΔH ≈ −176 kJ mol⁻¹; only the Br−Br bond breaks while the alkene π bond remains intact in the product.",
+          "ΔH ≈ +176 kJ mol⁻¹; breaking the C=C π bond is endothermic and drives spontaneous bromine substitution.",
         ],
         answerIndex: 1,
         hints: [
@@ -495,7 +495,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-2-organic-mechanisms-m2",
-    title: "MCQ Paper 2: SN1 vs SN2, Markovnikov & Benzene Nitration [HL]",
+    title: "MCQ Set 2: SN1 vs SN2, Markovnikov & Benzene Nitration [HL]",
     level: "HL",
     questions: [
       {
@@ -995,7 +995,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         difficulty: "warmup",
         commandTerm: "Identify",
-        guideRef: "organic-synthesis-retrosynthesis-hl",
+        guideRef: "nucleophiles-electrophiles-core",
         strategy: "Control oxidation of 1° alcohols: distillation vs reflux",
         question:
           "To convert propan-1-ol into propanal (with minimal conversion to propanoic acid), which reagents and apparatus setup are required?",
@@ -1163,7 +1163,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
-        guideRef: "organic-synthesis-retrosynthesis-hl",
+        guideRef: "nucleophiles-electrophiles-core",
         strategy: "Oxidation resistance of tertiary alcohols",
         question:
           "When 2-methylpropan-2-ol, (CH₃)₃COH, is refluxed with excess acidified potassium dichromate(VI), what colour change and organic product are observed?",
@@ -1403,7 +1403,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
-        guideRef: "organic-synthesis-retrosynthesis-hl",
+        guideRef: "nucleophiles-electrophiles-core",
         strategy: "Oxidation of secondary alcohols stops cleanly at ketones",
         question:
           "When butan-2-ol (`CH₃CH(OH)CH₂CH₃`) is heated under reflux with excess acidified potassium dichromate(VI), what colour change and organic product are observed?",
@@ -1477,7 +1477,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-2-organic-mechanisms-m4",
-    title: "MCQ Paper 4: Radical Chains, Alkenes & Core Heterolytic Reactions [SL]",
+    title: "MCQ Set 4: Radical Chains, Alkenes & Core Heterolytic Reactions [SL]",
     level: "SL",
     questions: [
       {
@@ -1965,7 +1965,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-2-organic-mechanisms-m5",
-    title: "MCQ Paper 5: HL Mechanisms — Lewis Theory, SN1/SN2, Carbocations & Arenes [HL]",
+    title: "MCQ Set 5: HL Mechanisms — Lewis Theory, SN1/SN2, Carbocations & Arenes [HL]",
     level: "HL",
     questions: [
       {
@@ -2454,7 +2454,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-2-organic-mechanisms-m6",
-    title: "MCQ Paper 6: Multi-Step Organic Synthesis, Retrosynthesis & Mixed Exam [SL + HL]",
+    title: "MCQ Set 6: Multi-Step Organic Synthesis, Retrosynthesis & Mixed Exam [SL + HL]",
     level: "HL",
     questions: [
       {
@@ -2509,7 +2509,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         difficulty: "core",
         commandTerm: "Explain",
-        guideRef: "organic-synthesis-retrosynthesis-hl",
+        guideRef: "nucleophiles-electrophiles-core",
         strategy: "Intermolecular forces explain aldehyde separation by distillation",
         question:
           "Why does **immediate distillation** allow **ethanal** (`CH₃CHO`) to be isolated cleanly during the acidified dichromate oxidation of **ethanol** (`CH₃CH₂OH`) before it oxidizes further to ethanoic acid?",
@@ -2533,7 +2533,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         difficulty: "core",
         commandTerm: "Identify",
-        guideRef: "organic-synthesis-retrosynthesis-hl",
+        guideRef: "nucleophiles-electrophiles-core",
         strategy: "Chromium species and oxidation state change in alcohol oxidation",
         question:
           "When a primary or secondary alcohol is warmed with acidified potassium dichromate(VI), the mixture changes from **orange to green**. Which chromium species and oxidation-state change produce this colour change?",
@@ -2557,7 +2557,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
-        guideRef: "organic-synthesis-retrosynthesis-hl",
+        guideRef: "nucleophiles-electrophiles-core",
         strategy: "Comparing reflux oxidation outcomes across 1°, 2°, and 3° alcohol isomers",
         question:
           "Three structural isomers of `C₄H₉OH` — **butan-1-ol**, **butan-2-ol**, and **2-methylpropan-2-ol** — are each heated under reflux with excess acidified `K₂Cr₂O₇/H⁺`. What are the respective organic outcomes?",
@@ -2581,7 +2581,7 @@ export const mcqPapers: Paper[] = [
         level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
-        guideRef: "organic-synthesis-retrosynthesis-hl",
+        guideRef: "nucleophiles-electrophiles-core",
         strategy: "Reduction of an aldehyde with NaBH₄ gives a primary alcohol",
         question:
           "When **pentanal** (`CH₃CH₂CH₂CH₂CHO`) is treated with sodium borohydride (`NaBH₄`) in aqueous methanol, what is the organic product and its alcohol classification?",
