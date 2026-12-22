@@ -322,7 +322,7 @@ function MechanismScene({ mech, stageIdx }: { mech: MechId; stageIdx: number }) 
             </text>
             <path d="M 352 91 Q 382 58 410 82" fill="none" stroke="var(--info)" strokeWidth="2.5" />
             <polygon points="414,85 404,83 410,76" fill="var(--info)" />
-            <text x="355" y="164" textAnchor="middle" fontSize="10.5" fill="var(--ink-2)">
+            <text x="355" y="176" textAnchor="middle" fontSize="10.5" fill="var(--ink-2)">
               Polar protic solvent stabilizes departing Br⁻ &amp; developing C⁺
             </text>
           </g>
@@ -333,8 +333,8 @@ function MechanismScene({ mech, stageIdx }: { mech: MechId; stageIdx: number }) 
             </text>
             <ellipse cx="300" cy="102" rx="88" ry="24" fill="var(--surface)" stroke="var(--info)" strokeWidth="2" />
             <text x="300" y="108" textAnchor="middle" fontSize="19" fontWeight="800" fill="var(--info)">C⁺</text>
-            <text x="200" y="106" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="var(--ink)">CH₃ (+I)</text>
-            <text x="402" y="106" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="var(--ink)">CH₃ (+I)</text>
+            <text x="178" y="106" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="var(--ink)">CH₃ (+I)</text>
+            <text x="423" y="106" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="var(--ink)">CH₃ (+I)</text>
             <text x="300" y="142" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="var(--ink)">CH₃ (+I)</text>
             {/* Top and bottom HO- attack */}
             <text x="300" y="48" textAnchor="middle" fontSize="12.5" fontWeight="700" fill="var(--brand)">HO:⁻ (50% top face)</text>
@@ -353,13 +353,13 @@ function MechanismScene({ mech, stageIdx }: { mech: MechId; stageIdx: number }) 
             <rect x="64" y="48" width="210" height="94" rx="10" fill="var(--surface)" stroke="var(--brand)" strokeWidth="1.5" />
             <text x="169" y="72" textAnchor="middle" fontSize="12" fontWeight="700" fill="var(--brand)">50% Top Attack (Retention)</text>
             <text x="169" y="104" textAnchor="middle" fontSize="15" fontWeight="700" fill="var(--ink)">(CH₃)₃C−OH</text>
-            <text x="169" y="128" textAnchor="middle" fontSize="10.5" fill="var(--ink-2)">Equal (R) enantiomer</text>
+            <text x="169" y="128" textAnchor="middle" fontSize="10.5" fill="var(--ink-2)">Chiral 3° RX: one enantiomer</text>
             <rect x="326" y="48" width="210" height="94" rx="10" fill="var(--surface)" stroke="var(--accent)" strokeWidth="1.5" />
             <text x="431" y="72" textAnchor="middle" fontSize="12" fontWeight="700" fill="var(--accent)">50% Bottom Attack (Inversion)</text>
             <text x="431" y="104" textAnchor="middle" fontSize="15" fontWeight="700" fill="var(--ink)">HO−C(CH₃)₃</text>
-            <text x="431" y="128" textAnchor="middle" fontSize="10.5" fill="var(--ink-2)">Equal (S) enantiomer</text>
+            <text x="431" y="128" textAnchor="middle" fontSize="10.5" fill="var(--ink-2)">Chiral 3° RX: its mirror image</text>
             <text x="300" y="168" textAnchor="middle" fontSize="11.5" fontWeight="600" fill="var(--ink)">
-              Net optical rotation = 0° (optically inactive racemate)  ·  + :Br⁻
+              (CH₃)₃COH is achiral. A chiral 3° RX gives a racemate: net rotation 0°  ·  + :Br⁻
             </text>
           </g>
         )}
@@ -819,7 +819,7 @@ const ROUTES: Record<RouteId, SynthRoute> = {
     label: "Benzene → Amine",
     start: "Benzene",
     target: "Phenylamine",
-    nodes: ["Benzene", "Nitrobenzene", "C₆H₅NH₃⁺ → Phenylamine"],
+    nodes: ["Benzene", "Nitrobenzene", "Phenylamine"],
     steps: [
       {
         from: "Benzene",

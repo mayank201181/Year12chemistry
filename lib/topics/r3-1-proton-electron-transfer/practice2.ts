@@ -70,7 +70,7 @@ export const morePapers: Paper[] = [
             keywords: ["0.0500", "0.0840", "combined total volume"],
           },
           {
-            point: "Computes pOH = 1.08 (1.076) and converts via 14.00 − pOH to obtain pH = 12.92.",
+            point: "Obtains pH = 12.92, either via pOH = 1.08 (1.076) and 14.00 − pOH, or via [H⁺] = K_w / [OH⁻] = 1.19 × 10⁻¹³ mol dm⁻³.",
             keywords: ["1.076", "12.92", "14.00"],
           },
         ],
@@ -197,14 +197,14 @@ export const morePapers: Paper[] = [
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid [H⁺] or K_a working." },
           { band: "1–2", marks: [1, 2], descriptor: "Finds [H⁺] correctly but omits squaring in K_a, percentage dissociation, or validity justification." },
-          { band: "3–4", marks: [3, 4], descriptor: "Accurately computes [H⁺], 0.40% dissociation, justified small-x K_a = 3.16 × 10⁻⁶, and pK_a = 5.50." },
+          { band: "3–4", marks: [3, 4], descriptor: "Accurately computes [H⁺], 0.40% dissociation, justified small-x K_a = 3.15 × 10⁻⁶, and pK_a = 5.50." },
         ],
         hints: [
           "Remember [H⁺] = 10^(−pH) and [H⁺] = [A⁻] for a monoprotic weak acid in water.",
           "Check the 5% criterion: (% dissociation = [H⁺] / c × 100%) before evaluating K_a = [H⁺]² / c and pK_a = −log₁₀(K_a).",
         ],
         commonError:
-          "Forgetting to square [H⁺] in K_a = [H⁺]² / [HA] (obtaining 3.97 × 10⁻³ instead of 3.16 × 10⁻⁶) or omitting the explicit < 5% validity criterion.",
+          "Forgetting to square [H⁺] in K_a = [H⁺]² / [HA] (obtaining 3.97 × 10⁻³ instead of 3.15 × 10⁻⁶) or omitting the explicit < 5% validity criterion.",
       },
       {
         id: "r3-1-proton-electron-transfer-p3-q06",
@@ -584,7 +584,7 @@ export const morePapers: Paper[] = [
             keywords: ["h₂(g) → 2h⁺", "o₂(g) + 4h⁺(aq) + 4e⁻", "2h₂o(l)"],
           },
           {
-            point: "States environmental/efficiency advantage: only H₂O is produced at point of use (zero CO₂/NOₓ) with high thermodynamic efficiency.",
+            point: "States an environmental advantage: only H₂O is produced at point of use (zero CO₂/NOₓ). High efficiency is a bonus detail, not required.",
             keywords: ["only water", "zero tailpipe", "thermodynamic efficiency"],
           },
         ],

@@ -35,7 +35,7 @@ function fmtSmall(x: number): string {
 const strongPhPohDrill: Drill = {
   id: "r3-1-proton-electron-transfer.strong-ph-poh",
   topicId: "r3-1-proton-electron-transfer",
-  title: "Strong Acid/Base pH, pOH & Neutralisation Mixtures",
+  title: "Strong Acid/Base pH & Neutralisation Mixtures",
   level: 1,
   ibLevel: "SL",
   guideRef: "bronsted-ph-strong-weak",
@@ -66,29 +66,32 @@ const strongPhPohDrill: Drill = {
         const poh = roundTo(-Math.log10(c), 2);
         const ph = roundTo(14 - poh, 2);
         const traps = Math.abs(poh - ph) > 0.1
-          ? [{ spec: { type: "number" as const, value: poh, tolerance: 0.02 }, feedback: `${fmtDp(poh, 2)} is the pOH — subtract from 14.00 at 298 K to get pH!` }]
+          ? [{ spec: { type: "number" as const, value: poh, tolerance: 0.02 }, feedback: `${fmtDp(poh, 2)} is −log₁₀[OH⁻] (the pOH), not the pH — find [H⁺] = K_w / [OH⁻] first, or subtract from 14.00.` }]
           : undefined;
         return {
           prompt: `Calculate the pH of a ${cDisp} mol dm⁻³ aqueous solution of the strong base ${base}(aq) at 298 K (K_w = 1.00 × 10⁻¹⁴). Give your answer to 2 decimal places.`,
           answer: { type: "number", value: ph, tolerance: 0.02, display: fmtDp(ph, 2) },
           traps,
-          hint: "Find pOH = −log₁₀[OH⁻] first, then subtract from 14.00.",
+          hint: "Find [H⁺] = K_w / [OH⁻], then take −log₁₀[H⁺]. (HL shortcut: pOH = −log₁₀[OH⁻], then pH = 14.00 − pOH.)",
           solution: [
             `${base} dissociates completely, so [OH⁻] = ${cDisp} mol dm⁻³.`,
-            `pOH = −log₁₀(${cDisp}) = ${fmtDp(poh, 2)}.`,
-            `pH = 14.00 − ${fmtDp(poh, 2)} = ${fmtDp(ph, 2)}.`,
+            `[H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / (${cDisp}) = ${fmtSmall(1e-14 / c)} mol dm⁻³, so pH = −log₁₀[H⁺] = ${fmtDp(ph, 2)}.`,
+            `HL shortcut: pOH = −log₁₀(${cDisp}) = ${fmtDp(poh, 2)}, so pH = 14.00 − ${fmtDp(poh, 2)} = ${fmtDp(ph, 2)}.`,
           ],
         };
       }
-      // pOH to pH direct conversion
+      // [OH⁻] to pH through K_w (an SL drill: pOH itself is HL only)
       const pohVal = roundTo(rng.int(12, 128) / 10, 2);
       const phVal = roundTo(14 - pohVal, 2);
+      const sci = (p: number) => fmtSci(Math.pow(10, -p - Math.floor(-p)), Math.floor(-p)); // 10^(−p)
       return {
-        prompt: `An aqueous solution at 298 K (K_w = 1.00 × 10⁻¹⁴) has pOH = ${fmtDp(pohVal, 2)}. Calculate its pH to 2 decimal places.`,
+        prompt: `An aqueous solution at 298 K (K_w = 1.00 × 10⁻¹⁴) has [OH⁻] = ${sci(pohVal)} mol dm⁻³. Calculate its pH to 2 decimal places.`,
         answer: { type: "number", value: phVal, tolerance: 0.02, display: fmtDp(phVal, 2) },
-        hint: "At 298 K, pH + pOH = 14.00.",
+        hint: "Find [H⁺] = K_w / [OH⁻], then take −log₁₀[H⁺].",
         solution: [
-          `At 298 K, pH = 14.00 − pOH = 14.00 − ${fmtDp(pohVal, 2)} = ${fmtDp(phVal, 2)}.`,
+          `[H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / (${sci(pohVal)}) = ${sci(phVal)} mol dm⁻³.`,
+          `pH = −log₁₀(${sci(phVal)}) = ${fmtDp(phVal, 2)}.`,
+          `HL shortcut: pOH = −log₁₀[OH⁻] = ${fmtDp(pohVal, 2)}, so pH = 14.00 − ${fmtDp(pohVal, 2)} = ${fmtDp(phVal, 2)}.`,
         ],
       };
     }
@@ -117,18 +120,21 @@ const strongPhPohDrill: Drill = {
           hint: "Write Ba(OH)₂ → Ba²⁺ + 2OH⁻ so [OH⁻] = 2 × [Ba(OH)₂].",
           solution: [
             `[OH⁻] = 2 × ${cDisp} = ${fmtSci(clean(m * 2, 4), -exp)} mol dm⁻³.`,
-            `pOH = −log₁₀([OH⁻]) = ${fmtDp(poh, 3)}.`,
-            `pH = 14.00 − ${fmtDp(poh, 3)} = ${fmtDp(ph, 2)}.`,
+            `[H⁺] = K_w / [OH⁻] = ${fmtSmall(1e-14 / oh)} mol dm⁻³, so pH = −log₁₀[H⁺] = ${fmtDp(ph, 2)}.`,
+            `HL shortcut: pOH = −log₁₀[OH⁻] = ${fmtDp(poh, 3)}, so pH = 14.00 − ${fmtDp(poh, 3)} = ${fmtDp(ph, 2)}.`,
           ],
         };
       }
       // Temperature-dependent neutral pH of pure water
-      const kwMant = rng.int(15, 95) / 10;
-      const kwExp = rng.pick([-14, -13]);
+      // Measured K_w: [temperature in K, mantissa, power of ten]. It is fixed at each temperature, so never make it up.
+      const [tempK, kwMant, kwExp] = rng.pick([
+        [273, 1.14, -15], [278, 1.85, -15], [283, 2.92, -15], [288, 4.51, -15], [293, 6.81, -15],
+        [303, 1.47, -14], [308, 2.09, -14], [313, 2.92, -14], [318, 4.02, -14], [323, 5.48, -14], [328, 7.3, -14], [333, 9.31, -14],
+        [373, 5.13, -13],
+      ] as const);
       const kw = clean(kwMant * Math.pow(10, kwExp), 6);
       const h = Math.sqrt(kw);
       const ph = roundTo(-Math.log10(h), 2);
-      const tempK = kwExp === -14 ? rng.int(303, 333) : rng.int(340, 373);
       return {
         prompt: `At ${tempK} K, the ionic product of water is K_w = ${fmtSci(kwMant, kwExp)}. Calculate the pH of neutral pure water at ${tempK} K to 2 decimal places.`,
         answer: { type: "number", value: ph, tolerance: 0.02, display: fmtDp(ph, 2) },
@@ -179,7 +185,7 @@ const strongPhPohDrill: Drill = {
       : [
           `n(H⁺) = ${clean(va / 1000, 4)} × ${ca.toFixed(2)} = ${roundTo(na, 5)} mol; n(OH⁻) = ${clean(vb / 1000, 4)} × ${cb.toFixed(2)} = ${roundTo(nb, 5)} mol.`,
           `Excess n(OH⁻) = ${roundTo(diff, 5)} mol in total volume ${roundTo(vTot, 4)} dm³ → [OH⁻] = ${roundTo(excessConc, 4)} mol dm⁻³.`,
-          `pOH = −log₁₀(${roundTo(excessConc, 4)}) = ${fmtDp(14 - ph, 2)} → pH = 14.00 − ${fmtDp(14 - ph, 2)} = ${fmtDp(ph, 2)}.`,
+          `[H⁺] = K_w / [OH⁻] = ${fmtSmall(1e-14 / excessConc)} mol dm⁻³, so pH = −log₁₀[H⁺] = ${fmtDp(ph, 2)} (HL shortcut: pH = 14.00 − pOH, with pOH = ${fmtDp(14 - ph, 2)}).`,
         ];
 
     return {
@@ -278,12 +284,12 @@ const redoxWinklerDrill: Drill = {
       const tol = clean(cAnalyte * 0.015, 3);
       return {
         prompt: `A ${vAnalyte}.0 cm³ sample of ${rxn.analyte}(aq) reacts completely with ${vTitrant.toFixed(1)} cm³ of ${cTitrant.toFixed(3)} mol dm⁻³ ${rxn.titrant}(aq) according to \`${rxn.eq}\`. Calculate [${rxn.analyte}] in mol dm⁻³ to 3 significant figures.`,
-        answer: { type: "number", value: cAnalyte, tolerance: tol, display: `${cAnalyte}` },
+        answer: { type: "number", value: cAnalyte, tolerance: tol, display: cAnalyte.toPrecision(3) },
         hint: `Compute n(${rxn.titrant}) = c × V, multiply by the stoichiometric ratio (${rxn.ratioText}), and divide by ${clean(vAnalyte / 1000, 4)} dm³.`,
         solution: [
           `n(${rxn.titrant}) = ${roundTo(vTitrant / 1000, 4)} × ${cTitrant.toFixed(3)} = ${fmtSmall(nTitrant)} mol.`,
           `Using mole ratio ${rxn.ratioText}: n(${rxn.analyte}) = ${rxn.ratio} × ${fmtSmall(nTitrant)} = ${fmtSmall(nAnalyte)} mol.`,
-          `[${rxn.analyte}] = ${fmtSmall(nAnalyte)} / ${clean(vAnalyte / 1000, 4)} = ${clean(cAnalyte, 3)} mol dm⁻³.`,
+          `[${rxn.analyte}] = ${fmtSmall(nAnalyte)} / ${clean(vAnalyte / 1000, 4)} = ${cAnalyte.toPrecision(3)} mol dm⁻³.`,
         ],
       };
     }
@@ -415,7 +421,7 @@ const weakAcidBufferDrill: Drill = {
           ? [{ spec: { type: "number" as const, value: inv, tolerance: 0.02 }, feedback: "Check the log fraction: Henderson–Hasselbalch uses log₁₀([A⁻]/[HA]), not [HA]/[A⁻]." }]
           : undefined;
         return {
-          prompt: `An acidic buffer at 298 K contains ${c1.toFixed(2)} mol dm⁻³ ${sp.formula} (pK_a = ${sp.pK.toFixed(2)}) and ${c2.toFixed(2)} mol dm⁻³ ${sp.conj}. Calculate its pH to 2 decimal places.`,
+          prompt: `A buffer at 298 K contains ${c1.toFixed(2)} mol dm⁻³ ${sp.formula} (pK_a = ${sp.pK.toFixed(2)}) and ${c2.toFixed(2)} mol dm⁻³ ${sp.conj}. Calculate its pH to 2 decimal places.`,
           answer: { type: "number", value: ph, tolerance: 0.02, display: fmtDp(ph, 2) },
           traps,
           hint: "Apply Henderson–Hasselbalch: pH = pK_a + log₁₀([conjugate base]/[weak acid]).",

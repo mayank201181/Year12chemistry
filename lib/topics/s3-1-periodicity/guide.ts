@@ -20,12 +20,12 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "Sodium (`Na`, `Z = 11`) and chlorine (`Cl`, `Z = 17`) sit in the same period, so both have valence electrons in the `n = 3` shell. Chlorine has **6 more protons** and **6 more electrons** than sodium. Before reading on: do you expect a chlorine atom to be **larger** (more particles!) or **smaller** than a sodium atom? And why does first ionization energy dip slightly from `Mg` to `Al`, and again from `P` to `S`?",
+          "Sodium (`Na`, `Z = 11`) and chlorine (`Cl`, `Z = 17`) sit in the same period, so both have valence electrons in the `n = 3` shell. Chlorine has **6 more protons** and **6 more electrons** than sodium. Before reading on: do you expect a chlorine atom to be **larger** (more particles!) or **smaller** than a sodium atom? **[HL]** And why does first ionization energy dip from `Mg` to `Al`, and again (slightly) from `P` to `S`?",
         idea:
-          "Electrons added across a period enter the **same principal energy level (`n = 3`)**, so inner-shell shielding (`1s² 2s² 2p⁶`, 10 core electrons) stays almost constant while nuclear charge jumps from `+11` to `+17`. That stronger net pull (**effective nuclear charge**, `Z_eff`) pulls the `n = 3` shell dramatically closer — shrinking chlorine to `100 pm` versus sodium's `160 pm`! The tiny dips in `IE₁` at `Al` (`3p¹`) and `S` (`3p⁴`) reveal sublevel structure and spin–pair repulsion inside the `n = 3` shell.",
+          "Electrons added across a period enter the **same principal energy level (`n = 3`)**, so inner-shell shielding (`1s² 2s² 2p⁶`, 10 core electrons) stays almost constant while nuclear charge jumps from `+11` to `+17`. That stronger net pull (**effective nuclear charge**, `Z_eff`) pulls the `n = 3` shell dramatically closer — shrinking chlorine to `100 pm` versus sodium's `160 pm`! **[HL]** The dips in `IE₁` at `Al` (`3p¹`) and `S` (`3p⁴`) reveal sublevel structure and spin–pair repulsion inside the `n = 3` shell.",
       },
       body: [
-        "The periodic table organizes elements by **increasing atomic number (`Z`)** into four orbital blocks (**s**, **p**, **d**, **f**), horizontal **periods** (equal to the highest occupied principal energy level `n`), and vertical **groups** (elements with the same valence electron configuration and therefore similar chemical reactivity).",
+        "The periodic table organizes elements by **increasing atomic number (`Z`)** into four orbital blocks (**s**, **p**, **d**, **f**), horizontal **periods** (equal to the highest occupied principal energy level `n`), and vertical **groups** (elements with the same valence electron configuration and therefore similar chemical properties).",
         "",
         "### Effective Nuclear Charge (`Z_eff`) and Shielding",
         "A valence electron does not feel the full nuclear charge `+Z`. Inner-shell (core) electrons sit between the nucleus and the valence shell and repel the valence electron, **shielding** it from the nucleus:",
@@ -43,14 +43,14 @@ export const guide: TopicGuide = {
         "| Na | 11 | `3s¹` | 160 | `Na⁺` (102) | 496 | 0.9 |",
         "| Mg | 12 | `3s²` | 140 | `Mg²⁺` (72) | 738 | 1.3 |",
         "| Al | 13 | `3s² 3p¹` | 124 | `Al³⁺` (54) | 578 | 1.6 |",
-        "| Si | 14 | `3s² 3p²` | 114 | `Si⁴⁺` (40) | 787 | 1.9 |",
+        "| Si | 14 | `3s² 3p²` | 114 | `Si⁴⁺` (40, not a free ion) | 787 | 1.9 |",
         "| P | 15 | `3s² 3p³` | 109 | `P³⁻` (212) | 1012 | 2.2 |",
         "| S | 16 | `3s² 3p⁴` | 104 | `S²⁻` (184) | 1000 | 2.6 |",
         "| Cl | 17 | `3s² 3p⁵` | 100 | `Cl⁻` (181) | 1251 | 3.2 |",
         "| Ar | 18 | `3s² 3p⁶` | — (no covalent bond) | — | 1521 | — |",
         "",
         "### Five Essential Trends to Explain with Electrostatic Language",
-        "1. **Atomic radius:** Decreases across a period (increasing `Z_eff`, same shell) and increases down a group (more occupied shells, greater shielding). Noble gases lack covalent radii because they do not normally form covalent bonds.",
+        "1. **Atomic radius:** Decreases across a period (increasing `Z_eff`, same shell) and increases down a group (more occupied shells, greater shielding). Noble gases do not normally form covalent bonds, so a covalent radius cannot be measured for them (where a data table prints one, about `101 pm` for `Ar`, it is an estimate).",
         "2. **Ionic radius & isoelectronic series:**",
         "   - **Cations are smaller than their parent atoms** because losing the entire valence shell removes one energy level, and the remaining electrons experience a higher proton-to-electron ratio (`Na` `160 pm` → `Na⁺` `102 pm`).",
         "   - **Anions are larger than their parent atoms** because added electrons increase inter-electronic repulsion in the valence shell while `Z` stays unchanged (`Cl` `100 pm` → `Cl⁻` `181 pm`).",
@@ -79,9 +79,10 @@ export const guide: TopicGuide = {
   <polygon points="256,175 266,180 256,185" fill="#0f766e"/>
   <text x="151" y="198" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">Same shell (n = 3), core shielding ≈ 10</text>
   <text x="151" y="214" text-anchor="middle" font-size="10" fill="#475569">Z increases +11 → +17 ⇒ stronger nuclear pull</text>
-  <rect x="30" y="226" width="242" height="32" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
-  <text x="151" y="240" text-anchor="middle" font-size="9.5" font-weight="700" fill="#115e59">Isoelectronic 10 e⁻ ionic radii (pm):</text>
-  <text x="151" y="253" text-anchor="middle" font-size="9.5" fill="#134e4a">N³⁻(146) &gt; O²⁻(140) &gt; F⁻(133) &gt; Na⁺(102) &gt; Mg²⁺(72) &gt; Al³⁺(54)</text>
+  <rect x="30" y="220" width="242" height="43" rx="6" fill="#f0fdfa" stroke="#99f6e4"/>
+  <text x="151" y="232" text-anchor="middle" font-size="9.5" font-weight="700" fill="#115e59">Isoelectronic 10 e⁻ ionic radii (pm):</text>
+  <text x="151" y="245" text-anchor="middle" font-size="9.5" fill="#134e4a">N³⁻(146) &gt; O²⁻(140) &gt; F⁻(133)</text>
+  <text x="151" y="257" text-anchor="middle" font-size="9.5" fill="#134e4a">&gt; Na⁺(102) &gt; Mg²⁺(72) &gt; Al³⁺(54)</text>
   <!-- Right panel: First Ionization Energy -->
   <rect x="302" y="38" width="282" height="232" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
   <text x="443" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#1d4ed8">First Ionization Energy IE₁ (kJ mol⁻¹)</text>
@@ -164,7 +165,7 @@ export const guide: TopicGuide = {
         "When comparing two ions, **always check their electron counts first**. If they are isoelectronic, cite nuclear charge (`Z`); if they differ by a full shell (like `Al³⁺` vs `P³⁻`), cite the extra energy level first!",
       ],
       thinkDeeper:
-        "Why does atomic radius shrink dramatically from `Li` to `F` across Period 2, yet stay almost flat across the first-row `3d` transition metals (`Sc` to `Zn`)? Because added `3d` electrons enter an *inner* shell (`n = 3`) rather than the outer `4s` shell, so each extra `3d` electron partially shields the `+1` added proton — keeping `Z_eff` felt by the `4s` valence electrons nearly constant!",
+        "Why does atomic radius shrink dramatically from `Li` to `F` across Period 2, yet change far less across the first-row `3d` transition metals (`Sc` to `Zn`)? Because added `3d` electrons enter an *inner* shell (`n = 3`) rather than the outer `4s` shell, so each extra `3d` electron partially shields the `+1` added proton, and the `Z_eff` felt by the `4s` valence electrons rises only slowly!",
     },
 
     // =========================================================================
@@ -211,7 +212,7 @@ export const guide: TopicGuide = {
         "1. Uncombined element (`O₂`, `S₈`, `Fe`): **`0`**.",
         "2. Monoatomic ion (`Fe³⁺`, `S²⁻`): **equals ion charge** (`+3`, `−2`).",
         "3. Sum of oxidation states equals **`0`** (neutral compound) or the **overall ion charge** (polyatomic ion).",
-        "4. Fixed benchmarks: Group 1 = **`+1`**, Group 2 = **`+2`**, `Al` = **`+3`**, `F` = **always `−1`**.",
+        "4. Fixed benchmarks (in compounds): Group 1 = **`+1`**, Group 2 = **`+2`**, `Al` = **`+3`**, `F` = **always `−1`**.",
         "5. **`H`** is **`+1`** with non-metals, but **`−1`** in metal hydrides (`NaH`, `CaH₂`, `LiAlH₄`).",
         "6. **`O`** is **`−2`** normally, but **`−1`** in peroxides (`H₂O₂`, `Na₂O₂`, `BaO₂`) and **`+2`** in `OF₂` (since `χ(F) > χ(O)`).",
         "7. **Sign convention:** Write the sign **before** the digit for oxidation states (`+6`, `−2`), and **after** for ionic charges (`2+`, `3−`). Use Roman numerals in IUPAC names: e.g. `K₂Cr₂O₇` is potassium dichromate(**VI**); `FeCl₃` is iron(**III**) chloride.",
@@ -230,9 +231,9 @@ export const guide: TopicGuide = {
     </linearGradient>
   </defs>
   <rect x="30" y="138" width="540" height="22" rx="11" fill="url(#phGrad)"/>
-  <text x="48" y="153" font-size="10.5" font-weight="700" fill="#ffffff">BASIC (pH 13–14)</text>
+  <text x="48" y="153" font-size="10.5" font-weight="700" fill="#ffffff">BASIC (pH 9–14)</text>
   <text x="275" y="153" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">AMPHOTERIC / INSOLUBLE</text>
-  <text x="552" y="153" text-anchor="end" font-size="10.5" font-weight="700" fill="#ffffff">ACIDIC (pH 0–2)</text>
+  <text x="552" y="153" text-anchor="end" font-size="10.5" font-weight="700" fill="#ffffff">ACIDIC (pH 0–3)</text>
   <!-- Oxide cards -->
   <g font-size="10" text-anchor="middle">
     <rect x="24" y="42" width="72" height="74" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
@@ -347,7 +348,7 @@ export const guide: TopicGuide = {
       whyItWorks:
         "Whether an oxide produces `OH⁻` or `H⁺` in water depends on which bond breaks: ionic `Na₂O` releases bare `O²⁻` ions whose massive negative charge rips `H⁺` off water (`O²⁻ + H₂O → 2OH⁻`). In covalent `SO₃`, the electron-withdrawing oxygens leave sulfur strongly `δ+`; water donates a lone pair to sulfur and loses a proton, generating `H₂SO₄`.",
       strategies: [
-        "Memorize the two exact stoichiometry anchors for Period 3 oxides: `P₄O₁₀ + 6H₂O → 4H₃PO₄` and `Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄` — these are among the most frequently tested IB Paper 2 equations.",
+        "First know the equations the 2025 guide names: the reactions with water of Group 1 and 2 metal oxides and of the oxides of carbon and sulfur (`Na₂O`, `MgO`, `CO₂`, `SO₂`, `SO₃`). Then learn the two that are hardest to balance: `P₄O₁₀ + 6H₂O → 4H₃PO₄` and `Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄`.",
         "For halogen displacement questions, check whether the **free halogen (`X₂`)** is higher up Group 17 than the **halide ion (`Y⁻`)**. Higher halogen oxidizes lower halide; otherwise write 'No reaction'.",
       ],
       thinkDeeper:
@@ -365,7 +366,7 @@ export const guide: TopicGuide = {
         problem:
           "Calcium (`[Ar] 4s²`) only ever forms `Ca²⁺`, whereas iron (`[Ar] 3d⁶ 4s²`) readily forms both `Fe²⁺` and `Fe³⁺`, and manganese forms every oxidation state from `+2` up to `+7` (`MnO₄⁻`). Meanwhile, zinc sits right at the end of the `3d` block (`[Ar] 3d¹⁰ 4s²`), yet chemists refuse to call zinc a transition element! What single orbital fact explains both puzzles?",
         idea:
-          "In `3d` transition metals, the **`4s` and `3d` sublevels lie very close in energy**, so successive ionization energies rise smoothly without an abrupt shell-boundary cliff — enabling multiple stable oxidation states. **Zinc** has a completely full `3d¹⁰` sublevel in both the neutral atom (`[Ar] 3d¹⁰ 4s²`) and its only ion `Zn²⁺` (`[Ar] 3d¹⁰`), so it lacks an **incomplete `d` sublevel** and exhibits none of the hallmark transition-metal properties!",
+          "In `3d` transition metals, the **`4s` and `3d` sublevels lie very close in energy**, so successive ionization energies rise smoothly without an abrupt shell-boundary cliff — enabling multiple stable oxidation states. **Zinc** has a completely full `3d¹⁰` sublevel in both the neutral atom (`[Ar] 3d¹⁰ 4s²`) and its only ion `Zn²⁺` (`[Ar] 3d¹⁰`), so it lacks an **incomplete `d` sublevel** and shows no variable oxidation states, no coloured ions and no paramagnetism (it does still form colourless complexes such as `[Zn(NH₃)₄]²⁺`)!",
       },
       body: [
         "### Transition Elements vs d-Block Elements",
@@ -383,11 +384,11 @@ export const guide: TopicGuide = {
         "1. **Variable oxidation states:** Because `4s` and `3d` orbitals are very close in energy, removing successive electrons requires gradually increasing energy (unlike `Ca`, where removing a `3p` core electron for `Ca³⁺` causes a massive ionization-energy spike). All elements from `Ti` to `Cu` exhibit `+2`, and maximum oxidation state peaks at **`Mn (+7)`** in `MnO₄⁻` (`[Ar] 3d⁵ 4s²` loses all 7 valence electrons).",
         "2. **Catalytic activity:**",
         "   - **Heterogeneous catalysts** (solid catalyst, gas/liquid reactants): `Fe(s)` in the Haber process (`N₂ + 3H₂ ⇌ 2NH₃`), `V₂O₅(s)` in the Contact process (`2SO₂ + O₂ ⇌ 2SO₃`), `Ni(s)` in alkene hydrogenation, `Pt/Pd/Rh` in catalytic converters, `MnO₂(s)` decomposing `H₂O₂`. Transition metals use partially filled/vacant `3d` orbitals to **adsorb** reactants onto the surface, weakening reactant bonds and lowering `E_a`.",
-        "   - **Homogeneous catalysts** (same phase as reactants): `Fe²⁺/Fe³⁺` catalysing `S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂`, and biological metalloproteins (`Fe²⁺` in haemoglobin/cytochromes, `Co` in vitamin B₁₂). They operate by cycling rapidly between **variable oxidation states** along an alternative lower-`E_a` pathway.",
-        "3. **Magnetic properties:**",
+        "   - **Homogeneous catalysts** (same phase as reactants): `Fe²⁺/Fe³⁺` catalysing `S₂O₈²⁻ + 2I⁻ → 2SO₄²⁻ + I₂`, and biological catalysts (`Fe` in the haem group of enzymes such as catalase, `Co` in vitamin B₁₂). They operate by cycling rapidly between **variable oxidation states** along an alternative lower-`E_a` pathway.",
+        "3. **Magnetic properties** (extension: the 2025 guide lists magnetic properties but does not assess the different types):",
         "   - **Diamagnetism:** All electrons paired (`Sc³⁺`, `Cu⁺`, `Zn²⁺`); weakly repelled by a magnetic field.",
         "   - **Paramagnetism:** One or more unpaired `d` electrons; attracted into a magnetic field, scaling with unpaired-electron count (peaks at `d⁵`: `Mn²⁺` and `Fe³⁺` have 5 unpaired electrons; neutral `Cr` has 6).",
-        "   - **Ferromagnetism:** Permanent magnetism retained after the field is removed because unpaired electron spins align cooperatively in long-range **magnetic domains** — uniquely observed in **iron (`Fe`), cobalt (`Co`), and nickel (`Ni`)**.",
+        "   - **Ferromagnetism:** Permanent magnetism retained after the field is removed because unpaired electron spins align cooperatively in long-range **magnetic domains** — among first-row metals, shown at room temperature only by **iron (`Fe`), cobalt (`Co`), and nickel (`Ni`)**.",
         "",
         "### Complex Ions, Ligands & Coordination Number",
         "A **complex ion** consists of a central transition-metal ion acting as a **Lewis acid** (electron-pair acceptor) bonded via **coordinate (dative) covalent bonds** to surrounding **ligands** acting as **Lewis bases** (species with at least one lone pair of electrons).",
@@ -568,9 +569,9 @@ export const guide: TopicGuide = {
         "*(Remember: **`Sc³⁺` / `Ti⁴⁺` (`d⁰`)** have no `d` electrons to promote, and **`Cu⁺` / `Zn²⁺` (`d¹⁰`)** have no empty upper `d` orbitals to promote into — so their complexes are **colourless**!)*",
         "",
         "### Four Factors Controlling `ΔE` (and Therefore Colour)",
-        "Because `ΔE = hc / λ`, **larger `ΔE` → absorbs higher frequency / shorter wavelength `λ`**; **smaller `ΔE` → absorbs lower frequency / longer wavelength `λ`**.",
+        "Because `ΔE = hc / λ`, **larger `ΔE` → absorbs higher frequency / shorter wavelength `λ`**; **smaller `ΔE` → absorbs lower frequency / longer wavelength `λ`**.\n\n*(Going further: the 2025 guide asks for the link between `ΔE`, `λ` and the colour wheel. It does not expect you to know the splitting patterns for different coordination numbers.)*",
         "",
-        "1. **Identity of the ligand (Spectrochemical Series — IB Data Booklet):**",
+        "1. **Identity of the ligand (Spectrochemical Series — not printed in the 2025 data booklet):**",
         "   `I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CO ≈ CN⁻`",
         "   Stronger-field ligands (right side, e.g. `NH₃`, `CN⁻`) interact more strongly with `d` orbitals → **larger `ΔE`** → absorb **shorter `λ`**. Example: `[Cu(H₂O)₆]²⁺` (pale blue) + `4NH₃` → `[Cu(NH₃)₄(H₂O)₂]²⁺` (deep royal blue, absorbs shorter-wavelength orange/yellow light).",
         "2. **Oxidation state of the metal ion:** Higher oxidation state means greater charge density, pulling ligands closer → stronger repulsion → **larger `ΔE`**. Example: `[Fe(H₂O)₆]²⁺` (`Fe²⁺`, pale green) vs `[Fe(H₂O)₆]³⁺` (`Fe³⁺`, yellow-brown; larger `ΔE` absorbs violet/blue light).",
@@ -659,7 +660,7 @@ export const guide: TopicGuide = {
             "Convert wavelength to metres: `λ = 510 nm = 510 × 10⁻⁹ m = 5.10 × 10⁻⁷ m`.",
             "Energy of one absorbed photon: {{E = (6.63 * 10^(-34) * 3.00 * 10^8) / (5.10 * 10^(-7)) = 3.90 * 10^(-19)}} `J`.",
             "Multiply by `N_A` and divide by `1000` to obtain `kJ mol⁻¹`: {{ΔE = (3.90 * 10^(-19) * 6.02 * 10^23) / 1000 = 234.8}} `kJ mol⁻¹` → `235 kJ mol⁻¹` (3 s.f.).",
-            "Colour check: `510 nm` lies in the green band (`491–575 nm`), so the complementary observed colour is red-purple/violet — matching `[Ti(H₂O)₆]³⁺`!",
+            "Colour check: `510 nm` lies in the green band (`491–575 nm`), and the wheel puts **red** opposite green. The real band is broad and lets some blue/violet through as well, so `[Ti(H₂O)₆]³⁺` looks red-purple.",
           ],
           answer: "`ΔE = 235 kJ mol⁻¹` (3 s.f.).",
           yourTurn: {
@@ -667,7 +668,7 @@ export const guide: TopicGuide = {
               "An octahedral transition-metal complex absorbs light maximally at `λ = 500 nm`. Using `h = 6.63 × 10⁻³⁴ J s`, `c = 3.00 × 10⁸ m s⁻¹`, and `N_A = 6.02 × 10²³ mol⁻¹`, calculate the molar crystal field splitting energy `ΔE` in `kJ mol⁻¹` (to 3 s.f.).",
             answer: { type: "number", value: 239, tolerance: 1.5, display: "239 kJ mol⁻¹" },
             solution:
-              "{{E = (6.63 * 10^(-34) * 3.00 * 10^8) / (500 * 10^(-9)) = 3.978 * 10^(-19)}} `J`. Per mole: `3.978 × 10⁻¹⁹ × 6.02 × 10²³ / 1000 = 239.5 ≈ 239 kJ mol⁻¹`.",
+              "{{E = (6.63 * 10^(-34) * 3.00 * 10^8) / (500 * 10^(-9)) = 3.978 * 10^(-19)}} `J`. Per mole: `3.978 × 10⁻¹⁹ × 6.02 × 10²³ / 1000 = 239.48 ≈ 239 kJ mol⁻¹`.",
           },
         },
         {
@@ -685,7 +686,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "A complex ion absorbs maximally at `610 nm` (orange light). State the **observed** colour of the solution from the IB colour wheel.",
-            answer: { type: "text", accept: ["blue"], display: "blue" },
+            answer: { type: "text", accept: ["blue","blue light","blue solution"], display: "blue" },
             solution:
               "`610 nm` sits inside the orange sector (`585–647 nm`); directly opposite orange on the IB colour wheel is **blue**.",
           },
@@ -767,7 +768,7 @@ export const guide: TopicGuide = {
       },
       {
         front: "State the four-step IB explanation for why aqueous `[Ti(H₂O)₆]³⁺` is purple.",
-        back: "(1) `Ti³⁺` (`3d¹`) has an incomplete `d` sublevel. (2) `H₂O` ligands split the `3d` orbitals into two energy levels (`ΔE`). (3) An electron absorbs visible **green** light (`~510 nm`) to undergo a `d–d` transition. (4) The **complementary** purple/violet light is **transmitted**.",
+        back: "(1) `Ti³⁺` (`3d¹`) has an incomplete `d` sublevel. (2) `H₂O` ligands split the `3d` orbitals into two energy levels (`ΔE`). (3) An electron absorbs visible **green** light (`~510 nm`) to undergo a `d–d` transition. (4) The **complementary** light is **transmitted**: red on the colour wheel, plus some blue/violet, so it looks purple.",
         level: "HL",
       },
       {
@@ -832,7 +833,7 @@ export const guide: TopicGuide = {
     ],
     examMistakes: [
       "Writing 'nuclear charge increases' without also mentioning **constant shielding / same main energy level** — IB markschemes require both halves for full credit across a period.",
-      "Writing `Na₂O + H₂O → NaOH` unbalanced instead of `Na₂O + H₂O → 2NaOH`, or writing `P₂O₅` when the IB syllabus specifies molecular `P₄O₁₀` (`P₄O₁₀ + 6H₂O → 4H₃PO₄`).",
+      "Writing `Na₂O + H₂O → NaOH` unbalanced instead of `Na₂O + H₂O → 2NaOH`, or writing the empirical formula `P₂O₅` for the molecule `P₄O₁₀` (`P₄O₁₀ + 6H₂O → 4H₃PO₄`).",
       "Forgetting the sign **before** the number in oxidation states (write `+6`, not `6+`, which denotes an ionic charge) or omitting Roman numerals in IUPAC stock names.",
       "[HL] Explaining the `P → S` `IE₁` dip by saying 'half-filled `p³` is magically stable' without stating **spin–pair electron repulsion** in sulfur's doubly occupied `3p` orbital.",
       "[HL] Claiming 'transition metals have incomplete `d` orbitals' without clarifying that copper qualifies via its **`Cu²⁺` (`3d⁹`) cation**, whereas zinc fails in **both** `Zn` (`3d¹⁰ 4s²`) and `Zn²⁺` (`3d¹⁰`).",
@@ -874,7 +875,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "EDTA Chelation Therapy & Water Softening",
-        detail: "Hexadentate `EDTA⁴⁻` wraps tightly around toxic heavy-metal ions (`Pb²⁺`, `Hg²⁺`) as a 1:1 water-soluble octahedral chelate for medical detoxification, and binds `Ca²⁺`/`Mg²⁺` in food preservatives and analytical hard-water titrations.",
+        detail: "Hexadentate `EDTA⁴⁻` wraps tightly around toxic `Pb²⁺` ions as a 1:1 water-soluble octahedral chelate in the treatment of lead poisoning. As a food additive it ties up trace `Fe³⁺` and `Cu²⁺` ions that speed up oxidation, and in hard-water titrations it binds `Ca²⁺` and `Mg²⁺`.",
         emoji: "🧪",
       },
       {

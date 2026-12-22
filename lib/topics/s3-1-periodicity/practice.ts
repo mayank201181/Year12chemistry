@@ -196,7 +196,7 @@ export const practice: TopicPractice = {
       guideRef: "d-orbital-splitting-colour-hl",
       question:
         "An aqueous transition-metal complex strongly absorbs **red** light around `670 nm`. Using the IB colour wheel, state the **observed** colour of the solution.",
-      answer: { type: "text", accept: ["green"], display: "green" },
+      answer: { type: "text", accept: ["green","green light","green solution"], display: "green" },
       traps: [
         { spec: { type: "text", accept: ["red"] }, feedback: "Red is the ABSORBED wavelength — the eye sees the COMPLEMENTARY colour opposite red on the wheel!" },
       ],
@@ -320,12 +320,12 @@ export const practice: TopicPractice = {
               keywords: ["effective nuclear charge", "constant", "same third", "proton number increases"],
             },
             {
-              point: "`Mg → Al` dip: aluminium removes an electron from a higher-energy `3p` sublevel (rather than `3s`).",
-              keywords: ["higher-energy 3p", "3p sublevel", "higher energy"],
+              point: "`Mg → Al` dip: aluminium loses a `3p` electron, whereas magnesium loses a `3s` electron.",
+              keywords: ["3p sublevel","3p electron","3p orbital"],
             },
             {
-              point: "`Mg → Al` dip: `3p` electron is partially shielded by the filled `3s²` sublevel.",
-              keywords: ["shielded by the filled 3s", "3s2 sublevel", "shielded by 3s"],
+              point: "`Mg → Al` dip: the `3p` sublevel is higher in energy (or: the `3p` electron is partly shielded by `3s²` / further from the nucleus), so less energy is needed to remove the electron.",
+              keywords: ["higher-energy","higher energy","shielded by the filled 3s","shielded by 3s","further from the nucleus"],
             },
             {
               point: "`P → S` dip: sulfur removes a paired electron experiencing spin–pair repulsion in a doubly occupied `3p` orbital.",
@@ -374,11 +374,11 @@ export const practice: TopicPractice = {
             "Moles of `Na₂O`: {{n(Na_2O) = 1.24 / 61.98 = 0.0200}} `mol`.",
             "From `Na₂O + H₂O → 2NaOH`, moles of `OH⁻ = 2 × 0.0200 = 0.0400 mol`.",
             "Concentration: {{[OH^-] = 0.0400 / 0.400 = 0.100}} `mol dm⁻³`.",
-            "`pOH = −log₁₀(0.100) = 1.00` → `pH = 14.00 − 1.00 = 13.0`.",
+            "`[H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.100 = 1.00 × 10⁻¹³ mol dm⁻³`, so `pH = −log₁₀[H⁺] = 13.0`. (HL route: `pOH = 1.00`, so `pH = 14.00 − 1.00 = 13.0`.)",
           ],
           hints: [
             "Calculate `n(Na₂O) = m / M`, then double it for `n(NaOH)`.",
-            "Find `[OH⁻] = n / V`, compute `pOH = −log[OH⁻]`, and convert via `pH = 14 − pOH`.",
+            "Find `[OH⁻] = n / V`, then use `K_w = [H⁺][OH⁻]` to get `[H⁺]` and `pH` (HL: `pH = 14 − pOH`).",
           ],
           commonError: "Forgetting that one formula unit of `Na₂O` yields TWO moles of `OH⁻` in water.",
         },
@@ -486,7 +486,7 @@ export const practice: TopicPractice = {
               keywords: ["h2so4", "h₂so₄", "sulfuric acid"],
             },
             {
-              point: "Balanced equation for `Al₂O₃` with `NaOH`: `Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄` (or ionic `[Al(OH)₄]⁻`).",
+              point: "Balanced equation for `Al₂O₃` with `NaOH`: `Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄` (or ionic `[Al(OH)₄]⁻`; also accept `Al₂O₃ + 2NaOH → 2NaAlO₂ + H₂O`).",
               keywords: ["2naal(oh)4", "2naal(oh)₄", "al(oh)4", "al(oh)₄"],
             },
           ],
@@ -545,7 +545,7 @@ export const practice: TopicPractice = {
           commandTerm: "Explain",
           guideRef: "group-trends-period3-oxides",
           question:
-            "When aqueous chlorine is added to colourless aqueous potassium iodide, the mixture turns brown. Write the balanced net ionic equation and explain the redox roles of both reactants. [3]",
+            "When aqueous chlorine is added to colourless aqueous potassium iodide, the mixture turns brown. Write the balanced net ionic equation, explain the redox roles of both reactants, and explain why chlorine is able to oxidize iodide ions. [3]",
           modelAnswer:
             "The balanced net ionic equation is `Cl₂(aq) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq)`. Chlorine is reduced from oxidation state `0` to `−1` (gaining electrons) and acts as the oxidizing agent, while iodide is oxidized from `−1` to `0` (losing electrons) to form brown iodine (`I₂`) and acts as the reducing agent. Chlorine oxidizes iodide because chlorine has a smaller atomic radius, less shielding, and stronger nuclear attraction for an incoming electron than iodine.",
           markScheme: [
@@ -605,11 +605,11 @@ export const practice: TopicPractice = {
             "Sulfur dioxide dissolves in rainwater to form sulfurous acid: `SO₂(g) + H₂O(l) ⇌ H₂SO₃(aq)` (or oxidizes to `SO₃`, giving `SO₃ + H₂O → H₂SO₄`). Nitrogen dioxide disproportionates in rainwater: `2NO₂(g) + H₂O(l) → HNO₂(aq) + HNO₃(aq)`. Acid rain corrodes calcium carbonate limestone structures via neutralization (`CaCO₃(s) + H₂SO₄(aq) → CaSO₄(s) + H₂O(l) + CO₂(g)`), eroding statues and masonry.",
           markScheme: [
             {
-              point: "Balanced equation for sulfur oxide with water: `SO₂ + H₂O ⇌ H₂SO₃` (or `SO₃ + H₂O → H₂SO₄`).",
+              point: "Balanced equation for sulfur oxide with water: `SO₂ + H₂O ⇌ H₂SO₃` (or `SO₃ + H₂O → H₂SO₄`, or `2SO₂ + O₂ + 2H₂O → 2H₂SO₄`).",
               keywords: ["h2so3", "h₂so₃", "h2so4", "h₂so₄"],
             },
             {
-              point: "Balanced equation for `NO₂` with water: `2NO₂ + H₂O → HNO₂ + HNO₃`.",
+              point: "Balanced equation for `NO₂` with water: `2NO₂ + H₂O → HNO₂ + HNO₃` (or `4NO₂ + O₂ + 2H₂O → 4HNO₃`).",
               keywords: ["hno3", "hno₃", "hno2", "hno₂"],
             },
             {
@@ -655,7 +655,7 @@ export const practice: TopicPractice = {
           question:
             "Discuss why fluorine (`F`) has the highest Pauling electronegativity (`4.0`) of all elements, yet a LESS exothermic first electron affinity (`−328 kJ mol⁻¹`) than chlorine (`−349 kJ mol⁻¹`). [4]",
           modelAnswer:
-            "Electronegativity measures an atom's ability to attract a shared bonding pair of electrons in a covalent bond. Fluorine has the highest effective nuclear charge at the smallest covalent radius (`n = 2`, only `2` core shielding electrons), pulling bonding electrons closest to its nucleus to achieve `χ = 4.0`. First electron affinity measures the enthalpy change when an isolated gaseous atom accepts a free electron (`X(g) + e⁻ → X⁻(g)`). Because fluorine's `2p` valence sublevel is extremely small and already holds seven densely packed electrons, an incoming electron experiences strong inter-electronic repulsion that partially offsets nuclear attraction, making `EA₁(F)` less exothermic than in chlorine's larger `3p` shell.",
+            "Electronegativity measures an atom's ability to attract a shared bonding pair of electrons in a covalent bond. Fluorine combines a high effective nuclear charge with a very small covalent radius (`n = 2`, only `2` core shielding electrons), so it attracts bonding electrons more strongly than any other element (`χ = 4.0`). First electron affinity measures the enthalpy change when an isolated gaseous atom accepts a free electron (`X(g) + e⁻ → X⁻(g)`). Because fluorine's `2p` valence sublevel is extremely small and already holds seven densely packed electrons, an incoming electron experiences strong inter-electronic repulsion that partially offsets nuclear attraction, making `EA₁(F)` less exothermic than in chlorine's larger `3p` shell.",
           markScheme: [
             {
               point: "Defines electronegativity as attraction for a shared pair of electrons in a covalent bond.",
@@ -847,7 +847,7 @@ export const practice: TopicPractice = {
             "`Ti³⁺` (`[Ar] 3d¹`) has an incomplete `3d` sublevel. Approaching `H₂O` ligands repel `d` orbitals unevenly, splitting the five degenerate `3d` orbitals into two energy levels separated by `ΔE`. When white light passes through the solution, the single `3d` electron absorbs a visible green-yellow photon (`ΔE = hc/λ`) and is promoted to a higher-energy `d` orbital (`d–d` transition), so the complementary violet-purple light is transmitted. In contrast, `Sc³⁺` (`[Ar] 3d⁰`) has no `3d` electrons available for `d–d` excitation, so no visible wavelengths are absorbed.",
           markScheme: [
             {
-              point: "`Ti³⁺` has a partially filled (`3d¹`) sublevel and water ligands split the `3d` orbitals into two energy levels (`ΔE`).",
+              point: "Water ligands split the `3d` orbitals of `Ti³⁺` (`3d¹`) into two energy levels (`ΔE`).",
               keywords: ["3d1", "3d¹", "split", "two energy levels", "incomplete"],
             },
             {
@@ -901,7 +901,7 @@ export const practice: TopicPractice = {
           answer: { type: "number", value: 435, tolerance: 3, display: "435 nm" },
           traps: [
             { spec: { type: "number", value: 4.35e-7, tolerance: 0.05e-7 }, feedback: "Convert metres to nanometres (`× 10⁹`): `4.35 × 10⁻⁷ m = 435 nm`." },
-            { spec: { type: "number", value: 0.435, tolerance: 0.01 }, feedback: "Remember to convert `275 kJ mol⁻¹` to `275 000 J mol⁻¹` (`× 1000`)!" },
+            { spec: { type: "number", value: 435000, tolerance: 3000 }, feedback: "Remember to convert `275 kJ mol⁻¹` to `275 000 J mol⁻¹` (`× 1000`)!" },
           ],
           solution: [
             "Convert `ΔE = 275 kJ mol⁻¹ = 2.75 × 10⁵ J mol⁻¹`.",
@@ -1010,7 +1010,7 @@ export const practice: TopicPractice = {
           answer: { type: "number", value: 0.0184, tolerance: 0.0003, display: "0.0184 mol dm⁻³" },
           traps: [
             { spec: { type: "number", value: 0.0340, tolerance: 0.001 }, feedback: "Check your `c₁V₁ = c₂V₂` rearrangement: `c(Cu²⁺) = (0.0250 × 18.40) / 25.0`, not `(0.0250 × 25.0) / 18.40`." },
-            { spec: { type: "number", value: 0.00307, tolerance: 0.0002 }, feedback: "Even though `EDTA⁴⁻` is hexadentate (`CN = 6`), one single `EDTA⁴⁻` molecule binds one `Cu²⁺` ion (`1 : 1` molar ratio, NOT `6 : 1`!)." },
+            { spec: { type: "number", value: 0.00307, tolerance: 0.0002 }, feedback: "Even though `EDTA⁴⁻` is hexadentate (`CN = 6`), one `EDTA⁴⁻` ion binds one `Cu²⁺` ion (`1 : 1` molar ratio, NOT `6 : 1`!)." },
           ],
           solution: [
             "Because `EDTA⁴⁻` is hexadentate, it forms a `1 : 1` octahedral chelate `[Cu(EDTA)]²⁻`.",
@@ -1108,7 +1108,7 @@ export const practice: TopicPractice = {
           guideRef: "d-orbital-splitting-colour-hl",
           question:
             "A complex ion absorbs maximally at `λ = 460 nm` (blue region). Using the IB colour wheel, state the **observed** colour of the solution.",
-          answer: { type: "text", accept: ["orange"], display: "orange" },
+          answer: { type: "text", accept: ["orange","orange light","orange solution"], display: "orange" },
           traps: [
             { spec: { type: "text", accept: ["blue"] }, feedback: "Blue (`424–491 nm`) is ABSORBED; the observed colour is directly opposite blue on the colour wheel." },
           ],
@@ -1217,7 +1217,7 @@ export const practice: TopicPractice = {
         "Calculate the molar `ΔE` in `kJ mol⁻¹` for `465 nm` and `575 nm` separately, then subtract.",
       ],
       commonError:
-        "Subtracting the two wavelengths (`575 − 465 = 110 nm`) and feeding `110 nm` into `N_A h c / λ`, which gives an unphysical `1088 kJ mol⁻¹`!",
+        "Subtracting the two wavelengths (`575 − 465 = 110 nm`) and feeding `110 nm` into `N_A h c / λ`, which gives an unphysical `1089 kJ mol⁻¹`!",
     },
     {
       id: "s3-1-periodicity-ch-q02",
@@ -1424,7 +1424,7 @@ export const practice: TopicPractice = {
       commandTerm: "Evaluate",
       guideRef: "group-trends-period3-oxides",
       question:
-        "A student tests four unlabelled white Period 3 oxides (`Na₂O`, `MgO`, `Al₂O₃`, and `SiO₂`) by shaking each with neutral water and measuring the pH. They obtain `pH 13`, `pH 9.5`, `pH 7`, and `pH 7`, and conclude that the two `pH 7` oxides are 'neutral oxides'. Evaluate the student's conclusion and design two simple chemical tests to distinguish the two `pH 7` solids. [4]",
+        "A student tests four unlabelled white Period 3 oxides (`Na₂O`, `MgO`, `Al₂O₃`, and `SiO₂`) by shaking each with neutral water and measuring the pH. They obtain `pH 13`, `pH 9.5`, `pH 7`, and `pH 7`, and conclude that the two `pH 7` oxides are 'neutral oxides'. Evaluate the student's conclusion and describe two simple chemical tests that show the true acid–base character of the two `pH 7` solids and tell them apart. [4]",
       modelAnswer:
         "The student's conclusion is invalid: `Al₂O₃` and `SiO₂` leave pure water at `pH 7` solely because both are insoluble in water (high lattice energy in `Al₂O₃` and strong giant covalent `Si−O` network in `SiO₂`), NOT because they are chemically neutral. `Al₂O₃` is actually amphoteric whereas `SiO₂` is acidic. Test 1: add dilute `HCl(aq)` to both solids — `Al₂O₃` dissolves to form colourless `AlCl₃(aq)` (`Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O`), while `SiO₂` shows no reaction. Test 2: warm both solids with concentrated `NaOH(aq)` — both react and dissolve (`NaAl(OH)₄` and `Na₂SiO₃`), confirming `SiO₂`'s acidic character and `Al₂O₃`'s amphoteric character.",
       markScheme: [

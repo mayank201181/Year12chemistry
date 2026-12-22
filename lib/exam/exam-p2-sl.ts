@@ -7,7 +7,7 @@
 import type { ExamPaper } from "../types.ts";
 
 const SVG_HABER_PROFILE =
-  '<svg viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Enthalpy level diagram for the exothermic Haber process showing uncatalysed activation energy hump, lower iron-catalysed activation energy hump, and enthalpy change of minus 92 kilojoules per mole">' +
+  '<svg viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Energy profile for the exothermic Haber process showing uncatalysed activation energy hump, lower iron-catalysed activation energy hump, and enthalpy change of minus 92 kilojoules per mole">' +
   '<rect x="0" y="0" width="500" height="260" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>' +
   '<g stroke="#0f172a" stroke-width="1.8">' +
   '<line x1="60" y1="220" x2="470" y2="220"/><line x1="60" y1="220" x2="60" y2="24"/>' +
@@ -15,7 +15,7 @@ const SVG_HABER_PROFILE =
   '<polygon points="474,220 465,215 465,225" fill="#0f172a"/>' +
   '<polygon points="60,18 55,27 65,27" fill="#0f172a"/>' +
   '<text x="265" y="246" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle">Reaction coordinate</text>' +
-  '<text x="24" y="124" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle" transform="rotate(-90 24 124)">Enthalpy H</text>' +
+  '<text x="24" y="124" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="middle" transform="rotate(-90 24 124)">Potential energy</text>' +
   '<line x1="78" y1="125" x2="178" y2="125" stroke="#0f172a" stroke-width="2.4"/>' +
   '<line x1="342" y1="188" x2="452" y2="188" stroke="#0f172a" stroke-width="2.4"/>' +
   '<line x1="178" y1="125" x2="405" y2="125" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4"/>' +
@@ -30,9 +30,9 @@ const SVG_HABER_PROFILE =
   '<g font-family="system-ui, sans-serif" font-size="11.5">' +
   '<text x="128" y="115" font-weight="600" fill="#0f172a" text-anchor="middle">N₂(g) + 3H₂(g)</text>' +
   '<text x="398" y="206" font-weight="600" fill="#0f172a" text-anchor="middle">2NH₃(g)</text>' +
-  '<text x="190" y="66" font-weight="600" fill="#2563eb" text-anchor="end">E_a (uncatalysed)</text>' +
-  '<text x="286" y="102" font-weight="600" fill="#059669">E_a (Fe catalyst)</text>' +
-  '<text x="403" y="160" font-weight="600" fill="#dc2626">ΔH = −92 kJ mol⁻¹</text>' +
+  '<text x="190" y="66" font-weight="600" fill="#2563eb" text-anchor="end">E<tspan dy="3" font-size="8.5">a</tspan><tspan dy="-3"> (uncatalysed)</tspan></text>' +
+  '<line x1="234" y1="40" x2="260" y2="40" stroke="#2563eb" stroke-width="1.2"/><line x1="260" y1="82" x2="282" y2="82" stroke="#059669" stroke-width="1.2"/><line x1="283" y1="103" x2="325" y2="103" stroke="#059669" stroke-width="1" stroke-dasharray="2,3"/><text x="329" y="107" font-weight="600" fill="#059669">E<tspan dy="3" font-size="8.5">a</tspan><tspan dy="-3"> (Fe catalyst)</tspan></text>' +
+  '<text x="403" y="152" font-weight="600" fill="#dc2626">ΔH =</text><text x="403" y="167" font-weight="600" fill="#dc2626">−92 kJ mol⁻¹</text>' +
   "</g>" +
   "</svg>";
 
@@ -80,7 +80,7 @@ export const paper: ExamPaper = {
       strategy: "Sum (relative isotopic mass × percentage abundance) / 100 across all three isotopes",
       question:
         "A mass spectrum of natural silicon shows three isotopes: `²⁸Si` (relative isotopic mass `28.00`, abundance `92.23%`), `²⁹Si` (`29.00`, `4.68%`), and `³⁰Si` (`30.00`, `3.09%`). Calculate the relative atomic mass `A_r` of silicon to 2 decimal places.",
-      answer: { type: "number", value: 28.11, tolerance: 0.01, display: "28.11" },
+      answer: { type: "number", value: 28.11, tolerance: 0.005, display: "28.11" },
       traps: [
         {
           spec: { type: "number", value: 29, tolerance: 0.05 },
@@ -110,11 +110,11 @@ export const paper: ExamPaper = {
       strategy: "Solve n = pV / (RT) using kPa and dm³, then compute M = m / n",
       question:
         "A rigid `0.450 dm³` cylinder contains `0.900 g` of an inert monatomic ideal gas at `298 K` and `125 kPa` (`R = 8.31 J K⁻¹ mol⁻¹`). Determine the molar mass `M` of the gas (in `g mol⁻¹`, to 3 significant figures).",
-      answer: { type: "number", value: 39.6, tolerance: 0.3, display: "39.6 g mol⁻¹" },
+      answer: { type: "number", value: 39.6, tolerance: 0.1, display: "39.6 g mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 0.0396, tolerance: 0.001 },
-          feedback: "Check your pressure and volume units: kPa × dm³ equals J directly, so do not divide again by 1000.",
+          feedback: "Your amount of gas came out 1000 times too big. kPa × dm³ already equals joules, so if you change kPa to Pa you must also change dm³ to m³.",
         },
       ],
       hints: [
@@ -137,7 +137,7 @@ export const paper: ExamPaper = {
       level: "SL",
       difficulty: "core",
       commandTerm: "Explain",
-      strategy: "Connect discrete lines to quantized transitions to n = 2, convergence to closer levels, and contrast continuous spectra",
+      strategy: "Explain each line as a fall to n = 2, convergence as the levels getting closer, and separate lines as evidence for Bohr's fixed energy levels",
       marks: 4,
       question:
         "When an electric discharge passes through low-pressure hydrogen gas, the emitted visible light produces a line emission spectrum (the Balmer series) rather than a continuous spectrum. Explain how these discrete lines are produced, why they converge at higher frequency, and how this provides evidence for the Bohr model of the atom.",
@@ -147,22 +147,22 @@ export const paper: ExamPaper = {
         "Why do the gaps between adjacent lines become smaller and smaller at the high-frequency (violet/UV) end?",
       ],
       modelAnswer:
-        "Electrons excited to higher main energy levels fall back to the `n = 2` energy level, emitting visible photons whose energy equals the difference between the two levels. Because atomic energy levels are quantized (only discrete energy values are permitted), only specific photon frequencies are emitted, producing sharp coloured lines on a dark background rather than an unbroken band of all wavelengths. The spacing between consecutive energy levels decreases as the principal quantum number `n` increases, so transitions from higher levels have progressively closer energy gaps and the spectral lines converge toward the high-frequency limit.",
+        "Electrons excited to higher main energy levels fall back to the `n = 2` energy level, emitting photons of visible light. The energy of each photon (`E = hf`) equals the difference between the two levels, so each transition gives one sharp line of one frequency. Because only certain lines are seen, the electron can only have certain energies: its energy levels are quantized. This is evidence for the Bohr model, in which electrons occupy fixed energy levels; if any energy were allowed, the spectrum would be an unbroken band of all wavelengths. The spacing between consecutive energy levels decreases as the principal quantum number `n` increases, so transitions from higher levels have progressively closer energies and the spectral lines converge toward the high-frequency limit.",
       markScheme: [
         {
-          point: "Excited electrons fall from higher levels down to n = 2, emitting photons of energy equal to the level gap.",
+          point: "Excited electrons fall from higher energy levels to n = 2, emitting photons (visible light).",
           keywords: ["n = 2", "n=2", "fall back", "drop"],
         },
         {
-          point: "Links sharp discrete lines to quantized energy levels in the hydrogen atom.",
-          keywords: ["quantized", "quantised", "discrete energy"],
+          point: "The energy (or frequency) of each photon equals the difference between the two levels, so each transition gives one line.",
+          keywords: ["difference between the two","energy gap","e = hf","one frequency"],
         },
         {
-          point: "Contrasts discrete coloured lines on a dark background with a continuous spectrum containing all wavelengths.",
-          keywords: ["unbroken", "all wavelengths", "dark background"],
+          point: "Evidence for the Bohr model: only certain lines appear, so electrons can only have certain (discrete, quantized) energies; if any energy were allowed the spectrum would be continuous.",
+          keywords: ["quantized","quantised","discrete energ","certain energies","fixed energy levels"],
         },
         {
-          point: "Explains convergence because the energy spacing between adjacent shells decreases as n increases.",
+          point: "Convergence: the energy levels get closer together as n increases, so the lines get closer together.",
           keywords: ["spacing", "closer", "decreases as"],
         },
       ],
@@ -207,7 +207,7 @@ export const paper: ExamPaper = {
         "Explain why graphite layers slide easily (lubricant) while diamond is rigid/hard, and why BOTH require extreme temperatures to melt/sublime.",
       ],
       modelAnswer:
-        "In diamond, each carbon atom forms four strong covalent bonds in a rigid 3D tetrahedral network (`109.5°`), leaving no mobile electrons so diamond is an electrical insulator and extremely hard. In graphite, each carbon atom forms only three covalent bonds (`120°`) in flat hexagonal sheets; the fourth valence electron from each atom is delocalized across the layers and free to move along the sheets, allowing graphite to conduct electricity. Adjacent sheets in graphite are held together only by weak London dispersion forces, enabling layers to slide past one another easily (making graphite soft and lubricating). Both allotropes have very high sublimation points because breaking either lattice requires overcoming vast numbers of strong intramolecular covalent `C−C` bonds.",
+        "In diamond, each carbon atom forms four strong covalent bonds in a rigid 3D tetrahedral network (`109.5°`), leaving no mobile electrons so diamond is an electrical insulator and extremely hard. In graphite, each carbon atom forms only three covalent bonds (`120°`) in flat hexagonal sheets; the fourth valence electron from each atom is delocalized across the layers and free to move along the sheets, allowing graphite to conduct electricity. Adjacent sheets in graphite are held together only by weak London dispersion forces, enabling layers to slide past one another easily (making graphite soft and lubricating). Both allotropes have very high sublimation points because breaking either lattice requires overcoming vast numbers of strong covalent `C−C` bonds.",
       markScheme: [
         {
           point: "Diamond: each C forms 4 covalent bonds in a 3D tetrahedral network (109.5°).",
@@ -277,14 +277,14 @@ export const paper: ExamPaper = {
         "State clearly which charged particles carry current in molten/aqueous ionic compounds (never say 'free electrons'!).",
       ],
       modelAnswer:
-        "Both compounds consist of 3D lattices held together by electrostatic attraction between oppositely charged ions. `MgO` contains doubly charged ions (`Mg²⁺` and `O²⁻`) whereas `NaCl` has singly charged ions (`Na⁺` and `Cl⁻`), and both `Mg²⁺` and `O²⁻` have smaller ionic radii than `Na⁺` and `Cl⁻`. The greater charge density and shorter interionic distance create much stronger electrostatic attraction (higher lattice enthalpy) in `MgO`, demanding far more thermal energy to melt. In solid `NaCl`, ions are fixed rigidly in the lattice and cannot move, whereas melting or dissolving in water frees the `Na⁺` and `Cl⁻` ions to migrate and carry electric charge.",
+        "Both compounds consist of 3D lattices held together by electrostatic attraction between oppositely charged ions. `MgO` contains doubly charged ions (`Mg²⁺` and `O²⁻`) whereas `NaCl` has singly charged ions (`Na⁺` and `Cl⁻`), and `Mg²⁺` is smaller than `Na⁺` while `O²⁻` is smaller than `Cl⁻`. The greater charge density and shorter interionic distance create much stronger electrostatic attraction (higher lattice enthalpy) in `MgO`, demanding far more thermal energy to melt. In solid `NaCl`, ions are fixed rigidly in the lattice and cannot move, whereas melting or dissolving in water frees the `Na⁺` and `Cl⁻` ions to migrate and carry electric charge.",
       markScheme: [
         {
-          point: "Identifies electrostatic attraction between oppositely charged ions in a 3D lattice.",
+          point: "States that melting means overcoming the electrostatic attraction between the oppositely charged ions. (The word 'lattice' is not required.)",
           keywords: ["electrostatic attraction", "oppositely charged"],
         },
         {
-          point: "Notes MgO has higher ionic charges (2+ and 2− vs 1+ and 1−) and smaller ionic radii.",
+          point: "Gives a valid reason why the attraction is stronger in MgO: its ions have higher charges (2+ and 2−, against 1+ and 1−). Smaller ionic radii are a further correct reason but are not required.",
           keywords: ["doubly charged", "smaller ionic radii", "charge density", "2+"],
         },
         {
@@ -311,7 +311,7 @@ export const paper: ExamPaper = {
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Links both ionic charge and ionic radius to electrostatic attraction/lattice enthalpy and accurately contrasts fixed vs mobile ions for conductivity.",
+          descriptor: "Links the higher ionic charges in MgO (and its smaller ions) to stronger electrostatic attraction or lattice enthalpy, and accurately contrasts fixed vs mobile ions for conductivity.",
           indicators: ["Explicitly avoids saying 'free electrons' and identifies mobile Na⁺/Cl⁻ ions."],
         },
       ],
@@ -330,14 +330,14 @@ export const paper: ExamPaper = {
       strategy: "Use effective nuclear charge (protons vs constant shielding) for radius/IE, then give balanced oxide water equations",
       marks: 4,
       question:
-        "Across Period 3 from sodium (`Na`) to argon (`Ar`), atomic radius decreases while first ionization energy generally increases. (a) Explain both trends in terms of nuclear charge and electron shielding. (b) Contrast the acid–base character of `MgO` and `P₄O₁₀` by writing balanced equations for the reaction of each oxide with water.",
+        "Across Period 3 from sodium (`Na`) to chlorine (`Cl`), atomic radius decreases while first ionization energy generally increases. (a) Explain both trends in terms of nuclear charge and electron shielding. (b) Contrast the acid–base character of `MgO` and `P₄O₁₀` by writing balanced equations for the reaction of each oxide with water.",
       hints: [
         "As you cross Period 3, protons are added to the nucleus while valence electrons enter the **same** outer shell (`n = 3`).",
         "Does inner-shell shielding change significantly across a period? What happens to effective nuclear charge?",
         "Write balanced equations: `MgO + H₂O → ...` (weakly alkaline) and `P₄O₁₀ + 6H₂O → ...` (acidic).",
       ],
       modelAnswer:
-        "(a) Moving from `Na` to `Ar`, nuclear charge increases as protons are added while additional electrons enter the same principal energy level (`n = 3`), so inner-shell shielding remains nearly constant. The resulting higher effective nuclear charge pulls the valence shell closer to the nucleus (shrinking atomic radius) and holds outer electrons more tightly, requiring greater energy to remove one electron (higher first ionization energy). (b) `MgO` is a basic ionic oxide that reacts sparingly with water to form an alkaline solution: `MgO(s) + H₂O(l) → Mg(OH)₂(aq)`. By contrast, `P₄O₁₀` is an acidic covalent oxide that reacts with water to produce phosphoric(V) acid: `P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)`.",
+        "(a) Moving from `Na` to `Cl`, nuclear charge increases as protons are added while additional electrons enter the same principal energy level (`n = 3`), so inner-shell shielding remains nearly constant. The resulting higher effective nuclear charge pulls the valence shell closer to the nucleus (shrinking atomic radius) and holds outer electrons more tightly, requiring greater energy to remove one electron (higher first ionization energy). (b) `MgO` is a basic ionic oxide that reacts sparingly with water to form an alkaline solution: `MgO(s) + H₂O(l) → Mg(OH)₂(aq)`. By contrast, `P₄O₁₀` is an acidic covalent oxide that reacts with water to produce phosphoric(V) acid: `P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)`.",
       markScheme: [
         {
           point: "Notes increasing nuclear charge (more protons) with electrons added to the same outer shell (n = 3), keeping shielding roughly constant.",
@@ -384,7 +384,7 @@ export const paper: ExamPaper = {
       kind: "short",
       topicId: "s3-2-organic-classification",
       guideRef: "ihd-ms-ir-spectroscopy",
-      level: "SL",
+      level: "HL",
       difficulty: "warmup",
       commandTerm: "Calculate",
       strategy: "Apply IHD = (2C + 2 + N − H − X) / 2, remembering that oxygen does not affect IHD",
@@ -434,7 +434,7 @@ export const paper: ExamPaper = {
           keywords: ["ihd = 1", "ihd=1", "one π bond", "double bond"],
         },
         {
-          point: "Assigns 1715 cm⁻¹ to C=O and broad 2500–3000 cm⁻¹ to a carboxylic acid O−H bond, ruling out methyl ethanoate (no O−H).",
+          point: "Links the very broad 2500–3000 cm⁻¹ band to a carboxylic acid O−H bond, which rules out methyl ethanoate (no O−H). (Naming the 1715 cm⁻¹ band as C=O is not needed for this mark.)",
           keywords: ["carboxylic acid", "o−h", "o-h", "lacking any"],
         },
         {
@@ -480,7 +480,7 @@ export const paper: ExamPaper = {
       strategy: "Use ΔH = Σ(bonds broken) − Σ(bonds formed) carefully counting every bond in C₂H₂ and C₂H₆",
       question:
         "Ethyne undergoes complete hydrogenation to ethane: `H−C≡C−H(g) + 2H−H(g) → C₂H₆(g)`. Given average bond enthalpies (`kJ mol⁻¹`): `C≡C = 839`, `C−C = 346`, `C−H = 414`, and `H−H = 436`, calculate the enthalpy change `ΔH` for this reaction (in `kJ mol⁻¹`, including sign).",
-      answer: { type: "number", value: -291, tolerance: 2, display: "-291 kJ mol⁻¹" },
+      answer: { type: "number", value: -291, tolerance: 0.5, display: "-291 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 291, tolerance: 2 },
@@ -513,25 +513,19 @@ export const paper: ExamPaper = {
       level: "SL",
       difficulty: "core",
       commandTerm: "Calculate",
-      strategy: "Write formation equation 3C(s) + 4H₂(g) → C₃H₈(g) and apply ΣΔH_c⊖(reactants) − ΣΔH_c⊖(products)",
+      strategy: "Multiply and reverse the given equations so that they add up to 3C(s) + 4H₂(g) → C₃H₈(g)",
       question:
-        "Standard enthalpies of combustion are `ΔH_c⊖[C(s)] = −394 kJ mol⁻¹`, `ΔH_c⊖[H₂(g)] = −286 kJ mol⁻¹`, and `ΔH_c⊖[C₃H₈(g)] = −2219 kJ mol⁻¹`. Using Hess's Law, calculate the standard enthalpy of formation `ΔH_f⊖[C₃H₈(g)]` for `3C(s) + 4H₂(g) → C₃H₈(g)` (in `kJ mol⁻¹`, including sign).",
-      answer: { type: "number", value: -107, tolerance: 2, display: "-107 kJ mol⁻¹" },
+        "Three enthalpy changes are given:\n1. `C(s) + O₂(g) → CO₂(g)`, `ΔH = −394 kJ mol⁻¹`\n2. `H₂(g) + ½O₂(g) → H₂O(l)`, `ΔH = −286 kJ mol⁻¹`\n3. `C₃H₈(g) + 5O₂(g) → 3CO₂(g) + 4H₂O(l)`, `ΔH = −2219 kJ mol⁻¹`\n\nUse Hess's law to calculate the enthalpy change for `3C(s) + 4H₂(g) → C₃H₈(g)` (in `kJ mol⁻¹`, including sign).",
+      answer: { type: "number", value: -107, tolerance: 0.5, display: "-107 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 107, tolerance: 2 },
-          feedback: "With combustion data, ΔH_rxn = ΣΔH_c⊖(reactants) − ΣΔH_c⊖(products), so reverse the sign to −107 kJ mol⁻¹.",
+          feedback: "Check which equation you reversed: propane is the product here, so equation 3 is reversed (+2219), while equations 1 and 2 keep their negative signs (−2326 in total).",
         },
       ],
-      hints: [
-        "Multiply `ΔH_c⊖(C)` by `3` and `ΔH_c⊖(H₂)` by `4` to match `3C(s) + 4H₂(g)`.",
-        "Subtract `ΔH_c⊖(C₃H₈)` (taking careful account of subtracting a negative number).",
-      ],
-      solution: [
-        "Combustion of reactants: `3(−394) + 4(−286) = −1182 − 1144 = −2326 kJ mol⁻¹`.",
-        "By Hess's Law: `ΔH_f⊖[C₃H₈(g)] = −2326 − (−2219) = −2326 + 2219 = −107 kJ mol⁻¹`.",
-      ],
-      commonError: "Using `products − reactants` (the formation-enthalpy rule) on combustion enthalpies, flipping the sign to `+107 kJ mol⁻¹`.",
+      hints: ["Multiply equation 1 by `3` and equation 2 by `4` so that they use `3C(s)` and `4H₂(g)`.","`C₃H₈(g)` must end up as the product, so reverse equation 3. Reversing an equation changes the sign of its `ΔH`."],
+      solution: ["Multiply equation 1 by 3 and equation 2 by 4: `3(−394) + 4(−286) = −1182 − 1144 = −2326 kJ mol⁻¹`.","Reverse equation 3 so that propane is formed; its sign changes to `+2219 kJ mol⁻¹`.","Add them: `ΔH = −2326 + 2219 = −107 kJ mol⁻¹`. (At HL the booklet equation `ΔH⊖ = ΣΔH_c⊖(reactants) − ΣΔH_c⊖(products)` gives the same answer.)"],
+      commonError: "Reversing the wrong equation, which flips the sign to `+107 kJ mol⁻¹`, or forgetting to multiply equations 1 and 2 by `3` and `4`.",
     },
 
     // ===================== Q11: R2.1 Limiting Reactant & % Yield (SL) ========
@@ -546,7 +540,7 @@ export const paper: ExamPaper = {
       strategy: "Identify HCl as limiting reactant, compute theoretical STP volume of CO₂, then % yield",
       question:
         "Calcium carbonate (`10.0 g`, `M = 100.09 g mol⁻¹`) is added to `150.0 cm³` of `1.00 mol dm⁻³ HCl(aq)`: `CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)`. In an experiment, `1.45 dm³` of `CO₂(g)` is collected at STP (`V_m = 22.7 dm³ mol⁻¹`). Calculate the percentage yield of `CO₂` (in `%`, to 3 significant figures).",
-      answer: { type: "number", value: 85.2, tolerance: 0.4, display: "85.2%" },
+      answer: { type: "number", value: 85.2, tolerance: 0.15, display: "85.2%" },
       traps: [
         {
           spec: { type: "number", value: 63.9, tolerance: 0.5 },
@@ -584,7 +578,7 @@ export const paper: ExamPaper = {
       diagram: SVG_HABER_PROFILE,
       marks: 5,
       question:
-        "Ammonia is manufactured industrially via the Haber process: `N₂(g) + 3H₂(g) ⇌ 2NH₃(g)`, `ΔH = −92 kJ mol⁻¹`, operated at `450 °C`, `20 MPa`, and over a finely divided iron catalyst (enthalpy profile shown above). Discuss the industrial choice of temperature, pressure, and catalyst in terms of both equilibrium yield and reaction rate.",
+        "Ammonia is manufactured industrially via the Haber process: `N₂(g) + 3H₂(g) ⇌ 2NH₃(g)`, `ΔH = −92 kJ mol⁻¹`, operated at `450 °C`, `20 MPa`, and over a finely divided iron catalyst (energy profile shown below). Discuss the industrial choice of temperature, pressure, and catalyst in terms of both equilibrium yield and reaction rate.",
       hints: [
         "Explain why low temperature favours equilibrium yield (exothermic forward reaction) yet makes the rate unacceptably slow (fewer particles with `E ≥ E_a`).",
         "Explain how high pressure shifts equilibrium toward fewer gas moles (`4 → 2`) and increases collision frequency, while noting practical cost/safety constraints.",
@@ -602,12 +596,12 @@ export const paper: ExamPaper = {
           keywords: ["compromise", "e ≥ e_a", "uneconomically slow", "viable rate"],
         },
         {
-          point: "High pressure shifts equilibrium right because 4 mol gas → 2 mol gas (fewer gas moles) AND increases collision frequency.",
-          keywords: ["4 mol", "fewer gas", "collision frequency"],
+          point: "High pressure raises the yield: 4 mol of gas form 2 mol of gas, so the equilibrium shifts right.",
+          keywords: ["4 mol","fewer gas"],
         },
         {
-          point: "Practical pressure limit (20 MPa) due to high capital/equipment/energy costs or safety hazards of extreme pressures.",
-          keywords: ["thick-walled", "safety", "cost", "expensive"],
+          point: "High pressure also raises the rate: the gas is more concentrated, so particles collide more often. (A practical limit, such as the cost or danger of even higher pressures, is also credited here.)",
+          keywords: ["collision frequency","more frequent","collide more","thick-walled","safety","cost","expensive"],
         },
         {
           point: "Iron catalyst offers an alternative pathway with lower E_a, increasing forward and reverse rates equally without changing K_c or equilibrium yield.",
@@ -629,13 +623,13 @@ export const paper: ExamPaper = {
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Correctly explains the temperature compromise, pressure shift (4 → 2 gas moles), and catalytic pathway, omitting only one economic/rate nuance.",
+          descriptor: "Correctly explains the temperature compromise, the pressure shift (4 → 2 gas moles) and the catalytic pathway, omitting only one effect, such as pressure on rate.",
           indicators: ["Explains Le Chatelier and catalyst accurately but omits pressure equipment/safety cost."],
         },
         {
           band: "5",
           marks: [5, 5],
-          descriptor: "Balanced, examiner-grade discussion integrating exothermic Le Chatelier shift vs E ≥ E_a kinetics, 4 → 2 mole pressure shift + cost/safety constraint, and equal catalytic rate enhancement leaving K_c unchanged.",
+          descriptor: "Balanced discussion integrating the exothermic Le Chatelier shift vs E ≥ E_a kinetics, the effect of high pressure on both yield (4 → 2 mol of gas) and rate, and equal catalytic enhancement of both rates leaving K_c unchanged.",
           indicators: ["Explicitly notes forward and reverse rates increase equally so equilibrium yield is unchanged."],
         },
       ],
@@ -654,7 +648,7 @@ export const paper: ExamPaper = {
       strategy: "Apply c₁V₁ = c₂V₂ for strong monoprotic HNO₃, then compute pH = −log₁₀[H⁺]",
       question:
         "A `25.0 cm³` aliquot of `0.160 mol dm⁻³` nitric acid, `HNO₃(aq)` (a strong monoprotic acid), is transferred into a volumetric flask and diluted with distilled water to a total volume of `250.0 cm³`. Calculate the pH of the diluted solution at `298 K` (to 2 decimal places).",
-      answer: { type: "number", value: 1.8, tolerance: 0.02, display: "1.80" },
+      answer: { type: "number", value: 1.8, tolerance: 0.005, display: "1.80" },
       traps: [
         {
           spec: { type: "number", value: 0.8, tolerance: 0.02 },
@@ -686,7 +680,7 @@ export const paper: ExamPaper = {
       diagram: SVG_VOLTAIC_CELL_MGCU,
       marks: 4,
       question:
-        "Magnesium is more reactive (a stronger reducing agent) than copper. Refer to the `Mg / Cu` voltaic cell above to: (a) write the half-equations at the anode and cathode (identifying each electrode's polarity), (b) state the direction of electron flow through the external wire, and (c) explain the purpose of the `KNO₃(aq)` salt bridge, specifying which way `K⁺` and `NO₃⁻` ions migrate.",
+        "Magnesium is more reactive (a stronger reducing agent) than copper. Refer to the `Mg / Cu` voltaic cell below to: (a) write the half-equations at the anode and cathode (identifying each electrode's polarity), (b) state the direction of electron flow through the external wire, and (c) explain the purpose of the `KNO₃(aq)` salt bridge, specifying which way `K⁺` and `NO₃⁻` ions migrate.",
       hints: [
         "More reactive `Mg` loses electrons (oxidation) at the negative anode, while `Cu²⁺` gains electrons (reduction) at the positive cathode.",
         "Electrons always travel through the external metallic wire from anode to cathode (never through the solution!).",

@@ -10,7 +10,7 @@ export const extras: TopicExtras = {
     "[SL] **Hydrogen's paradox:** Liquid/gaseous `H₂` delivers ~142 kJ g⁻¹ (~3× jet fuel's specific energy), making it a dream for rockets — yet at room pressure it packs tiny volumetric energy density, forcing fuel-cell vehicles to store H₂ at 700 atmospheres (70 MPa)!",
     "[SL] **Why burning natural gas emits less CO₂ per kJ than coal:** Methane (`CH₄`) has a 4 : 1 H : C ratio, so a large fraction of its combustion heat comes from forming `H₂O` rather than `CO₂`.",
     "[SL] **Weak acid neutralisation dip:** Neutralising ethanoic acid (`CH₃COOH`) with `NaOH` releases ~−55.2 kJ mol⁻¹ instead of −57.3 kJ mol⁻¹ because ~+2.1 kJ mol⁻¹ is absorbed to dissociate the unionised `O−H` bond.",
-    "[SL] **Benzene's hidden 152 kJ mol⁻¹ shield:** Experimental hydrogenation of benzene (`−208 kJ mol⁻¹`) is 152 kJ mol⁻¹ less exothermic than three isolated `C=C` bonds (`−360 kJ mol⁻¹`), directly measuring π-electron delocalisation stability!",
+    "[HL] **Benzene's hidden 152 kJ mol⁻¹ shield:** Experimental hydrogenation of benzene (`−208 kJ mol⁻¹`) is 152 kJ mol⁻¹ less exothermic than three isolated `C=C` bonds (`−360 kJ mol⁻¹`), directly measuring π-electron delocalisation stability!",
     "[HL] **IB lattice enthalpy sign:** The IB Data Booklet defines `ΔH_lat⊖` as **endothermic dissociation** (`MX(s) → M⁺(g) + X⁻(g)`, always `+`), whereas many university books define lattice *formation* (`−`). Always check the arrow!",
     "[HL] **Why O²⁻ cannot survive alone in empty space:** Adding a second electron to `O⁻(g)` costs `+753 kJ mol⁻¹` (`EA₂ > 0`) due to electrostatic repulsion — oxide ions only exist stably inside solids like `MgO` because the massive `+3791 kJ mol⁻¹` lattice enthalpy pays the bill!",
     "[HL] **Covalent character detector:** When a salt's Born–Haber experimental `ΔH_lat⊖` far exceeds the pure point-charge electrostatic model (like `AgI`, +889 vs +808 kJ mol⁻¹), it exposes cation polarisation of a large, soft anion cloud.",
@@ -30,9 +30,9 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "Pour 100 cm³ of water (or vinegar) into the nested cup and record temperature every 30 s for 3 minutes to establish a flat baseline.",
-        "At exactly t = 3.0 min, stir in the solid quickly and continue recording temperature every 30 s until t = 10.0 min.",
+        "At exactly t = 3.0 min, stir in the solid quickly and continue recording temperature every 30 s until t = 10.0 min. (Vinegar and baking soda foam up: use a tall cup on a tray and rest the lid on loosely.)",
         "Plot T against t, draw a straight best-fit line through the steady post-reaction drift (minutes 5–10), and extend it backwards to t = 3.0 min.",
-        "Compare the raw peak |ΔT| with your back-extrapolated |ΔT| to see how much heat escaped during mixing.",
+        "Compare the largest |ΔT| you read with your back-extrapolated |ΔT| to see how much heat leaked through the cup during mixing. Both of these mixtures get colder, so here the heat leaks in from the room.",
       ],
       maths: "{{q = m c ΔT}}, with c = 4.18 J g⁻¹ K⁻¹ and {{ΔH = -q / (1000 * n)}} (in kJ mol⁻¹)",
     },
@@ -82,7 +82,7 @@ export const extras: TopicExtras = {
         `<text x="89" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">ΣP − ΣR</text>` +
         `<text x="89" y="142" text-anchor="middle" font-size="9.5" fill="#334155">Elements in std.</text>` +
         `<text x="89" y="156" text-anchor="middle" font-size="9.5" fill="#334155">state = 0 kJ mol⁻¹</text>` +
-        `<text x="89" y="188" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">SL &amp; HL</text>` +
+        `<text x="89" y="188" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">HL ONLY</text>` +
         `<rect x="176" y="16" width="150" height="188" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>` +
         `<text x="251" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#991b1b">Combustion (ΔH_c⊖)</text>` +
         `<text x="251" y="56" text-anchor="middle" font-size="10.5" fill="#b91c1c">Arrows DOWN ↓</text>` +
@@ -90,7 +90,7 @@ export const extras: TopicExtras = {
         `<text x="251" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">ΣR − ΣP</text>` +
         `<text x="251" y="142" text-anchor="middle" font-size="9.5" fill="#334155">O₂(g), CO₂, H₂O</text>` +
         `<text x="251" y="156" text-anchor="middle" font-size="9.5" fill="#334155">do not burn (= 0)</text>` +
-        `<text x="251" y="188" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991b1b">SL &amp; HL</text>` +
+        `<text x="251" y="188" text-anchor="middle" font-size="9.5" font-weight="700" fill="#991b1b">HL ONLY</text>` +
         `<rect x="338" y="16" width="150" height="188" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="1.4"/>` +
         `<text x="413" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#854d0e">Bond Enthalpies</text>` +
         `<text x="413" y="56" text-anchor="middle" font-size="10.5" fill="#a16207">Arrows UP to Atoms</text>` +
@@ -146,7 +146,7 @@ export const extras: TopicExtras = {
     title: "From St Petersburg Calorimeters to Yale's Quiet Revolution: Hess, Born–Haber & Gibbs",
     story:
       "In 1840, Swiss-born Russian chemist **Germain Henri Hess** measured heat released when sulfuric acid reacted with water in one step versus several smaller steps — and discovered the total heat was identical regardless of the route. Remarkable because he published his law *before* physicists had even established conservation of energy!\n\n" +
-      "Three decades later, in a quiet Connecticut study at Yale, mathematical physicist **Josiah Willard Gibbs** published *On the Equilibrium of Heterogeneous Substances* (1876–1878) in an obscure local journal so dense few chemists could read it at first. Yet buried inside was the single equation `ΔG = ΔH − TΔS` that solved chemistry's deepest riddle: why endothermic changes like melting ice and dissolving salts still happen spontaneously. James Clerk Maxwell was so awestruck he built a 3D plaster model of Gibbs's thermodynamic surface by hand and mailed it across the Atlantic!\n\n" +
+      "Three decades later, in a quiet Connecticut study at Yale, mathematical physicist **Josiah Willard Gibbs** published *On the Equilibrium of Heterogeneous Substances* (1876–1878) in an obscure local journal so dense few chemists could read it at first. Yet buried inside was the single equation `ΔG = ΔH − TΔS` that solved chemistry's deepest riddle: why endothermic changes like melting ice and dissolving salts still happen spontaneously. James Clerk Maxwell had been so struck by Gibbs's earlier papers of 1873 that he built a 3D plaster model of Gibbs's thermodynamic surface by hand and mailed it across the Atlantic!\n\n" +
       "Finally, in 1919, physicist **Max Born** and chemist **Fritz Haber** turned Hess's Law into a precision scalpel for ionic crystals — linking X-ray crystal radii, atomic spectra, and calorimetry to calculate lattice enthalpies no laboratory could directly measure, and revealing when supposedly 'ionic' salts secretly harbour covalent bonds.",
   },
 };

@@ -25,6 +25,20 @@ const ALKANES: readonly AlkaneEntry[] = [
   { name: "octane", nC: 8, formula: "C₈H₁₈", radical: "•C₈H₁₇", haloPrefix: "C₈H₁₇", dimerName: "hexadecane" },
 ];
 
+/** Ways to type the same IUPAC name: spaces for hyphens, "2, 3-", "methyl butane", and "1-propanol" for "propan-1-ol". */
+function nameForms(name: string): string[] {
+  const forms = [
+    name,
+    name.replace(/-/g, " "),
+    name.replace(/,/g, ", "),
+    name.replace(/(bromo|chloro|iodo|methyl)(?=[a-z])/g, "$1 "),
+    name.replace(/(bromo|chloro|iodo|methyl)(?=[a-z])/g, "$1-"),
+  ];
+  const alcohol = name.match(/^([a-z]+an)-(\d)-ol$/);
+  if (alcohol) forms.push(`${alcohol[2]}-${alcohol[1]}ol`);
+  return Array.from(new Set(forms));
+}
+
 const POLY_SUBS = [
   { sub: "CH₃Cl", rad: "•CH₂Cl", prod: "CH₂Cl₂", hal: "Cl" },
   { sub: "CH₂Cl₂", rad: "•CHCl₂", prod: "CHCl₃", hal: "Cl" },
@@ -489,7 +503,7 @@ const nucleophileElectrophileRxn: Drill = {
       if (askBr) {
         return {
           prompt: `Give the IUPAC name of the single product formed when **${sub.name}** undergoes electrophilic addition with **Br₂** in the dark.`,
-          answer: { type: "text", accept: [sub.addBr2, sub.addBr2.replace(/-/g, " ")], display: sub.addBr2 },
+          answer: { type: "text", exact: true, accept: nameForms(sub.addBr2), display: sub.addBr2 },
           hint: "Attach one bromine atom to each carbon of the C=C double bond.",
           solution: [
             `Breaking the π bond of ${sub.name} and adding one Br to each double-bond carbon gives **${sub.addBr2}**.`,
@@ -498,7 +512,7 @@ const nucleophileElectrophileRxn: Drill = {
       }
       return {
         prompt: `Give the IUPAC name of the single saturated product formed when **${sub.name}** undergoes catalytic hydrogenation with **H₂ over Ni at 150 °C**.`,
-        answer: { type: "text", accept: [sub.hyd], display: sub.hyd },
+        answer: { type: "text", exact: true, accept: [sub.hyd], display: sub.hyd },
         hint: "Hydrogenation saturates the C=C double bond into a single C−C bond with the same carbon skeleton.",
         solution: [
           `Adding H₂ across the C=C bond of ${sub.name} yields **${sub.hyd}** (100% atom economy).`,
@@ -525,16 +539,16 @@ const nucleophileElectrophileRxn: Drill = {
 interface HaloSubstrate {
   name: string;
   formula: string;
-  degree: "1°" | "3°";
+  degree: "methyl" | "1°" | "3°";
   mech: "SN2" | "SN1";
   stereo: string;
   solvent: string;
 }
 
 const SN_SUBSTRATES: readonly HaloSubstrate[] = [
-  { name: "bromomethane", formula: "CH₃Br", degree: "1°", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
-  { name: "chloromethane", formula: "CH₃Cl", degree: "1°", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
-  { name: "iodomethane", formula: "CH₃I", degree: "1°", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
+  { name: "bromomethane", formula: "CH₃Br", degree: "methyl", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
+  { name: "chloromethane", formula: "CH₃Cl", degree: "methyl", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
+  { name: "iodomethane", formula: "CH₃I", degree: "methyl", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
   { name: "bromoethane", formula: "CH₃CH₂Br", degree: "1°", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
   { name: "chloroethane", formula: "CH₃CH₂Cl", degree: "1°", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
   { name: "iodoethane", formula: "CH₃CH₂I", degree: "1°", mech: "SN2", stereo: "inversion", solvent: "polar aprotic" },
@@ -688,7 +702,7 @@ const sn1Sn2Predictor: Drill = {
     const orderList = rng.shuffle([cName, bName, iName]);
     return {
       prompt: `Three ${chain.sub} halogenoalkanes — **${orderList[0]}**, **${orderList[1]}**, and **${orderList[2]}** — are warmed separately with ethanol and aqueous AgNO₃. Give the IUPAC name of the compound that forms a silver halide precipitate **fastest**.`,
-      answer: { type: "text", accept: [iName, iName.replace(/-/g, " ")], display: iName },
+      answer: { type: "text", exact: true, accept: nameForms(iName), display: iName },
       traps: [
         {
           spec: { type: "text", accept: [cName] },
@@ -761,7 +775,7 @@ function buildSynthBank(): SynthStep[] {
     out.push({
       start: c.acid,
       target: c.alc1,
-      reagentAccept: ["LiAlH4", "LiAlH₄", "lithium aluminium hydride", "lithium aluminum hydride"],
+      reagentAccept: ["LiAlH4", "LiAlH₄", "LiAlH4 in dry ether", "LiAlH₄ in dry ether", "lithium aluminium hydride", "lithium aluminum hydride"],
       display: "LiAlH₄",
       trapAccept: ["NaBH4", "NaBH₄"],
       trapMsg: "NaBH₄ is too mild to reduce carboxylic acids! You MUST use LiAlH₄ in dry ether (followed by H⁺(aq)).",
@@ -770,21 +784,21 @@ function buildSynthBank(): SynthStep[] {
     out.push({
       start: c.ald,
       target: c.alc1,
-      reagentAccept: ["NaBH4", "NaBH₄", "LiAlH4", "LiAlH₄", "sodium borohydride"],
+      reagentAccept: ["NaBH4", "NaBH₄", "LiAlH4", "LiAlH₄", "NaBH4(aq)", "sodium borohydride", "sodium tetrahydridoborate", "LiAlH4 in dry ether", "lithium aluminium hydride", "lithium aluminum hydride"],
       display: "NaBH₄",
       note: "Aldehydes are reduced smoothly to primary alcohols by NaBH₄ in aqueous ethanol (or LiAlH₄ in dry ether).",
     });
     out.push({
       start: c.bromo1,
       target: c.alc1,
-      reagentAccept: ["NaOH", "NaOH(aq)", "KOH", "KOH(aq)", "OH-", "OH⁻"],
+      reagentAccept: ["NaOH", "NaOH(aq)", "KOH", "KOH(aq)", "OH-", "OH⁻", "aqueous NaOH", "aqueous KOH", "dilute NaOH", "dilute KOH", "warm NaOH(aq)", "warm aqueous NaOH", "sodium hydroxide", "potassium hydroxide", "aqueous sodium hydroxide", "aqueous potassium hydroxide"],
       display: "NaOH(aq)",
       note: "Warm aqueous NaOH or KOH under reflux converts a primary halogenoalkane into a primary alcohol via SN2.",
     });
     out.push({
       start: c.alc1,
       target: c.alkene,
-      reagentAccept: ["H2SO4", "H₂SO₄", "conc H2SO4", "conc. H2SO4", "conc. H₂SO₄", "H3PO4", "H₃PO₄"],
+      reagentAccept: ["H2SO4", "H₂SO₄", "conc H2SO4", "conc. H2SO4", "conc. H₂SO₄", "concentrated H2SO4", "concentrated H₂SO₄", "sulfuric acid", "concentrated sulfuric acid", "conc. sulfuric acid", "H3PO4", "H₃PO₄", "conc. H3PO4", "conc. H₃PO₄", "concentrated H3PO4", "concentrated H₃PO₄", "phosphoric acid", "concentrated phosphoric acid", "Al2O3", "Al₂O₃", "aluminium oxide"],
       display: "conc. H₂SO₄",
       note: "Heating a primary alcohol with concentrated H₂SO₄ (~170 °C) dehydrates it to an alkene.",
     });
@@ -810,7 +824,7 @@ function buildSynthBank(): SynthStep[] {
       out.push({
         start: c.ket,
         target: c.alc2,
-        reagentAccept: ["NaBH4", "NaBH₄", "LiAlH4", "LiAlH₄", "sodium borohydride"],
+        reagentAccept: ["NaBH4", "NaBH₄", "LiAlH4", "LiAlH₄", "NaBH4(aq)", "sodium borohydride", "sodium tetrahydridoborate", "LiAlH4 in dry ether", "lithium aluminium hydride", "lithium aluminum hydride"],
         display: "NaBH₄",
         note: "Ketones are reduced smoothly to secondary alcohols by NaBH₄ in aqueous ethanol.",
       });
@@ -836,7 +850,7 @@ const markovnikovSynthesisRouter: Drill = {
       const min = a.minor(hx.word);
       return {
         prompt: `Apply Markovnikov's rule to give the IUPAC name of the **major** organic product when **${a.alkene}** (${a.formula}) reacts with **${hx.formula}**.`,
-        answer: { type: "text", accept: [maj, maj.replace(/-/g, " ")], display: maj },
+        answer: { type: "text", exact: true, accept: nameForms(maj), display: maj },
         traps: [
           {
             spec: { type: "text", accept: [min, min.replace(/-/g, " ")] },
@@ -856,7 +870,7 @@ const markovnikovSynthesisRouter: Drill = {
       const isApparatus = s.display === "distillation" || s.display === "reflux";
       const prompt = isApparatus
         ? `To oxidize **${s.start}** into **${s.target}** using acidified K₂Cr₂O₇/H⁺, state the essential heating technique required (**distillation** or **reflux**).`
-        : `Give the formula of the key reagent required to convert **${s.start}** directly into **${s.target}** in a single IB syllabus step.`;
+        : `Give the formula of the key reagent required to convert **${s.start}** directly into **${s.target}** in a single step.`;
       return {
         prompt,
         answer: { type: "text", accept: s.reagentAccept, display: s.display },
@@ -889,7 +903,7 @@ const markovnikovSynthesisRouter: Drill = {
         const y3 = rng.pick([50, 60, 70, 75, 80, 90]);
         const overall = roundTo((y1 / 100) * (y2 / 100) * (y3 / 100) * 100, 1);
         return {
-          prompt: `A 3-step retrosynthesis follows the pathway:\n**${route}**\nThe percentage yields of the three consecutive steps are **${y1}%**, **${y2}%**, and **${y3}%**. Calculate the **overall percentage yield** to **1 decimal place** (number only).`,
+          prompt: `A 3-step synthesis follows the pathway:\n**${route}**\nThe percentage yields of the three consecutive steps are **${y1}%**, **${y2}%**, and **${y3}%**. Calculate the **overall percentage yield** to **1 decimal place** (number only).`,
           answer: { type: "number", value: overall, tolerance: 0.15, display: `${overall}%` },
           traps: [
             {
@@ -941,7 +955,8 @@ const markovnikovSynthesisRouter: Drill = {
       prompt: `Working backwards by retrosynthesis from the ester **${e.ester}**, give the IUPAC name of the **${askAcid ? "carboxylic acid" : "primary alcohol"}** precursor required for acid-catalysed esterification.`,
       answer: {
         type: "text",
-        accept: [askAcid ? e.acid : e.alc],
+        exact: true,
+        accept: askAcid ? [e.acid] : nameForms(e.alc),
         display: askAcid ? e.acid : e.alc,
       },
       hint: "In an ester name ('alkyl alkanoate'), the '-yl' prefix comes from the alcohol and the '-oate' suffix comes from the carboxylic acid.",

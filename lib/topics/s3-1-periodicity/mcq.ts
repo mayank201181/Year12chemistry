@@ -103,7 +103,7 @@ export const mcqPapers: Paper[] = [
     <text x="80" y="168">Na⁺</text><text x="134" y="168">Mg²⁺</text><text x="188" y="168">Al³⁺</text>
     <text x="256" y="168">P³⁻</text><text x="310" y="168">S²⁻</text><text x="364" y="168">Cl⁻</text>
   </g>
-  <text x="222" y="96" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b91c1c">Sharp jump!</text>
+  <text x="186" y="84" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b91c1c">Sharp jump!</text>
 </svg>`,
         question:
           "The graph shows ionic radii across Period 3. Why is there a sharp increase in ionic radius from `Al³⁺` (`54 pm`) to `P³⁻` (`212 pm`)?",
@@ -184,7 +184,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "`Rb` sits directly below `K` in Group 1, so it has one extra occupied electron shell, a larger atomic radius, stronger shielding, and lower `IE₁`. Consequently, `Rb` loses its outer `5s¹` electron more easily and reacts more vigorously with water (while its melting point and electronegativity are lower).",
+          "`Rb` sits directly below `K` in Group 1, so it has one extra occupied electron shell, a larger atomic radius, stronger shielding, and lower `IE₁`. Consequently, `Rb` loses its outer `5s¹` electron more easily and reacts more vigorously with water (while its melting point is lower and its electronegativity is no higher: both are about `0.8`).",
         hints: [
           "Locate `K` (Period 4) and `Rb` (Period 5) in Group 1.",
           "How do radius, shielding, `IE₁`, and reactivity with water change going down Group 1?",
@@ -233,7 +233,7 @@ export const mcqPapers: Paper[] = [
           "`Al₂O₃` sits at the metal/non-metal boundary of Period 3 and is amphoteric: it reacts with `HCl` to form `AlCl₃ + H₂O` and with `NaOH + H₂O` to form `NaAl(OH)₄`. `MgO` is basic, while `SiO₂` and `P₄O₁₀` are acidic.",
         hints: [
           "Trace Period 3 oxides from left to right: basic → amphoteric → acidic.",
-          "Remember that `SiO₂` is acidic (reacts only with hot conc. base), not amphoteric.",
+          "Remember that `SiO₂` is acidic (reacts with hot conc. base but not with `HCl`), not amphoteric.",
         ],
       },
       {
@@ -405,7 +405,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "periodic-trends-nuclear-charge",
         question:
-          "Why is argon (`Ar`) omitted from standard Period 3 tables of covalent atomic radius and Pauling electronegativity?",
+          "Why is argon (`Ar`) given no Pauling electronegativity in data tables, and why can no covalent radius be measured for it?",
         options: [
           "Argon has a full valence shell and does not normally form covalent bonds in which shared electron pairs or bond lengths can be measured.",
           "Argon has zero effective nuclear charge because its core electrons completely cancel the positive charge of its eighteen protons.",
@@ -414,7 +414,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Covalent radius is measured as half the internuclear distance in a covalent bond, and Pauling electronegativity measures attraction for a **shared pair of electrons in a covalent bond**. Because argon (`[Ne] 3s² 3p⁶`) has a stable full valence shell and does not normally form covalent bonds, neither value is defined. A common misconception is assuming argon has zero nuclear attraction—in fact, argon has the highest `IE₁` (`1521 kJ mol⁻¹`) in Period 3.",
+          "Covalent radius is measured as half the internuclear distance in a covalent bond, and Pauling electronegativity measures attraction for a **shared pair of electrons in a covalent bond**. Because argon (`[Ne] 3s² 3p⁶`) has a stable full valence shell and does not normally form covalent bonds, neither can be measured (a radius printed for argon in a data table is an estimate). A common misconception is assuming argon has zero nuclear attraction—in fact, argon has the highest `IE₁` (`1521 kJ mol⁻¹`) in Period 3.",
         hints: [
           "Think about how covalent radius and electronegativity are physically defined: both require a covalent bond!",
           "Does argon (`3s² 3p⁶`) normally share electrons to form covalent bonds?",
@@ -874,7 +874,7 @@ export const mcqPapers: Paper[] = [
   <text x="312" y="162" text-anchor="middle" font-size="9" fill="#475569">Larger splitting</text>
 </svg>`,
         question:
-          "Compare `[Cr(H₂O)₆]³⁺` (Complex X) with `[Cr(CN)₆]³⁻` (Complex Y) shown above. Which statement about their visible-light absorption is correct?",
+          "Compare `[Cr(H₂O)₆]³⁺` (Complex X) with `[Cr(CN)₆]³⁻` (Complex Y) shown in the diagram. Which statement about their visible-light absorption is correct?",
         options: [
           "Complex Y absorbs light of higher frequency and shorter wavelength than Complex X because `CN⁻` is a stronger-field ligand than `H₂O`.",
           "Complex Y absorbs light of lower frequency and longer wavelength than Complex X because `CN⁻` carries a negative charge.",
@@ -1972,7 +1972,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "group-trends-period3-oxides",
         question:
-          "A student states that the hydrolysis `P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)` is a redox reaction because a neutral oxide reacts with water to produce a strong acid. Which evaluation is correct?",
+          "A student states that the hydrolysis `P₄O₁₀(s) + 6H₂O(l) → 4H₃PO₄(aq)` is a redox reaction because a molecular oxide reacts with water to produce an acid. Which evaluation is correct?",
         options: [
           "The student is correct: phosphorus is oxidized from `+2.5` in `P₄O₁₀` to `+5` in `H₃PO₄` while hydrogen is reduced.",
           "The student is incorrect: phosphorus remains `+5`, oxygen remains `−2`, and hydrogen remains `+1`, so no electron transfer occurs.",
@@ -2075,7 +2075,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "periodic-trends-nuclear-charge",
         question:
-          "Why do all Group 1 alkali metals (`Li`, `Na`, `K`, `Rb`, `Cs`) show closely similar chemical reactivity with water and halogens?",
+          "Why do all Group 1 alkali metals (`Li`, `Na`, `K`, `Rb`, `Cs`) undergo closely similar reactions with water and halogens?",
         options: [
           "They share the same number of occupied principal energy levels and identical covalent atomic radii.",
           "They possess the same nuclear charge and experience identical inner-shell shielding of their core electrons.",
@@ -2084,7 +2084,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Vertical groups collect elements with the **same valence electron configuration** (`ns¹` for Group 1), so every alkali metal reacts by losing its single outer `s` electron to form `M⁺` cations and analogous products (`MOH`, `MCl`). Confusing similar chemical reactivity with *identical* physical values (`IE₁`, atomic radius, and melting point all change markedly down the group) is a common misconception.",
+          "Vertical groups collect elements with the **same valence electron configuration** (`ns¹` for Group 1), so every alkali metal reacts by losing its single outer `s` electron to form `M⁺` cations and analogous products (`MOH`, `MCl`). Similar reactions do not mean *identical* values: `IE₁`, atomic radius, melting point and the vigour of the reaction all change markedly down the group.",
         hints: [
           "Recall what atomic property is shared by every element in a vertical group of the periodic table.",
           "Eliminate any option claiming atomic radius, nuclear charge, or `IE₁` stays constant down Group 1.",
@@ -2291,10 +2291,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "From `2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)`: the `Na : H₂` ratio is `2 : 1`, so `n(H₂) = 0.050 / 2 = 0.025 mol`. Meanwhile `Na : OH⁻` is `1 : 1`, giving `n(OH⁻) = 0.050 mol` and `[OH⁻] = 0.050 / 0.500 = 0.100 mol dm⁻³` → `pOH = −log₁₀(0.100) = 1.0` → `pH = 14.0 − 1.0 = 13.0`. Common traps are reporting `pOH = 1.0` as `pH` or forgetting to halve `n(Na)` for diatomic `H₂`.",
+          "From `2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)`: the `Na : H₂` ratio is `2 : 1`, so `n(H₂) = 0.050 / 2 = 0.025 mol`. Meanwhile `Na : OH⁻` is `1 : 1`, giving `n(OH⁻) = 0.050 mol` and `[OH⁻] = 0.050 / 0.500 = 0.100 mol dm⁻³` → `[H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.100 = 1.00 × 10⁻¹³ mol dm⁻³` → `pH = 13.0` (HL route: `pOH = 1.0`, so `pH = 14.0 − 1.0`). Common traps are reporting `1.0` as the `pH` or forgetting to halve `n(Na)` for diatomic `H₂`.",
         hints: [
           "Write the balanced equation `2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)` and check both molar ratios.",
-          "Compute `[OH⁻] = n(NaOH) / 0.500`, then find `pOH` and subtract from `14.0` to get `pH`.",
+          "Compute `[OH⁻] = n(NaOH) / 0.500`, then use `K_w = [H⁺][OH⁻]` to find `[H⁺]` and `pH` (HL: `pH = 14.0 − pOH`).",
         ],
       },
       {
@@ -2651,7 +2651,7 @@ export const mcqPapers: Paper[] = [
           "Both paramagnetism and ferromagnetism require unpaired `d` electrons, but in **ferromagnetic** solids (`Fe`, `Co`, `Ni`), unpaired electron spins align cooperatively across macroscopic **magnetic domains**, allowing the solid to retain **permanent magnetism** once the external field is removed. Paramagnetic species lose alignment immediately when the external field is switched off. Describing weak repulsion confuses ferromagnetism with **diamagnetism**.",
         hints: [
           "Think about what happens to a magnetized iron nail versus an aqueous `Mn²⁺` sample when you remove the magnet.",
-          "Recall the key solid-state structure ('magnetic domains') unique to `Fe`, `Co`, and `Ni`.",
+          "Recall the key solid-state structure ('magnetic domains') found in `Fe`, `Co`, and `Ni`.",
         ],
       },
       {

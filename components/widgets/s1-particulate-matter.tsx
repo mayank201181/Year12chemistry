@@ -3,9 +3,10 @@
 import { useMemo, useState } from "react";
 import { M, Readout, Segmented, Slider, Stepper, WidgetFrame, type WidgetDef } from "./kit";
 
-const H_PLANCK = 6.63e-34;
-const C_LIGHT = 3.0e8;
-const N_A = 6.02e23;
+// Four-figure constants: the rounded booklet values put the lines up to 1 nm out (657 nm instead of 656 nm).
+const H_PLANCK = 6.626e-34;
+const C_LIGHT = 2.998e8;
+const N_A = 6.022e23;
 const R_GAS = 8.31;
 // IB Data Booklet first ionization energy of H = 1312 kJ mol^-1 (matches R_H * h * c * N_A / 1000)
 const IE1_H_KJMOL = 1312.0;
@@ -20,12 +21,12 @@ const SERIES_META: Record<
   { nLower: number; name: string; region: string; accent: string; limitNm: number }
 > = {
   lyman: { nLower: 1, name: "Lyman (to n = 1)", region: "Ultraviolet (UV)", accent: "#7c3aed", limitNm: 91.2 },
-  balmer: { nLower: 2, name: "Balmer (to n = 2)", region: "Visible light", accent: "#2563eb", limitNm: 364.6 },
-  paschen: { nLower: 3, name: "Paschen (to n = 3)", region: "Infrared (IR)", accent: "#b45309", limitNm: 820.4 },
+  balmer: { nLower: 2, name: "Balmer (to n = 2)", region: "Visible light", accent: "#2563eb", limitNm: 364.7 },
+  paschen: { nLower: 3, name: "Paschen (to n = 3)", region: "Infrared (IR)", accent: "#b45309", limitNm: 820.6 },
 };
 
 function wavelengthColor(nm: number): { hex: string; label: string } {
-  if (nm < 380) return { hex: "#7c3aed", label: "Ultraviolet (UV)" };
+  if (nm < 400) return { hex: "#7c3aed", label: "Ultraviolet (UV)" };
   if (nm < 425) return { hex: "#6d28d9", label: "Visible — Violet" };
   if (nm < 460) return { hex: "#2563eb", label: "Visible — Blue" };
   if (nm < 510) return { hex: "#0891b2", label: "Visible — Cyan" };
@@ -97,7 +98,14 @@ function HydrogenSpectrumExplorer() {
     });
   }, [meta.nLower, nUpperVal]);
 
+  // Levels drawn on the ladder: n = 1–6, n = ∞, and the chosen upper level when it is above 6
+  const ladder: Array<number | "inf"> = ["inf", 6, 5, 4, 3, 2, 1];
+  if (typeof nUpperVal === "number" && nUpperVal > 6) ladder.splice(1, 0, nUpperVal);
+  const upperIsCrowded = typeof nUpperVal === "number" && nUpperVal >= 4;
+
   const isIonizationLimit = series === "lyman" && isConvergence;
+  // Small gaps (Paschen lines) need a smaller arrowhead, or it covers levels above the starting one
+  const arrowTip = Math.min(6, (energyY(meta.nLower) - energyY(nUpperVal)) / 3.5);
   const freqDisplay =
     current.freqHz >= 1e15
       ? `${(current.freqHz / 1e15).toFixed(2)} × 10¹⁵ Hz`
@@ -125,10 +133,10 @@ function HydrogenSpectrumExplorer() {
             <strong>
               n = {nUpperVal === "inf" ? "∞" : nUpperVal} → n = {meta.nLower}
             </strong>{" "}
-            emits a <strong>{col.label}</strong> photon of wavelength{" "}
-            <strong>{current.wavelengthNm.toFixed(1)} nm</strong>. Notice on the frequency strip how transitions from
-            higher shells pile up tightly near the convergence limit ({meta.limitNm} nm) because energy-level spacing
-            shrinks as <M>{"1/n^2"}</M>.
+            emits a photon of wavelength <strong>{current.wavelengthNm.toFixed(1)} nm</strong>:{" "}
+            <strong>{col.label}</strong>. Notice on the frequency strip how transitions from
+            higher shells pile up tightly near the convergence limit ({meta.limitNm} nm) because the energy
+            levels (<M>{"E ∝ -1/n^2"}</M>) get closer together as <M>{"n"}</M> increases.
           </span>
         )
       }
@@ -165,7 +173,7 @@ function HydrogenSpectrumExplorer() {
             aria-label={`Hydrogen energy level diagram and emission line spectrum highlighting n=${nUpperVal} to n=${meta.nLower}`}
           >
             <defs>
-              <marker id="h-trans-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <marker id="h-trans-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth={arrowTip} markerHeight={arrowTip} orient="auto">
                 <path d="M 0 1 L 10 5 L 0 9 z" fill={col.hex} />
               </marker>
             </defs>
@@ -175,10 +183,18 @@ function HydrogenSpectrumExplorer() {
               Quantized Energy Levels (E ∝ −1/n²)
             </text>
 
-            {(["inf", 6, 5, 4, 3, 2, 1] as const).map((lv) => {
+            {!upperIsCrowded ? (
+              <text x="50" y="49" fontSize="9.5" fontWeight="500" textAnchor="end" fill="#334155">
+                n=4–6
+              </text>
+            ) : null}
+            {ladder.map((lv) => {
               const y = energyY(lv);
               const isLower = lv === meta.nLower;
-              const isUpper = lv === nUpperVal || (typeof nUpperVal === "number" && nUpperVal > 6 && lv === 6);
+              const isUpper = lv === nUpperVal;
+              // n = 4 and above lie within 11 px of n = ∞, so only the chosen one is named, in a slot of its own
+              const crowded = lv !== "inf" && lv >= 4;
+              const labelY = lv === "inf" ? 33 : crowded ? 49 : lv === 3 ? 63 : y + 3.5;
               return (
                 <g key={String(lv)}>
                   <line
@@ -190,16 +206,18 @@ function HydrogenSpectrumExplorer() {
                     strokeWidth={isLower || isUpper ? 2.2 : 1.2}
                     strokeDasharray={lv === "inf" ? "5 3" : undefined}
                   />
-                  <text
-                    x="50"
-                    y={y + 3.5}
-                    fontSize="9.5"
-                    fontWeight={isLower || isUpper ? "700" : "500"}
-                    textAnchor="end"
-                    fill={isLower ? meta.accent : "#334155"}
-                  >
-                    {lv === "inf" ? "n=∞" : `n=${lv}`}
-                  </text>
+                  {!crowded || isUpper ? (
+                    <text
+                      x="50"
+                      y={labelY}
+                      fontSize="9.5"
+                      fontWeight={isLower || isUpper ? "700" : "500"}
+                      textAnchor="end"
+                      fill={isLower ? meta.accent : isUpper ? col.hex : "#334155"}
+                    >
+                      {lv === "inf" ? "n=∞" : `n=${lv}`}
+                    </text>
+                  ) : null}
                   {lv === 1 || lv === 2 || lv === 3 || lv === "inf" ? (
                     <text x="241" y={y + 3.5} fontSize="8.5" fill="#64748b">
                       {lv === "inf" ? "0" : `−${Math.round(IE1_H_KJMOL / (lv * lv))}`}
@@ -220,7 +238,7 @@ function HydrogenSpectrumExplorer() {
                     x1={ax}
                     y1={yStart}
                     x2={ax}
-                    y2={Math.max(yStart + 4, yEnd - 4)}
+                    y2={Math.max(yStart + 4, yEnd - arrowTip * 0.65)}
                     stroke={col.hex}
                     strokeWidth="3"
                     strokeDasharray={isConvergence ? "5 3" : undefined}
@@ -283,11 +301,11 @@ function HydrogenSpectrumExplorer() {
                 </g>
               );
             })}
-            <text x="316" y="188" fontSize="9" fill="#475569">
-              Lower f (longer λ)
+            <text x="304" y="188" fontSize="9" fill="#475569">
+              ← longer λ
             </text>
-            <text x="492" y="188" fontSize="9" fontWeight="700" textAnchor="end" fill="#475569">
-              Convergence limit ({meta.limitNm} nm)
+            <text x="505" y="188" fontSize="9" fontWeight="700" textAnchor="end" fill="#475569">
+              Convergence limit: {meta.limitNm} nm
             </text>
 
             {/* Selected line callout card */}
@@ -330,8 +348,9 @@ interface GasSpec {
   id: GasKey;
   label: string;
   formula: string;
-  a: number; // kPa dm^6 mol^-2
-  b: number; // dm^3 mol^-1
+  tc: number; // critical temperature, K
+  pc: number; // critical pressure, kPa
+  omega: number; // acentric factor
   color: string;
   imfNote: string;
 }
@@ -341,8 +360,9 @@ const GASES: Record<GasKey, GasSpec> = {
     id: "ideal",
     label: "Ideal",
     formula: "Ideal gas",
-    a: 0,
-    b: 0,
+    tc: 0,
+    pc: 0,
+    omega: 0,
     color: "#475569",
     imfNote: "Zero intermolecular forces and zero particle volume (pV/nRT = 1.00 always).",
   },
@@ -350,48 +370,68 @@ const GASES: Record<GasKey, GasSpec> = {
     id: "he",
     label: "He",
     formula: "He",
-    a: 3.46,
-    b: 0.0238,
+    tc: 5.2,
+    pc: 227.6,
+    omega: 0,
     color: "#15803d",
-    imfNote: "Tiny monatomic noble gas with negligible London dispersion forces; finite atomic volume dominates almost immediately (Z > 1).",
+    imfNote: "Tiny monatomic noble gas with negligible London dispersion forces; finite atomic volume dominates almost immediately (pV/nRT > 1).",
   },
   n2: {
     id: "n2",
     label: "N₂",
     formula: "N₂",
-    a: 137,
-    b: 0.0387,
+    tc: 126.2,
+    pc: 3396,
+    omega: 0.037,
     color: "#2563eb",
-    imfNote: "Non-polar diatomic molecule with weak London forces; slight dip near moderate pressure before finite volume pushes Z > 1.",
+    imfNote: "Non-polar diatomic molecule with weak London forces; at these temperatures the attractions are too weak to cause a dip, so finite volume keeps pV/nRT above 1.",
   },
   co2: {
     id: "co2",
     label: "CO₂",
     formula: "CO₂",
-    a: 366,
-    b: 0.0429,
+    tc: 304.1,
+    pc: 7377,
+    omega: 0.224,
     color: "#d97706",
-    imfNote: "Larger electron cloud produces stronger London dispersion attractions, creating a deep Z < 1 dip before high-pressure volume takes over.",
+    imfNote: "Larger electron cloud produces stronger London dispersion attractions, creating a clear dip below 1 before high-pressure volume takes over.",
   },
   nh3: {
     id: "nh3",
     label: "NH₃",
     formula: "NH₃",
-    a: 423,
-    b: 0.0371,
+    tc: 405.4,
+    pc: 11333,
+    omega: 0.256,
     color: "#dc2626",
-    imfNote: "Polar molecule with strong hydrogen bonding! Exhibits the deepest Z < 1 negative deviation at low temperature and moderate pressure.",
+    imfNote: "Polar molecule with strong hydrogen bonding! Shows the deepest dip below 1, most of all at low temperature and moderate pressure.",
   },
 };
 
 function calcCompressibilityZ(gas: GasSpec, pKpa: number, tempK: number): number {
   if (gas.id === "ideal") return 1;
+  // Peng–Robinson equation of state, within about 0.1 of measured values over the slider range. The lowest
+  // temperature (420 K) is above all four critical temperatures (NH₃: 405 K), so no sample turns into a liquid.
   const rt = R_GAS * tempK;
-  const bp = (gas.b * pKpa) / rt;
-  return 1 + bp - (gas.a * pKpa) / (rt * rt * (1 + 2.6 * bp + 1.8 * bp * bp));
+  const kappa = 0.37464 + 1.54226 * gas.omega - 0.26992 * gas.omega ** 2;
+  const alpha = (1 + kappa * (1 - Math.sqrt(tempK / gas.tc))) ** 2;
+  const a = (0.45724 * (R_GAS * gas.tc) ** 2 * alpha) / gas.pc; // kPa dm^6 mol^-2
+  const b = (0.0778 * R_GAS * gas.tc) / gas.pc; // dm^3 mol^-1
+  const A = (a * pKpa) / rt ** 2;
+  const B = (b * pKpa) / rt;
+  // Newton's method on Z³ − (1 − B)Z² + (A − 2B − 3B²)Z − (AB − B² − B³) = 0
+  let z = 1 + B;
+  for (let i = 0; i < 60; i++) {
+    const f = z ** 3 - (1 - B) * z ** 2 + (A - 2 * B - 3 * B * B) * z - (A * B - B * B - B ** 3);
+    const slope = 3 * z ** 2 - 2 * (1 - B) * z + (A - 2 * B - 3 * B * B);
+    const step = f / slope;
+    z -= step;
+    if (Math.abs(step) < 1e-9) break;
+  }
+  return z;
 }
 
-// Plot geometry for Widget 2: p in [0, 60 MPa], Z in [0.4, 1.7]
+// Plot geometry for Widget 2: p in [0, 60 MPa], pV/nRT in [0.2, 1.5]
 const GAS_W = 520;
 const GAS_H = 250;
 const GAS_PAD_L = 48;
@@ -399,8 +439,8 @@ const GAS_PAD_R = 24;
 const GAS_PAD_T = 24;
 const GAS_PAD_B = 38;
 const GAS_P_MAX = 60;
-const GAS_Z_MIN = 0.4;
-const GAS_Z_MAX = 1.7;
+const GAS_Z_MIN = 0.2;
+const GAS_Z_MAX = 1.5;
 
 function gasPx(mpa: number): number {
   return GAS_PAD_L + (mpa / GAS_P_MAX) * (GAS_W - GAS_PAD_L - GAS_PAD_R);
@@ -413,7 +453,7 @@ function gasPy(z: number): number {
 
 function IdealRealGasLab() {
   const [gasKey, setGasKey] = useState<GasKey>("co2");
-  const [tempK, setTempK] = useState<number>(320);
+  const [tempK, setTempK] = useState<number>(420);
   const [pressMpa, setPressMpa] = useState<number>(15); // 0.1 to 60 MPa (1 MPa = 1000 kPa)
 
   const gas = GASES[gasKey];
@@ -424,7 +464,7 @@ function IdealRealGasLab() {
 
   const curves = useMemo(() => {
     const keys: GasKey[] = ["he", "n2", "co2", "nh3"];
-    return keys.map((k) => {
+    const all = keys.map((k) => {
       const g = GASES[k];
       const pts: string[] = [];
       for (let i = 0; i <= 60; i++) {
@@ -433,12 +473,22 @@ function IdealRealGasLab() {
         pts.push(`${i === 0 ? "M" : "L"} ${gasPx(mpa).toFixed(1)} ${gasPy(z).toFixed(1)}`);
       }
       const endZ = calcCompressibilityZ(g, GAS_P_MAX * 1000, tempK);
-      return { key: k, gas: g, d: pts.join(" "), endY: gasPy(endZ) };
+      // A name that would sit on the ideal line is lifted just above it
+      const y = gasPy(endZ) - 4;
+      const onIdealLine = y > gasPy(1) - 4 && y < gasPy(1) + 10;
+      return { key: k, gas: g, d: pts.join(" "), labelY: onIdealLine ? gasPy(1) - 5 : y };
     });
+    // Keep the gas names at least 11 px apart so they never print over each other
+    const order = [...all].sort((p, q) => p.labelY - q.labelY);
+    for (let i = 1; i < order.length; i++) order[i].labelY = Math.max(order[i].labelY, order[i - 1].labelY + 11);
+    return all;
   }, [tempK]);
 
-  const regime =
-    Math.abs(zNow - 1) < 0.03
+  // Close to 1 at high pressure is a coincidence of two large opposite effects, not ideal behaviour
+  const effectsCancel = gasKey !== "ideal" && pressMpa >= 20 && Math.abs(zNow - 1) < 0.03;
+  const regime = effectsCancel
+    ? { label: "Effects cancel", tone: "ink" as const }
+    : Math.abs(zNow - 1) < 0.03
       ? { label: "Near-ideal", tone: "good" as const }
       : zNow < 1
         ? { label: "IMFs dominate", tone: "bad" as const }
@@ -448,9 +498,9 @@ function IdealRealGasLab() {
     <WidgetFrame
       title="Ideal vs Real Gas (pV / nRT) Explorer"
       tryThis={[
-        "Select **NH₃** at **320 K** and slide pressure across 5 → 25 → 60 MPa: watch hydrogen bonding pull {{(pV)/(nRT)}} well below 1 before finite particle volume pushes it back above 1.",
-        "Raise temperature from **320 K** to **650 K**: watch ALL real-gas curves flatten toward the ideal dashed line {{(pV)/(nRT) = 1}}!",
-        "Compare **He** vs **CO₂** at 15 MPa and 320 K — why does He never dip below 1.00?",
+        "Select **NH₃** at **420 K** and slide pressure across 5 → 20 → 60 MPa: watch hydrogen bonding pull {{(pV)/(nRT)}} far below 1, then watch it climb again as particle volume starts to matter.",
+        "Raise temperature from **420 K** to **700 K**: watch ALL real-gas curves flatten toward the ideal dashed line {{(pV)/(nRT) = 1}}!",
+        "Compare **He** vs **CO₂** at 15 MPa and 420 K — why does He never dip below 1.00?",
       ]}
       caption={
         <span>
@@ -463,8 +513,10 @@ function IdealRealGasLab() {
                 ? "intermolecular attractions pull molecules inward, reducing wall pressure"
                 : zNow > 1.03
                   ? "finite particle volume reduces free space, making the gas less compressible"
-                  : "closely approximating ideal gas behaviour"}
-              ).
+                  : effectsCancel
+                    ? "attractions and particle volume are both large here and happen to cancel, so the gas is not behaving ideally"
+                    : "closely approximating ideal gas behaviour"}
+              ). Values come from a model equation and can be about 0.1 away from measured ones.
             </span>
           ) : null}
         </span>
@@ -488,7 +540,7 @@ function IdealRealGasLab() {
           <Slider
             label="Temperature T"
             value={tempK}
-            min={280}
+            min={420}
             max={700}
             step={10}
             onChange={setTempK}
@@ -497,7 +549,7 @@ function IdealRealGasLab() {
           <Slider
             label="Pressure p"
             value={pressMpa}
-            min={0.1}
+            min={0.5}
             max={60}
             step={0.5}
             onChange={setPressMpa}
@@ -515,7 +567,7 @@ function IdealRealGasLab() {
             aria-label={`Compressibility factor pV over nRT versus pressure at ${tempK} K highlighting ${gas.formula}`}
           >
             {/* Horizontal grid & Z labels */}
-            {[0.5, 0.75, 1.0, 1.25, 1.5].map((zTick) => (
+            {[0.25, 0.5, 0.75, 1.0, 1.25, 1.5].map((zTick) => (
               <g key={zTick}>
                 <line
                   x1={GAS_PAD_L}
@@ -569,8 +621,8 @@ function IdealRealGasLab() {
             </text>
 
             {/* Ideal label */}
-            <text x={GAS_W - GAS_PAD_R - 4} y={gasPy(1.0) - 5} fontSize="9" fontWeight="700" textAnchor="end" fill="#475569">
-              Ideal gas (Z = 1.00)
+            <text x={GAS_PAD_L + 10} y={GAS_PAD_T + 14} fontSize="9" fontWeight="700" fill="#475569">
+              – – – Ideal gas: pV/nRT = 1.00
             </text>
 
             {/* Comparison gas curves */}
@@ -587,7 +639,7 @@ function IdealRealGasLab() {
                   />
                   <text
                     x={GAS_W - GAS_PAD_R - 2}
-                    y={Math.max(GAS_PAD_T + 10, Math.min(GAS_H - GAS_PAD_B - 6, c.endY - 4))}
+                    y={Math.max(GAS_PAD_T + 10, Math.min(GAS_H - GAS_PAD_B - 6, c.labelY))}
                     fontSize="9.5"
                     fontWeight={active ? "700" : "600"}
                     textAnchor="end"
@@ -617,8 +669,8 @@ function IdealRealGasLab() {
         {/* Readouts */}
         <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
           <Readout label="pV / nRT" value={zNow.toFixed(2)} tone={regime.tone} />
-          <Readout label="Ideal V_m" value={`${vIdeal.toFixed(2)} dm³`} tone="ink" />
-          <Readout label="Real V_m" value={`${vReal.toFixed(2)} dm³`} tone="brand" />
+          <Readout label="Ideal molar volume" value={`${vIdeal.toFixed(3)} dm³`} tone="ink" />
+          <Readout label="Real molar volume" value={`${vReal.toFixed(3)} dm³`} tone="brand" />
           <Readout label="Dominant Effect" value={regime.label} tone={regime.tone} />
         </div>
       </div>
@@ -638,7 +690,7 @@ export const widgets: WidgetDef[] = [
     id: "ideal-vs-real-gas-lab",
     title: "Ideal vs Real Gas (pV / nRT) Lab",
     blurb:
-      "Compare He, N₂, CO₂ and NH₃ across pressure and temperature to see how intermolecular attractions (Z < 1) and finite particle volume (Z > 1) compete.",
+      "Compare He, N₂, CO₂ and NH₃ across pressure and temperature to see how intermolecular attractions (pV/nRT below 1) and finite particle volume (pV/nRT above 1) compete.",
     Component: IdealRealGasLab,
   },
 ];

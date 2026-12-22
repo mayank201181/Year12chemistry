@@ -40,7 +40,7 @@ export const practice: TopicPractice = {
         "What term describes covalent bond cleavage in which each atom retains one electron from the shared pair, forming two neutral free radicals?",
       answer: {
         type: "text",
-        accept: ["homolytic fission", "homolytic", "homolytic cleavage", "homolysis"],
+        accept: ["homolytic fission","homolytic","homolytic cleavage","homolysis","homolytic bond fission","homolytic bond cleavage","homolytic bond breaking","homolytic splitting","homolytic dissociation"],
         display: "homolytic fission",
       },
       traps: [
@@ -142,7 +142,7 @@ export const practice: TopicPractice = {
         "State whether 1-iodopropane (CH₃CH₂CH₂I) reacts with NaOH(aq) predominantly by the **SN1** or **SN2** mechanism.",
       answer: {
         type: "text",
-        accept: ["SN2", "sn2", "S_N2"],
+        accept: ["SN2","sn2","S_N2","SN2 mechanism","SN2 reaction"],
         display: "SN2",
       },
       traps: [
@@ -194,7 +194,7 @@ export const practice: TopicPractice = {
         "Give the IUPAC name of the **major** organic product formed when propene (CH₃CH=CH₂) reacts with HCl.",
       answer: {
         type: "text", exact: true,
-        accept: ["2-chloropropane", "2 chloropropane"],
+        accept: ["2-chloropropane","2 chloropropane","2-chloro propane","2-chloro-propane","2chloropropane"],
         display: "2-chloropropane",
       },
       traps: [
@@ -225,7 +225,7 @@ export const practice: TopicPractice = {
         "Write the formula (including charge) of the electrophile generated from concentrated HNO₃ and concentrated H₂SO₄ during the nitration of benzene.",
       answer: {
         type: "text",
-        accept: ["NO2+", "NO₂+", "NO₂⁺", "NO2^+", "nitronium ion", "nitronium"],
+        accept: ["NO2+","NO₂+","NO₂⁺","NO2^+","+NO2","+NO₂","⁺NO₂","[NO2]+","[NO₂]⁺","nitronium ion","nitronium","nitronium cation","nitronium ion NO2+","NO2+ (nitronium ion)","NO2+ nitronium ion"],
         display: "NO₂⁺",
       },
       traps: [
@@ -291,7 +291,7 @@ export const practice: TopicPractice = {
             "Classify the following elementary equation as **initiation**, **propagation**, or **termination**:\n`•C₂H₅ + Br₂ → C₂H₅Br + Br•`",
           answer: {
             type: "text",
-            accept: ["propagation", "propagation step"],
+            accept: ["propagation","propagation step","chain propagation","propagation stage"],
             display: "propagation",
           },
           traps: [
@@ -315,7 +315,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           commandTerm: "Deduce",
           guideRef: "free-radical-substitution",
-          strategy: "Counting dimer carbons in radical termination",
+          strategy: "Counting atoms in a termination dimer",
           question:
             "During the free-radical bromination of butane (C₄H₁₀) under UV light, a trace higher-molar-mass alkane forms when two butyl radicals (`•C₄H₉`) combine in a termination step. State the total number of hydrogen atoms in one molecule of this alkane.",
           answer: { type: "number", value: 18, display: "18" },
@@ -330,7 +330,7 @@ export const practice: TopicPractice = {
             "Sum the atoms directly: 4 + 4 carbons and 9 + 9 hydrogens.",
           ],
           solution: [
-            "Termination: •C₄H₉ + •C₄H₉ → C₈H₁₈ (octane).",
+            "Termination: •C₄H₉ + •C₄H₉ → C₈H₁₈ (octane or a branched isomer).",
             "One molecule of C₈H₁₈ contains **18** hydrogen atoms.",
           ],
           commonError: "Adding hydrogens from neutral butane (10 + 10 = 20) instead of butyl radicals (9 + 9 = 18).",
@@ -343,33 +343,16 @@ export const practice: TopicPractice = {
           commandTerm: "Describe",
           guideRef: "free-radical-substitution",
           strategy: "Full 3-stage free-radical mechanism with correct conditions",
-          marks: 4,
+          marks: 5,
           question:
-            "Methane reacts with chlorine to form chloromethane (CH₃Cl) and hydrogen chloride.\n\n(a) State the essential condition required to start this reaction and explain why it cleaves Cl−Cl rather than C−H. [1]\n(b) Write equations for the initiation step, both propagation steps, and one termination step that forms a hydrocarbon byproduct. [3]",
+            "Methane reacts with chlorine to form chloromethane (CH₃Cl) and hydrogen chloride.\n\n(a) State the essential condition required to start this reaction and explain why it cleaves Cl−Cl rather than C−H. [2]\n(b) Write equations for the initiation step, both propagation steps, and one termination step that forms a hydrocarbon byproduct. [3]",
           modelAnswer:
             "(a) **Ultraviolet (UV) light** is required because the **Cl−Cl bond enthalpy (242 kJ mol⁻¹) is lower** than C−H (414 kJ mol⁻¹), allowing homolytic cleavage of Cl₂.\n(b) **Initiation**: Cl₂ → 2 Cl• (UV light).\n**Propagation**: CH₄ + Cl• → •CH₃ + HCl  and  •CH₃ + Cl₂ → CH₃Cl + Cl•.\n**Hydrocarbon termination**: •CH₃ + •CH₃ → C₂H₆ (ethane).",
-          markScheme: [
-            {
-              point: "States UV light is required and identifies that Cl−Cl is weaker / has a lower bond enthalpy than C−H.",
-              keywords: ["uv", "ultraviolet", "weaker", "lower bond enthalpy", "242"],
-            },
-            {
-              point: "Correct initiation equation: Cl₂ → 2 Cl• (or Cl• + Cl•).",
-              keywords: ["cl2 → 2 cl•", "cl2 -> 2 cl•", "cl• + cl•", "2 cl•", "2cl•"],
-            },
-            {
-              point: "Both propagation steps correct without H•: CH₄ + Cl• → •CH₃ + HCl AND •CH₃ + Cl₂ → CH₃Cl + Cl•.",
-              keywords: ["•ch3 + hcl", "ch3• + hcl", "•ch₃ + hcl", "ch₃• + hcl", "•ch3 + cl2", "•ch₃ + cl₂"],
-            },
-            {
-              point: "Correct termination equation producing ethane: •CH₃ + •CH₃ → C₂H₆.",
-              keywords: ["c2h6", "ethane", "c₂h₆"],
-            },
-          ],
+          markScheme: [{"point":"States that ultraviolet (UV) light is needed (heat is also acceptable).","keywords":["uv","ultraviolet"]},{"point":"Explains that the Cl−Cl bond is weaker (has a lower bond enthalpy) than the C−H bond.","keywords":["weaker","lower bond enthalpy","242"]},{"point":"Correct initiation equation: Cl₂ → 2 Cl• (or Cl• + Cl•).","keywords":["cl2 → 2 cl•","cl2 -> 2 cl•","cl• + cl•","2 cl•","2cl•"]},{"point":"Both propagation steps correct without H•: CH₄ + Cl• → •CH₃ + HCl AND •CH₃ + Cl₂ → CH₃Cl + Cl•.","keywords":["•ch3 + hcl","ch3• + hcl","•ch₃ + hcl","ch₃• + hcl","•ch3 + cl2","•ch₃ + cl₂"]},{"point":"Correct termination equation producing ethane: •CH₃ + •CH₃ → C₂H₆.","keywords":["c2h6","ethane","c₂h₆"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid condition or radical equations given." },
             { band: "1–2", marks: [1, 2], descriptor: "States UV light or initiation correctly, but includes H• in propagation or omits termination." },
-            { band: "3–4", marks: [3, 4], descriptor: "Explains UV cleavage of weaker Cl−Cl bond and writes all four balanced radical equations accurately without H•." },
+            { band: "3–5", marks: [3,5], descriptor: "Explains UV cleavage of weaker Cl−Cl bond and writes all four balanced radical equations accurately without H•." },
           ],
           hints: [
             "Compare Cl−Cl (242 kJ mol⁻¹) vs C−H (414 kJ mol⁻¹) for part (a).",
@@ -442,25 +425,12 @@ export const practice: TopicPractice = {
           commandTerm: "Distinguish",
           guideRef: "free-radical-substitution",
           strategy: "Chemical test differentiating saturated and unsaturated hydrocarbons",
-          marks: 3,
+          marks: 4,
           question:
             "Describe a chemical test (reagent, dark vs UV observations, and reaction types) to distinguish between **hexane** and **hex-1-ene**.",
           modelAnswer:
             "Add **bromine water** (or Br₂ dissolved in an organic solvent) to both liquids **in the dark**. **Hex-1-ene** immediately **decolourizes** the orange-brown bromine via **electrophilic addition** across its C=C π bond. **Hexane remains orange-brown in the dark** because it is saturated (only decolourizing slowly if exposed to **UV light** via **free-radical substitution**).",
-          markScheme: [
-            {
-              point: "Names bromine / bromine water (Br₂) as the reagent.",
-              keywords: ["bromine", "br2", "br₂"],
-            },
-            {
-              point: "States hex-1-ene decolourizes (orange-brown to colourless) immediately in the dark via electrophilic addition.",
-              keywords: ["decolouri", "decolori", "colourless", "colorless", "electrophilic addition"],
-            },
-            {
-              point: "States hexane stays orange-brown in the dark (reacts only in UV light via free-radical substitution).",
-              keywords: ["remains orange", "stays orange", "no colour change", "no color change", "free-radical substitution", "free radical substitution"],
-            },
-          ],
+          markScheme: [{"point":"Names bromine / bromine water (Br₂) as the reagent.","keywords":["bromine","br2","br₂"]},{"point":"States that hex-1-ene turns the bromine from orange-brown to colourless quickly in the dark.","keywords":["decolouri","decolori","colourless","colorless"]},{"point":"States that hexane stays orange-brown in the dark (it loses the colour only slowly, in UV light).","keywords":["remains orange","stays orange","no colour change","no color change"]},{"point":"Names both reaction types: electrophilic addition for hex-1-ene and free-radical substitution for hexane.","keywords":["electrophilic addition","free-radical substitution","free radical substitution"]}],
           hints: [
             "Name the standard orange-brown halogen reagent used to test for C=C unsaturation.",
             "Specify what happens to each liquid specifically in the dark, and name the mechanism for each.",
@@ -507,7 +477,7 @@ export const practice: TopicPractice = {
             "Give the IUPAC name of the organic product formed when but-2-ene (`CH₃CH=CHCH₃`) reacts with bromine (`Br₂`) at room temperature in the dark.",
           answer: {
             type: "text", exact: true,
-            accept: ["2,3-dibromobutane", "2,3 dibromobutane"],
+            accept: ["2,3-dibromobutane","2,3 dibromobutane","2, 3-dibromobutane","2,3-dibromo butane","2,3-dibromo-butane"],
             display: "2,3-dibromobutane",
           },
           traps: [
@@ -527,7 +497,7 @@ export const practice: TopicPractice = {
         {
           id: "r3-2-organic-mechanisms-p1-q09",
           kind: "written",
-          level: "SL",
+          level: "HL",
           difficulty: "core",
           commandTerm: "Explain",
           guideRef: "nucleophiles-electrophiles-core",
@@ -547,11 +517,11 @@ export const practice: TopicPractice = {
               keywords: ["heterolytic", "π bond to br", "pi bond to br", "br-br bond"],
             },
             {
-              point: "Identifies the carbocation intermediate (CH₂Br−C⁺H₂) and bromide ion (:Br⁻).",
+              point: "Identifies the intermediate, either the carbocation (CH₂Br−C⁺H₂) or the cyclic bromonium ion, and the bromide ion (:Br⁻).",
               keywords: ["carbocation", "br-", "br⁻", "bromide"],
             },
             {
-              point: "Curly arrow from lone pair on Br⁻ to the positively charged carbocation carbon forming 1,2-dibromoethane.",
+              point: "Curly arrow from a lone pair (or the negative charge) on Br⁻ to the positively charged carbon (or to a carbon of the bromonium ion), forming 1,2-dibromoethane.",
               keywords: ["lone pair", "positively charged carbon", "c+", "c⁺"],
             },
           ],
@@ -674,21 +644,16 @@ export const practice: TopicPractice = {
           guideRef: "sn1-sn2-markovnikov-hl",
           strategy: "SN2 kinetic rate scaling calculation",
           question:
-            "Bromoethane reacts with aqueous NaOH via an SN2 mechanism with initial rate {{3.5 * 10^(-4)}} mol dm⁻³ s⁻¹. If `[CH₃CH₂Br]` is multiplied by 2.5 and `[OH⁻]` is multiplied by 4.0 at the same temperature, calculate the new initial rate in {{10^(-3)}} mol dm⁻³ s⁻¹ (give just the number to 2 significant figures, e.g., if {{2.4 * 10^(-3)}}, enter 2.4).",
-          answer: { type: "number", value: 3.5, tolerance: 0.05, display: "3.5" },
-          traps: [
-            {
-              spec: { type: "number", value: 0.875, tolerance: 0.03 },
-              feedback: "That only scales by 2.5 (as if SN1). Bromoethane is primary and follows SN2 (rate = k[RX][OH⁻]), so multiply by BOTH 2.5 and 4.0!",
-            },
-          ],
+            "Bromoethane reacts with aqueous NaOH via an SN2 mechanism with initial rate {{3.5 * 10^(-4)}} mol dm⁻³ s⁻¹. If `[CH₃CH₂Br]` is multiplied by 2.5 and `[OH⁻]` is multiplied by 4.0 at the same temperature, calculate the new initial rate in mol dm⁻³ s⁻¹, to 2 significant figures.",
+          answer: { type: "number", value: 0.0035, tolerance: 0.00005, display: "3.5 × 10⁻³ mol dm⁻³ s⁻¹" },
+          traps: [{"spec":{"type":"number","value":0.000875,"tolerance":0.00003},"feedback":"That only scales by 2.5 (as if SN1). Bromoethane is primary and follows SN2 (rate = k[RX][OH⁻]), so multiply by BOTH 2.5 and 4.0!"},{"spec":{"type":"number","value":3.5,"tolerance":0.05},"feedback":"Right digits, but the power of ten is missing: the starting rate was only 3.5 × 10⁻⁴. Give the whole rate, typed like 2.4 x 10^-2."}],
           hints: [
             "Write the SN2 rate equation: rate = k[CH₃CH₂Br][OH⁻].",
-            "Multiply the original rate by (2.5 × 4.0 = 10), then express in units of 10⁻³ mol dm⁻³ s⁻¹.",
+            "Multiply the original rate by (2.5 × 4.0 = 10), then write it in standard form.",
           ],
           solution: [
             "Rate factor = {{2.5 * 4.0 = 10}}.",
-            "New rate = {{10 * 3.5 * 10^(-4) = 3.5 * 10^(-3)}} mol dm⁻³ s⁻¹ → **3.5** (× 10⁻³ mol dm⁻³ s⁻¹).",
+            "New rate = {{10 * 3.5 * 10^(-4) = 3.5 * 10^(-3)}} mol dm⁻³ s⁻¹.",
           ],
         },
         {
@@ -727,30 +692,17 @@ export const practice: TopicPractice = {
         {
           id: "r3-2-organic-mechanisms-p1-q15",
           kind: "written",
-          level: "HL",
+          level: "SL",
           difficulty: "core",
           commandTerm: "Outline",
           guideRef: "organic-synthesis-retrosynthesis-hl",
           strategy: "Distillation vs reflux apparatus & colour observation",
-          marks: 3,
+          marks: 4,
           question:
             "Outline how **ethanol** can be selectively oxidized to (i) **ethanal** and (ii) **ethanoic acid**, stating the reagent, apparatus/conditions, and colour observation.",
           modelAnswer:
             "Use **acidified potassium dichromate(VI)** (`K₂Cr₂O₇ / H⁺` with dilute H₂SO₄); in both cases the solution turns from **orange to green** as Cr₂O₇²⁻ is reduced to Cr³⁺. For **(i) ethanal**, warm ethanol with limiting oxidant and **distil off** the lower-boiling ethanal immediately so it cannot oxidize further. For **(ii) ethanoic acid**, heat ethanol with **excess** acidified dichromate under **reflux** so any ethanal condenses back for complete oxidation.",
-          markScheme: [
-            {
-              point: "States acidified K₂Cr₂O₇ / H⁺ and observes orange to green colour change.",
-              keywords: ["orange to green", "cr3+", "cr³⁺", "dichromate"],
-            },
-            {
-              point: "Immediate distillation to isolate ethanal (lower boiling point / no H-bonding).",
-              keywords: ["distil", "distillation"],
-            },
-            {
-              point: "Excess oxidant and heating under reflux to obtain ethanoic acid.",
-              keywords: ["reflux", "excess"],
-            },
-          ],
+          markScheme: [{"point":"Names a suitable oxidizing agent, such as acidified potassium dichromate(VI), K₂Cr₂O₇ / H⁺.","keywords":["dichromate","k₂cr₂o₇","k2cr2o7","manganate"]},{"point":"Gives the matching colour change: orange to green for dichromate(VI).","keywords":["orange to green","cr3+","cr³⁺"]},{"point":"Immediate distillation to isolate ethanal (lower boiling point / no H-bonding).","keywords":["distil","distillation"]},{"point":"Excess oxidant and heating under reflux to obtain ethanoic acid.","keywords":["reflux","excess"]}],
           hints: [
             "State the oxidizing agent and the chromium colour change (Cr(VI) → Cr(III)).",
             "Contrast the two heating techniques used to stop at the aldehyde versus driving all the way to the carboxylic acid.",
@@ -803,12 +755,7 @@ export const practice: TopicPractice = {
             "Classify **propanone** (`CH₃COCH₃`) as a **polar protic** or **polar aprotic** solvent, and state which nucleophilic substitution mechanism (**SN1** or **SN2**) it favours (answer in the format: `polar ..., SN...`).",
           answer: {
             type: "text",
-            accept: [
-              "polar aprotic, SN2",
-              "polar aprotic SN2",
-              "polar aprotic, sn2",
-              "aprotic, SN2",
-            ],
+            accept: ["polar aprotic, SN2","polar aprotic SN2","polar aprotic, sn2","aprotic, SN2","polar aprotic and SN2","polar aprotic solvent, SN2","polar aprotic, favours SN2"],
             display: "polar aprotic, SN2",
           },
           traps: [
@@ -889,7 +836,7 @@ export const practice: TopicPractice = {
             "Give the IUPAC name of the **major** product formed when 2-methylbut-1-ene (`CH₂=C(CH₃)CH₂CH₃`) reacts with HBr.",
           answer: {
             type: "text", exact: true,
-            accept: ["2-bromo-2-methylbutane", "2 bromo 2 methylbutane"],
+            accept: ["2-bromo-2-methylbutane","2 bromo 2 methylbutane","2-bromo-2-methyl butane","2-bromo-2-methyl-butane"],
             display: "2-bromo-2-methylbutane",
           },
           traps: [
@@ -976,38 +923,17 @@ export const practice: TopicPractice = {
           commandTerm: "Describe",
           guideRef: "sn1-sn2-markovnikov-hl",
           strategy: "Complete IB Paper 2 benzene nitration mechanism",
-          marks: 5,
+          marks: 6,
           question:
             "Describe the mechanism for the nitration of benzene (`C₆H₆`) to nitrobenzene (`C₆H₅NO₂`). Include: (a) the equation generating the electrophile and the acid–base role of HNO₃, (b) Step 1 curly-arrow attack and structure of the intermediate, (c) Step 2 restoration of aromaticity and catalyst regeneration.",
           modelAnswer:
             "(a) **Electrophile generation**: `HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O` (or `HNO₃ + 2 H₂SO₄ ⇌ NO₂⁺ + H₃O⁺ + 2 HSO₄⁻`). Concentrated H₂SO₄ is the stronger acid and protonates **HNO₃**, which acts as a **Brønsted–Lowry base**.\n(b) **Step 1 (slow, RDS)**: A curly arrow moves from the **delocalized π ring of benzene to the nitrogen atom of NO₂⁺**, creating a positively charged **arenium ion (carbocation) intermediate**. Its delocalized partial horseshoe spans **five carbons** with the open side facing the tetrahedral sp³ carbon bonded to both H and NO₂, and a `+` charge inside.\n(c) **Step 2 (fast)**: A curly arrow moves from the **C−H σ bond back into the ring**, expelling **H⁺** to **restore the delocalized aromatic π system** (nitrobenzene). Finally, **HSO₄⁻** accepts H⁺ to **regenerate the H₂SO₄ catalyst**.",
-          markScheme: [
-            {
-              point: "Balanced equation forming NO₂⁺: HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O (or 2 H₂SO₄ form).",
-              keywords: ["no2+", "no₂⁺", "hso4-", "hso₄⁻"],
-            },
-            {
-              point: "States HNO₃ acts as a Brønsted–Lowry base (accepts a proton from stronger acid H₂SO₄).",
-              keywords: ["base", "protonates hno", "accepts a proton"],
-            },
-            {
-              point: "Step 1: curly arrow from delocalized benzene π ring to NO₂⁺ forming the arenium/carbocation intermediate.",
-              keywords: ["arenium", "carbocation", "ring to"],
-            },
-            {
-              point: "Correct description of horseshoe spanning 5 carbons open toward the C(H)(NO₂) carbon with + inside.",
-              keywords: ["horseshoe", "five carbons", "5 carbons", "open"],
-            },
-            {
-              point: "Step 2: curly arrow from C−H bond back into ring expelling H⁺ to restore aromaticity and regenerate H₂SO₄ via HSO₄⁻.",
-              keywords: ["c-h", "restore", "regenerate", "aromatic"],
-            },
-          ],
+          markScheme: [{"point":"Balanced equation forming NO₂⁺: HNO₃ + H₂SO₄ → NO₂⁺ + HSO₄⁻ + H₂O (or 2 H₂SO₄ form).","keywords":["no2+","no₂⁺","hso4-","hso₄⁻"]},{"point":"States HNO₃ acts as a Brønsted–Lowry base (accepts a proton from stronger acid H₂SO₄).","keywords":["base","protonates hno","accepts a proton"]},{"point":"Step 1: curly arrow from delocalized benzene π ring to NO₂⁺ forming the arenium/carbocation intermediate.","keywords":["arenium","carbocation","ring to"]},{"point":"Correct description of horseshoe spanning 5 carbons open toward the C(H)(NO₂) carbon with + inside.","keywords":["horseshoe","five carbons","5 carbons","open"]},{"point":"Step 2: curly arrow from the C−H bond into the ring, so H⁺ leaves and the aromatic ring is restored.","keywords":["c-h","restore","aromatic"]},{"point":"HSO₄⁻ takes the H⁺, so H₂SO₄ is regenerated.","keywords":["regenerate"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No correct electrophile or aromatic mechanism details." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies NO₂⁺ or general substitution, but omits electrophile equation, horseshoe structure, or arrow directions." },
             { band: "3–4", marks: [3, 4], descriptor: "Gives electrophile equation and mostly accurate 2-step mechanism with one minor omission (e.g., HNO₃ base role or H₂SO₄ regeneration)." },
-            { band: "5", marks: [5, 5], descriptor: "Complete, exam-perfect mechanism: balanced NO₂⁺ equation, HNO₃ as base, π-ring attack, exact 5-carbon horseshoe arenium ion, C−H return arrow, and H₂SO₄ regeneration." },
+            { band: "5–6", marks: [5,6], descriptor: "Complete, exam-perfect mechanism: balanced NO₂⁺ equation, HNO₃ as base, π-ring attack, exact 5-carbon horseshoe arenium ion, C−H return arrow, and H₂SO₄ regeneration." },
           ],
           hints: [
             "Always start benzene nitration answers with the electrophile-generation equation!",
@@ -1028,7 +954,7 @@ export const practice: TopicPractice = {
             "Give the formula of the milder hydride reducing agent used in aqueous ethanol to reduce **propanone** (`CH₃COCH₃`) to **propan-2-ol** (`CH₃CH(OH)CH₃`).",
           answer: {
             type: "text",
-            accept: ["NaBH4", "NaBH₄", "sodium borohydride", "sodium tetrahydridoborate"],
+            accept: ["NaBH4","NaBH₄","NaBH4(aq)","NaBH₄(aq)","sodium borohydride","sodium tetrahydridoborate"],
             display: "NaBH₄",
           },
           traps: [
@@ -1057,7 +983,7 @@ export const practice: TopicPractice = {
             "When nitrobenzene (`C₆H₅NO₂`) is refluxed with tin (`Sn`) and concentrated hydrochloric acid, before any NaOH(aq) is added, write the formula (including charge) of the organic cation present in the acidic reaction mixture.",
           answer: {
             type: "text",
-            accept: ["C6H5NH3+", "C₆H₅NH₃+", "C₆H₅NH₃⁺", "C6H5NH3^+", "phenylammonium ion", "phenylammonium"],
+            accept: ["C6H5NH3+","C₆H₅NH₃+","C₆H₅NH₃⁺","C6H5NH3^+","[C6H5NH3]+","[C₆H₅NH₃]⁺","PhNH3+","C6H8N+","phenylammonium ion","phenylammonium","anilinium ion","anilinium"],
             display: "C₆H₅NH₃⁺",
           },
           traps: [
@@ -1151,7 +1077,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           commandTerm: "Design",
           guideRef: "organic-synthesis-retrosynthesis-hl",
-          strategy: "3-step retrosynthesis from benzene to N-phenylethanamide / phenylamine",
+          strategy: "2-step synthesis of phenylamine from benzene via nitrobenzene",
           marks: 4,
           question:
             "Outline a two-step synthesis of **phenylamine** (`C₆H₅NH₂`) from **benzene** (`C₆H₆`). State the intermediate, all reagents, reaction conditions, and explain why the final step requires two distinct stages.",
@@ -1198,7 +1124,7 @@ export const practice: TopicPractice = {
             "4-oxopentanoic acid (`CH₃COCH₂CH₂COOH`) is treated with **NaBH₄** in aqueous ethanol. State the IUPAC name of the organic product (a hydroxy-substituted carboxylic acid).",
           answer: {
             type: "text", exact: true,
-            accept: ["4-hydroxypentanoic acid", "4 hydroxypentanoic acid"],
+            accept: ["4-hydroxypentanoic acid","4 hydroxypentanoic acid","4-hydroxy pentanoic acid","4-hydroxy-pentanoic acid"],
             display: "4-hydroxypentanoic acid",
           },
           traps: [
@@ -1269,10 +1195,10 @@ export const practice: TopicPractice = {
           question:
             "A chemist compares two routes to synthesize **2-bromopropane**:\n- **Route A**: Propane + Br₂ under UV light.\n- **Route B**: Propene + HBr at room temperature.\n\nEvaluate both routes in terms of mechanism, selectivity/side products, and atom economy, justifying which route is superior.",
           modelAnswer:
-            "**Route A (Free-radical substitution)** is **unselective**: UV homolysis generates a mixture of **positional isomers** (1-bromopropane and 2-bromopropane), **poly-brominated** byproducts (dibromo-/tribromopropanes), trace dimer hexane, and waste **HBr** gas, resulting in poor yield and low atom economy.\n**Route B (Electrophilic addition)** proceeds via the more stable **secondary carbocation** (**Markovnikov's rule**), producing 2-bromopropane selectively as the **major product** in one clean step with **100% atom economy** (zero stoichiometric byproducts) and mild room-temperature conditions.\nTherefore **Route B is strongly superior** for laboratory and industrial synthesis.",
+            "**Route A (Free-radical substitution)** gives a **mixture**: UV homolysis leads to **positional isomers** (mostly 2-bromopropane with some 1-bromopropane), **poly-brominated** byproducts (dibromo-/tribromopropanes), traces of C₆H₁₄ alkanes, and waste **HBr** gas, so the product has to be separated and the atom economy is only about 60%.\n**Route B (Electrophilic addition)** proceeds via the more stable **secondary carbocation** (**Markovnikov's rule**), producing 2-bromopropane selectively as the **major product** in one clean step with **100% atom economy** (zero stoichiometric byproducts) and mild room-temperature conditions.\nTherefore **Route B is strongly superior** for laboratory and industrial synthesis.",
           markScheme: [
             {
-              point: "Identifies Route A as free-radical substitution producing unselective mixtures (1- and 2-isomers and/or poly-substitution).",
+              point: "Identifies Route A as free-radical substitution giving a mixture of products (1- and 2-bromopropane and/or poly-substitution).",
               keywords: ["free-radical", "free radical", "poly", "mixture", "1-bromopropane", "unselective"],
             },
             {
@@ -1376,38 +1302,17 @@ export const practice: TopicPractice = {
       commandTerm: "Discuss",
       guideRef: "sn1-sn2-markovnikov-hl",
       strategy: "Experimental design using polarimetry & solvent shift for a 2° chiral substrate",
-      marks: 5,
+      marks: 6,
       question:
         "Optically pure `(R)-2-bromobutane` (a secondary halogenoalkane) is hydrolysed under two sets of conditions:\n- **Trial 1**: Concentrated NaOH in **propanone** (polar aprotic).\n- **Trial 2**: Boiling **water/ethanol** (polar protic, no added NaOH).\n\nPredict and explain the dominant mechanism, rate dependence on `[OH⁻]`, and polarimeter optical-activity result for each trial.",
       modelAnswer:
-        "**Trial 1 (conc. NaOH in propanone)** strongly favours **SN2**: high concentration of the strong anionic nucleophile `OH⁻` is left **unsolvated** (no hydrogen-bond cage) in polar aprotic propanone, accelerating backside attack. The rate depends directly on **`[OH⁻]`** (`rate = k[RX][OH⁻]`). Complete **Walden inversion** yields optically active **`(S)-butan-2-ol`** rotating plane-polarized light in the opposite direction.\n**Trial 2 (water/ethanol, neutral H₂O nucleophile)** favours **SN1**: `H₂O` is a weak neutral nucleophile, while the **polar protic** solvent stabilizes the developing secondary carbocation and departing `Br⁻` via hydrogen bonding and ion–dipole forces. The rate is **independent of nucleophile concentration** (`rate = k[RX]`). Attack on both faces of the **trigonal planar carbocation** yields a **racemic (50:50) mixture** with **zero net optical rotation** (optically inactive).",
-      markScheme: [
-        {
-          point: "Trial 1 favours SN2 because OH⁻ is a strong nucleophile left unsolvated in polar aprotic propanone.",
-          keywords: ["sn2", "unsolvated", "strong nucleophile", "aprotic"],
-        },
-        {
-          point: "Trial 1 rate law depends on [OH⁻] (rate = k[RX][OH⁻]) and produces inverted optically active (S)-butan-2-ol.",
-          keywords: ["inversion", "walden", "optically active", "(s)-butan-2-ol", "opposite"],
-        },
-        {
-          point: "Trial 2 favours SN1 because H₂O is a weak nucleophile and polar protic solvent stabilizes carbocation & Br⁻.",
-          keywords: ["sn1", "stabilizes", "weak", "hydrogen bond"],
-        },
-        {
-          point: "Trial 2 rate is independent of nucleophile concentration (rate = k[RX]).",
-          keywords: ["independent", "k[rx]", "first order", "first-order"],
-        },
-        {
-          point: "Trial 2 forms a planar carbocation attacked equally from both sides → racemic mixture / optically inactive (zero rotation).",
-          keywords: ["planar", "racemic", "optically inactive", "zero"],
-        },
-      ],
+        "**Trial 1 (conc. NaOH in propanone)** strongly favours **SN2**: high concentration of the strong anionic nucleophile `OH⁻` is left **unsolvated** (no hydrogen-bond cage) in polar aprotic propanone, accelerating backside attack. The rate depends directly on **`[OH⁻]`** (`rate = k[RX][OH⁻]`). Complete **Walden inversion** yields a single enantiomer, **`(S)-butan-2-ol`**, so the product is optically active (the polarimeter shows a rotation).\n**Trial 2 (water/ethanol, neutral H₂O nucleophile)** favours **SN1**: `H₂O` is a weak neutral nucleophile, while the **polar protic** solvent stabilizes the developing secondary carbocation and departing `Br⁻` via hydrogen bonding and ion–dipole forces. The rate is **independent of nucleophile concentration** (`rate = k[RX]`). Attack on both faces of the **trigonal planar carbocation** yields a **racemic (50:50) mixture** with **zero net optical rotation** (optically inactive).",
+      markScheme: [{"point":"Trial 1 favours SN2 because OH⁻ is a strong nucleophile left unsolvated in polar aprotic propanone.","keywords":["sn2","unsolvated","strong nucleophile","aprotic"]},{"point":"Trial 1 rate depends on [OH⁻]: rate = k[RX][OH⁻].","keywords":["k[rx][oh","depends directly on"]},{"point":"Trial 1 gives inversion, so one enantiomer, (S)-butan-2-ol, which is optically active.","keywords":["inversion","walden","optically active","(s)-butan-2-ol"]},{"point":"Trial 2 favours SN1 because H₂O is a weak nucleophile and polar protic solvent stabilizes carbocation & Br⁻.","keywords":["sn1","stabilizes","weak","hydrogen bond"]},{"point":"Trial 2 rate is independent of nucleophile concentration (rate = k[RX]).","keywords":["independent","k[rx]","first order","first-order"]},{"point":"Trial 2 forms a planar carbocation attacked equally from both sides → racemic mixture / optically inactive (zero rotation).","keywords":["planar","racemic","optically inactive","zero"]}],
       markbands: [
         { band: "0", marks: [0, 0], descriptor: "No correct prediction of mechanisms or optical activity." },
         { band: "1–2", marks: [1, 2], descriptor: "Correctly assigns SN2 to Trial 1 and SN1 to Trial 2 with limited justification." },
         { band: "3–4", marks: [3, 4], descriptor: "Explains solvent/nucleophile effects and predicts inversion vs racemization, missing one kinetic or geometric link." },
-        { band: "5", marks: [5, 5], descriptor: "Integrates solvent solvation, nucleophile strength, rate equations, planar carbocation vs backside attack, and polarimeter readings cleanly." },
+        { band: "5–6", marks: [5,6], descriptor: "Integrates solvent solvation, nucleophile strength, rate equations, planar carbocation vs backside attack, and polarimeter readings cleanly." },
       ],
       hints: [
         "Secondary halogenoalkanes sit on the borderline — external conditions (nucleophile strength + solvent polarity) tip the balance!",
@@ -1469,7 +1374,7 @@ export const practice: TopicPractice = {
         "1-methylcyclohexene reacts with hydrogen chloride (`HCl`) at room temperature. Give the IUPAC name of the **major** organic product.",
       answer: {
         type: "text", exact: true,
-        accept: ["1-chloro-1-methylcyclohexane", "1 chloro 1 methylcyclohexane"],
+        accept: ["1-chloro-1-methylcyclohexane","1 chloro 1 methylcyclohexane","1-chloro-1-methyl cyclohexane","1-chloro-1-methyl-cyclohexane"],
         display: "1-chloro-1-methylcyclohexane",
       },
       traps: [
@@ -1500,7 +1405,7 @@ export const practice: TopicPractice = {
       question:
         "Design a **4-step synthesis** to convert **propanoic acid** (`CH₃CH₂COOH`) into **propan-2-ol** (`CH₃CH(OH)CH₃`). Show your retrosynthetic plan (`⇒`), all three intermediates, and exact reagents and conditions for every step.",
       modelAnswer:
-        "**Retrosynthesis**: propan-2-ol ⇒ **propene** ⇒ **propan-1-ol** ⇒ propanoic acid (3 steps! Or via 2-bromopropane for 4 steps).\n**Clean 3-step or 4-step forward route**:\n- **Step 1 (Reduction)**: Reduce propanoic acid with **LiAlH₄ in dry ether**, followed by dilute aqueous acid **H⁺(aq)** → **propan-1-ol** (`CH₃CH₂CH₂OH`). (NaBH₄ will not work!).\n- **Step 2 (Dehydration)**: Heat propan-1-ol with **concentrated H₂SO₄** (~170 °C) → **propene** (`CH₃CH=CH₂`).\n- **Step 3 (Markovnikov Addition)**: Add **HBr** at room temperature → **2-bromopropane** (`CH₃CHBrCH₃`, major product via 2° carbocation).\n- **Step 4 (Nucleophilic substitution)**: Warm 2-bromopropane under **reflux with NaOH(aq)** → **propan-2-ol**. *(Note: Steps 3–4 may also be combined into direct Markovnikov hydration with steam/H₃PO₄ at 300 °C, 60 atm!)*",
+        "**Retrosynthesis**: propan-2-ol ⇒ **2-bromopropane** ⇒ **propene** ⇒ **propan-1-ol** ⇒ propanoic acid.\n**Forward route (4 steps)**:\n- **Step 1 (Reduction)**: Reduce propanoic acid with **LiAlH₄ in dry ether**, followed by dilute aqueous acid **H⁺(aq)** → **propan-1-ol** (`CH₃CH₂CH₂OH`). (NaBH₄ will not work!).\n- **Step 2 (Dehydration)**: Heat propan-1-ol with **concentrated H₂SO₄** (~170 °C) → **propene** (`CH₃CH=CH₂`).\n- **Step 3 (Markovnikov Addition)**: Add **HBr** at room temperature → **2-bromopropane** (`CH₃CHBrCH₃`, major product via 2° carbocation).\n- **Step 4 (Nucleophilic substitution)**: Warm 2-bromopropane under **reflux with NaOH(aq)** → **propan-2-ol**. *(Note: Steps 3–4 may also be combined into direct Markovnikov hydration with steam/H₃PO₄ at 300 °C, 60 atm!)*",
       markScheme: [
         {
           point: "Step 1 uses LiAlH₄ in dry ether followed by H⁺(aq) (NOT NaBH₄) to yield propan-1-ol.",
@@ -1519,7 +1424,7 @@ export const practice: TopicPractice = {
           keywords: ["naoh", "reflux", "nucleophilic substitution", "hydration"],
         },
         {
-          point: "Mentions 2° carbocation stability or retrosynthetic logic guiding regioselectivity to C-2.",
+          point: "Shows a retrosynthetic plan (⇒) with the intermediates in the right order: 2-bromopropane, propene, propan-1-ol. (A plan using direct hydration of propene is also acceptable.)",
           keywords: ["retrosynthesis", "carbocation", "2°", "secondary"],
         },
       ],
@@ -1585,7 +1490,7 @@ export const practice: TopicPractice = {
     {
       id: "r3-2-organic-mechanisms-ch-q08",
       kind: "written",
-      level: "HL",
+      level: "SL",
       difficulty: "challenge",
       commandTerm: "Explain",
       guideRef: "free-radical-substitution",

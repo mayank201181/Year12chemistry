@@ -192,7 +192,7 @@ function MaxwellBoltzmannWidget() {
               <g>
                 <line
                   x1={data.sx(eaEff)}
-                  y1={18}
+                  y1={36}
                   x2={data.sx(eaEff)}
                   y2={data.H - data.padB}
                   stroke="#059669"
@@ -206,7 +206,7 @@ function MaxwellBoltzmannWidget() {
             ) : null}
 
             {/* Axis labels */}
-            <text x={data.W / 2 + 12} y={data.H - 2} textAnchor="middle" fontSize={11} fontWeight={700} fill="#334155">
+            <text x={data.W / 2 + 12} y={data.H - 4} textAnchor="middle" fontSize={11} fontWeight={700} fill="#334155">
               Kinetic Energy E (kJ mol⁻¹)
             </text>
             <text x={15} y={data.H / 2 - 8} textAnchor="middle" fontSize={11} fontWeight={700} fill="#334155" transform={`rotate(-90 15 ${data.H / 2 - 8})`}>
@@ -276,15 +276,21 @@ function EquilibriumSimulatorWidget() {
     };
   }, [no2Init, n2o4Init, tempK]);
 
+  // Each stress acts on the settled mixture, so Q starts equal to Kc and the note always agrees with the caption below it.
   const applyInjectNo2 = () => {
-    setNo2Init((v) => Math.min(2.0, +(v + 0.4).toFixed(2)));
-    setStatusNote("Injected +0.40 mol dm⁻³ NO₂(g): Q drops below Kc, so equilibrium shifts RIGHT toward colourless N₂O₄ (Kc unchanged).");
+    setNo2Init(+(sim.no2Eq + 0.4).toFixed(2));
+    setN2o4Init(+sim.n2o4Eq.toFixed(2));
+    setStatusNote("+0.40 mol dm⁻³ NO₂(g) injected into the equilibrium mixture: Q drops below Kc, so equilibrium shifts RIGHT toward colourless N₂O₄ (Kc unchanged).");
   };
 
   const applyHalveVolume = () => {
-    setNo2Init((v) => Math.min(2.0, +(v * 2).toFixed(2)));
-    setN2o4Init((v) => Math.min(2.0, +(v * 2).toFixed(2)));
-    setStatusNote("Volume halved (2× pressure): both concentrations double, cutting Q in half (Q < Kc) → shifts RIGHT toward fewer gas moles (2 → 1); Kc unchanged.");
+    if (sim.no2Eq + sim.n2o4Eq > 4) {
+      setStatusNote("none. The gas is already very compressed, so press Reset to start again.");
+      return;
+    }
+    setNo2Init(+(sim.no2Eq * 2).toFixed(2));
+    setN2o4Init(+(sim.n2o4Eq * 2).toFixed(2));
+    setStatusNote("Volume of the equilibrium mixture halved (2× pressure): both concentrations double, cutting Q in half (Q < Kc) → shifts RIGHT toward fewer gas moles (2 → 1); Kc unchanged.");
   };
 
   const applyCatalyst = () => {
@@ -299,14 +305,14 @@ function EquilibriumSimulatorWidget() {
   };
 
   const maxBar = Math.max(1.2, no2Init, n2o4Init, sim.no2Eq, sim.n2o4Eq);
-  const barH = (c: number) => Math.max(4, (c / maxBar) * 110);
+  const barH = (c: number) => Math.max(4, (c / maxBar) * 100);
   const dirLabel = sim.direction === "right" ? "Right (→ N₂O₄)" : sim.direction === "left" ? "Left (← NO₂)" : "At Equilibrium";
   const dirTone = sim.direction === "eq" ? "good" : "brand";
   const brownAlpha = Math.min(0.85, 0.12 + (sim.no2Eq / 1.8) * 0.72);
 
   return (
     <WidgetFrame
-      title="Q vs Kc & Le Chatelier Simulator: 2NO₂(g) ⇌ N₂O₄(g)"
+      title="Q vs Kc & Le Chatelier Simulator: 2NO₂(g) ⇌ N₂O₄(g) (Q and ΔG⊖ are HL only)"
       tryThis={[
         "Press **Halve Volume (2× P)** to see why compressing `2 mol gas → 1 mol gas` cuts `Q` in half and shifts right without changing `Kc`.",
         "Drag **Temperature** from `298 K` up to `330 K` for this exothermic reaction (`ΔH⊖ = −57.2 kJ mol⁻¹`) and watch both `Kc` and `ΔG⊖` respond!",
@@ -324,7 +330,7 @@ function EquilibriumSimulatorWidget() {
             : sim.direction === "left"
               ? "Because Q > Kc, the reverse reaction dominates until [NO₂] rises to "
               : "Because Q ≈ Kc, the mixture is already at dynamic equilibrium with [NO₂] = "}
-          <strong>{sim.no2Eq.toFixed(2)} mol dm⁻³</strong> and <strong>[N₂O₄] = {sim.n2o4Eq.toFixed(2)} mol dm⁻³</strong>.
+          <strong>{sim.no2Eq.toFixed(2)} mol dm⁻³</strong> and <strong>[N₂O₄] = {sim.n2o4Eq.toFixed(2)} mol dm⁻³</strong>. (Kc here is a model value, chosen so that both gases show up clearly.)
         </span>
       }
     >
@@ -340,7 +346,7 @@ function EquilibriumSimulatorWidget() {
               setNo2Init(v);
               setStatusNote(null);
             }}
-            format={(v) => `${v.toFixed(2)} M`}
+            format={(v) => `${v.toFixed(2)} mol dm⁻³`}
           />
           <Slider
             label="Initial [N₂O₄] (colourless)"
@@ -352,7 +358,7 @@ function EquilibriumSimulatorWidget() {
               setN2o4Init(v);
               setStatusNote(null);
             }}
-            format={(v) => `${v.toFixed(2)} M`}
+            format={(v) => `${v.toFixed(2)} mol dm⁻³`}
           />
           <Slider
             label="Temperature (T)"

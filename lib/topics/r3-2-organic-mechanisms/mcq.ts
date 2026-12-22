@@ -472,20 +472,20 @@ export const mcqPapers: Paper[] = [
         guideRef: "nucleophiles-electrophiles-core",
         strategy: "Bond-enthalpy calculation explaining exothermic alkene addition",
         question:
-          "Using average bond enthalpies (C=C π component ≈ 266, Br−Br = 193, C−Br = 285 kJ mol⁻¹), what is the approximate enthalpy change ΔH for `CH₂=CH₂ + Br₂ → CH₂BrCH₂Br`, and why does addition occur readily?",
+          "Using average bond enthalpies (C=C π component ≈ 268, Br−Br = 193, C−Br = 285 kJ mol⁻¹), what is the approximate enthalpy change ΔH for `CH₂=CH₂ + Br₂ → CH₂BrCH₂Br`, and why does addition occur readily?",
         options: [
-          "ΔH ≈ +111 kJ mol⁻¹; breaking the strong C−C σ bond absorbs more energy than forming two C−Br bonds.",
-          "ΔH ≈ −111 kJ mol⁻¹; forming two strong C−Br σ bonds releases more energy than breaking the π and Br−Br bonds.",
+          "ΔH ≈ +109 kJ mol⁻¹; breaking the strong C−C σ bond absorbs more energy than forming two C−Br bonds.",
+          "ΔH ≈ −109 kJ mol⁻¹; forming two strong C−Br σ bonds releases more energy than breaking the π and Br−Br bonds.",
           "ΔH ≈ −174 kJ mol⁻¹; only the Br−Br bond breaks while the alkene π bond remains intact in the product.",
           "ΔH ≈ +174 kJ mol⁻¹; breaking the C=C π bond is endothermic and drives spontaneous bromine substitution.",
         ],
         answerIndex: 1,
         hints: [
-          "Sum the bonds broken: one C=C π bond (266 kJ mol⁻¹) plus one Br−Br bond (193 kJ mol⁻¹).",
+          "Sum the bonds broken: one C=C π bond (268 kJ mol⁻¹) plus one Br−Br bond (193 kJ mol⁻¹).",
           "Sum the bonds formed: two new C−Br σ bonds (2 × 285 kJ mol⁻¹), then compute ΔH = broken − formed.",
         ],
         explanation:
-          "Bonds broken total 266 + 193 = 459 kJ mol⁻¹, while forming two C−Br σ bonds releases 2 × 285 = 570 kJ mol⁻¹, giving ΔH = 459 − 570 = −111 kJ mol⁻¹. Reversing the formula to (formed − broken) gives the wrong +111 kJ mol⁻¹ sign, and forgetting that the C−C σ bond stays intact is another common trap.",
+          "Bonds broken total 268 + 193 = 461 kJ mol⁻¹, while forming two C−Br σ bonds releases 2 × 285 = 570 kJ mol⁻¹, giving ΔH = 461 − 570 = −109 kJ mol⁻¹. Reversing the formula to (formed − broken) gives the wrong +109 kJ mol⁻¹ sign, and forgetting that the C−C σ bond stays intact is another common trap.",
       },
     ],
   },
@@ -769,7 +769,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         commandTerm: "Identify",
         guideRef: "sn1-sn2-markovnikov-hl",
-        strategy: "Transition-metal complexes as Lewis acid–base adducts",
+        strategy: "H₂SO₄ is regenerated, so it is a catalyst",
         question:
           "Which statement correctly describes the role of concentrated H₂SO₄ after Step 2 (deprotonation of the arenium ion) in the nitration of benzene?",
         options: [
@@ -992,7 +992,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "r3-2-organic-mechanisms-m3-q01",
         kind: "mcq",
-        level: "HL",
+        level: "SL",
         difficulty: "warmup",
         commandTerm: "Identify",
         guideRef: "organic-synthesis-retrosynthesis-hl",
@@ -1160,7 +1160,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "r3-2-organic-mechanisms-m3-q08",
         kind: "mcq",
-        level: "HL",
+        level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
         guideRef: "organic-synthesis-retrosynthesis-hl",
@@ -1190,7 +1190,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "organic-synthesis-retrosynthesis-hl",
         strategy: "Two-step carboxylic acid to aldehyde workaround",
         question:
-          "Carboxylic acids cannot be reduced directly to aldehydes in one step with IB syllabus reagents. Which 2-step pathway successfully converts butanoic acid (CH₃CH₂CH₂COOH) into butanal (CH₃CH₂CH₂CHO)?",
+          "Carboxylic acids cannot be reduced directly to aldehydes in one step with NaBH₄ or LiAlH₄. Which 2-step pathway successfully converts butanoic acid (CH₃CH₂CH₂COOH) into butanal (CH₃CH₂CH₂CHO)?",
         options: [
           "Step 1: NaBH₄(aq/EtOH) → Step 2: K₂Cr₂O₇/H⁺, reflux.",
           "Step 1: LiAlH₄ in dry ether, then H⁺(aq) → Step 2: K₂Cr₂O₇/H⁺, warm and distil.",
@@ -1248,7 +1248,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "To shift a functional group cleanly from C-1 to C-2, pass through the alkene (propene) and let Markovnikov's rule place the −OH at C-2.",
-          "Avoid free-radical bromination of propane, which produces an unselective mixture of isomers and poly-brominated byproducts.",
+          "Avoid free-radical bromination of propane, which gives a mixture of isomers and polybrominated byproducts.",
         ],
         explanation:
           "Hydrolysing 1-bromopropane with NaOH(aq) gives propan-1-ol; dehydrating propan-1-ol with hot conc. H₂SO₄ yields propene; Markovnikov hydration of propene (H₂O(g), H₃PO₄, 300 °C, 60 atm) selectively yields propan-2-ol via the secondary carbocation.",
@@ -1395,12 +1395,12 @@ export const mcqPapers: Paper[] = [
           "Think about why an aqueous acid work-up (`H⁺(aq)`) is added only AFTER the LiAlH₄ reduction finishes.",
         ],
         explanation:
-          "Unlike milder NaBH₄, `LiAlH₄` is an extremely powerful hydride donor that reacts violently (exothermically releasing H₂ gas) with water or alcohols, so it must be dissolved in dry aprotic ether followed by a separate `H⁺(aq)` work-up. Writing `LiAlH₄ in water` or `LiAlH₄(aq)` is a classic IB exam mistake that loses the reagent mark.",
+          "Unlike milder NaBH₄, `LiAlH₄` is an extremely powerful hydride donor that reacts violently (exothermically releasing H₂ gas) with water or alcohols, so it must be dissolved in dry aprotic ether followed by a separate `H⁺(aq)` work-up. Writing `LiAlH₄ in water` or `LiAlH₄(aq)` is a classic mistake.",
       },
       {
         id: "r3-2-organic-mechanisms-m3-q18",
         kind: "mcq",
-        level: "HL",
+        level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
         guideRef: "organic-synthesis-retrosynthesis-hl",
@@ -1452,14 +1452,14 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         commandTerm: "Evaluate",
         guideRef: "organic-synthesis-retrosynthesis-hl",
-        strategy: "Avoiding unselective radical halogenation in synthesis design",
+        strategy: "Avoiding product mixtures from radical halogenation in synthesis design",
         question:
           "When planning a laboratory synthesis of 2-bromopropane, why do chemists prefer starting from **propene** rather than **propane** whenever both feedstocks are available?",
         options: [
           "Propane cannot react with bromine under any conditions, even under bright ultraviolet radiation.",
           "Propene reacts via free-radical substitution at room temperature without producing any side products.",
           "Propane + HBr forms exclusively 1-bromopropane via an anti-Markovnikov carbocation intermediate.",
-          "UV bromination of propane gives unselective mixtures of 1- and 2-bromopropane plus polybrominated byproducts.",
+          "UV bromination of propane also gives some 1-bromopropane and polybrominated byproducts, plus waste HBr.",
         ],
         answerIndex: 3,
         hints: [
@@ -1467,7 +1467,7 @@ export const mcqPapers: Paper[] = [
           "Recall the two major synthetic limitations of free-radical halogenation: positional isomers and further substitution.",
         ],
         explanation:
-          "Free-radical bromination of propane under UV light is unselective, yielding a mixture of 1-bromopropane, 2-bromopropane, and polybrominated alkanes plus waste HBr. By contrast, propene + HBr undergoes clean Markovnikov electrophilic addition via the secondary carbocation to give 2-bromopropane as the major product with 100% atom economy. Thinking alkanes react cleanly with HBr is a classic misconception.",
+          "Free-radical bromination of propane under UV light gives a mixture: mostly 2-bromopropane, with some 1-bromopropane and polybrominated alkanes, plus waste HBr. By contrast, propene + HBr undergoes clean Markovnikov electrophilic addition via the secondary carbocation to give 2-bromopropane as the major product with 100% atom economy. Thinking alkanes react cleanly with HBr is a classic misconception.",
       },
     ],
   },
@@ -1927,7 +1927,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Compare the strength of the C=C π bond (~266 kJ mol⁻¹) versus the C−C σ bond (~346 kJ mol⁻¹).",
+          "Compare the strength of the C=C π bond (~268 kJ mol⁻¹) versus the C−C σ bond (~346 kJ mol⁻¹).",
           "Inspect the structure of the product bromoethane (`CH₃−CH₂Br`): is the carbon–carbon bond still a single σ bond?",
         ],
         explanation:
@@ -2506,7 +2506,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "r3-2-organic-mechanisms-m6-q03",
         kind: "mcq",
-        level: "HL",
+        level: "SL",
         difficulty: "core",
         commandTerm: "Explain",
         guideRef: "organic-synthesis-retrosynthesis-hl",
@@ -2530,7 +2530,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "r3-2-organic-mechanisms-m6-q04",
         kind: "mcq",
-        level: "HL",
+        level: "SL",
         difficulty: "core",
         commandTerm: "Identify",
         guideRef: "organic-synthesis-retrosynthesis-hl",
@@ -2554,7 +2554,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "r3-2-organic-mechanisms-m6-q05",
         kind: "mcq",
-        level: "HL",
+        level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
         guideRef: "organic-synthesis-retrosynthesis-hl",
@@ -2578,7 +2578,7 @@ export const mcqPapers: Paper[] = [
       {
         id: "r3-2-organic-mechanisms-m6-q06",
         kind: "mcq",
-        level: "HL",
+        level: "SL",
         difficulty: "core",
         commandTerm: "Predict",
         guideRef: "organic-synthesis-retrosynthesis-hl",

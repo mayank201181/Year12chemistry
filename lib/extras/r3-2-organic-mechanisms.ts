@@ -5,13 +5,13 @@ export const extras: TopicExtras = {
     "Every pharmaceutical molecule on a pharmacy shelf — from ibuprofen to paracetamol — is built by choreographing tiny pairs of electrons. Master just two arrows (fish-hook half-arrows for single electrons, full curly arrows for electron pairs) and you unlock the exact language chemists use to predict, invert, and synthesize molecules from scratch!",
   didYouKnow: [
     "A single chlorine free radical (Cl•) released from a CFC molecule in the stratosphere can catalytically destroy up to 100,000 ozone (O₃) molecules before finally hitting a termination step!",
-    "The Walden inversion in an SN2 reaction behaves just like an umbrella flipping inside-out in a strong gust of wind — in fact, Sir Christopher Ingold himself popularized the umbrella-flip analogy in the 1930s!",
+    "The Walden inversion in an SN2 reaction behaves just like an umbrella flipping inside-out in a strong gust of wind. It is named after Paul Walden, who first saw an inversion like this in 1896; Edward Hughes and Christopher Ingold explained it with the SN2 mechanism in the 1930s!",
     "When Vladimir Markovnikov published his famous addition rule in 1869, electrons and carbocations hadn't even been discovered yet (J. J. Thomson discovered the electron 28 years later in 1897)!",
     "In an SN2 transition state, carbon is momentarily surrounded by FIVE groups in a trigonal bipyramid for roughly 10⁻¹³ seconds — about the time it takes light to cross a single human cell (~30 µm).",
     "Because a planar SN1 carbocation forms a 50:50 racemic mixture, pharmaceutical companies go to extraordinary lengths to steer chiral drug syntheses down SN2 pathways so patients don't receive an inactive or harmful mirror-image enantiomer.",
     "Benzene's 152 kJ mol⁻¹ resonance stabilization energy is so powerful that even a super-electrophile like NO₂⁺ cannot force benzene into an addition reaction — the ring immediately kicks out H⁺ to snap its delocalized cloud right back into place.",
     "Industrial chemists use retrosynthesis software inspired by Nobel laureate E. J. Corey (1990 Chemistry Nobel Prize) to plan 10- to 30-step syntheses backwards from complex medicines to cheap petrochemical building blocks.",
-    "Lithium aluminium hydride (LiAlH₄) is so violently reactive toward O−H protons that dropping a spatula tip into water ignites hydrogen gas immediately — which is why IB mark schemes always award a mark for specifying **dry ether**!",
+    "Lithium aluminium hydride (LiAlH₄) is so violently reactive toward O−H protons that dropping a spatula tip into water can set fire to the hydrogen it gives off. That is why it is used in **dry ether**, with water or dilute acid added only afterwards!",
   ],
   activities: [
     {
@@ -25,11 +25,11 @@ export const extras: TopicExtras = {
       steps: [
         "Build a chiral tetrahedral model of (R)-2-bromobutane with four distinct colours around carbon.",
         "**SN2 Simulation**: Approach the yellow OH⁻ ball strictly at 180° opposite the red Br ball. Flatten the remaining three bonds into a 120° triangle (5-coordinate transition state), then pop Br off and push the three bonds past flat until they invert into the opposite umbrella!",
-        "Compare your 'before' and 'after' photos: confirm they are non-superimposable mirror images (Walden inversion).",
+        "Compare your 'before' and 'after' photos: apart from yellow (OH) replacing red (Br), the 'after' model is the mirror image of the 'before' arrangement and cannot be superimposed on it (Walden inversion).",
         "**SN1 Simulation**: Pull Br off FIRST and rearrange the remaining three groups into a completely flat 120° trigonal planar triangle (sp² carbocation). Flip a coin to choose top face vs bottom face for OH⁻ attack — repeat 10 times to see a ~50:50 racemic mixture emerge!",
       ],
       maths:
-        "SN2 keeps 100% enantiomeric excess (inverted sign of optical rotation α), whereas SN1 approaches {{50/100 = 1/2}} (R) and {{50/100 = 1/2}} (S), giving net optical rotation {{(+alpha) + (-alpha) = 0}}°.",
+        "SN2 keeps 100% enantiomeric excess with the arrangement inverted (the product is a new compound, so this does not tell you the sign of its rotation α), whereas SN1 approaches {{50/100 = 1/2}} (R) and {{50/100 = 1/2}} (S), giving net optical rotation {{(+alpha) + (-alpha) = 0}}°.",
     },
     {
       title: "Radical Chain Dice: Why Termination Eventually Stops the Reaction",
@@ -91,7 +91,7 @@ export const extras: TopicExtras = {
   <text x="300" y="108" font-size="14" font-weight="700" fill="var(--bad)">−</text>
   <text x="266" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="var(--bad)">Brδ⁻</text>
   <text x="166" y="202" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink)">5-coordinate TS · Umbrella flips!</text>
-  <text x="166" y="218" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">100% opposite enantiomer (optically active)</text>
+  <text x="166" y="218" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">100% inverted product (optically active)</text>
 
   <!-- Right: SN1 -->
   <rect x="328" y="44" width="292" height="186" rx="10" fill="var(--surface-2)" stroke="var(--info)" stroke-width="1.4"/>
@@ -161,12 +161,12 @@ export const extras: TopicExtras = {
   <text x="320" y="200" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">Catalyst regeneration: HSO₄⁻ + H⁺ → H₂SO₄  ·  Keep T ≈ 50 °C to prevent dinitration</text>
 </svg>`,
       caption:
-        "Check the three guaranteed IB marks: (1) arrow from ring to N of NO₂⁺, (2) open horseshoe covering 5 carbons with `+` inside facing the C(H)(NO₂) carbon, and (3) arrow from the C−H bond back into the ring.",
+        "Check the three key parts of the drawing: (1) arrow from ring to N of NO₂⁺, (2) open horseshoe covering 5 carbons with `+` inside facing the C(H)(NO₂) carbon, and (3) arrow from the C−H bond back into the ring.",
     },
   ],
   history: {
     title: "The Rivalry That Invented Curly Arrows & SN1/SN2 (Robinson vs Ingold)",
     story:
-      "Before the 1920s, organic chemistry felt like memorizing thousands of disconnected recipes — even Vladimir Markovnikov's famous 1869 addition rule was purely empirical guesswork! Everything changed when two brilliant British chemists, **Sir Robert Robinson** (Oxford) and **Sir Christopher Ingold** (University College London), revolutionized how we visualize reactions. In 1922, Robinson introduced the **curly arrow** to show electron pairs migrating from one atom to another during bond making and breaking. Soon after, Ingold and Edward Hughes ran meticulous kinetic and polarimetry experiments on primary and tertiary halogenoalkanes, coining the exact vocabulary every IB student uses today: **nucleophile**, **electrophile**, **inductive effect (+I)**, **SN1**, and **SN2**! Though Robinson and Ingold engaged in a fierce, decades-long priority feud in chemical journals, their combined framework turned organic chemistry from rote memorization into a predictive, logical science — earning Robinson the 1947 Nobel Prize and making Ingold the founding architect of physical organic chemistry.",
+      "Before the 1920s, organic chemistry felt like memorizing thousands of disconnected recipes — even Vladimir Markovnikov's famous 1869 addition rule was purely empirical guesswork! Everything changed when two brilliant British chemists, **Sir Robert Robinson** (Oxford) and **Sir Christopher Ingold** (University College London), revolutionized how we visualize reactions. In 1922, Robinson introduced the **curly arrow** to show electron pairs migrating from one atom to another during bond making and breaking. Soon after, Ingold and Edward Hughes ran meticulous kinetic and polarimetry experiments on primary and tertiary halogenoalkanes, coining the exact vocabulary every IB student uses today: **nucleophile**, **electrophile**, **inductive effect (+I)**, **SN1**, and **SN2**! Though Robinson and Ingold engaged in a fierce, decades-long priority feud in chemical journals, their combined framework turned organic chemistry from rote memorization into a predictive, logical science. Ingold became a founding figure of physical organic chemistry. Robinson won the 1947 Nobel Prize in Chemistry, but for his work on plant products such as alkaloids, not for curly arrows.",
   },
 };

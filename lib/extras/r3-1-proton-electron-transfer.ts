@@ -9,7 +9,7 @@ export const extras: TopicExtras = {
     "**[HL] Your blood buffer breaks the textbook `pK_a ± 1` rule — and wins anyway!** The `H₂CO₃ / HCO₃⁻` system has `pK_a = 6.10` at 37 °C, yet buffers blood at pH 7.40 (a 20 : 1 ratio) because your lungs continuously exhale `CO₂`, keeping `[H₂CO₃]` tightly controlled.",
     "**[SL] South American electric eels wire 6 000 living voltaic cells in series!** Each electrocyte generates only ~0.10 V via ion concentration gradients, but stacking thousands in series produces a 600 V pulse strong enough to stun prey.",
     "**[HL] Aluminium was once pricier than gold!** Before the Hall–Héroult molten electrolysis process (1886) reduced `Al³⁺` from molten cryolite–alumina, Emperor Napoleon III reserved aluminium cutlery for his most honoured guests while lesser royals ate with gold.",
-    "**[SL] Singapore's PUB tracks reservoir health with Winkler redox chemistry!** Measuring 5-day Biochemical Oxygen Demand (BOD) via the `1 O₂ : 4 S₂O₃²⁻` thiosulfate titration flags organic runoff long before oxygen drops to levels lethal for fish.",
+    "**[SL] Winkler redox chemistry can reveal how healthy a reservoir is!** Measuring 5-day Biochemical Oxygen Demand (BOD) via the `1 O₂ : 4 S₂O₃²⁻` thiosulfate titration flags organic runoff long before oxygen drops to levels lethal for fish.",
     "**[HL] Overpotential secretly runs the global chlor-alkali industry!** Standard `E⊖` predicts water (`+1.23 V`) should oxidise before `Cl⁻` (`+1.36 V`), yet kinetic oxygen overpotential plus high `[Cl⁻]` in concentrated brine delivers millions of tonnes of `Cl₂`, `H₂`, and `NaOH` every year.",
     "**[HL] Even a 0.30 V voltaic cell drives reactions virtually to completion!** Because `ΔG⊖ = −nFE⊖ = −RT ln K`, a modest 2-electron cell with `E⊖_cell = +0.30 V` at 298 K corresponds to an equilibrium constant `K ≈ 1.4 × 10¹⁰`.",
   ],
@@ -60,7 +60,7 @@ export const extras: TopicExtras = {
   <text x="32" y="80" font-size="9.5" fill="#334155">• HCl, HNO₃: [H⁺] = c</text>
   <text x="32" y="96" font-size="9.5" fill="#334155">• NaOH, KOH: [OH⁻] = c</text>
   <text x="32" y="112" font-size="9.5" font-weight="700" fill="#b91c1c">• Ba(OH)₂: [OH⁻] = 2c!</text>
-  <text x="32" y="128" font-size="9.5" fill="#334155">pH = 14.00 − pOH</text>
+  <text x="32" y="128" font-size="9.5" fill="#334155">[H⁺] = K_w / [OH⁻] (HL: 14 − pOH)</text>
   <rect x="227" y="42" width="186" height="96" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
   <text x="320" y="61" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">2. Pure Weak Acid / Base [HL]</text>
   <text x="239" y="80" font-size="9.5" fill="#334155">• Acid: [H⁺] ≈ √(Kₐ × c)</text>
@@ -119,16 +119,16 @@ export const extras: TopicExtras = {
   <text x="530" y="160" font-size="9.5" font-weight="700" fill="#1d4ed8">Blue constant!</text>
   <rect x="20" y="184" width="600" height="64" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
   <text x="320" y="203" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">Faraday Electroplating Chain (F = 96 500 C mol⁻¹)</text>
-  <text x="320" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">I (A) × t (s)  →  Q (C)  ÷ 96 500 →  n(e⁻)  ÷ z  →  n(product)  × M_r  →  mass (g)</text>
+  <text x="320" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">I (A) × t (s)  →  Q (C)  ÷ 96 500 →  n(e⁻)  ÷ z  →  n(product)  × M  →  mass (g)</text>
   <text x="320" y="241" text-anchor="middle" font-size="9.5" fill="#475569">Series cells share identical n(e⁻):  z₁ × n₁ = z₂ × n₂  (e.g. 2 mol Ag : 1 mol Cu : ⅔ mol Al : ½ mol O₂)</text>
 </svg>`,
       caption:
-        "Memorise the four canonical IB aqueous electrolysis cases and the 4-step Faraday stoichiometry chain — they appear almost every single HL Paper 2 exam session.",
+        "Learn these four aqueous electrolysis cases and the 4-step Faraday stoichiometry chain.",
     },
   ],
   history: {
     title: "From Twitching Frog Legs to Volta's Pile & Faraday's Laws (1780–1834)",
     story:
-      "In 1780, Italian physician **Luigi Galvani** noticed dissected frog legs twitching whenever brass hooks touched an iron railing, attributing it to 'animal electricity'. His compatriot **Alessandro Volta** proved in 1800 that the frog was merely a moist electrolyte — stacking alternating zinc and copper discs separated by brine-soaked cardboard created the **Voltaic Pile**, humanity's first continuous electric battery! Within a decade (1807–1808), **Humphry Davy** wired massive piles at London's Royal Institution to drive molten electrolysis, violently isolating sodium, potassium, calcium, and magnesium for the first time. Davy's former bookbinder's apprentice, **Michael Faraday**, then discovered in 1833–1834 that the mass of metal plated at an electrode is directly proportional to electric charge passed and inversely proportional to ionic charge — giving us the **Faraday constant (`F = 96 500 C mol⁻¹`)** and coining the very words *anode*, *cathode*, *ion*, and *electrolyte*.",
+      "In the 1780s, Italian physician **Luigi Galvani** noticed dissected frog legs twitching whenever brass hooks touched an iron railing, attributing it to 'animal electricity'. His compatriot **Alessandro Volta** proved in 1800 that the frog was merely a moist electrolyte — stacking alternating zinc and copper discs separated by brine-soaked cardboard created the **Voltaic Pile**, humanity's first continuous electric battery! Within a decade (1807–1808), **Humphry Davy** wired massive piles at London's Royal Institution to drive electrolysis, isolating sodium, potassium, calcium, and magnesium for the first time. Davy's assistant **Michael Faraday**, a former bookbinder's apprentice, then discovered in 1833–1834 that the mass of metal plated at an electrode is directly proportional to the electric charge passed, while the amount in moles is inversely proportional to the ionic charge — giving us the **Faraday constant (`F = 96 500 C mol⁻¹`)** and coining the very words *anode*, *cathode*, *ion*, and *electrolyte*.",
   },
 };

@@ -103,19 +103,19 @@ export const morePapers: Paper[] = [
         level: "SL",
         commandTerm: "Calculate",
         guideRef: "particulate-nuclear-atom",
-        strategy: "Defining A_r and calculating weighted average from peak heights",
+        strategy: "Defining relative atomic mass and calculating a weighted average from relative amounts",
         marks: 3,
         question:
-          "A mass spectrum of naturally occurring gallium records two peaks with relative peak heights of **100.0** at {{m/z = 69}} and **66.4** at {{m/z = 71}}. Define relative atomic mass ({{A_r}}) and calculate the {{A_r}} of gallium to **two decimal places**, showing your working.",
+          "Naturally occurring gallium consists of two isotopes, ⁶⁹Ga and ⁷¹Ga, in relative amounts (not percentages) of **100.0** and **66.4**. Define relative atomic mass ({{A_r}}) and calculate the {{A_r}} of gallium to **two decimal places**, showing your working.",
         modelAnswer:
-          "Relative atomic mass is the weighted average mass of the naturally occurring isotopes of an element relative to 1/12 of the mass of an atom of carbon-12 (¹²C); it is dimensionless. Because the peak heights do not sum to 100, first find the total relative abundance: 100.0 + 66.4 = 166.4. Then compute A_r = [(69 × 100.0) + (71 × 66.4)] / 166.4 = (6900 + 4714.4) / 166.4 = 11 614.4 / 166.4 = 69.80.",
+          "Relative atomic mass is the weighted average mass of the naturally occurring isotopes of an element relative to 1/12 of the mass of an atom of carbon-12 (¹²C); it is dimensionless. Because the relative amounts do not sum to 100, first find their total: 100.0 + 66.4 = 166.4. Then compute A_r = [(69 × 100.0) + (71 × 66.4)] / 166.4 = (6900 + 4714.4) / 166.4 = 11 614.4 / 166.4 = 69.80.",
         markScheme: [
           {
             point: "Defines A_r as weighted average mass of naturally occurring isotopes relative to 1/12 the mass of a carbon-12 atom.",
             keywords: ["carbon-12", "1/12", "weighted average"],
           },
           {
-            point: "Sums the peak heights to 166.4 and sets up the weighted numerator (69 × 100.0 + 71 × 66.4 = 11 614.4).",
+            point: "Sums the relative amounts to 166.4 and sets up the weighted numerator (69 × 100.0 + 71 × 66.4 = 11 614.4).",
             keywords: ["166.4", "11 614.4", "11614.4"],
           },
           {
@@ -125,10 +125,10 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Include the carbon-12 (1/12) reference standard in your definition of A_r.",
-          "Notice the base peak is scaled to 100.0, so the two heights sum to 166.4 — NOT 100!",
+          "Notice that the larger amount is scaled to 100.0, so the two amounts sum to 166.4 — NOT 100!",
         ],
         commonError:
-          "Dividing the weighted sum by 100 instead of the total peak height 166.4 (yielding an impossible A_r of 116.14), or attaching units like 'g mol⁻¹' to dimensionless A_r.",
+          "Dividing the weighted sum by 100 instead of the total, 166.4 (yielding an impossible A_r of 116.14), or attaching units like 'g mol⁻¹' to dimensionless A_r.",
       },
       {
         id: "s1-particulate-matter-p3-q04",
@@ -187,7 +187,7 @@ export const morePapers: Paper[] = [
             keywords: ["bright", "dark background", "fall from higher", "emit photons"],
           },
           {
-            point: "Describes line absorption (dark lines on continuous background at the exact same wavelengths) caused by electrons absorbing photons and jumping up.",
+            point: "Describes line absorption (dark lines on a continuous background) caused by electrons absorbing photons and jumping up.",
             keywords: ["dark lines", "exact same wavelengths", "jump up", "absorb photons"],
           },
         ],
@@ -217,7 +217,7 @@ export const morePapers: Paper[] = [
             keywords: ["3d¹⁰ 4s¹", "3d10 4s1"],
           },
           {
-            point: "Gives Cu⁺ = [Ar] 3d¹⁰ and Cu²⁺ = [Ar] 3d⁹, noting 4s is removed before 3d.",
+            point: "Gives Cu⁺ = [Ar] 3d¹⁰ and Cu²⁺ = [Ar] 3d⁹ (no reason needed).",
             keywords: ["3d⁹", "3d9", "loses its electron first", "removed first"],
           },
           {
@@ -474,7 +474,7 @@ export const morePapers: Paper[] = [
           "First ionization energy is the minimum energy required to remove one mole of electrons from one mole of gaseous atoms in their ground state to form one mole of gaseous 1+ ions. The equations are S(g) → S⁺(g) + e⁻ and Mg²⁺(g) → Mg³⁺(g) + e⁻. The gaseous state symbol (g) is mandatory so that the measured energy corresponds solely to removing electrons from isolated atoms or ions, without including extra energy needed to overcome metallic or intermolecular attractions (sublimation or vaporization).",
         markScheme: [
           {
-            point: "Defines first ionization energy accurately (minimum energy to remove 1 mol electrons from 1 mol gaseous ground-state atoms to form 1 mol gaseous 1+ ions).",
+            point: "Defines first ionization energy accurately: the minimum energy to remove 1 mol of electrons from 1 mol of gaseous atoms (naming the ground state and the 1+ ions is good practice, not essential for the mark).",
             keywords: ["minimum energy", "one mole of electrons", "ground state"],
           },
           {
@@ -825,23 +825,23 @@ export const morePapers: Paper[] = [
         question:
           "A chemist plots {{(pV)/(nRT)}} against pressure {{p}} (from 0 to 40 000 kPa) at **420 K** for three gases: **helium (He)**, **methane (CH₄)**, and **ammonia (NH₃)**. Contrast and account for the shapes of the three curves, and explain how the curve for ammonia changes when the temperature is raised to **700 K**.",
         modelAnswer:
-          "Helium remains closest to the horizontal ideal line (pV)/(nRT) = 1 (rising gently above 1 at high pressure with virtually no dip) because its tiny atoms have negligible size and very weak London dispersion forces. Methane displays a moderate negative dip below 1 at intermediate pressures due to stronger dispersion attractions, before climbing above 1 at very high pressures. Ammonia exhibits the deepest negative dip below 1 at low-to-moderate pressures because polar NH₃ molecules form strong hydrogen bonds that pull molecules inward, lowering wall-collision pressure below ideal predictions. At very high pressures, all three curves climb above 1 because finite molecular volume becomes a significant fraction of the container, making the gases less compressible. Raising the temperature of ammonia to 700 K increases average molecular kinetic energy so molecules move too fast for hydrogen bonding to take effect, making the negative dip much shallower (or disappear) and shifting the curve much closer to ideal behaviour.",
+          "Helium shows no dip: (pV)/(nRT) rises slowly and steadily above 1, because its London dispersion forces are extremely weak and only the volume of its atoms has an effect. Methane has stronger dispersion forces, so its curve dips slightly below 1 at moderate pressure before it climbs above 1. Ammonia has by far the deepest dip below 1, because hydrogen bonding between its polar molecules pulls them inward and lowers the wall-collision pressure below the ideal value. At high pressure the finite molecular volume becomes a significant fraction of the container volume and the gases are less compressible, so every curve turns upwards: helium and methane are above 1 by 40 000 kPa, while ammonia is rising but still below 1. Raising the temperature of ammonia to 700 K increases the average kinetic energy of its molecules, so hydrogen bonding has much less effect: the dip becomes much shallower and the curve lies much closer to ideal behaviour.",
         markScheme: [
           {
-            point: "Helium stays closest to 1.0 (little/no dip) due to tiny atomic size and weakest London dispersion forces.",
-            keywords: ["closest to", "weakest", "weak london", "tiny atoms"],
+            point: "Helium: no dip, the curve rises gently above 1, because its London dispersion forces are extremely weak (accept 'stays close to 1').",
+            keywords: ["no dip","extremely weak","weakest","weak london"],
           },
           {
-            point: "Methane shows a moderate negative dip below 1 due to intermediate dispersion forces before rising.",
-            keywords: ["moderate negative dip", "intermediate", "stronger dispersion"],
+            point: "Methane: a small dip below 1, then a rise above 1, because its dispersion forces are stronger than helium's.",
+            keywords: ["dips slightly","small dip","shallow dip","stronger dispersion"],
           },
           {
-            point: "Ammonia shows the deepest dip below 1 due to strong polar hydrogen bonding reducing wall collision pressure.",
-            keywords: ["deepest", "hydrogen bond", "wall-collision pressure", "pull molecules inward"],
+            point: "Ammonia: the deepest dip below 1, because hydrogen bonding between its polar molecules lowers the pressure of wall collisions.",
+            keywords: ["deepest","hydrogen bond","wall-collision pressure","pulls them inward"],
           },
           {
-            point: "At very high pressure, all curves rise above 1 as finite molecular volume reduces compressibility.",
-            keywords: ["above 1", "finite molecular volume", "less compressible"],
+            point: "At high pressure the finite molecular volume makes the gases less compressible, so the curves turn upwards (helium and methane go above 1; accept the same claim for ammonia).",
+            keywords: ["turns upwards","finite molecular volume","less compressible"],
           },
           {
             point: "At 700 K, higher average kinetic energy overcomes intermolecular attractions so the ammonia dip shrinks/disappears (closer to ideal).",
@@ -853,7 +853,7 @@ export const morePapers: Paper[] = [
           {
             band: "1–2",
             marks: [1, 2],
-            descriptor: "Identifies NH₃ as deviating most or He as most ideal, but lacks clear links between specific IMFs, finite volume, and the direction of (pV)/(nRT) or the 700 K effect.",
+            descriptor: "Identifies NH₃ as deviating most or He as the gas with no dip, but lacks clear links between specific IMFs, finite volume, and the direction of (pV)/(nRT) or the 700 K effect.",
             indicators: ["Names gases without connecting IMFs to negative dip", "Omits high-pressure finite-volume rise"],
           },
           {
@@ -871,7 +871,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Rank intermolecular attractions first: He (weakest dispersion) < CH₄ (stronger dispersion) < NH₃ (strong hydrogen bonding).",
-          "Connect attractions to dips BELOW 1 at moderate pressure, and finite molecular volume to climbs ABOVE 1 at very high pressure.",
+          "Connect attractions to dips BELOW 1 at moderate pressure, and finite molecular volume to the upward turn of the curves at high pressure.",
           "Explain how increasing temperature to 700 K affects kinetic energy relative to hydrogen-bond attractions.",
         ],
         commonError:
@@ -881,7 +881,7 @@ export const morePapers: Paper[] = [
         id: "s1-particulate-matter-p4-q09",
         kind: "written",
         difficulty: "challenge",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "particulate-nuclear-atom",
         strategy: "Three-isotope simultaneous equations, doubly charged peaks and isotope reactivity",

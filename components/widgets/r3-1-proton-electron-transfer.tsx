@@ -158,7 +158,7 @@ function TitrationExplorer() {
       caption={
         indicatorSuitable ? (
           <span>
-            <strong>{indicator.name}</strong> ({indicator.lo.toFixed(1)}–{indicator.hi.toFixed(1)}, {indicator.acidColor} → {indicator.baseColor}) lies cleanly inside the steep vertical jump ({curveData.jumpLo.toFixed(1)}–{curveData.jumpHi.toFixed(1)}), giving a sharp end-point at <strong>V_eq = {vEq.toFixed(1)} cm³</strong>.
+            <strong>{indicator.name}</strong> ({indicator.lo.toFixed(1)}–{indicator.hi.toFixed(1)}, {mode === "wb-sa" ? indicator.baseColor : indicator.acidColor} → {mode === "wb-sa" ? indicator.acidColor : indicator.baseColor}) lies cleanly inside the steep vertical jump ({curveData.jumpLo.toFixed(1)}–{curveData.jumpHi.toFixed(1)}), giving a sharp end-point at <strong>V_eq = {vEq.toFixed(1)} cm³</strong>.
           </span>
         ) : mode === "wa-wb" ? (
           <span>
@@ -398,11 +398,18 @@ function VoltaicCellCalculator() {
 
   const cAn = same ? 1 : nElec / anode.z;
   const cCat = same ? 1 : nElec / cathode.z;
-  const coef = (k: number) => (k === 1 ? "" : `${k}`);
+  // A species may carry its own coefficient ("2H⁺(aq)"): 3 of those is 6H⁺(aq), not "32H⁺(aq)".
+  const term = (k: number, s: string) => {
+    const own = /^\d+(?=[A-Z])/.exec(s)?.[0] ?? "";
+    const n = k * (own ? Number(own) : 1);
+    return `${n === 1 ? "" : n}${s.slice(own.length)}`;
+  };
+  const products =
+    anode.ox === cathode.red ? term(cAn + cCat, anode.ox) : `${term(cAn, anode.ox)} + ${term(cCat, cathode.red)}`;
 
   const overallEq = same
     ? "Identical half-cells — no net spontaneous reaction (at equilibrium)"
-    : `${coef(cAn)}${anode.red} + ${coef(cCat)}${cathode.ox} → ${coef(cAn)}${anode.ox} + ${coef(cCat)}${cathode.red}`;
+    : `${term(cAn, anode.red)} + ${term(cCat, cathode.ox)} → ${products}`;
 
   return (
     <WidgetFrame

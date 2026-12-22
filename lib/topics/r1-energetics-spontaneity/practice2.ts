@@ -17,7 +17,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Distinguish",
         guideRef: "enthalpy-calorimetry",
         strategy: "System–surroundings heat flow and enthalpy stability",
-        marks: 3,
+        marks: 5,
         question:
           "Distinguish between **exothermic** and **endothermic** chemical reactions in terms of: (a) direction of heat transfer between system and surroundings, (b) sign of `ΔH` and thermometer reading, and (c) relative energetic stability and bond strength of reactants versus products.",
         hints: [
@@ -28,20 +28,7 @@ export const morePapers: Paper[] = [
           "(a) In an exothermic reaction, thermal energy flows out of the chemical system into the surroundings; in an endothermic reaction, thermal energy is absorbed from the surroundings into the system.\n" +
           "(b) Exothermic reactions have a negative enthalpy change (ΔH < 0) and cause the surroundings temperature to rise, whereas endothermic reactions have a positive enthalpy change (ΔH > 0) and cause the surroundings temperature to fall.\n" +
           "(c) In exothermic reactions, products sit lower in enthalpy, possess stronger overall bonds, and are more energetically stable than reactants; in endothermic reactions, products sit higher in enthalpy, have weaker overall bonds, and are less energetically stable than reactants.",
-        markScheme: [
-          {
-            point: "Contrasts direction of heat transfer: exothermic releases heat from system to surroundings; endothermic absorbs heat from surroundings into system.",
-            keywords: ["flows out", "into the surroundings", "absorbed from the surroundings"],
-          },
-          {
-            point: "Links ΔH < 0 to surroundings warming (exothermic) and ΔH > 0 to surroundings cooling (endothermic).",
-            keywords: ["temperature to rise", "temperature to fall", "negative enthalpy"],
-          },
-          {
-            point: "Links lower enthalpy to stronger overall bonds and greater energetic stability (products more stable in exothermic; reactants more stable in endothermic).",
-            keywords: ["lower in enthalpy", "stronger overall bonds", "more energetically stable"],
-          },
-        ],
+        markScheme: [{"point":"Contrasts direction of heat transfer: exothermic releases heat from system to surroundings; endothermic absorbs heat from surroundings into system.","keywords":["flows out","into the surroundings","absorbed from the surroundings"]},{"point":"Sign of ΔH: negative (ΔH < 0) for exothermic, positive (ΔH > 0) for endothermic.","keywords":["negative enthalpy","positive enthalpy"]},{"point":"Thermometer reading: rises for exothermic, falls for endothermic.","keywords":["temperature to rise","temperature to fall"]},{"point":"Stability: products are lower in enthalpy and more stable than reactants if exothermic; higher and less stable if endothermic.","keywords":["lower in enthalpy","more energetically stable"]},{"point":"Bond strength: bonds are stronger overall in the products if exothermic, and weaker overall in the products if endothermic.","keywords":["stronger overall bonds","weaker overall bonds"]}],
         commonError:
           "Writing that an exothermic reaction has a positive ΔH because the thermometer temperature rises — the thermometer sits in the surroundings, so ΔH always has the opposite sign to ΔT.",
       },
@@ -49,11 +36,11 @@ export const morePapers: Paper[] = [
         id: "r1-energetics-spontaneity-p3-q02",
         kind: "written",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "Define",
         guideRef: "enthalpy-calorimetry",
         strategy: "Standard conditions and IB standard enthalpy definitions",
-        marks: 3,
+        marks: 4,
         question:
           "State the **standard conditions** represented by the Plimsoll symbol (`⊖`) in IB Chemistry, and define both **standard enthalpy of formation (`ΔH_f⊖`)** and **standard enthalpy of combustion (`ΔH_c⊖`)**, including the value of `ΔH_f⊖` for any element in its standard state.",
         hints: [
@@ -64,20 +51,7 @@ export const morePapers: Paper[] = [
           "1. Standard conditions (⊖): 298 K (25 °C), 100 kPa, 1.00 mol dm⁻³ for aqueous solutions, with all substances in their standard physical states.\n" +
           "2. Standard enthalpy of formation (ΔH_f⊖): the enthalpy change when 1 mole of a compound is formed from its constituent elements in their standard states under standard conditions; ΔH_f⊖ of any element in its standard state is strictly 0 kJ mol⁻¹.\n" +
           "3. Standard enthalpy of combustion (ΔH_c⊖): the enthalpy change when 1 mole of a substance is burned completely in excess oxygen under standard conditions.",
-        markScheme: [
-          {
-            point: "States standard conditions accurately: 298 K (25 °C), 100 kPa, and 1.00 mol dm⁻³ for solutions.",
-            keywords: ["298 k", "100 kpa", "1.00 mol"],
-          },
-          {
-            point: "Defines ΔH_f⊖ per 1 mole of compound formed from its elements in standard states AND notes ΔH_f⊖(element) = 0.",
-            keywords: ["1 mole of a compound", "constituent elements", "0 kj"],
-          },
-          {
-            point: "Defines ΔH_c⊖ per 1 mole of substance burned completely in excess oxygen under standard conditions.",
-            keywords: ["burned completely", "excess oxygen", "1 mole of a substance"],
-          },
-        ],
+        markScheme: [{"point":"States standard conditions accurately: 298 K (25 °C), 100 kPa, and 1.00 mol dm⁻³ for solutions.","keywords":["298 k","100 kpa","1.00 mol"]},{"point":"Defines ΔH_f⊖: enthalpy change when 1 mole of a compound is formed from its elements in their standard states under standard conditions.","keywords":["1 mole of a compound","constituent elements"]},{"point":"States that ΔH_f⊖ of an element in its standard state is 0 kJ mol⁻¹.","keywords":["0 kj"]},{"point":"Defines ΔH_c⊖: enthalpy change when 1 mole of a substance is burned completely in excess oxygen under standard conditions.","keywords":["burned completely","excess oxygen","1 mole of a substance"]}],
         commonError:
           "Omitting '1 mole' or 'excess oxygen' in definitions, or quoting gas STP (273 K) instead of thermochemical standard temperature (298 K).",
       },
@@ -319,7 +293,7 @@ export const morePapers: Paper[] = [
         id: "r1-energetics-spontaneity-p3-q08",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "hess-bond-enthalpies-fuels",
         strategy: "Hess combustion cycle and arrow-direction justification",
@@ -356,10 +330,10 @@ export const morePapers: Paper[] = [
         kind: "written",
         difficulty: "challenge",
         level: "SL",
-        commandTerm: "Compare",
+        commandTerm: "Calculate",
         guideRef: "hess-bond-enthalpies-fuels",
         strategy: "Quantitative specific energy and energy density fuel selection",
-        marks: 5,
+        marks: 6,
         question:
           "A hiker compares liquefied **propane** (`C₃H₈(l)`, `M = 44.11 g mol⁻¹`, `ΔH_c⊖ = −2219 kJ mol⁻¹`, density `0.493 g cm⁻³`) and liquid **methanol** (`CH₃OH(l)`, `M = 32.05 g mol⁻¹`, `ΔH_c⊖ = −726 kJ mol⁻¹`, density `0.792 g cm⁻³`) for a lightweight camping stove. Calculate: (a) the **specific energy** (`kJ g⁻¹`) of each fuel, (b) the **energy density** (`kJ cm⁻³`) of each fuel, and (c) recommend with justification which fuel minimises **both** carried fuel mass and fuel volume (noting one practical storage trade-off).",
         hints: [
@@ -375,33 +349,12 @@ export const morePapers: Paper[] = [
           "• Propane: 50.31 × 0.493 = 24.8 kJ cm⁻³.\n" +
           "• Methanol: 22.65 × 0.792 = 17.9 kJ cm⁻³.\n" +
           "(c) Recommendation: Propane minimises BOTH carried fuel mass (more than twice the energy per gram: 50.3 vs 22.7 kJ g⁻¹) and fuel volume (38% more energy per cm³: 24.8 vs 17.9 kJ cm⁻³). However, propane is a gas at room pressure and requires a heavier pressurised steel canister, whereas liquid methanol can be carried in a light unpressurised bottle.",
-        markScheme: [
-          {
-            point: "Calculates propane specific energy = 50.3 kJ g⁻¹.",
-            keywords: ["50.3"],
-          },
-          {
-            point: "Calculates methanol specific energy = 22.7 kJ g⁻¹.",
-            keywords: ["22.7"],
-          },
-          {
-            point: "Calculates propane energy density = 24.8 kJ cm⁻³.",
-            keywords: ["24.8"],
-          },
-          {
-            point: "Calculates methanol energy density = 17.9 kJ cm⁻³.",
-            keywords: ["17.9"],
-          },
-          {
-            point: "Recommends propane for minimising BOTH mass and volume, while noting the pressurised canister trade-off versus unpressurised liquid methanol.",
-            keywords: ["pressurised", "pressurized", "more than twice"],
-          },
-        ],
+        markScheme: [{"point":"Calculates propane specific energy = 50.3 kJ g⁻¹.","keywords":["50.3"]},{"point":"Calculates methanol specific energy = 22.7 kJ g⁻¹.","keywords":["22.7"]},{"point":"Calculates propane energy density = 24.8 kJ cm⁻³.","keywords":["24.8"]},{"point":"Calculates methanol energy density = 17.9 kJ cm⁻³.","keywords":["17.9"]},{"point":"Recommends propane because it gives more energy per gram AND more energy per cm³ than methanol.","keywords":["more than twice","more energy per cm"]},{"point":"Notes one storage trade-off, e.g. propane needs a heavier pressurised canister, while methanol travels in an unpressurised bottle.","keywords":["pressurised","pressurized","canister"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid fuel energy calculations." },
           { band: "1–2", marks: [1, 2], descriptor: "Computes specific energies or energy densities for one fuel only, or divides by density.", indicators: ["Incomplete or inverted density formula."] },
           { band: "3–4", marks: [3, 4], descriptor: "Accurately calculates all four values (50.3, 22.7, 24.8, 17.9) or three values plus justified recommendation.", indicators: ["Minor arithmetic slip or missing practical canister trade-off."] },
-          { band: "5", marks: [5, 5], descriptor: "All four fuel metrics accurate to 3 s.f. with clear recommendation justifying both mass and volume superiority of propane plus pressurised storage trade-off.", indicators: ["Complete quantitative comparison and practical engineering insight."] },
+          { band: "5–6", marks: [5,6], descriptor: "All four fuel metrics accurate to 3 s.f. with clear recommendation justifying both mass and volume superiority of propane plus pressurised storage trade-off.", indicators: ["Complete quantitative comparison and practical engineering insight."] },
         ],
         commonError:
           "Dividing specific energy by density instead of multiplying (which reverses the unit cancellation kJ g⁻¹ × g cm⁻³ = kJ cm⁻³), or assuming higher density automatically means higher energy density.",
@@ -446,11 +399,11 @@ export const morePapers: Paper[] = [
             keywords: ["sequestered", "photosynthesis", "carbon neutral"],
           },
           {
-            point: "Identifies incomplete combustion hazards (toxic CO binding haemoglobin and/or soot particulates causing respiratory issues) plus lower heat output.",
+            point: "Identifies incomplete combustion hazards (toxic CO binding haemoglobin and/or soot particulates causing respiratory issues).",
             keywords: ["haemoglobin", "hemoglobin", "respiratory", "soot"],
           },
           {
-            point: "Evaluates biodiesel sustainability limits (arable land / food-vs-fuel competition, fertiliser/processing energy) and gives a balanced conclusion.",
+            point: "Evaluates biodiesel sustainability limits (arable land / food-vs-fuel competition, fertiliser/processing energy).",
             keywords: ["arable land", "food", "fertiliser", "fertilizer", "waste"],
           },
         ],
@@ -458,7 +411,7 @@ export const morePapers: Paper[] = [
           { band: "0", marks: [0, 0], descriptor: "No creditworthy quantitative or environmental evaluation." },
           { band: "1–2", marks: [1, 2], descriptor: "States general claims (e.g. coal pollutes more, biodiesel is renewable) without calculating CO₂ per MJ or analysing trade-offs.", indicators: ["Purely qualitative remarks only."] },
           { band: "3–4", marks: [3, 4], descriptor: "Calculates CO₂ per MJ accurately for coal and methane (2.54 vs 1.12 mol MJ⁻¹) and discusses at least two of H:C ratio, carbon cycle, incomplete combustion, or land-use limits.", indicators: ["Accurate calculations plus partial sustainability evaluation."] },
-          { band: "5–6", marks: [5, 6], descriptor: "Complete quantitative CO₂-per-MJ comparison linked to H:C ratio, clear fossil vs photosynthetic carbon-cycle analysis, incomplete combustion risks, biodiesel land-use/fertiliser trade-offs, and a reasoned judgement.", indicators: ["All six analytical dimensions integrated seamlessly."] },
+          { band: "5–6", marks: [5, 6], descriptor: "Complete quantitative CO₂-per-MJ comparison linked to H:C ratio, clear fossil vs photosynthetic carbon-cycle analysis, incomplete combustion risks, and biodiesel land-use/fertiliser trade-offs.", indicators: ["All six analytical dimensions integrated seamlessly."] },
         ],
         commonError:
           "Comparing only ΔH_c⊖ per mole without dividing by kJ released, or declaring biodiesel completely zero-emission while ignoring fertiliser, land-use, and transesterification energy costs.",
@@ -743,7 +696,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "entropy-gibbs-spontaneity-hl",
         strategy: "Computing ΔS⊖, ΔG⊖ at 298 K, and crossover temperature",
-        marks: 4,
+        marks: 5,
         question:
           "For the thermal decomposition of magnesium carbonate, `MgCO₃(s) → MgO(s) + CO₂(g)`, `ΔH⊖ = +117 kJ mol⁻¹`, and standard molar entropies `S⊖` (`J K⁻¹ mol⁻¹`) are: `MgCO₃(s) = 66`, `MgO(s) = 27`, `CO₂(g) = 214`.\n\n" +
           "(a) Calculate `ΔS⊖` in `J K⁻¹ mol⁻¹`.\n" +
@@ -757,28 +710,11 @@ export const morePapers: Paper[] = [
           "(a) ΔS⊖ = ΣS⊖(products) − ΣS⊖(reactants) = (27 + 214) − 66 = 241 − 66 = +175 J K⁻¹ mol⁻¹ (+0.175 kJ K⁻¹ mol⁻¹).\n" +
           "(b) At 298 K: ΔG⊖ = ΔH⊖ − TΔS⊖ = +117 − (298 × 0.175) = 117 − 52.15 = +64.85 ≈ +64.9 kJ mol⁻¹. Because ΔG⊖ > 0, the decomposition is non-spontaneous at 298 K.\n" +
           "(c) At crossover equilibrium (ΔG = 0): T* = ΔH / ΔS = 117 / 0.175 = 668.6 ≈ 669 K (or 669 − 273 = 396 °C). Decomposition becomes spontaneous above 669 K (396 °C).",
-        markScheme: [
-          {
-            point: "Calculates ΔS⊖ = +175 J K⁻¹ mol⁻¹ (+0.175 kJ K⁻¹ mol⁻¹).",
-            keywords: ["175", "0.175"],
-          },
-          {
-            point: "Calculates ΔG⊖(298 K) = +64.9 kJ mol⁻¹ (+64.85 kJ mol⁻¹) using converted kJ units.",
-            keywords: ["64.9", "64.85"],
-          },
-          {
-            point: "Concludes reaction is non-spontaneous at 298 K because ΔG⊖ > 0.",
-            keywords: ["non-spontaneous", "δg⊖ > 0", "not spontaneous"],
-          },
-          {
-            point: "Calculates minimum temperature T* = 669 K (accept 668–670 K) AND 396 °C (accept 395–397 °C).",
-            keywords: ["669", "396"],
-          },
-        ],
+        markScheme: [{"point":"Calculates ΔS⊖ = +175 J K⁻¹ mol⁻¹ (+0.175 kJ K⁻¹ mol⁻¹).","keywords":["175","0.175"]},{"point":"Calculates ΔG⊖(298 K) = +64.9 kJ mol⁻¹ (+64.85 kJ mol⁻¹) using converted kJ units.","keywords":["64.9","64.85"]},{"point":"Concludes reaction is non-spontaneous at 298 K because ΔG⊖ > 0.","keywords":["non-spontaneous","δg⊖ > 0","not spontaneous"]},{"point":"Calculates the minimum temperature T* = 669 K (accept 668–670 K).","keywords":["669"]},{"point":"Converts the temperature to 396 °C (accept 395–397 °C).","keywords":["396"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid entropy or Gibbs calculation." },
           { band: "1–2", marks: [1, 2], descriptor: "Computes ΔS⊖ = +175 correctly but fails to divide by 1000 when calculating ΔG⊖ or T*.", indicators: ["J vs kJ unit-mismatch error."] },
-          { band: "3–4", marks: [3, 4], descriptor: "Accurately calculates ΔS⊖ (+175), ΔG⊖ (+64.9, non-spontaneous), and crossover temperature in both K (669 K) and °C (396 °C).", indicators: ["Full unit consistency across all parts."] },
+          { band: "3–5", marks: [3,5], descriptor: "Accurately calculates ΔS⊖ (+175), ΔG⊖ (+64.9, non-spontaneous), and crossover temperature in both K (669 K) and °C (396 °C).", indicators: ["Full unit consistency across all parts."] },
         ],
         commonError:
           "Substituting ΔS⊖ = 175 J K⁻¹ mol⁻¹ directly without dividing by 1000 (giving ΔG⊖ = −52 033 kJ mol⁻¹ or T* = 0.669 K), or forgetting to subtract 273 when quoting °C.",
@@ -788,10 +724,10 @@ export const morePapers: Paper[] = [
         kind: "written",
         difficulty: "core",
         level: "HL",
-        commandTerm: "Analyse",
+        commandTerm: "Deduce",
         guideRef: "entropy-gibbs-spontaneity-hl",
         strategy: "Extracting ΔH⊖ and ΔS⊖ from a linear ΔG vs T graph",
-        marks: 4,
+        marks: 5,
         question:
           "A straight-line graph of `ΔG` (`kJ mol⁻¹`, y-axis) against Kelvin temperature `T` (`K`, x-axis) for the hydrogenation of ethyne, `C₂H₂(g) + H₂(g) → C₂H₄(g)`, has a **y-intercept of `−174 kJ mol⁻¹`** and crosses the horizontal axis (`ΔG = 0`) at **`T = 1500 K`**.\n\n" +
           "(a) Deduce `ΔH⊖` (in `kJ mol⁻¹`) and `ΔS⊖` (in `J K⁻¹ mol⁻¹`), showing how each parameter is read from the linear equation.\n" +
@@ -805,28 +741,11 @@ export const morePapers: Paper[] = [
           "• The y-intercept at T = 0 K gives ΔH⊖ = −174 kJ mol⁻¹.\n" +
           "• The gradient from (0, −174) to (1500, 0) is m = (0 − (−174)) / (1500 − 0) = +0.116 kJ K⁻¹ mol⁻¹. Since gradient = −ΔS⊖, ΔS⊖ = −0.116 kJ K⁻¹ mol⁻¹ = −116 J K⁻¹ mol⁻¹.\n" +
           "(b) Because the line sits below the horizontal axis (ΔG < 0) to the left of the intercept, the reaction is spontaneous at LOW temperatures: T < 1500 K. This negative ΔS⊖ (−116 J K⁻¹ mol⁻¹) matches the equation because 2 moles of gas combine into 1 mole of gas (Δn_gas = −1), decreasing disorder.",
-        markScheme: [
-          {
-            point: "Identifies y-intercept = ΔH⊖ = −174 kJ mol⁻¹.",
-            keywords: ["y-intercept", "-174"],
-          },
-          {
-            point: "Calculates gradient = +0.116 kJ K⁻¹ mol⁻¹ and equates gradient = −ΔS⊖.",
-            keywords: ["0.116", "gradient"],
-          },
-          {
-            point: "Converts to ΔS⊖ = −116 J K⁻¹ mol⁻¹ with correct negative sign and J units.",
-            keywords: ["-116"],
-          },
-          {
-            point: "States spontaneity for T < 1500 K (low temperatures) and links ΔS⊖ < 0 to Δn_gas = −1 (2 mol gas → 1 mol gas).",
-            keywords: ["below 1500", "t < 1500", "low temperatures", "2 moles of gas"],
-          },
-        ],
+        markScheme: [{"point":"Identifies y-intercept = ΔH⊖ = −174 kJ mol⁻¹.","keywords":["y-intercept","-174"]},{"point":"Calculates gradient = +0.116 kJ K⁻¹ mol⁻¹ and equates gradient = −ΔS⊖.","keywords":["0.116","gradient"]},{"point":"Converts to ΔS⊖ = −116 J K⁻¹ mol⁻¹ with correct negative sign and J units.","keywords":["-116"]},{"point":"States that the reaction is spontaneous below 1500 K (at low temperatures).","keywords":["below 1500","t < 1500","low temperatures"]},{"point":"Links ΔS⊖ < 0 to 2 mol of gas forming 1 mol of gas (Δn_gas = −1).","keywords":["2 moles of gas","1 mole of gas"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid graphical thermodynamic analysis." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies ΔH⊖ = −174 or T < 1500 K, but takes gradient = +ΔS⊖ or leaves ΔS in kJ.", indicators: ["Sign error on gradient = −ΔS⊖."] },
-          { band: "3–4", marks: [3, 4], descriptor: "Accurately extracts ΔH⊖ = −174 kJ mol⁻¹ and ΔS⊖ = −116 J K⁻¹ mol⁻¹, states T < 1500 K, and connects to 2 → 1 mol gas.", indicators: ["Complete graphical and chemical consistency."] },
+          { band: "3–5", marks: [3,5], descriptor: "Accurately extracts ΔH⊖ = −174 kJ mol⁻¹ and ΔS⊖ = −116 J K⁻¹ mol⁻¹, states T < 1500 K, and connects to 2 → 1 mol gas.", indicators: ["Complete graphical and chemical consistency."] },
         ],
         commonError:
           "Reading the upward positive gradient (+0.116 kJ K⁻¹ mol⁻¹) as ΔS⊖ = +116 J K⁻¹ mol⁻¹ instead of remembering that gradient = −ΔS⊖, or omitting the ×1000 conversion to J K⁻¹ mol⁻¹.",
@@ -839,7 +758,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "entropy-gibbs-spontaneity-hl",
         strategy: "Integrated Hess, ΔS⊖, ΔG⊖ crossover, and kinetic compromise",
-        marks: 5,
+        marks: 7,
         question:
           "Consider the industrial synthesis of gaseous methanol: `CO(g) + 2H₂(g) ⇌ CH₃OH(g)`.\n\n" +
           "Data at 298 K: `ΔH_f⊖` (`kJ mol⁻¹`): `CO(g) = −111`, `CH₃OH(g) = −201`; `S⊖` (`J K⁻¹ mol⁻¹`): `CO(g) = 198`, `H₂(g) = 131`, `CH₃OH(g) = 240`.\n\n" +
@@ -859,33 +778,12 @@ export const morePapers: Paper[] = [
           "• At 298 K: ΔG⊖ = −90 − (298 × −0.220) = −90 + 65.56 = −24.4 kJ mol⁻¹ (spontaneous).\n" +
           "• Maximum spontaneous temperature (ΔG = 0): T* = (−90) / (−0.220) = 409 K (136 °C).\n" +
           "(c) Kinetics vs thermodynamics: Even though ΔG⊖ = −24.4 kJ mol⁻¹ at 298 K makes methanol synthesis thermodynamically feasible, breaking the strong C≡O and H−H bonds imposes a high activation energy, rendering the mixture kinetically stable with an impractically slow rate at 298 K. Industrial plants use elevated temperature plus a catalyst that lowers activation energy via an alternative pathway (increasing rate) while leaving ΔG⊖ completely unchanged.",
-        markScheme: [
-          {
-            point: "Calculates ΔH⊖ = −90 kJ mol⁻¹ (recognising ΔH_f⊖(H₂) = 0).",
-            keywords: ["-90"],
-          },
-          {
-            point: "Calculates ΔS⊖ = −220 J K⁻¹ mol⁻¹ (−0.220 kJ K⁻¹ mol⁻¹, including 2 × 131 for H₂).",
-            keywords: ["-220", "-0.220"],
-          },
-          {
-            point: "Calculates ΔG⊖(298 K) = −24.4 kJ mol⁻¹ (accept −24.4 to −24.5).",
-            keywords: ["-24.4", "-24.5"],
-          },
-          {
-            point: "Calculates maximum spontaneous temperature T* = 409 K.",
-            keywords: ["409"],
-          },
-          {
-            point: "Explains kinetic stability / high activation energy causes negligible rate at 298 K, and states catalyst lowers E_a while leaving ΔG⊖ unchanged.",
-            keywords: ["kinetically stable", "activation energy", "unchanged"],
-          },
-        ],
+        markScheme: [{"point":"Calculates ΔH⊖ = −90 kJ mol⁻¹ (recognising ΔH_f⊖(H₂) = 0).","keywords":["-90"]},{"point":"Calculates ΔS⊖ = −220 J K⁻¹ mol⁻¹ (−0.220 kJ K⁻¹ mol⁻¹, including 2 × 131 for H₂).","keywords":["-220","-0.220"]},{"point":"Calculates ΔG⊖(298 K) = −24.4 kJ mol⁻¹ (accept −24.4 to −24.5).","keywords":["-24.4","-24.5"]},{"point":"Calculates maximum spontaneous temperature T* = 409 K.","keywords":["409"]},{"point":"Explains the negligible rate at 298 K by a high activation energy (the mixture is kinetically stable).","keywords":["kinetically stable","high activation energy"]},{"point":"States that a catalyst lowers E_a (it provides an alternative pathway).","keywords":["lowers activation energy","alternative pathway"]},{"point":"States that a catalyst leaves ΔG⊖ unchanged.","keywords":["unchanged"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid thermodynamic or kinetic work." },
           { band: "1–2", marks: [1, 2], descriptor: "Finds ΔH⊖ or ΔS⊖ accurately, but makes unit/sign errors in ΔG⊖ or T* and omits kinetics.", indicators: ["Partial calculation only."] },
           { band: "3–4", marks: [3, 4], descriptor: "Accurately computes ΔH⊖, ΔS⊖, ΔG⊖ (−24.4), and T* (409 K) with incomplete catalyst/kinetics explanation, or minor slip in one number.", indicators: ["Strong quantitative work with partial kinetic discussion."] },
-          { band: "5", marks: [5, 5], descriptor: "All four numerical answers exact (−90, −220, −24.4, 409 K) plus clear distinction between kinetic stability (high E_a) and thermodynamic feasibility, and invariance of ΔG⊖ under catalysis.", indicators: ["Seamless quantitative + conceptual HL mastery."] },
+          { band: "5–7", marks: [5,7], descriptor: "All four numerical answers exact (−90, −220, −24.4, 409 K) plus clear distinction between kinetic stability (high E_a) and thermodynamic feasibility, and invariance of ΔG⊖ under catalysis.", indicators: ["Seamless quantitative + conceptual HL mastery."] },
         ],
         commonError:
           "Setting S⊖[H₂(g)] = 0 J K⁻¹ mol⁻¹ (confusing absolute entropy with ΔH_f⊖), or forgetting the double negative in −298 × (−0.220) to get −155.6 kJ mol⁻¹.",
@@ -898,7 +796,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "entropy-gibbs-spontaneity-hl",
         strategy: "Capstone synthesis of hydration, entropy, and Gibbs temperature regimes",
-        marks: 6,
+        marks: 8,
         question:
           "Anhydrous **magnesium sulfate** (`MgSO₄(s)`, `ΔH_sol⊖ = −91 kJ mol⁻¹`) is used in instant hot packs, whereas **ammonium chloride** (`NH₄Cl(s)`, `ΔH_sol⊖ = +15 kJ mol⁻¹`) is used in instant cold packs. Both salts dissolve spontaneously in water at `298 K`.\n\n" +
           "Evaluate the full thermodynamics of both dissolution processes by analysing:\n" +
@@ -915,37 +813,12 @@ export const morePapers: Paper[] = [
           "(b) Entropy of solution: Breaking the NH₄Cl crystal into freely moving aqueous ions increases disorder substantially (ΔS_sol⊖ > 0). In MgSO₄, although the crystal breaks apart, small doubly charged Mg²⁺ (and SO₄²⁻) locks surrounding water molecules so tightly into rigid hydration shells that the solvent's entropy loss outweighs crystal breakdown, giving ΔS_sol⊖ < 0.\n" +
           "(c) Spontaneity at 298 K: For MgSO₄ (ΔH < 0, ΔS < 0), dissolution is enthalpy-driven: the large negative −91 kJ mol⁻¹ outweighs the unfavourable positive −TΔS term so ΔG_sol⊖ < 0. For NH₄Cl (ΔH > 0, ΔS > 0), dissolution is entropy-driven: the favourable positive TΔS term exceeds +15 kJ mol⁻¹, making ΔG_sol⊖ = ΔH − TΔS < 0.\n" +
           "(d) Effect of raising temperature: For MgSO₄ (ΔS < 0), increasing T enlarges the positive −TΔS term, making ΔG_sol less negative (less thermodynamically spontaneous at higher T). For NH₄Cl (ΔS > 0), increasing T enlarges the negative −TΔS term, making ΔG_sol more negative (more spontaneous at higher T).",
-        markScheme: [
-          {
-            point: "Applies ΔH_sol⊖ = ΔH_lat⊖ + ΣΔH_hyd⊖ to contrast Mg²⁺ high charge density / strong ion–dipole hydration (|ΣΔH_hyd| > ΔH_lat) with lower-charge-density NH₄⁺ (ΔH_lat > |ΣΔH_hyd|).",
-            keywords: ["charge density", "ion-dipole", "ion–dipole", "exceeds"],
-          },
-          {
-            point: "Explains ΔS_sol⊖ > 0 for NH₄Cl from crystal breakdown into mobile aqueous ions increasing disorder.",
-            keywords: ["freely moving", "mobile", "increases disorder"],
-          },
-          {
-            point: "Explains ΔS_sol⊖ < 0 for MgSO₄ because small Mg²⁺ orders surrounding water tightly into rigid hydration shells.",
-            keywords: ["hydration shells", "rigid", "solvent"],
-          },
-          {
-            point: "Identifies MgSO₄ as enthalpy-driven (large negative ΔH outweighs positive −TΔS ⇒ ΔG < 0).",
-            keywords: ["enthalpy-driven", "outweighs the unfavourable", "outweighs"],
-          },
-          {
-            point: "Identifies NH₄Cl as entropy-driven (TΔS exceeds +15 kJ mol⁻¹ ⇒ ΔG < 0).",
-            keywords: ["entropy-driven", "tδs", "exceeds +15"],
-          },
-          {
-            point: "Evaluates temperature effect correctly: higher T makes MgSO₄ LESS spontaneous (less negative ΔG) and NH₄Cl MORE spontaneous (more negative ΔG).",
-            keywords: ["less negative", "more negative", "less thermodynamically"],
-          },
-        ],
+        markScheme: [{"point":"MgSO₄: small, doubly charged Mg²⁺ has a high charge density, so hydration releases more energy than the lattice needs (|ΣΔH_hyd⊖| > ΔH_lat⊖): exothermic.","keywords":["very high charge density","ion-dipole","ion–dipole"]},{"point":"NH₄Cl: larger, singly charged ions have a lower charge density, so hydration releases less energy than the lattice needs: endothermic.","keywords":["lower charge density","releases less energy"]},{"point":"Explains ΔS_sol⊖ > 0 for NH₄Cl from crystal breakdown into mobile aqueous ions increasing disorder.","keywords":["freely moving","mobile","increases disorder"]},{"point":"Explains ΔS_sol⊖ < 0 for MgSO₄ because small Mg²⁺ orders surrounding water tightly into rigid hydration shells.","keywords":["hydration shells","rigid","solvent"]},{"point":"Identifies MgSO₄ as enthalpy-driven (large negative ΔH outweighs positive −TΔS ⇒ ΔG < 0).","keywords":["enthalpy-driven","outweighs the unfavourable","outweighs"]},{"point":"Identifies NH₄Cl as entropy-driven (TΔS exceeds +15 kJ mol⁻¹ ⇒ ΔG < 0).","keywords":["entropy-driven","tδs","exceeds +15"]},{"point":"Higher T makes MgSO₄ less spontaneous: its positive −TΔS term grows, so ΔG_sol is less negative.","keywords":["less negative","less thermodynamically"]},{"point":"Higher T makes NH₄Cl more spontaneous: its −TΔS term becomes more negative, so ΔG_sol is more negative.","keywords":["more negative","more spontaneous"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid thermodynamic integration." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies exothermic vs endothermic dissolution or states ΔG < 0 without explaining hydration-shell entropy or temperature effects.", indicators: ["Superficial hot/cold pack description only."] },
-          { band: "3–4", marks: [3, 4], descriptor: "Explains both solution cycles and enthalpy- vs entropy-driven spontaneity at 298 K, with partial analysis of hydration-shell ordering or temperature trends.", indicators: ["Misses negative ΔS_sol mechanism for Mg²⁺ OR temperature effect on ΔG."] },
-          { band: "5–6", marks: [5, 6], descriptor: "Cohesive HL synthesis linking Mg²⁺ charge density to both exothermic hydration and hydration-shell ordering (ΔS < 0), contrasting enthalpy-driven MgSO₄ against entropy-driven NH₄Cl, and accurately predicting opposite temperature effects on ΔG_sol.", indicators: ["All four parts rigorously integrated with exact thermodynamic signs."] },
+          { band: "3–5", marks: [3,5], descriptor: "Explains both solution cycles and enthalpy- vs entropy-driven spontaneity at 298 K, with partial analysis of hydration-shell ordering or temperature trends.", indicators: ["Misses negative ΔS_sol mechanism for Mg²⁺ OR temperature effect on ΔG."] },
+          { band: "6–8", marks: [6,8], descriptor: "Cohesive HL synthesis linking Mg²⁺ charge density to both exothermic hydration and hydration-shell ordering (ΔS < 0), contrasting enthalpy-driven MgSO₄ against entropy-driven NH₄Cl, and accurately predicting opposite temperature effects on ΔG_sol.", indicators: ["All four parts rigorously integrated with exact thermodynamic signs."] },
         ],
         commonError:
           "Assuming every salt has ΔS_sol⊖ > 0 and therefore becomes more spontaneous at higher temperature — small, multiply charged cations like Mg²⁺ order water shells so tightly that ΔS_sol⊖ is negative and heating actually opposes dissolution.",

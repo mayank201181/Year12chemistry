@@ -117,7 +117,7 @@ export const practice: TopicPractice = {
       guideRef: "covalent-vsepr-imfs",
       question:
         "In a paper chromatography experiment, the solvent front travels 7.5 cm from the origin and a yellow dye spot travels 4.5 cm. Calculate the retention factor, {{R_f}}, of the yellow dye (to 2 decimal places).",
-      answer: { type: "number", value: 0.6, tolerance: 0.01, display: "0.60" },
+      answer: { type: "number", value: 0.6, tolerance: 0.004, display: "0.60" },
       traps: [
         {
           spec: { type: "number", value: 1.67, tolerance: 0.05 },
@@ -164,7 +164,7 @@ export const practice: TopicPractice = {
       guideRef: "bonding-triangle-polymers",
       question:
         "Given Pauling electronegativities Si = 1.9 and C = 2.6, calculate the average electronegativity, {{χ_\"avg\"}}, of silicon carbide (SiC) to 2 decimal places.",
-      answer: { type: "number", value: 2.25, tolerance: 0.01 },
+      answer: { type: "number", value: 2.25, tolerance: 0.004 },
       traps: [
         {
           spec: { type: "number", value: 0.7, tolerance: 0.01 },
@@ -377,7 +377,7 @@ export const practice: TopicPractice = {
           guideRef: "ionic-metallic-bonding",
           question:
             "Calculate the total amount, in mol, of ions (cations and anions combined) present in 0.25 mol of calcium phosphate, Ca₃(PO₄)₂.",
-          answer: { type: "number", value: 1.25, tolerance: 0.01, display: "1.25 mol" },
+          answer: { type: "number", value: 1.25, tolerance: 0.004, display: "1.25 mol" },
           traps: [
             {
               spec: { type: "number", value: 5 },
@@ -434,7 +434,7 @@ export const practice: TopicPractice = {
           guideRef: "covalent-vsepr-imfs",
           question:
             "State the **molecular geometry** of carbon disulfide, CS₂.",
-          answer: { type: "text", accept: ["linear"], display: "linear" },
+          answer: { type: "text", accept: ["linear","linear shape","linear geometry","linear molecule"], display: "linear" },
           traps: [
             {
               spec: { type: "text", accept: ["bent", "v-shaped", "angular"] },
@@ -446,7 +446,7 @@ export const practice: TopicPractice = {
             "Count electron domains on the central carbon atom (each C=S double bond counts as one domain).",
           ],
           solution: [
-            "CS₂ has Lewis structure :S=C=S: with 2 bonding domains and 0 lone pairs on carbon.",
+            "CS₂ has Lewis structure S=C=S (2 lone pairs on each S) with 2 bonding domains and 0 lone pairs on carbon.",
             "Two domains arrange 180° apart, giving a **linear** molecular geometry.",
           ],
         },
@@ -555,7 +555,7 @@ export const practice: TopicPractice = {
             "Both diamond and graphite are giant covalent network allotropes of carbon with very high melting/sublimation points because strong C−C covalent bonds must be broken. In diamond, each carbon is covalently bonded to 4 other carbons in a rigid 3D tetrahedral network (109.5°), making it extremely hard and an electrical insulator because all 4 valence electrons are localized in bonds. In graphite, each carbon bonds to 3 other carbons in planar hexagonal layers (120°), leaving 1 delocalized valence electron per atom that conducts electricity parallel to the layers; weak London dispersion forces between layers allow sheets to slide over each other, making graphite soft and slippery.",
           markScheme: [
             {
-              point: "Both are giant covalent structures of carbon with strong C−C covalent bonds and very high melting/sublimation points.",
+              point: "Both are giant covalent structures of carbon with strong C−C covalent bonds (very high melting/sublimation points may be added but are not required).",
               keywords: ["giant covalent", "allotropes"],
             },
             {
@@ -649,7 +649,7 @@ export const practice: TopicPractice = {
           guideRef: "bonding-triangle-polymers",
           question:
             "Bronze is an alloy of copper (Pauling χ = 1.9) and tin (Pauling χ = 2.0). Calculate the average electronegativity, {{χ_\"avg\"}}, of bronze to 2 decimal places.",
-          answer: { type: "number", value: 1.95, tolerance: 0.01 },
+          answer: { type: "number", value: 1.95, tolerance: 0.004 },
           hints: [
             "Compute the arithmetic mean of the two Pauling values: {{(1.9 + 2.0)/2}}.",
             "Check 3.9 / 2.",
@@ -698,7 +698,7 @@ export const practice: TopicPractice = {
           guideRef: "bonding-triangle-polymers",
           question:
             "Poly(chloroethene) (PVC) is made by addition polymerization of chloroethene (`CH₂=CHCl`). Using relative atomic masses C = 12.01, H = 1.01, and Cl = 35.45, calculate the molar mass, in g mol⁻¹, of **one repeat unit** of PVC to 2 decimal places.",
-          answer: { type: "number", value: 62.5, tolerance: 0.05, display: "62.50 g mol⁻¹" },
+          answer: { type: "number", value: 62.5, tolerance: 0.004, display: "62.50 g mol⁻¹" },
           traps: [
             {
               spec: { type: "number", value: 26.04, tolerance: 0.1 },
@@ -818,7 +818,7 @@ export const practice: TopicPractice = {
           guideRef: "expanded-octets-hybridization-hl",
           question:
             "Deduce the **molecular geometry** of the tetrachloroiodate(III) ion, ICl₄⁻.",
-          answer: { type: "text", accept: ["square planar"], display: "square planar" },
+          answer: { type: "text", accept: ["square planar","square planar shape","square planar geometry"], display: "square planar" },
           traps: [
             {
               spec: { type: "text", accept: ["tetrahedral"] },
@@ -845,7 +845,7 @@ export const practice: TopicPractice = {
           level: "HL",
           commandTerm: "Explain",
           guideRef: "expanded-octets-hybridization-hl",
-          marks: 3,
+          marks: 4,
           question:
             "Explain using VSEPR theory why sulfur tetrafluoride (SF₄) adopts a **seesaw** molecular geometry with F−S−F angles slightly less than 90° and 120°, and deduce whether SF₄ is polar.",
           hints: [
@@ -855,20 +855,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Sulfur in SF₄ has 5 electron domains (4 bonding pairs and 1 lone pair), giving a trigonal bipyramidal electron domain geometry. The lone pair occupies an equatorial position rather than an axial one because an equatorial site experiences only two severe 90° repulsions instead of three, yielding a seesaw molecular geometry in which greater LP–BP repulsion compresses bond angles below 90° and 120°. Because this seesaw arrangement is asymmetric, the four polar S−F bond dipoles do not cancel, so SF₄ is a polar molecule.",
-          markScheme: [
-            {
-              point: "5 electron domains (4 BP + 1 LP) → trigonal bipyramidal electron domain geometry.",
-              keywords: ["5 electron domains", "five electron domains", "trigonal bipyramidal"],
-            },
-            {
-              point: "Lone pair occupies an equatorial position to minimize 90° repulsions (only 2 axial neighbours at 90°) and compresses angles via LP–BP repulsion.",
-              keywords: ["equatorial", "90°", "lp-bp", "lp–bp"],
-            },
-            {
-              point: "Asymmetric geometry means polar S−F bond dipoles do not cancel → polar molecule.",
-              keywords: ["asymmetric", "do not cancel", "polar molecule"],
-            },
-          ],
+          markScheme: [{"point":"5 electron domains (4 BP + 1 LP) → trigonal bipyramidal electron domain geometry.","keywords":["5 electron domains","five electron domains","trigonal bipyramidal"]},{"point":"Lone pair occupies an equatorial position to minimize 90° repulsions (only 2 axial neighbours at 90° instead of 3), leaving a seesaw shape.","keywords":["equatorial"]},{"point":"Greater LP–BP repulsion than BP–BP repulsion pushes the S−F bonds closer together, so the angles fall slightly below 90° and 120°.","keywords":["lp-bp","lp–bp","compress","closer together"]},{"point":"Asymmetric geometry means polar S−F bond dipoles do not cancel → polar molecule.","keywords":["asymmetric","do not cancel","polar molecule"]}],
         },
         {
           id: "s2-bonding-materials-p2-q04",
@@ -1073,7 +1060,7 @@ export const practice: TopicPractice = {
           guideRef: "expanded-octets-hybridization-hl",
           question:
             "State the **hybridization** of the nitrogen atom in hydrogen cyanide, `H−C≡N:`.",
-          answer: { type: "text", accept: ["sp"], display: "sp" },
+          answer: { type: "text", accept: ["sp","sp hybridised","sp hybridized","sp hybridisation","sp hybridization","sp hybrid"], display: "sp" },
           traps: [
             {
               spec: { type: "text", accept: ["sp3", "sp³", "sp^3"] },
@@ -1170,7 +1157,7 @@ export const practice: TopicPractice = {
               keywords: ["4s and", "3d electrons", "unpaired 3d", "closely spaced"],
             },
             {
-              point: "Greater electron density and smaller ionic radius in Fe yield stronger electrostatic metallic attraction.",
+              point: "More delocalized electrons per atom in Fe give a stronger electrostatic attraction between cations and electrons (its smaller ionic radius may be added but is not required).",
               keywords: ["stronger electrostatic", "smaller ionic radi", "stronger metallic"],
             },
             {
@@ -1188,7 +1175,7 @@ export const practice: TopicPractice = {
           guideRef: "bonding-triangle-polymers",
           question:
             "Poly(ethylene terephthalate) (PET) is formed by condensation polymerization of ethane-1,2-diol (`HOCH₂CH₂OH`, M = 62.08 g mol⁻¹) and benzene-1,4-dicarboxylic acid (`HOOC−C₆H₄−COOH`, M = 166.14 g mol⁻¹). Forming each continuous repeat unit eliminates two water molecules (`H₂O`, M = 18.02 g mol⁻¹). Calculate the molar mass, in g mol⁻¹, of **one repeat unit** of PET to 2 decimal places.",
-          answer: { type: "number", value: 192.18, tolerance: 0.05, display: "192.18 g mol⁻¹" },
+          answer: { type: "number", value: 192.18, tolerance: 0.004, display: "192.18 g mol⁻¹" },
           traps: [
             {
               spec: { type: "number", value: 210.2, tolerance: 0.05 },
@@ -1293,7 +1280,7 @@ export const practice: TopicPractice = {
           id: "s2-bonding-materials-p2-q15",
           kind: "written",
           difficulty: "challenge",
-          level: "HL",
+          level: "SL",
           commandTerm: "Evaluate",
           guideRef: "bonding-triangle-polymers",
           marks: 5,
@@ -1371,7 +1358,7 @@ export const practice: TopicPractice = {
       guideRef: "expanded-octets-hybridization-hl",
       question:
         "Paracetamol (`C₈H₉NO₂`) consists of a benzene ring (`C₆H₄`) bonded to a hydroxyl group (`−OH`) at C1 and an ethanamide group (`−NH−C(=O)−CH₃`) at C4. Calculate the **percentage** of carbon atoms in paracetamol that are **sp²-hybridized** (give your answer to 1 decimal place).",
-      answer: { type: "number", value: 87.5, tolerance: 0.1, display: "87.5%" },
+      answer: { type: "number", value: 87.5, tolerance: 0.04, display: "87.5%" },
       traps: [
         {
           spec: { type: "number", value: 75, tolerance: 0.1 },
@@ -1582,7 +1569,7 @@ export const practice: TopicPractice = {
       solution: [
         "For MgO: {{|q_+ * q_-| / r_0 = 4 / 210}} pm⁻¹.",
         "For NaCl: {{|q_+ * q_-| / r_0 = 1 / 282}} pm⁻¹.",
-        "Ratio = {{(4 / 210) / (1 / 282) = 1128 / 210 = 5.37...}} ≈ **5.4** (matching the ~4.8× higher experimental lattice enthalpy of MgO vs NaCl!).",
+        "Ratio = {{(4 / 210) / (1 / 282) = 1128 / 210 = 5.37...}} ≈ **5.4** (close to the ~4.8× ratio of the experimental lattice enthalpies of MgO and NaCl).",
       ],
     },
     {
@@ -1689,7 +1676,7 @@ export const practice: TopicPractice = {
           keywords: ["hydrogen bond", "n-h", "c=o", "inter-chain"],
         },
         {
-          point: "Hot concentrated acid causes hydrolysis of the amide linkages, breaking chains and reducing tensile strength.",
+          point: "Hot concentrated acid attacks the amide groups and the strength is lost: hydrolysis of −CONH− breaks the chains (also accept: the acid protonates the amide groups, which breaks the inter-chain hydrogen bonds so that Kevlar dissolves).",
           keywords: ["hydrolysis", "breaking the polymer", "cleav", "destroying"],
         },
       ],

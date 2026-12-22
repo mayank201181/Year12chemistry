@@ -51,7 +51,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "homologous-series-iupac",
         strategy: "Link chain length to LDFs for boiling point and hydrophobic tail disruption for solubility",
-        marks: 3,
+        marks: 4,
         question:
           "Describe and explain how (a) boiling point and (b) solubility in water change along the straight-chain carboxylic acid homologous series from ethanoic acid (`CH₃COOH`) to hexanoic acid (`C₅H₁₁COOH`).",
         hints: [
@@ -60,20 +60,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "(a) Boiling point increases gradually from ethanoic acid to hexanoic acid because adding successive −CH₂− units enlarges the molecule and its electron cloud, producing stronger London dispersion forces that require more thermal energy to overcome. (b) Water solubility decreases markedly along the series because the lengthening non-polar hydrophobic hydrocarbon tail cannot hydrogen-bond with water and disrupts water's hydrogen-bonding network, outweighing the attraction of the single polar −COOH group.",
-        markScheme: [
-          {
-            point: "Boiling point rises with chain length due to larger electron clouds creating stronger London dispersion forces.",
-            keywords: ["london dispersion", "electron cloud"],
-          },
-          {
-            point: "States that solubility in water decreases as carbon chain length increases.",
-            keywords: ["solubility decreases", "less soluble"],
-          },
-          {
-            point: "Explains that the growing non-polar hydrophobic hydrocarbon chain disrupts water's hydrogen-bonding network.",
-            keywords: ["hydrophobic", "disrupts"],
-          },
-        ],
+        markScheme: [{"point":"(a) States that the boiling point increases along the series.","keywords":["boiling point increases","increases gradually"]},{"point":"(a) Explains this: larger molecules have more electrons, so the London dispersion forces between them are stronger.","keywords":["london dispersion","electron cloud"]},{"point":"(b) States that solubility in water decreases as carbon chain length increases.","keywords":["solubility decreases","less soluble"]},{"point":"(b) Explains that the growing non-polar hydrophobic hydrocarbon chain disrupts water's hydrogen-bonding network.","keywords":["hydrophobic","disrupts"]}],
         commonError:
           "Claiming that longer-chain carboxylic acids lose their ability to hydrogen-bond or attributing boiling-point increases to breaking covalent bonds.",
       },
@@ -117,7 +104,7 @@ export const morePapers: Paper[] = [
         difficulty: "core",
         level: "SL",
         commandTerm: "Deduce",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Enumerate both C₄ skeletons systematically and count α-carbon neighbours",
         marks: 4,
         question:
@@ -159,7 +146,7 @@ export const morePapers: Paper[] = [
         id: "s3-2-organic-classification-p3-q05",
         kind: "written",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Apply IHD = (2C + 2 + N − H − X)/2 and link signs to atomic valency",
@@ -216,11 +203,11 @@ export const morePapers: Paper[] = [
             keywords: ["accelerated", "deflected", "electric"],
           },
           {
-            point: "Assigns m/z = 31 in butan-1-ol to CH₂OH⁺ (with + charge, loss of C₃H₇• = 43).",
+            point: "Assigns m/z = 31 in butan-1-ol to CH₂OH⁺ (with its + charge).",
             keywords: ["ch₂oh⁺", "ch2oh+"],
           },
           {
-            point: "Assigns m/z = 45 in butan-2-ol to CH₃CHOH⁺ (with + charge, loss of C₂H₅• = 29).",
+            point: "Assigns m/z = 45 in butan-2-ol to CH₃CHOH⁺ (with its + charge).",
             keywords: ["ch₃choh⁺", "ch3choh+"],
           },
         ],
@@ -245,7 +232,7 @@ export const morePapers: Paper[] = [
         question:
           "Four unlabelled bottles contain `butan-1-ol`, `butanoic acid`, `butanenitrile`, and `ethyl ethanoate`. Explain how infrared (IR) spectroscopy alone uniquely identifies each of the four liquids, citing diagnostic wavenumber ranges and key bond absences.",
         hints: [
-          "Match each functional group to its IB Data Booklet IR range: alcohol `O−H`, acid `O−H`, nitrile `C≡N`, and carbonyl `C=O`.",
+          "Match each functional group to its IR range. The data booklet gives alcohol `O−H`, acid `O−H` and `C=O`; the nitrile `C≡N` band (`2220–2260 cm⁻¹`) is not in it.",
           "Remember to explicitly state which bands are **absent** in `butan-1-ol`, `butanenitrile`, and `ethyl ethanoate` so no pair overlaps!",
         ],
         modelAnswer:
@@ -272,7 +259,7 @@ export const morePapers: Paper[] = [
           { band: "0", marks: [0, 0], descriptor: "No valid IR wavenumber ranges or assignments." },
           { band: "1–2", marks: [1, 2], descriptor: "Correctly distinguishes 1–2 liquids or names bonds without IB wavenumber ranges." },
           { band: "3", marks: [3, 3], descriptor: "Distinguishes all four liquids with wavenumber ranges, omitting explicit absence of O−H for the ester or C=O for the alcohol." },
-          { band: "4", marks: [4, 4], descriptor: "All four liquids cleanly separated using exact IB Data Booklet wavenumber ranges plus explicit band absences." },
+          { band: "4", marks: [4, 4], descriptor: "All four liquids cleanly separated using correct wavenumber ranges plus explicit band absences." },
         ],
         commonError:
           "Identifying `ethyl ethanoate` solely by its `1700–1750 cm⁻¹` `C=O` peak without stating the **absence** of the `2500–3000 cm⁻¹` `O−H` band (which is needed to rule out `butanoic acid`).",
@@ -346,7 +333,7 @@ export const morePapers: Paper[] = [
             keywords: ["c₅h₁₀o", "c5h10o"],
           },
           {
-            point: "Calculates IHD = 1.",
+            point: "Shows that W has one double bond or ring: IHD = 1, or two H fewer than the saturated formula C₅H₁₂O, or the C=O band itself.",
             keywords: ["ihd = 1", "ihd of 1"],
           },
           {
@@ -365,8 +352,8 @@ export const morePapers: Paper[] = [
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid formula or spectral deduction." },
           { band: "1–2", marks: [1, 2], descriptor: "Finds C₅H₁₀O or identifies C=O from IR, without correctly using MS to locate C=O." },
-          { band: "3–4", marks: [3, 4], descriptor: "Deduces pentan-2-one using formula, IR, and MS, omitting IHD or positive charges on acylium fragments." },
-          { band: "5", marks: [5, 5], descriptor: "Complete, rigorous SL elucidation linking % composition, M⁺ = 86, IHD = 1, IR, and charged MS ions (C₃H₇CO⁺, CH₃CO⁺) to pentan-2-one." },
+          { band: "3–4", marks: [3, 4], descriptor: "Deduces pentan-2-one using formula, IR, and MS, omitting the positive charges on the acylium ions." },
+          { band: "5", marks: [5, 5], descriptor: "Complete, rigorous HL elucidation linking % composition, M⁺ = 86, IR, and charged MS ions (C₃H₇CO⁺, CH₃CO⁺) to pentan-2-one." },
         ],
         commonError:
           "Choosing `pentan-3-one` without checking that symmetrical `C₂H₅−CO−C₂H₅` produces `m/z = 57` (`C₂H₅CO⁺`) rather than `m/z = 71` and `m/z = 43`.",
@@ -395,7 +382,7 @@ export const morePapers: Paper[] = [
             keywords: ["c₃h₄o₂", "c3h4o2"],
           },
           {
-            point: "Calculates IHD = 2.",
+            point: "Shows that X has two double bonds or rings: IHD = 2, or the C=O and the C=C both identified.",
             keywords: ["ihd = 2", "ihd of 2"],
           },
           {
@@ -417,9 +404,9 @@ export const morePapers: Paper[] = [
         ],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid empirical formula or spectroscopic deductions." },
-          { band: "1–2", marks: [1, 2], descriptor: "Determines C₃H₄O₂ or recognizes carboxylic acid without accounting for IHD = 2 or the C=C bond." },
-          { band: "3–4", marks: [3, 4], descriptor: "Deduces prop-2-enoic acid with solid IR/formula logic, omitting either IHD = 2 or charged MS fragment assignments." },
-          { band: "5–6", marks: [5, 6], descriptor: "Complete, rigorous SL synthesis connecting 1.5:2:1 empirical scaling, M⁺ = 72, IHD = 2, carboxyl + alkene IR bands, and charged MS ions cleanly to prop-2-enoic acid." },
+          { band: "1–2", marks: [1, 2], descriptor: "Determines C₃H₄O₂ or recognizes carboxylic acid without accounting for the C=C bond." },
+          { band: "3–4", marks: [3, 4], descriptor: "Deduces prop-2-enoic acid with solid IR/formula logic, omitting the charged MS fragment assignments." },
+          { band: "5–6", marks: [5, 6], descriptor: "Complete, rigorous HL synthesis connecting 1.5:2:1 empirical scaling, M⁺ = 72, carboxyl + alkene IR bands, and charged MS ions cleanly to prop-2-enoic acid." },
         ],
         commonError:
           "Rounding `1.50` prematurely to `2` during the empirical formula calculation (giving a wrong ratio) instead of multiplying all ratios by `2` to get `C₃H₄O₂`.",
@@ -432,7 +419,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Describe",
         guideRef: "homologous-series-iupac",
         strategy: "State the formal homologous-series definition, link structure to physical/chemical trends, and test C₂→C₄ alkenes",
-        marks: 3,
+        marks: 4,
         question:
           "Define the term **homologous series**, outline two key chemical or physical trends across successive members of the acyclic alkene series (`CₙH₂ₙ`), and write the molecular formula and IUPAC names of the **first** unbranched alkene pair that exhibits **position isomerism** of the `C=C` bond.",
         hints: [
@@ -441,24 +428,11 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "A homologous series is a family of organic compounds sharing the same general formula and the same functional group, in which successive members differ by a −CH₂− unit (a molar mass increase of 14.03 g mol⁻¹). Across the acyclic alkene series (CₙH₂ₙ), all members show similar chemical properties because they share the reactive C=C alkenyl functional group, while physical properties such as boiling point increase gradually with chain length due to stronger intermolecular London dispersion forces from larger electron clouds. The first unbranched alkene pair showing position isomerism of the C=C bond has molecular formula C₄H₈: but-1-ene (CH₂=CHCH₂CH₃) and but-2-ene (CH₃CH=CHCH₃).",
-        markScheme: [
-          {
-            point: "Defines homologous series accurately: same general formula and functional group, successive members differing by −CH₂− (14.03 g mol⁻¹).",
-            keywords: ["ch₂", "ch2", "14.03"],
-          },
-          {
-            point: "Outlines similar chemical properties (shared C=C group) and gradual physical-property trend (boiling point increases with stronger London dispersion forces).",
-            keywords: ["similar chemical", "gradual", "london dispersion"],
-          },
-          {
-            point: "Identifies C₄H₈ with both unbranched position isomers: but-1-ene and but-2-ene.",
-            keywords: ["but-1-ene", "but-2-ene"],
-          },
-        ],
+        markScheme: [{"point":"Defines a homologous series: same general formula and functional group, with successive members differing by −CH₂−.","keywords":["ch₂","ch2"]},{"point":"One trend, e.g. boiling point (or melting point, density or viscosity) rises with chain length.","keywords":["boiling point increase","gradual"]},{"point":"A second trend or shared feature, e.g. the chemical reactions stay similar because every member has the same C=C group.","keywords":["similar chemical"]},{"point":"Identifies C₄H₈ with both unbranched position isomers: but-1-ene and but-2-ene.","keywords":["but-1-ene","but-2-ene"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid definition or alkene isomers provided." },
           { band: "1–2", marks: [1, 2], descriptor: "Defines homologous series or names but-1-ene/but-2-ene accurately, omitting either the −CH₂− difference or the IMF explanation." },
-          { band: "3", marks: [3, 3], descriptor: "Complete SL response covering the −CH₂− definition, chemical/physical trends with LDFs, and both C₄H₈ unbranched position isomers." },
+          { band: "3–4", marks: [3,4], descriptor: "Complete SL response covering the −CH₂− definition, chemical/physical trends with LDFs, and both C₄H₈ unbranched position isomers." },
         ],
         commonError: "Claiming that members of a homologous series have *identical* chemical and physical properties (they have *similar* chemical properties and *gradually changing* physical properties), or claiming propene has position isomers.",
       },
@@ -478,7 +452,7 @@ export const morePapers: Paper[] = [
           "For (c) and (d), choose the LONGER carbon chain as the parent (`propane` / `propan-1-amine`) and name the shorter chain as a prefix (`ethoxy-` / `N-methyl-`).",
         ],
         modelAnswer:
-          "(a) 3-methylpent-1-yne: the longest chain containing the C≡C triple bond has 5 carbons (pent-), numbered from the right so the triple bond takes C-1 and the methyl branch takes C-3.\n(b) propyl propanoate: the alcohol-derived alkyl group bonded to the single-bonded oxygen is −CH₂CH₂CH₃ (propyl, 3 carbons) and the acid-derived acyl half including the carbonyl carbon is CH₃CH₂COO− (propanoate, 3 carbons).\n(c) 1-ethoxypropane (ethoxypropane): the longer 3-carbon chain forms the parent alkane (propane) and the shorter CH₃CH₂O− substituent attached at C-1 gives the 1-ethoxy prefix.\n(d) N-methylpropan-1-amine: this secondary amine has a longer 3-carbon chain attached at C-1 to nitrogen (propan-1-amine) and a methyl substituent bonded directly to nitrogen (N-methyl).",
+          "(a) 3-methylpent-1-yne: the longest chain containing the C≡C triple bond has 5 carbons (pent-), numbered from the right so the triple bond takes C-1 and the methyl branch takes C-3.\n(b) propyl propanoate: the alcohol-derived alkyl group bonded to the single-bonded oxygen is −CH₂CH₂CH₃ (propyl, 3 carbons) and the acid-derived acyl half including the carbonyl carbon is CH₃CH₂COO− (propanoate, 3 carbons).\n(c) 1-ethoxypropane: the longer 3-carbon chain forms the parent alkane (propane) and the shorter CH₃CH₂O− substituent attached at C-1 gives the 1-ethoxy prefix.\n(d) N-methylpropan-1-amine: this secondary amine has a longer 3-carbon chain attached at C-1 to nitrogen (propan-1-amine) and a methyl substituent bonded directly to nitrogen (N-methyl).",
         markScheme: [
           {
             point: "(a) 3-methylpent-1-yne (5-carbon chain numbered to give C≡C locant 1).",
@@ -489,8 +463,8 @@ export const morePapers: Paper[] = [
             keywords: ["propyl propanoate"],
           },
           {
-            point: "(c) 1-ethoxypropane (or ethoxypropane; 3-carbon propane parent with ethoxy prefix).",
-            keywords: ["1-ethoxypropane", "ethoxypropane"],
+            point: "(c) 1-ethoxypropane (3-carbon propane parent with an ethoxy prefix on C-1; the 1 is needed because 2-ethoxypropane also exists).",
+            keywords: ["1-ethoxypropane"],
           },
           {
             point: "(d) N-methylpropan-1-amine (longer 3-carbon parent amine with N-methyl prefix).",
@@ -628,7 +602,7 @@ export const morePapers: Paper[] = [
             keywords: ["hydrogen bond", "dipole"],
           },
           {
-            point: "(c) Explains why propan-1-ol boils higher than propan-2-ol via greater surface contact area (stronger London dispersion forces) and less steric hindrance around −OH.",
+            point: "(c) Explains why propan-1-ol boils higher than propan-2-ol via greater surface contact area (stronger London dispersion forces), or less steric hindrance around −OH, so stronger hydrogen bonding. Either reason earns the mark.",
             keywords: ["surface", "london dispersion", "steric"],
           },
         ],
@@ -678,7 +652,7 @@ export const morePapers: Paper[] = [
             keywords: ["two different groups", "two identical methyl"],
           },
           {
-            point: "Explains that cis and trans isomers are diastereomers (non-mirror-image stereoisomers) with different physical properties/boiling points.",
+            point: "Explains the different boiling points: cis and trans are not mirror images (they are diastereomers), or they differ in shape and polarity and so in intermolecular forces. Either idea earns the mark.",
             keywords: ["diastereomers", "non-mirror"],
           },
         ],
@@ -926,7 +900,7 @@ export const morePapers: Paper[] = [
             keywords: ["4 signals", "sextet"],
           },
           {
-            point: "Notes the 3H singlet (~2.1 ppm, CH₃CO−) present in pentan-2-one and 3-methylbutan-2-one but absent from symmetrical pentan-3-one.",
+            point: "Gives one more correct distinguishing feature, e.g. the 3H singlet near 2.1 ppm (CH₃CO−) that pentan-3-one lacks, or a correct chemical shift or integration ratio.",
             keywords: ["3h singlet", "symmetrical"],
           },
         ],
@@ -947,7 +921,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Deduce",
         guideRef: "proton-nmr-combined-hl",
         strategy: "Use the ester −O−CHₙ downfield shift anchor to determine acyl vs alkyl orientation",
-        marks: 5,
+        marks: 6,
         question:
           "Compound **H** has molecular formula `C₅H₁₀O₂` (`M⁺ = 102`; `C = 12, H = 1, O = 16`). Its IR spectrum shows a strong sharp peak at `1740 cm⁻¹` and strong `C−O` bands around `1200 cm⁻¹`, with no broad absorption above `2500 cm⁻¹`. Its mass spectrum has strong fragments at `m/z = 71`, `m/z = 59`, and `m/z = 43`. Its ¹H NMR spectrum displays three signals: `δ = 3.7 ppm` (`3H` singlet), `δ = 2.55 ppm` (`1H` septet), and `δ = 1.15 ppm` (`6H` doublet). Deduce the exact structure of **H** and explain why it cannot be `propan-2-yl ethanoate`.",
         hints: [
@@ -957,33 +931,12 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "1. IHD = (2×5 + 2 − 10)/2 = 1. The strong sharp IR peak at 1740 cm⁻¹ (C=O) and C−O band at 1200 cm⁻¹ with complete absence of broad O−H (2500–3600 cm⁻¹) confirm an ester. 2. In ¹H NMR, the strongly deshielded 3H singlet at 3.7 ppm proves a methyl group bonded directly to the single-bonded oxygen (−O−CH₃). 3. The 6H doublet (1.15 ppm) and 1H septet at 2.55 ppm prove an isopropyl group bonded to the carbonyl carbon ((CH₃)₂CH−C(=O)−, sitting right in the 2.0–2.7 ppm range next to C=O). 4. MS confirms this connectivity: loss of CH₃O• (102 − 71 = 31) gives (CH₃)₂CHCO⁺ at m/z = 71, alongside COOCH₃⁺ at m/z = 59 and C₃H₇⁺ at m/z = 43. 5. Therefore H is methyl 2-methylpropanoate ((CH₃)₂CHCOOCH₃). It cannot be propan-2-yl ethanoate (CH₃COOCH(CH₃)₂) because in that reversed ester the 1H septet would be strongly deshielded downfield near 5.0 ppm (−O−CH(CH₃)₂) while the 3H singlet would sit upfield at 2.0 ppm (CH₃CO−), and m/z = 71 would be absent.",
-        markScheme: [
-          {
-            point: "Calculates IHD = 1 and confirms an ester from IR C=O (1740 cm⁻¹) and lack of broad O−H.",
-            keywords: ["ihd = 1", "ester"],
-          },
-          {
-            point: "Assigns 3H singlet at 3.7 ppm to −O−CH₃ (attached to single-bonded ester oxygen).",
-            keywords: ["-o-ch3", "−o−ch₃", "single-bonded oxygen"],
-          },
-          {
-            point: "Assigns 1H septet (2.55 ppm) + 6H doublet (1.15 ppm) to isopropyl bonded to C=O.",
-            keywords: ["isopropyl", "2.0-2.7"],
-          },
-          {
-            point: "Assigns MS peaks: m/z = 71 ((CH₃)₂CHCO⁺, loss of CH₃O• = 31), m/z = 59 (COOCH₃⁺), and/or m/z = 43 (C₃H₇⁺).",
-            keywords: ["ch₃o•", "ch3o", "c₃h₇⁺", "c3h7+"],
-          },
-          {
-            point: "Identifies H as methyl 2-methylpropanoate and rules out propan-2-yl ethanoate via its reversed chemical shifts (septet ~5.0 ppm, singlet ~2.0 ppm).",
-            keywords: ["methyl 2-methylpropanoate", "5.0 ppm"],
-          },
-        ],
+        markScheme: [{"point":"Deduces an ester from the IR C=O band (1740 cm⁻¹) and the absence of an O−H band. (IHD may be used but is not needed.)","keywords":["ester","ihd = 1"]},{"point":"Assigns 3H singlet at 3.7 ppm to −O−CH₃ (attached to single-bonded ester oxygen).","keywords":["-o-ch3","−o−ch₃","single-bonded oxygen"]},{"point":"Assigns 1H septet (2.55 ppm) + 6H doublet (1.15 ppm) to isopropyl bonded to C=O.","keywords":["isopropyl","2.0-2.7"]},{"point":"Assigns MS peaks: m/z = 71 ((CH₃)₂CHCO⁺, loss of CH₃O• = 31), m/z = 59 (COOCH₃⁺), and/or m/z = 43 (C₃H₇⁺).","keywords":["ch₃o•","ch3o","c₃h₇⁺","c3h7+"]},{"point":"Identifies H as methyl 2-methylpropanoate, (CH₃)₂CHCOOCH₃.","keywords":["methyl 2-methylpropanoate"]},{"point":"Rules out propan-2-yl ethanoate: its septet would be near 5.0 ppm, or its 3H singlet near 2.0 ppm, or it would give no m/z = 71.","keywords":["5.0 ppm","would be absent"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid deduction." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies ester or isopropyl group without determining correct ester orientation." },
           { band: "3–4", marks: [3, 4], descriptor: "Deduces methyl 2-methylpropanoate with NMR/IR logic, omitting MS ion assignments or explicit shift comparison with the reversed isomer." },
-          { band: "5", marks: [5, 5], descriptor: "Complete HL elucidation integrating IHD, IR, ester NMR shift anchors, charged MS ions, and explicit refutation of propan-2-yl ethanoate." },
+          { band: "5–6", marks: [5,6], descriptor: "Complete HL elucidation integrating IR, ester NMR shift anchors, charged MS ions, and explicit refutation of propan-2-yl ethanoate." },
         ],
         commonError:
           "Seeing an isopropyl splitting motif and a 3H singlet and guessing `propan-2-yl ethanoate` without checking which group sits in the `3.7–4.8 ppm` `−O−CHₙ` window.",
@@ -996,7 +949,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Deduce",
         guideRef: "proton-nmr-combined-hl",
         strategy: "Unite IHD = 4, broad alcohol IR, D₂O-exchangeable NMR, MS M−15, and chirality check",
-        marks: 5,
+        marks: 6,
         question:
           "Optically active liquid **J** has molecular formula `C₈H₁₀O` (`M⁺ = 122`; `C = 12, H = 1, O = 16`). Its IR spectrum exhibits a strong broad absorption at `3350 cm⁻¹` and no absorption near `1720 cm⁻¹`. Its mass spectrum shows major peaks at `m/z = 107` and `m/z = 77`. Its ¹H NMR spectrum has four signals: `δ = 7.2–7.4 ppm` (`5H` multiplet), `δ = 4.8 ppm` (`1H` quartet), `δ = 2.4 ppm` (`1H` broad singlet that vanishes on shaking with `D₂O`), and `δ = 1.5 ppm` (`3H` doublet). Deduce the exact structure and IUPAC name of **J**, justify each spectral feature, and explain why **J** exhibits optical isomerism.",
         hints: [
@@ -1006,33 +959,12 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "1. IHD = (2×8 + 2 − 10)/2 = 4, fully accounted for by one benzene ring (1 ring + 3 π bonds) with no extra double bonds. 2. IR & D₂O check: the strong broad IR band at 3350 cm⁻¹ (3200–3600 cm⁻¹, with no C=O) and the 1H broad NMR singlet at 2.4 ppm disappearing with D₂O confirm an exchangeable alcohol hydroxyl (−OH) group. 3. ¹H NMR & MS: the 5H multiplet at 7.2–7.4 ppm and MS peak at m/z = 77 (C₆H₅⁺) prove a monosubstituted phenyl ring; the 1H quartet (4.8 ppm, deshielded by −OH and ring) coupled to the 3H doublet (1.5 ppm) proves a −CH(OH)CH₃ group. MS confirms loss of CH₃• (122 − 107 = 15) forming C₆H₅CHOH⁺ at m/z = 107. 4. Thus J is 1-phenylethanol (C₆H₅CH(OH)CH₃). 5. J exhibits optical isomerism because C-1 is a chiral carbon bonded to four different groups (−H, −OH, −CH₃, and −C₆H₅), giving a pair of non-superimposable mirror-image enantiomers.",
-        markScheme: [
-          {
-            point: "Calculates IHD = 4 and attributes it to a benzene ring with no additional π bonds.",
-            keywords: ["ihd = 4", "benzene ring"],
-          },
-          {
-            point: "Identifies alcohol hydroxyl (−OH) from broad 3350 cm⁻¹ IR band and D₂O-exchangeable 2.4 ppm singlet.",
-            keywords: ["alcohol", "hydroxyl", "exchangeable"],
-          },
-          {
-            point: "Assigns 5H aromatic multiplet + m/z = 77 (C₆H₅⁺) to monosubstituted phenyl, 1H quartet + 3H doublet to −CH(OH)CH₃, and m/z = 107 to C₆H₅CHOH⁺ (loss of CH₃• = 15).",
-            keywords: ["monosubstituted", "c₆h₅choh⁺", "c6h5choh+"],
-          },
-          {
-            point: "Correctly names and writes 1-phenylethanol, C₆H₅CH(OH)CH₃.",
-            keywords: ["1-phenylethanol", "c₆h₅ch(oh)ch₃", "c6h5ch(oh)ch3"],
-          },
-          {
-            point: "Explains optical activity: C-1 is a chiral carbon bonded to four different groups (−H, −OH, −CH₃, −C₆H₅), forming enantiomers.",
-            keywords: ["chiral carbon", "four different groups", "enantiomers"],
-          },
-        ],
+        markScheme: [{"point":"Explains the missing 1720 cm⁻¹ band: J has no C=O (the benzene ring accounts for all the unsaturation, IHD = 4).","keywords":["ihd = 4","benzene ring","no extra double"]},{"point":"Identifies alcohol hydroxyl (−OH) from broad 3350 cm⁻¹ IR band and D₂O-exchangeable 2.4 ppm singlet.","keywords":["alcohol","hydroxyl","exchangeable"]},{"point":"NMR: assigns the 5H multiplet to C₆H₅− and the 1H quartet with the 3H doublet to −CH(OH)CH₃.","keywords":["monosubstituted","1h quartet"]},{"point":"MS: assigns m/z = 107 to C₆H₅CHOH⁺ (loss of CH₃•, 15) and/or m/z = 77 to C₆H₅⁺.","keywords":["c₆h₅choh⁺","c6h5choh+","c₆h₅⁺"]},{"point":"Correctly names and writes 1-phenylethanol, C₆H₅CH(OH)CH₃.","keywords":["1-phenylethanol","c₆h₅ch(oh)ch₃","c6h5ch(oh)ch3"]},{"point":"Explains optical activity: C-1 is a chiral carbon bonded to four different groups (−H, −OH, −CH₃, −C₆H₅), forming enantiomers.","keywords":["chiral carbon","four different groups","enantiomers"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid structural or stereochemical deduction." },
           { band: "1–2", marks: [1, 2], descriptor: "Identifies phenyl ring or alcohol without assembling 1-phenylethanol." },
           { band: "3–4", marks: [3, 4], descriptor: "Deduces 1-phenylethanol with strong spectral reasoning, omitting either MS m/z = 107 or the four chiral substituents." },
-          { band: "5", marks: [5, 5], descriptor: "Complete HL deduction integrating IHD = 4, IR, D₂O exchange, quartet/doublet NMR, MS C₆H₅CHOH⁺ (107), and explicit chiral-centre proof." },
+          { band: "5–6", marks: [5,6], descriptor: "Complete HL deduction integrating IR, D₂O exchange, quartet/doublet NMR, MS C₆H₅CHOH⁺ (107), and explicit chiral-centre proof." },
         ],
         commonError:
           "Confusing `1-phenylethanol` with `2-phenylethanol` (`C₆H₅CH₂CH₂OH`), which is achiral and would show two `2H` triplets rather than a `1H` quartet and `3H` doublet.",
@@ -1045,7 +977,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Deduce",
         guideRef: "proton-nmr-combined-hl",
         strategy: "Full 5-step HL capstone combining both golden NMR motifs (ethyl + isopropyl) with ester shift orientation",
-        marks: 6,
+        marks: 7,
         question:
           "A fruity-smelling ester **K** contains `62.1% C`, `10.3% H`, and `27.6% O` by mass (`C = 12, H = 1, O = 16`). Its mass spectrum shows `M⁺ = 116` alongside strong peaks at `m/z = 71` and `m/z = 43`. Its IR spectrum exhibits a strong sharp band at `1735 cm⁻¹` and strong `C−O` bands near `1195 cm⁻¹`, with no broad absorption between `2500` and `3600 cm⁻¹`. Its ¹H NMR spectrum displays four signals: `δ = 4.1 ppm` (`2H` quartet), `δ = 2.5 ppm` (`1H` septet), `δ = 1.25 ppm` (`3H` triplet), and `δ = 1.15 ppm` (`6H` doublet). Deduce the exact IUPAC name and structural formula of **K**, and explain why it cannot be `propan-2-yl propanoate`.",
         hints: [
@@ -1055,37 +987,12 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "1. Empirical & molecular formula: C : H : O = 62.1/12 : 10.3/1 : 27.6/16 = 5.18 : 10.30 : 1.725; dividing by 1.725 gives 3 : 6 : 1, so the empirical formula is C₃H₆O (mass 58). Since M⁺ = 116, the multiplier is 116 / 58 = 2, giving molecular formula C₆H₁₂O₂.\n2. IHD & IR: evaluating (2×6 + 2 − 12)/2 gives IHD = 1. The sharp C=O carbonyl stretch paired with strong C−O absorption and complete absence of broad O−H confirms the ester functional group.\n3. ¹H NMR alcohol side: the 2H quartet at 4.1 ppm (inside the 3.7–4.8 ppm R−COO−CH₂− region) coupled to the 3H triplet at 1.25 ppm proves an ethoxy group (−O−CH₂CH₃) attached to the single-bonded oxygen.\n4. ¹H NMR acid side: the 1H septet at 2.5 ppm (inside the 2.0–2.7 ppm region next to C=O) coupled to the 6H doublet at 1.15 ppm proves an isopropyl group bonded to C=O: (CH₃)₂CH−C(=O)−.\n5. MS check: loss of C₂H₅O• (116 − 71 = 45) produces the acylium ion (CH₃)₂CHCO⁺ at m/z = 71, which loses CO (28) to yield the isopropyl cation C₃H₇⁺ at m/z = 43.\n6. Therefore K is ethyl 2-methylpropanoate, (CH₃)₂CHCOOCH₂CH₃. The reversed isomer propan-2-yl propanoate (CH₃CH₂COOCH(CH₃)₂) is ruled out because its 1H septet would lie downfield near 5.0 ppm (−O−CH(CH₃)₂) and its 2H quartet upfield near 2.3 ppm (−CH₂−C=O), and its MS acylium ion would appear at m/z = 57 (C₂H₅CO⁺) instead of 71.",
-        markScheme: [
-          {
-            point: "Calculates empirical formula C₃H₆O (58) and molecular formula C₆H₁₂O₂ (from M⁺ = 116).",
-            keywords: ["c₃h₆o", "c3h6o", "c₆h₁₂o₂", "c6h12o2"],
-          },
-          {
-            point: "Calculates IHD = 1 and confirms ester from IR C=O carbonyl stretch and absence of broad O−H.",
-            keywords: ["ihd = 1", "ihd of 1"],
-          },
-          {
-            point: "Assigns 2H quartet (4.1 ppm) + 3H triplet (1.25 ppm) to −O−CH₂CH₃ (ethoxy group on single-bonded oxygen).",
-            keywords: ["-o-ch2ch3", "−o−ch₂ch₃", "ethoxy"],
-          },
-          {
-            point: "Assigns 1H septet (2.5 ppm) + 6H doublet (1.15 ppm) to isopropyl group bonded to C=O.",
-            keywords: ["isopropyl", "next to c=o", "bonded to c=o"],
-          },
-          {
-            point: "Assigns MS peaks: m/z = 71 as (CH₃)₂CHCO⁺ (loss of C₂H₅O• = 45) and m/z = 43 as C₃H₇⁺.",
-            keywords: ["(ch₃)₂chco⁺", "(ch3)2chco+", "c₃h₇⁺", "c3h7+"],
-          },
-          {
-            point: "Deduces ethyl 2-methylpropanoate ((CH₃)₂CHCOOCH₂CH₃) and refutes the reversed isomer via shifted septet (~5.0 ppm) / quartet (~2.3 ppm) and/or MS m/z = 57.",
-            keywords: ["ethyl 2-methylpropanoate", "(ch₃)₂chcooch₂ch₃", "(ch3)2chcooch2ch3"],
-          },
-        ],
+        markScheme: [{"point":"Calculates empirical formula C₃H₆O (58) and molecular formula C₆H₁₂O₂ (from M⁺ = 116).","keywords":["c₃h₆o","c3h6o","c₆h₁₂o₂","c6h12o2"]},{"point":"Deduces an ester from the IR C=O band and the absence of an O−H band. (IHD may be used but is not needed.)","keywords":["ester functional group","ihd = 1"]},{"point":"Assigns 2H quartet (4.1 ppm) + 3H triplet (1.25 ppm) to −O−CH₂CH₃ (ethoxy group on single-bonded oxygen).","keywords":["-o-ch2ch3","−o−ch₂ch₃","ethoxy"]},{"point":"Assigns 1H septet (2.5 ppm) + 6H doublet (1.15 ppm) to isopropyl group bonded to C=O.","keywords":["isopropyl","next to c=o","bonded to c=o"]},{"point":"Assigns MS peaks: m/z = 71 as (CH₃)₂CHCO⁺ (loss of C₂H₅O• = 45) and m/z = 43 as C₃H₇⁺.","keywords":["(ch₃)₂chco⁺","(ch3)2chco+","c₃h₇⁺","c3h7+"]},{"point":"Names K as ethyl 2-methylpropanoate, (CH₃)₂CHCOOCH₂CH₃.","keywords":["ethyl 2-methylpropanoate","(ch₃)₂chcooch₂ch₃","(ch3)2chcooch2ch3"]},{"point":"Rules out propan-2-yl propanoate: its septet would be near 5.0 ppm, or its quartet near 2.3 ppm, or its acylium ion at m/z = 57.","keywords":["5.0 ppm","2.3 ppm","m/z = 57"]}],
         markbands: [
           { band: "0", marks: [0, 0], descriptor: "No valid empirical or spectroscopic deduction." },
           { band: "1–2", marks: [1, 2], descriptor: "Finds C₆H₁₂O₂ or identifies ethyl/isopropyl motifs without assembling the correct ester orientation." },
           { band: "3–4", marks: [3, 4], descriptor: "Deduces ethyl 2-methylpropanoate with good NMR/IR reasoning, omitting MS fragment charges or explicit shift refutation." },
-          { band: "5–6", marks: [5, 6], descriptor: "Exemplary HL Paper 2 synthesis uniting % composition, M⁺ = 116, IHD = 1, IR, dual ethyl/isopropyl NMR orientation, and charged MS ions into ethyl 2-methylpropanoate." },
+          { band: "5–7", marks: [5,7], descriptor: "Exemplary HL Paper 2 synthesis uniting % composition, M⁺ = 116, IR, dual ethyl/isopropyl NMR orientation, and charged MS ions into ethyl 2-methylpropanoate." },
         ],
         commonError:
           "Reversing the ester orientation to name `propan-2-yl propanoate` by failing to match the `4.1 ppm` `2H quartet` to `−O−CH₂−` and the `2.5 ppm` `1H septet` to `−CH−C=O`.",

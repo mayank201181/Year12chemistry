@@ -54,14 +54,14 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
 | Neutron ({{n^0}}) | 1 | 0 | Nucleus |
 | Electron ({{e^-}}) | {{1/1836}} (≈ 0.0005) | −1 | Energy levels outside nucleus |
 
-- In nuclear symbol notation **ᴬ_Z X^q**:
+- In nuclear symbol notation, such as **⁵⁶₂₆Fe³⁺**, the mass number {{A}} is at the top left, the atomic number {{Z}} at the bottom left and the charge {{q}} at the top right:
   - **Atomic number ({{Z}})** = number of protons (defines the element).
   - **Mass number ({{A}})** = protons + neutrons, so neutrons = {{A - Z}}.
   - **Electrons** = {{Z - q}} (for a cation like Al³⁺, {{q = +3}} so electrons = {{13 - 3 = 10}}; for an anion like S²⁻, {{q = -2}} so electrons = {{16 - (-2) = 18}}).
 - **Isotopes** are atoms of the same element (same {{Z}}, same number of protons) with different numbers of neutrons (different {{A}}). Because chemical reactions involve electrons and isotopes have **identical electron configurations**, isotopes have the **same chemical properties** — but slightly **different physical properties** (mass, density, melting/boiling point, rate of diffusion).
 
 **4. Mass spectrometry & relative atomic mass ({{A_r}})**
-- **Relative atomic mass ({{A_r}})** is the weighted average mass of the naturally occurring isotopes of an element relative to {{1/12}} of the mass of an atom of carbon-12 ({{^{12}C}}). It has **no units**.
+- **Relative atomic mass ({{A_r}})** is the weighted average mass of the naturally occurring isotopes of an element relative to {{1/12}} of the mass of an atom of carbon-12 (¹²C). It has **no units**.
 - **[HL]** A **mass spectrometer** vaporizes a sample, ionizes atoms into gaseous cations (typically {{X^+}}), separates them by their **mass-to-charge ratio ({{m/z}})**, and records each isotope's relative abundance as a peak height.
 - Calculate {{A_r}} from percentage abundances ({{%}}) or arbitrary peak heights:
   - {{A_r = (m_1 a_1 + m_2 a_2 + ...)/(a_1 + a_2 + ...)}} (when abundances are percentages summing to 100, divide by 100).`,
@@ -76,12 +76,12 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
   <!-- Curve: solid -> melt -> liquid -> boil -> gas -->
   <polyline points="40,192 70,152 115,152 152,88 212,88 242,46" fill="none" stroke="#2563eb" stroke-width="2.8"/>
   <!-- Plateau callouts -->
-  <rect x="72" y="158" width="60" height="16" rx="4" fill="#dbeafe"/>
+  <rect x="68" y="158" width="68" height="16" rx="4" fill="#dbeafe"/>
   <text x="102" y="170" font-size="9.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">Melting (PE↑)</text>
   <rect x="150" y="64" width="66" height="16" rx="4" fill="#dbeafe"/>
   <text x="183" y="76" font-size="9.5" font-weight="700" text-anchor="middle" fill="#1d4ed8">Boiling (PE↑)</text>
-  <text x="48" y="180" font-size="9.5" font-weight="600" fill="#334155">Solid</text>
-  <text x="116" y="126" font-size="9.5" font-weight="600" fill="#334155">Liquid</text>
+  <text x="52" y="191" font-size="9.5" font-weight="600" fill="#334155">Solid</text>
+  <text x="96" y="118" font-size="9.5" font-weight="600" fill="#334155">Liquid</text>
   <text x="216" y="52" font-size="9.5" font-weight="600" fill="#334155">Gas</text>
   <text x="135" y="142" font-size="8.5" fill="#0f766e">KE↑ on slopes</text>
 
@@ -102,7 +102,7 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
   <line x1="312" y1="45" x2="316" y2="45" stroke="#334155" stroke-width="1.2"/>
   <text x="308" y="48" font-size="9.5" text-anchor="end" fill="#475569">100</text>
   <text x="288" y="122" font-size="10.5" text-anchor="middle" fill="#475569" transform="rotate(-90 288 122)">Abundance (%)</text>
-  <text x="416" y="226" font-size="11" text-anchor="middle" fill="#475569">Mass-to-charge ratio (m/z)</text>
+  <text x="416" y="231" font-size="11" text-anchor="middle" fill="#475569">Mass-to-charge ratio (m/z)</text>
   <!-- Gridlines -->
   <line x1="316" y1="125" x2="514" y2="125" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
   <line x1="316" y1="45" x2="514" y2="45" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3"/>
@@ -116,10 +116,10 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
   <text x="449" y="216" font-size="10.5" font-weight="700" text-anchor="middle" fill="#1e293b">11</text>
   <!-- Weighted average marker at 10.80 -> x = 379 + 0.80 * 70 = 435 -->
   <line x1="435" y1="196" x2="435" y2="208" stroke="#dc2626" stroke-width="2.2"/>
-  <text x="435" y="191" font-size="9" font-weight="700" text-anchor="middle" fill="#dc2626">A_r=10.80</text>
+  <text x="413" y="191" font-size="9" font-weight="700" text-anchor="middle" fill="#dc2626">A_r=10.80</text>
 </svg>`,
       diagramCaption:
-        "Left: flat plateaus on a heating curve occur because added thermal energy increases potential energy (breaking attractions) while average kinetic energy stays constant. Right: mass spectrum of boron — A_r lies much closer to 11 than to 10 because ¹¹B is ~4× more abundant.",
+        "Left: flat plateaus on a heating curve occur because added thermal energy increases potential energy (breaking attractions) while average kinetic energy stays constant. Right [HL]: mass spectrum of boron — A_r lies much closer to 11 than to 10 because ¹¹B is ~4× more abundant.",
       workedExamples: [
         {
           title: "Calculating A_r from a Mass Spectrum",
@@ -155,7 +155,7 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
       keyPoints: [
         "During any phase change (melting, freezing, boiling, condensing), temperature and average kinetic energy remain constant while potential energy changes.",
         "Always convert temperatures to kelvin ({{T = t + 273.15}}) before using gas laws or comparing average kinetic energies.",
-        "For an ion ᴬ_Z X^q: protons = {{Z}}, neutrons = {{A - Z}}, electrons = {{Z - q}} (positive charge means fewer electrons; negative charge means more).",
+        "For an ion with atomic number {{Z}}, mass number {{A}} and charge {{q}}: protons = {{Z}}, neutrons = {{A - Z}}, electrons = {{Z - q}} (positive charge means fewer electrons; negative charge means more).",
         "Isotopes have identical chemical properties (same electron configuration) but different physical properties (mass, density, diffusion rate).",
         "Relative atomic mass {{A_r}} is dimensionless and MUST lie strictly between the lightest and heaviest isotope masses.",
       ],
@@ -163,11 +163,11 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
         "Why do isotopes react identically even though one nucleus is heavier? Chemical bonding and reactivity depend on electrostatic interactions involving valence electrons, which are governed by nuclear charge (+Z) and electron configuration. Adding neutral neutrons changes nuclear mass without altering the positive charge pulling on the electron cloud.",
       strategies: [
         "Sanity-check every {{A_r}} calculation: if isotope A has 80% abundance and isotope B has 20%, {{A_r}} must sit 80% of the way from B to A.",
-        "When mass-spectrum peaks do not sum to 100 (e.g. relative peak heights 30 and 10), divide by the **sum of peak heights** (40), not by 100!",
+        "When relative amounts (or, [HL], mass-spectrum peak heights) do not sum to 100 (e.g. 30 and 10), divide by their **sum** (40), not by 100!",
         "[HL] For diatomic molecules like Cl₂ (³⁵Cl : ³⁷Cl ≈ 3 : 1), list all combinations (35+35=70, 35+37=72, 37+35=72, 37+37=74) to see the 9 : 6 : 1 molecular peak ratio.",
       ],
       thinkDeeper:
-        "[HL] In a mass spectrum of chlorine gas (Cl₂), why do peaks appear at m/z = 35, 37, 70, 72 and 74 — and why is the m/z = 72 peak twice as tall as you might first guess from multiplying (3/4)(1/4)? Because two distinct molecular isotopologues give mass 72: ³⁵Cl—³⁷Cl and ³⁷Cl—³⁵Cl!",
+        "[HL] In a mass spectrum of chlorine gas (Cl₂), why do peaks appear at m/z = 35, 37, 70, 72 and 74 — and why is the m/z = 72 peak twice as tall as you might first guess from multiplying (3/4)(1/4)? The peaks at 35 and 37 are Cl⁺ ions from molecules that have broken apart; those at 70, 72 and 74 are whole Cl₂⁺ ions. The molecule ³⁵Cl—³⁷Cl (mass 72) can form in two ways, because either atom can be the ³⁵Cl, so its probability is 2 × (3/4)(1/4) = 6/16.",
     },
 
     // =========================================================================
@@ -181,7 +181,7 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
         problem:
           "Pass white sunlight through a glass prism and you see an unbroken rainbow (a continuous spectrum). Now pass the pinkish-purple glow from an electrically excited hydrogen discharge tube through the exact same prism — instead of a rainbow, you see just **four razor-sharp coloured lines** (red, cyan, blue, violet) separated by pitch-black gaps! What does this prove about how electrons are allowed to store energy inside a hydrogen atom?",
         idea:
-          "If an electron could have *any* energy, excited atoms could emit photons of *every* wavelength and produce a smooth rainbow. Seeing only discrete wavelengths proves that electron energies inside an atom are **quantized** — restricted to specific allowed energy levels ({{n = 1, 2, 3, ...}}). Each bright line is a single photon released when an electron drops between two fixed levels, with {{ΔE = hf = hc/λ}}.",
+          "If an electron could have *any* energy, excited atoms could emit photons of *every* wavelength and produce a smooth rainbow. Seeing only discrete wavelengths proves that electron energies inside an atom are **quantized** — restricted to specific allowed energy levels ({{n = 1, 2, 3, ...}}). Each bright line is made of many photons that all have the same energy, released as electrons in many atoms drop between the same two fixed levels, with {{ΔE = hf = hc/λ}}.",
       },
       body: `**1. Continuous spectra vs line emission spectra**
 - Electromagnetic radiation travels at {{c = 3.00 * 10^8}} m s⁻¹ with {{c = fλ}}. Higher frequency {{f}} means shorter wavelength {{λ}} and **higher photon energy** (Gamma > X-ray > UV > Visible [Violet → Red] > IR > Microwave > Radio).
@@ -232,8 +232,8 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
   <text x="155" y="19" font-size="12" font-weight="700" text-anchor="middle" fill="#1e293b">Hydrogen Energy Levels (Converging)</text>
   <!-- Energy lines: n=inf y=38, n=5 y=46, n=4 y=56, n=3 y=72, n=2 y=110, n=1 y=218 -->
   <line x1="48" y1="38" x2="262" y2="38" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 3"/>
-  <text x="42" y="42" font-size="10" font-weight="700" text-anchor="end" fill="#475569">n=∞</text>
-  <text x="266" y="42" font-size="9" fill="#475569">Convergence</text>
+  <text x="42" y="38" font-size="10" font-weight="700" text-anchor="end" fill="#475569">n=∞</text>
+  <text x="266" y="42" font-size="9" fill="#475569">Limit</text>
 
   <line x1="48" y1="48" x2="262" y2="48" stroke="#334155" stroke-width="1.3"/>
   <text x="42" y="51" font-size="9.5" text-anchor="end" fill="#334155">n=5</text>
@@ -397,7 +397,7 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
       diagram: `<svg viewBox="0 0 540 248" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left: First ionization energy across Period 2 highlighting the Be to B sublevel dip and N to O orbital-pairing dip. Right: Logarithmic successive ionization energy plot for aluminium showing the huge jump between IE3 and IE4">
   <rect x="0" y="0" width="540" height="248" fill="#ffffff"/>
   <!-- Left panel: Period 2 First IE -->
-  <text x="136" y="19" font-size="11.5" font-weight="700" text-anchor="middle" fill="#1e293b">Period 2 First IE: Two Sublevel Dips</text>
+  <text x="136" y="19" font-size="11.5" font-weight="700" text-anchor="middle" fill="#1e293b">Period 2 First IE: The Two Dips</text>
   <line x1="42" y1="204" x2="252" y2="204" stroke="#334155" stroke-width="1.8"/>
   <line x1="42" y1="204" x2="42" y2="34" stroke="#334155" stroke-width="1.8"/>
   <text x="147" y="232" font-size="10.5" text-anchor="middle" fill="#475569">Element (Period 2)</text>
@@ -516,7 +516,7 @@ An atom consists of a tiny, dense, positively charged **nucleus** (protons + neu
         "Why is a logarithmic scale used for successive ionization energies? Removing an inner 1s electron from aluminium takes over 220 000 kJ mol⁻¹ compared with just 578 kJ mol⁻¹ for its outer 3p electron — a 380-fold span! Plotting {{log_{10}(IE)}} compresses orders of magnitude onto one readable vertical axis so both shell jumps and smaller subshell steps stand out clearly.",
       strategies: [
         "When writing an IB explanation for the N → O dip, never write 'half-filled stability' alone — examiners specifically award marks for **paired electrons in the same 2p orbital** experiencing **greater electron–electron repulsion**.",
-        "When comparing successive IEs in a table, compute **ratios** ({{IE_{n+1}/IE_n}}) rather than raw differences — raw differences always grow even within the same shell!",
+        "When comparing successive IEs in a table, compute **ratios** ({{IE_{n+1}/IE_n}}) rather than raw differences — raw differences mislead, because they run to thousands of kJ mol⁻¹ even within the same shell!",
         "Check whether the question gives a Period 2 or Period 3 element before translating valence electrons into IUPAC group number (3 valence e⁻ → Group **13**, NOT Group 3!).",
       ],
       thinkDeeper:
@@ -608,7 +608,7 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
   <!-- Ideal line at y=132 (Z = 1.0) -->
   <line x1="316" y1="132" x2="516" y2="132" stroke="#475569" stroke-width="1.8" stroke-dasharray="6 4"/>
   <text x="311" y="135" font-size="9.5" font-weight="700" text-anchor="end" fill="#1e293b">1.0</text>
-  <text x="478" y="125" font-size="9" font-weight="700" fill="#475569">Ideal gas</text>
+  <text x="398" y="143" font-size="9" font-weight="700" fill="#475569">Ideal gas</text>
   <!-- H2 curve: stays above 1.0 (tiny IMFs, particle volume dominates) -->
   <path d="M 316 132 Q 410 114, 512 66" fill="none" stroke="#15803d" stroke-width="2.2"/>
   <text x="494" y="60" font-size="9.5" font-weight="700" fill="#15803d">H₂</text>
@@ -617,9 +617,9 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
   <text x="502" y="96" font-size="9.5" font-weight="700" fill="#1d4ed8">N₂</text>
   <!-- CO2 curve: deep dip from IMFs, then steep volume rise -->
   <path d="M 316 132 C 362 192, 428 190, 512 106" fill="none" stroke="#dc2626" stroke-width="2.4"/>
-  <text x="424" y="186" font-size="9.5" font-weight="700" fill="#dc2626">CO₂ (IMFs pull Z &lt; 1)</text>
+  <text x="424" y="186" font-size="9.5" font-weight="700" fill="#dc2626">CO₂ (IMFs: below 1.0)</text>
   <!-- High-P callout -->
-  <text x="415" y="54" font-size="8.5" font-weight="600" fill="#334155">Particle volume → Z &gt; 1</text>
+  <text x="326" y="54" font-size="8.5" font-weight="600" fill="#334155">Particle volume → above 1.0</text>
 </svg>`,
       diagramCaption:
         "Left: every stoichiometry calculation passes through moles n. Right: real gases dip below pV/nRT = 1 when intermolecular attractions dominate, then rise above 1 at high pressure as finite molecular volume becomes significant.",
@@ -665,7 +665,7 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
       whyItWorks:
         "Why does the kPa + dm³ shortcut work seamlessly with {{R = 8.31}} J K⁻¹ mol⁻¹? Because {{1 J = 1 Pa * m^3}}. Multiplying pressure by 1000 (Pa → kPa) and dividing volume by 1000 (m³ → dm³) cancels out identically: {{1 kPa * 1 dm^3 = 10^3 Pa * 10^(-3) m^3 = 1 J}}!",
       strategies: [
-        "Write out a tiny unit-check box before substituting into {{pV = nRT}}: p (kPa) | V (dm³) | T (K) | R (8.31). Nine out of ten gas-law errors are unit slips!",
+        "Write out a tiny unit-check box before substituting into {{pV = nRT}}: p (kPa) | V (dm³) | T (K) | R (8.31). Unit slips are one of the most common causes of lost marks in gas-law questions!",
         "In combustion analysis, never forget to test whether **oxygen** is present by subtracting {{m_C + m_H}} from the total sample mass.",
         "When asked 'what volume of water must be added to dilute 25.0 cm³ of 2.00 mol dm⁻³ HCl to 0.500 mol dm⁻³?', find {{V_2 = 100.0}} cm³ and then subtract {{V_1}}: water added = {{100.0 - 25.0 = 75.0}} cm³!",
       ],
@@ -761,7 +761,7 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
       },
     ],
     mustKnow: [
-      "Nuclear notation ᴬ_Z X^q: protons = Z, neutrons = A − Z, electrons = Z − q.",
+      "Nuclear notation (A top left, Z bottom left, charge q top right): protons = Z, neutrons = A − Z, electrons = Z − q.",
       "Isotopes have identical chemical properties (same electron configuration) and different physical properties (mass, density, diffusion rate).",
       "Hydrogen spectrum: Lyman (to n = 1, UV), Balmer (to n = 2, visible), Paschen (to n = 3, IR); spectral lines converge at high frequency / short wavelength.",
       "Neutral configuration exceptions: Cr = [Ar] 3d⁵ 4s¹ and Cu = [Ar] 3d¹⁰ 4s¹. Transition-metal cations ALWAYS lose 4s electrons before 3d electrons.",
@@ -815,14 +815,14 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
       },
     ],
     examMistakes: [
-      "Omitting the gaseous state symbol (g) in ionization energy equations — X(s) → X⁺(g) + e⁻ loses the mark immediately!",
+      "[HL] Omitting the gaseous state symbol (g) in ionization energy equations — X(s) → X⁺(g) + e⁻ loses the mark immediately!",
       "Forgetting to convert cm³ to dm³ (÷ 1000) in c = n/V or V/22.7 calculations, making the answer off by a factor of 1000.",
       "Converting temperature to kelvin by adding 273 to a temperature *difference* ΔT (never add 273 to ΔT — only to individual temperatures!).",
-      "Forgetting to multiply by N_A or divide by 1000 when turning single-photon energy E = hf (J) into molar ionization energy (kJ mol⁻¹).",
-      "Forgetting to convert wavelength from nm to m (× 10⁻⁹) before using E = hc/λ.",
-      "Writing 'Group 3' instead of 'Group 13' when an element has 3 valence electrons in a main-group successive IE table.",
+      "[HL] Forgetting to multiply by N_A or divide by 1000 when turning single-photon energy E = hf (J) into molar ionization energy (kJ mol⁻¹).",
+      "[HL] Forgetting to convert wavelength from nm to m (× 10⁻⁹) before using E = hc/λ.",
+      "[HL] Writing 'Group 3' instead of 'Group 13' when an element has 3 valence electrons in a main-group successive IE table.",
       "Rounding intermediate mole values too aggressively in empirical formula tables (e.g. rounding 1.33 to 1 instead of multiplying all ratios by 3!).",
-      "Forgetting to divide by the sum of relative abundances when mass-spectrum peak heights do not sum to 100 (e.g. base peak set to 100).",
+      "Forgetting to divide by the sum of the relative amounts when they do not add up to 100 (for example [HL] mass-spectrum peaks scaled so that the tallest is 100).",
     ],
     mnemonics: [
       {
@@ -856,9 +856,9 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
     ],
     realWorld: [
       {
-        title: "Radiocarbon & Forensic Isotope Mass Spectrometry",
+        title: "Forensic Isotope Mass Spectrometry",
         detail:
-          "Food-authenticity labs and anti-doping agencies use high-resolution mass spectrometry to measure tiny shifts in ¹³C/¹²C and ²H/¹H isotope ratios — distinguishing synthetic testosterone from natural hormones and verifying single-origin honey or coffee.",
+          "Food-authenticity labs and anti-doping agencies use isotope-ratio mass spectrometry to measure tiny shifts in ¹³C/¹²C and ²H/¹H isotope ratios — distinguishing synthetic testosterone from natural hormones and verifying single-origin honey or coffee.",
         emoji: "🔬",
       },
       {
@@ -870,13 +870,13 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
       {
         title: "Airbag Stoichiometry & Ideal Gas Inflation",
         detail:
-          "Automotive airbags rely on rapid decomposition of sodium azide (2NaN₃ → 2Na + 3N₂) engineered via pV = nRT so a precisely weighed ~130 g pellet generates ~60–70 dm³ of N₂ gas in under 40 milliseconds.",
+          "Earlier car airbags relied on the rapid decomposition of sodium azide (2NaN₃ → 2Na + 3N₂), engineered via pV = nRT so that a precisely weighed ~130 g charge generates ~60–70 dm³ of N₂ gas in under 40 milliseconds. Most newer airbags use less toxic solid propellants, but the gas calculation works in the same way.",
         emoji: "🚗",
       },
       {
         title: "Deep-Sea Scuba Diving & Real Gas Mixtures",
         detail:
-          "At 100 m depth (~1100 kPa), compressed air deviates noticeably from ideal behaviour and nitrogen causes narcosis. Technical divers switch to 'Trimix' containing tiny, non-polar helium atoms — which behave far closer to an ideal gas even at extreme pressures.",
+          "At 100 m depth (~1100 kPa), the nitrogen in compressed air causes narcosis and its oxygen becomes toxic, so technical divers breathe 'Trimix', in which helium replaces part of both. At this pressure air and helium are both still within 1% of ideal behaviour ({{(pV)/(nRT)}} ≈ 1.00). The place where real-gas corrections do matter is inside the cylinder, filled to 20 000–30 000 kPa: there {{(pV)/(nRT)}} is about 1.03–1.10 for air and 1.10–1.14 for helium.",
         emoji: "🤿",
       },
       {
@@ -924,7 +924,7 @@ An **ideal gas** obeys two key kinetic assumptions: (1) gas particles have **neg
       {
         name: "Wave equation (EM radiation)",
         formula: "{{c = fλ}}",
-        note: "c = 3.00 × 10⁸ m s⁻¹; convert λ from nm to m (× 10⁻⁹).",
+        note: "c = 3.00 × 10⁸ m s⁻¹; convert λ from nm to m (× 10⁻⁹). SL only needs the idea (higher f means shorter λ); calculations with it are HL.",
         level: "SL",
       },
       {

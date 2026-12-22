@@ -37,7 +37,8 @@ A **Brønsted–Lowry acid** is a proton (H⁺) donor, and a **Brønsted–Lowry
 Pure water undergoes slight endothermic autoionization: \`H₂O(l) ⇌ H⁺(aq) + OH⁻(aq)\` (\`ΔH > 0\`). Its equilibrium expression is the ionic product of water:
 
 - \`K_w = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴\` at **298 K** (25 °C), giving \`pK_w = 14.00\`.
-- Logarithmic definitions: \`pH = −log₁₀[H⁺]\`, \`[H⁺] = 10^(−pH)\`, \`pOH = −log₁₀[OH⁻]\`, and \`pH + pOH = pK_w = 14.00\` (at 298 K).
+- Logarithmic definitions: \`pH = −log₁₀[H⁺]\` and \`[H⁺] = 10^(−pH)\`. For a base, find \`[H⁺] = K_w / [OH⁻]\` first, then take \`−log₁₀\`.
+- **HL only:** \`pOH = −log₁₀[OH⁻]\` and \`pH + pOH = pK_w = 14.00\` (at 298 K). This is a shortcut to the same pH, so worked solutions here use it, but pOH itself is not in the SL syllabus.
 - Because the scale is base-10 logarithmic, a **decrease of 1.0 pH unit** means a **10× increase** in \`[H⁺]\`; a decrease of 2.0 pH units means a **100× increase** in \`[H⁺]\`.
 - **Temperature trap:** Raising temperature increases \`K_w\`, so \`[H⁺] = [OH⁻] = √K_w\` rises and **neutral pH falls below 7.00**, yet the water remains neutral because \`[H⁺] = [OH⁻]\`.
 
@@ -116,7 +117,7 @@ Natural unpolluted rainwater is slightly acidic (**pH ≈ 5.6**) because atmosph
             "Write the complete dissociation equation: Ba(OH)₂(aq) → Ba²⁺(aq) + 2OH⁻(aq).",
             "Multiply concentration by 2 because each formula unit yields two hydroxide ions: [OH⁻] = 2 × 0.0250 = 0.0500 mol dm⁻³.",
             "Calculate pOH: pOH = −log₁₀(0.0500) = 1.301.",
-            "Convert to pH at 298 K using pH = 14.00 − pOH = 14.00 − 1.301 = 12.699 → 12.70.",
+            "At 298 K, pH = 14.00 − pOH = 14.00 − 1.301 = 12.699 → 12.70. (SL route, without pOH: [H⁺] = K_w / [OH⁻] = 1.00 × 10⁻¹⁴ / 0.0500 = 2.00 × 10⁻¹³ mol dm⁻³, so pH = 12.70.)",
           ],
           answer: "pH = 12.70",
           yourTurn: {
@@ -161,7 +162,7 @@ Natural unpolluted rainwater is slightly acidic (**pH ≈ 5.6**) because atmosph
         "Check significant figures: for logarithms (pH, pOH), the number of **decimal places** matches the number of significant figures in the concentration.",
       ],
       thinkDeeper:
-        "If you dilute a 1.0 × 10⁻⁶ mol dm⁻³ HCl solution by a factor of 1000 to 1.0 × 10⁻⁹ mol dm⁻³, naive `−log₁₀(10⁻⁹)` predicts pH 9 — basic acid! Why is the true pH ≈ 6.998 instead? Because water's own autoionization supplies ≈ 10⁻⁷ mol dm⁻³ H⁺, which dominates once added acid falls below 10⁻⁶ mol dm⁻³.",
+        "If you dilute a 1.0 × 10⁻⁶ mol dm⁻³ HCl solution by a factor of 1000 to 1.0 × 10⁻⁹ mol dm⁻³, naive `−log₁₀(10⁻⁹)` predicts pH 9 — basic acid! Why is the true pH ≈ 6.998 instead? Because water's own autoionization supplies ≈ 10⁻⁷ mol dm⁻³ H⁺, which can no longer be ignored once the added acid falls below about 10⁻⁶ mol dm⁻³, and is about 100 times more than an added 10⁻⁹ mol dm⁻³.",
     },
 
     // =========================================================================
@@ -179,12 +180,12 @@ Natural unpolluted rainwater is slightly acidic (**pH ≈ 5.6**) because atmosph
       },
       body: `### Weak Acid & Weak Base Equilibria (Kₐ, K_b, pKₐ, pK_b)
 Weak acids and weak bases dissociate partially in water:
-- Acid dissociation constant: \`K_a = {{([H^+] [A^-]) / [HA]}}\` and \`pK_a = −log₁₀(K_a)\`. **Larger \`K_a\` (smaller \`pK_a\`) = stronger weak acid.**
-- Base dissociation constant: \`K_b = {{([BH^+] [OH^-]) / [B]}}\` and \`pK_b = −log₁₀(K_b)\`. **Larger \`K_b\` (smaller \`pK_b\`) = stronger weak base.**
+- Acid dissociation constant: \`K_a =\` {{([H^+] [A^-]) / [HA]}} and \`pK_a = −log₁₀(K_a)\`. **Larger \`K_a\` (smaller \`pK_a\`) = stronger weak acid.**
+- Base dissociation constant: \`K_b =\` {{([BH^+] [OH^-]) / [B]}} and \`pK_b = −log₁₀(K_b)\`. **Larger \`K_b\` (smaller \`pK_b\`) = stronger weak base.**
 - **Conjugate pair link (at 298 K):** \`K_a × K_b = K_w = 1.00 × 10⁻¹⁴\` and \`pK_a + pK_b = pK_w = 14.00\`. Thus, the stronger an acid is, the weaker its conjugate base!
 - **Small-x approximation for weak acid pH:** Since \`[H⁺] ≈ [A⁻]\` and dissociation is small (\`[HA]_eq ≈ c\`, valid when < 5% dissociated):
-  - \`[H⁺] ≈ {{sqrt(K_a * c)}}\`  or equivalently  \`pH ≈ {{1/2}}(pK_a − log₁₀ c)\`.
-- Similarly for a weak base of concentration \`c\`: \`[OH⁻] ≈ {{sqrt(K_b * c)}}\`, then \`pOH = −log₁₀[OH⁻]\`, \`pH = 14.00 − pOH\`.
+  - \`[H⁺] ≈\` {{sqrt(K_a * c)}}  or equivalently  \`pH ≈ ½(pK_a − log₁₀ c)\`.
+- Similarly for a weak base of concentration \`c\`: \`[OH⁻] ≈\` {{sqrt(K_b * c)}}, then \`pOH = −log₁₀[OH⁻]\`, \`pH = 14.00 − pOH\`.
 
 ### Salt Hydrolysis — Why Salts Are Not Always Neutral
 | Parent Acid + Parent Base | Example Salt | Hydrolysing Ion & Equation | Solution pH (298 K) |
@@ -192,7 +193,7 @@ Weak acids and weak bases dissociate partially in water:
 | Strong acid + Strong base | NaCl, KNO₃ | Neither ion hydrolyses water | **Neutral (pH = 7)** |
 | Weak acid + Strong base | CH₃COONa, NaHCO₃ | \`CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻\` | **Basic (pH > 7)** |
 | Strong acid + Weak base | NH₄Cl, CH₃NH₃Cl | \`NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺\` | **Acidic (pH < 7)** |
-| High charge-density metal ion | FeCl₃, Al(NO₃)₃ | \`[Fe(H₂O)₆]³⁺ ⇌ [Fe(H₂O)₅(OH)]²⁺ + H⁺\` | **Acidic (pH < 7)** |
+| High charge-density metal ion (*extension: not required by the 2025 guide*) | FeCl₃, Al(NO₃)₃ | \`[Fe(H₂O)₆]³⁺ ⇌ [Fe(H₂O)₅(OH)]²⁺ + H⁺\` | **Acidic (pH < 7)** |
 
 Small, highly charged cations (\`Fe³⁺\`, \`Al³⁺\`, \`Cr³⁺\`) strongly polarise coordinated water O−H bonds, facilitating H⁺ loss.
 
@@ -201,11 +202,11 @@ A **buffer solution** resists changes in pH upon addition of small amounts of st
 - **Acidic buffer** (e.g. \`CH₃COOH\` + \`CH₃COONa\`, made directly or by mixing **excess weak acid** with a strong base):
   - Added H⁺ is mopped up by the conjugate base reservoir: \`CH₃COO⁻(aq) + H⁺(aq) → CH₃COOH(aq)\`.
   - Added OH⁻ is neutralised by the weak acid reservoir: \`CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)\`.
-  - **Henderson–Hasselbalch:** \`pH = pK_a + log₁₀({{[A^-]/[HA]}})\` (moles may replace concentrations because both species share the same total volume!).
+  - **Henderson–Hasselbalch:** \`pH = pK_a + log₁₀([A⁻]/[HA])\` (moles may replace concentrations because both species share the same total volume!).
 - **Basic buffer** (e.g. \`NH₃\` + \`NH₄Cl\`, or **excess weak base** + strong acid):
   - Added H⁺: \`NH₃(aq) + H⁺(aq) → NH₄⁺(aq)\`.
   - Added OH⁻: \`NH₄⁺(aq) + OH⁻(aq) → NH₃(aq) + H₂O(l)\`.
-  - \`pOH = pK_b + log₁₀({{[BH^+]/[B]}})\`, then \`pH = 14.00 − pOH\`.
+  - \`pOH = pK_b + log₁₀([BH⁺]/[B])\`, then \`pH = 14.00 − pOH\`.
 
 ### pH Titration Curves & Acid–Base Indicators
 - **Strong acid + Strong base:** Starts low (~pH 1), huge vertical jump (pH 3 → 11), equivalence at **pH = 7.00**. Both methyl orange and phenolphthalein work!
@@ -337,11 +338,11 @@ A **buffer solution** resists changes in pH upon addition of small amounts of st
 
 ### Activity Series, Displacements & Winkler BOD Method
 - A more reactive metal displaces a less reactive metal ion from solution (e.g. \`Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)\`). Among halogens, oxidising power decreases down Group 17: **Cl₂ > Br₂ > I₂** (so Cl₂ oxidises Br⁻ and I⁻, but I₂ cannot oxidise Br⁻ or Cl⁻).
-- **Winkler method for Biochemical Oxygen Demand (BOD):** Measures dissolved \`O₂\` in water via three linked redox steps:
+- **Winkler method for Biochemical Oxygen Demand (BOD)** (*extension: not named in the 2025 guide, but good practice for redox-titration mole ratios*): measures dissolved \`O₂\` in water via three linked redox steps:
   1. \`2Mn²⁺(aq) + O₂(aq) + 4OH⁻(aq) → 2MnO₂(s) + 2H₂O(l)\`
   2. \`MnO₂(s) + 2I⁻(aq) + 4H⁺(aq) → Mn²⁺(aq) + I₂(aq) + 2H₂O(l)\`
   3. \`2S₂O₃²⁻(aq) + I₂(aq) → S₄O₆²⁻(aq) + 2I⁻(aq)\`
-  - Overall mole ratio: **\`1 mol O₂ : 2 mol MnO₂ : 2 mol I₂ : 4 mol S₂O₃²⁻\`** → \`n(O₂) = {{1/4}} n(S₂O₃²⁻)\`.
+  - Overall mole ratio: **\`1 mol O₂ : 2 mol MnO₂ : 2 mol I₂ : 4 mol S₂O₃²⁻\`** → \`n(O₂) = ¼ n(S₂O₃²⁻)\`.
   - **BOD** = \`[O₂]_day 0 − [O₂]_day 5\` (in mg dm⁻³ or ppm). High BOD signals heavy organic pollution and microbial oxygen depletion.
 
 ### Voltaic (Galvanic) Cells vs Electrolytic Cells
@@ -354,7 +355,7 @@ One golden rule NEVER changes across ALL electrochemical cells: **Oxidation ALWA
 | Cathode (Reduction) | **Positive (+)** electrode | **Negative (−)** electrode |
 | External wire e⁻ flow | Anode (−) → Cathode (+) | Battery pushes e⁻ from (+) anode → (−) cathode |
 | Internal ion movement | Salt bridge: anions → anode, cations → cathode | Molten electrolyte: anions → (+) anode, cations → (−) cathode |
-| Cell notation (voltaic) | \`Anode | Anode ion || Cathode ion | Cathode\` | Single molten bath with inert Pt or graphite electrodes |
+| Cell notation (voltaic) | \`Anode ∣ Anode ion ∥ Cathode ion ∣ Cathode\` | Single molten bath with inert Pt or graphite electrodes |
 
 - **Batteries & Fuel Cells:** Primary cells (non-rechargeable) vs secondary rechargeable cells (e.g. Li-ion, lead-acid — discharging = voltaic, charging = electrolytic) vs **fuel cells** (continuous supply of H₂ or CH₃OH fuel and O₂ oxidant; alkaline/acidic PEM H₂ fuel cell produces only H₂O at high thermodynamic efficiency).
 - **Organic Redox (SL link):** Primary alcohols oxidise via acidified \`K₂Cr₂O₇\` (orange Cr(VI) → green Cr(III)) to **aldehydes** (distillation) or **carboxylic acids** (reflux); secondary alcohols oxidise to **ketones**; tertiary alcohols resist oxidation. \`NaBH₄\` or \`LiAlH₄\` reduces aldehydes/ketones back to 1°/2° alcohols.`,
@@ -374,8 +375,8 @@ One golden rule NEVER changes across ALL electrochemical cells: **Oxidation ALWA
   <text x="191" y="114" text-anchor="middle" font-size="9" font-weight="700" fill="#6b21a8">Salt bridge (KNO₃)</text>
   <text x="150" y="130" text-anchor="middle" font-size="8.5" font-weight="700" fill="#7e22ce">← NO₃⁻</text>
   <text x="232" y="130" text-anchor="middle" font-size="8.5" font-weight="700" fill="#7e22ce">K⁺ →</text>
-  <path d="M 75 106 L 75 76 L 166 76" fill="none" stroke="#0f172a" stroke-width="2"/>
-  <path d="M 216 76 L 307 76 L 307 106" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 75 106 L 75 76 L 173 76" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 209 76 L 307 76 L 307 106" fill="none" stroke="#0f172a" stroke-width="2"/>
   <circle cx="191" cy="76" r="18" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
   <text x="191" y="80" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">1.10 V</text>
   <text x="128" y="71" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">e⁻ →</text>
@@ -504,15 +505,15 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
 
 ### Quantitative Electrolysis (Faraday's Laws)
 - Total charge passed: \`Q = I × t\` (current \`I\` in amperes, time \`t\` in **seconds**!).
-- Moles of electrons transferred: \`n(e⁻) = {{Q / F}} = {{(I * t) / 96500}}\`.
-- Moles of product formed: \`n(product) = {{n(e^-) / z}}\`, where \`z\` is the electrons per mole of product (e.g. \`z = 1\` for Ag, \`z = 2\` for Cu/H₂/Cl₂, \`z = 3\` for Al, \`z = 4\` for O₂).
+- Moles of electrons transferred: \`n(e⁻) = Q / F = (I × t) / 96 500\`.
+- Moles of product formed: \`n(product) = n(e⁻) / z\`, where \`z\` is the electrons per mole of product (e.g. \`z = 1\` for Ag, \`z = 2\` for Cu/H₂/Cl₂, \`z = 3\` for Al, \`z = 4\` for O₂).
 - **Cells connected in series** carry the exact same charge \`Q\` and hence the exact same \`n(e⁻)\`, so the mole ratio of deposited metals equals the **inverse ratio of their ionic charges** (e.g. \`2 mol Ag : 1 mol Cu\`).`,
       diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 296" role="img" aria-label="Standard Hydrogen Electrode (SHE) at 0.00 V with 100 kPa H2 gas, platinised platinum electrode, and 1.0 M H+ connected via voltmeter (+0.34 V) and salt bridge to a Cu2+/Cu half-cell">
   <rect width="640" height="296" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
   <text x="320" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Measuring E⊖ with the Standard Hydrogen Electrode (SHE = 0.00 V, 298 K)</text>
   <rect x="40" y="130" width="170" height="122" rx="8" fill="#fef9c3" stroke="#64748b" stroke-width="1.5"/>
   <rect x="330" y="130" width="150" height="122" rx="8" fill="#dbeafe" stroke="#64748b" stroke-width="1.5"/>
-  <path d="M 96 96 L 96 196 L 154 196 L 154 96" fill="none" stroke="#475569" stroke-width="2"/>
+  <path d="M 96 198 L 96 96 L 154 96 L 154 198" fill="none" stroke="#475569" stroke-width="2"/>
   <path d="M 52 114 L 96 114" stroke="#0284c7" stroke-width="2.5"/>
   <text x="44" y="108" font-size="9.5" font-weight="700" fill="#0369a1">H₂(g)</text>
   <text x="44" y="122" font-size="8.5" fill="#0369a1">100 kPa</text>
@@ -528,8 +529,8 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
   <path d="M 184 174 L 184 118 C 184 104, 356 104, 356 118 L 356 174" fill="none" stroke="#a855f7" stroke-width="13" stroke-linecap="round"/>
   <path d="M 184 174 L 184 118 C 184 104, 356 104, 356 118 L 356 174" fill="none" stroke="#f3e8ff" stroke-width="9" stroke-linecap="round"/>
   <text x="270" y="111" text-anchor="middle" font-size="9" font-weight="700" fill="#6b21a8">Salt bridge (KNO₃)</text>
-  <path d="M 125 68 L 242 68" fill="none" stroke="#0f172a" stroke-width="2"/>
-  <path d="M 298 68 L 409 68 L 409 106" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 125 68 L 248 68" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <path d="M 292 68 L 409 68 L 409 106" fill="none" stroke="#0f172a" stroke-width="2"/>
   <circle cx="270" cy="68" r="22" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
   <text x="270" y="72" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">+0.34 V</text>
   <text x="184" y="61" text-anchor="middle" font-size="10" font-weight="700" fill="#dc2626">e⁻ →</text>
@@ -537,7 +538,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
   <rect x="498" y="46" width="128" height="206" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
   <text x="562" y="68" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">HL Electrochem</text>
   <text x="562" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">Core Equations</text>
-  <text x="508" y="108" font-size="9.5" font-weight="700" fill="#1d4ed8">E⊖cell = E⊖cat − E⊖an</text>
+  <text x="508" y="108" font-size="8.4" font-weight="700" fill="#1d4ed8">E⊖cell = E⊖cat − E⊖an</text>
   <text x="508" y="128" font-size="9.5" font-weight="700" fill="#b91c1c">ΔG⊖ = −n F E⊖cell</text>
   <text x="508" y="143" font-size="8.5" fill="#475569">F = 96 500 C mol⁻¹</text>
   <text x="508" y="156" font-size="8.5" fill="#475569">(÷1000 for kJ mol⁻¹)</text>
@@ -682,8 +683,8 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
     ],
     mustKnow: [
       "Neutrality means [H⁺] = [OH⁻] — at 298 K that corresponds to pH = 7.00, but at higher temperatures neutral pH drops below 7.00.",
-      "pH = −log₁₀[H⁺] and pOH = −log₁₀[OH⁻]; at 298 K, pH + pOH = 14.00 and [H⁺][OH⁻] = 1.00 × 10⁻¹⁴.",
-      "Diprotic strong base Ba(OH)₂ produces 2 mol OH⁻ per mole of base: always double its concentration before taking pOH!",
+      "pH = −log₁₀[H⁺]; at 298 K, [H⁺][OH⁻] = 1.00 × 10⁻¹⁴, so [H⁺] = 1.00 × 10⁻¹⁴ / [OH⁻]. (HL only: pOH = −log₁₀[OH⁻] and pH + pOH = 14.00.)",
+      "Diprotic strong base Ba(OH)₂ produces 2 mol OH⁻ per mole of base: always double its concentration to get [OH⁻] first!",
       "[HL] Weak acid approximation: [H⁺] ≈ √(K_a × c); conjugate pairs satisfy pK_a + pK_b = 14.00 at 298 K.",
       "[HL] Henderson–Hasselbalch: pH = pK_a + log₁₀([A⁻]/[HA]); at half-equivalence [A⁻] = [HA] so pH = pK_a.",
       "[HL] Salt hydrolysis: weak acid + strong base salt → basic (pH > 7); strong acid + weak base salt or Fe³⁺/Al³⁺ salt → acidic (pH < 7).",
@@ -777,7 +778,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
         emoji: "🪸",
       },
       {
-        title: "Winkler BOD Monitoring in Singapore Reservoirs",
+        title: "Winkler BOD Testing of Lakes and Reservoirs",
         detail: "Water-quality labs use the Winkler redox titration to track dissolved O₂ and 5-day BOD, spotting algal blooms and organic runoff before aquatic life suffocates.",
         emoji: "💧",
       },
@@ -816,14 +817,14 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
     ],
     formulas: [
       { name: "Ionic product of water (298 K)", formula: "K_w = [H⁺][OH⁻] = 1.00 × 10⁻¹⁴", note: "Endothermic; increases with temperature", level: "SL" },
-      { name: "pH and [H⁺]", formula: "pH = −log₁₀[H⁺]   ⇔   [H⁺] = 10^(−pH)", note: "Also pOH = −log₁₀[OH⁻]", level: "SL" },
-      { name: "pH–pOH relationship (298 K)", formula: "pH + pOH = pK_w = 14.00", note: "Valid specifically at 298 K", level: "SL" },
+      { name: "pH and [H⁺]", formula: "pH = −log₁₀[H⁺]   ⇔   [H⁺] = 10^(−pH)", note: "For a base at 298 K: [H⁺] = 1.00 × 10⁻¹⁴ / [OH⁻]", level: "SL" },
+      { name: "pH–pOH relationship (298 K)", formula: "pH + pOH = pK_w = 14.00", note: "pOH = −log₁₀[OH⁻]; valid specifically at 298 K", level: "HL" },
       { name: "Acid dissociation constant", formula: "K_a = {{([H^+][A^-]) / [HA]}}   ;   pK_a = −log₁₀(K_a)", note: "Weak acid small-x: [H⁺] ≈ √(K_a c)", level: "HL" },
       { name: "Base dissociation constant", formula: "K_b = {{([BH^+][OH^-]) / [B]}}   ;   pK_b = −log₁₀(K_b)", note: "Weak base small-x: [OH⁻] ≈ √(K_b c)", level: "HL" },
       { name: "Conjugate pair constant link", formula: "K_a × K_b = K_w   ;   pK_a + pK_b = 14.00 (298 K)", note: "Applies ONLY to a conjugate acid–base pair", level: "HL" },
       { name: "Henderson–Hasselbalch (acidic buffer)", formula: "pH = pK_a + log₁₀({{[A^-]/[HA]}})", note: "At half-equivalence [A⁻] = [HA] → pH = pKₐ", level: "HL" },
       { name: "Henderson–Hasselbalch (basic buffer)", formula: "pOH = pK_b + log₁₀({{[BH^+]/[B]}})", note: "Convert via pH = 14.00 − pOH at 298 K", level: "HL" },
-      { name: "Winkler BOD stoichiometry", formula: "n(O₂) = {{1/4}} n(S₂O₃²⁻)", note: "BOD = [O₂]_initial − [O₂]_day 5 (mg dm⁻³)", level: "SL" },
+      { name: "Winkler BOD stoichiometry", formula: "n(O₂) = {{1/4}} n(S₂O₃²⁻)", note: "Extension, not named in the 2025 guide. BOD = [O₂]_day 0 − [O₂]_day 5 (mg dm⁻³)", level: "SL" },
       { name: "Standard cell potential", formula: "E⊖_cell = E⊖_cathode − E⊖_anode", note: "Intensive — never multiply E⊖ by coefficients!", level: "HL" },
       { name: "Gibbs free energy & cell potential", formula: "ΔG⊖ = −n F E⊖_cell", note: "F = 96 500 C mol⁻¹; ÷1000 for kJ mol⁻¹", level: "HL" },
       { name: "Faraday's laws of electrolysis", formula: "Q = I t   ;   n(e⁻) = {{Q / F}}   ;   n(M) = {{n(e^-) / z}}", note: "t MUST be in seconds; z = ion charge", level: "HL" },

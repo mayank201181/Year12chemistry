@@ -182,6 +182,20 @@ interface VseprEntry {
   canonicalAngle?: number;
 }
 
+/** Other correct ways to write a shape: "triangular planar", "bent (V-shaped)", "linear geometry". */
+const SHAPE_SYNONYMS: Record<string, string[]> = {
+  "trigonal planar": ["triangular planar"],
+  "trigonal pyramidal": ["triangular pyramidal"],
+  "trigonal bipyramidal": ["triangular bipyramidal"],
+  "square pyramidal": ["square-based pyramidal", "square-based pyramid"],
+  bent: ["bent (V-shaped)", "bent or V-shaped"],
+};
+
+function shapeForms(accept: readonly string[]): string[] {
+  const all = accept.flatMap((s) => [s, ...(SHAPE_SYNONYMS[s] ?? [])]);
+  return [...all, ...all.flatMap((s) => [`${s} shape`, `${s} geometry`])];
+}
+
 const VSEPR_SL: readonly VseprEntry[] = [
   // 2 domains (2:0)
   { formula: "CO₂", central: "C", domains: 2, bp: 2, lp: 0, edg: "linear", shape: "linear", accept: ["linear"], canonicalAngle: 180 },
@@ -296,7 +310,7 @@ const FC_CASES: readonly FcCase[] = [
   { atom: "O", v: 6, bonds: 2, lp: 2, context: "water (H₂O) or C=O" },
   { atom: "O", v: 6, bonds: 1, lp: 3, context: "hydroxide (OH⁻) or single-bonded O in CO₃²⁻" },
   { atom: "O", v: 6, bonds: 3, lp: 1, context: "hydronium (H₃O⁺) or central O in ozone (O₃)" },
-  { atom: "O", v: 6, bonds: 4, lp: 0, context: "hypothetical hypervalent oxygen" },
+  { atom: "O", v: 6, bonds: 4, lp: 0, context: "the H₄O²⁺ ion (water with two extra H⁺)" },
   { atom: "F", v: 7, bonds: 1, lp: 3, context: "hydrogen fluoride (HF)" },
   { atom: "F", v: 7, bonds: 2, lp: 2, context: "a bridged fluoronium ion" },
   { atom: "B", v: 3, bonds: 3, lp: 0, context: "boron trifluoride (BF₃)" },
@@ -407,7 +421,11 @@ const ionicFormulaDrill: Drill = {
       const { ascii, pretty, cCount, aCount } = buildSaltFormula(cat, an);
       return {
         prompt: `Deduce the chemical formula of **${cat.name} ${an.name}** formed from ${cat.symbol} and ${an.symbol} (use parentheses when >1 polyatomic ion is needed).`,
-        answer: { type: "text", accept: [ascii, pretty], display: pretty },
+        // exact: brackets are the point here, and the ordinary text check ignores them (CaOH2 passed for Ca(OH)2).
+        answer: { type: "text", accept: [ascii, pretty, ascii.replace(/^(\(NH4\)\d|NH4|[A-Z][a-z]?\d?)/, "$1 ")], display: pretty, exact: true },
+        traps: ascii.includes("(")
+          ? [{ spec: { type: "text", accept: [ascii.replace(/[()]/g, "")], exact: true }, feedback: "Right ratio, but a polyatomic ion needs brackets round it when there is more than one of it." }]
+          : undefined,
         hint: `Balance +${cat.charge} and −${an.charge}; wrap any polyatomic ion in brackets if its subscript is greater than 1.`,
         solution: [
           `Cation = ${cat.symbol} (+${cat.charge}), polyatomic anion = ${an.symbol} (−${an.charge}).`,
@@ -513,7 +531,7 @@ const bondingTriangleDrill: Drill = {
         : [sp.region];
     return {
       prompt: `For **${sp.label}** (Pauling χ: ${sp.elemA} = ${sp.chiA.toFixed(1)}, ${sp.elemB} = ${sp.chiB.toFixed(1)}), classify its dominant bonding region on the Van Arkel–Ketelaar triangle as **ionic**, **metallic**, **polar covalent**, or **non-polar covalent**.`,
-      answer: { type: "text", accept, display: sp.region },
+      answer: { type: "text", accept: accept.flatMap((s) => [s, `${s} bonding`, `${s} region`]), display: sp.region },
       hint: `Calculate χ_avg = (${sp.chiA.toFixed(1)} + ${sp.chiB.toFixed(1)}) / 2 and Δχ = |${sp.chiA.toFixed(1)} − ${sp.chiB.toFixed(1)}|, then locate the point on the bonding triangle.`,
       solution: [
         `{{χ_"avg" = (${sp.chiA.toFixed(1)} + ${sp.chiB.toFixed(1)}) / 2 = ${avg}}}, {{Δχ = |${sp.chiA.toFixed(1)} - ${sp.chiB.toFixed(1)}| = ${diff.toFixed(1)}}}.`,
@@ -572,7 +590,7 @@ const vseprDrill: Drill = {
       }
       return {
         prompt: `Deduce the **molecular geometry** of **${sp.formula}** (central atom: ${sp.central}).`,
-        answer: { type: "text", accept: sp.accept, display: sp.shape },
+        answer: { type: "text", accept: shapeForms(sp.accept), display: sp.shape },
         hint: `Count bonding domains and lone pairs on ${sp.central}; molecular geometry describes atom positions only (ignoring lone pairs).`,
         solution: [
           `${sp.formula} has ${sp.domains} electron domains around ${sp.central} (${sp.bp} bonding, ${sp.lp} lone pair${sp.lp === 1 ? "" : "s"}), giving a ${sp.edg} electron domain geometry.`,
@@ -586,7 +604,7 @@ const vseprDrill: Drill = {
     if (rng.bool(0.6)) {
       return {
         prompt: `[HL] Deduce the **molecular geometry** of the expanded-octet species **${sp.formula}** (central atom: ${sp.central}).`,
-        answer: { type: "text", accept: sp.accept, display: sp.shape },
+        answer: { type: "text", accept: shapeForms(sp.accept), display: sp.shape },
         hint: `Count total valence electrons to find bonding domains and lone pairs on ${sp.central} (5-domain LPs go equatorial; 6-domain 2 LPs go trans).`,
         solution: [
           `${sp.formula} has ${sp.domains} electron domains around ${sp.central} (${sp.bp} BP, ${sp.lp} LP → ${sp.edg} electron domain geometry).`,
@@ -713,7 +731,7 @@ const formalChargeHybridizationDrill: Drill = {
         };
       }
       if (kind === 5) {
-        const n = rng.int(1, 10);
+        const n = rng.int(2, 10); // from ethanoic acid: n = 1 printed methanoic acid as C₁H₂O₂
         const h = 2 * n;
         const sigma = 3 * n + 1;
         return {
@@ -743,7 +761,7 @@ const formalChargeHybridizationDrill: Drill = {
       const hc = rng.pick(HYB_CASES);
       return {
         prompt: `[HL] State the **hybridization** (sp, sp², or sp³) of the **${hc.target}** atom in **${hc.species}**.`,
-        answer: { type: "text", accept: hc.accept, display: hc.hyb },
+        answer: { type: "text", accept: hc.accept.flatMap((s) => [s, `${s} hybridised`, `${s} hybridized`]), display: hc.hyb },
         hint: "Count total electron domains (bonding domains + lone pairs): 2 → sp, 3 → sp², 4 → sp³.",
         solution: [
           `${hc.target} in ${hc.species}: ${hc.note}.`,

@@ -23,7 +23,7 @@ function formatFormula(c: number, h: number, n: number, o: number, x: number): s
 }
 
 // =============================================================================
-// WIDGET 1: Interactive IHD & Functional Group Builder (SL)
+// WIDGET 1: Interactive IHD & Functional Group Builder (HL)
 // =============================================================================
 interface IhDPreset {
   id: string;
@@ -83,11 +83,11 @@ function IhDBuilderWidget() {
       if (o >= 1) feasible.push("Alcohol (−OH) or Ether (−O−)");
       if (n >= 1) feasible.push("Saturated Amine (−NH₂ / −NHR / −NR₂)");
     } else {
-      if (ihd >= 1) feasible.push("Alkene (C=C) or Cycloalkane ring");
+      if (ihd >= 1 && c >= 2) feasible.push("Alkene (C=C) or Cycloalkane ring");
       if (ihd >= 1 && o >= 1) feasible.push("Aldehyde (−CHO) or Ketone (C=O)");
       if (ihd >= 1 && o >= 2) feasible.push("Carboxylic acid (−COOH) or Ester (−COO−)");
       if (ihd >= 1 && o >= 1 && n >= 1) feasible.push("Amide (−CONH₂)");
-      if (ihd >= 2) feasible.push("Alkyne (C≡C) or 2 double bonds / ring + π");
+      if (ihd >= 2 && c >= 2) feasible.push("Alkyne (C≡C) or 2 double bonds / ring + π");
       if (ihd >= 2 && n >= 1) feasible.push("Nitrile (−C≡N)");
       if (ihd >= 4 && c >= 6) feasible.push("Benzene / Phenyl ring (C₆H₅−, uses IHD = 4)");
     }
@@ -98,7 +98,7 @@ function IhDBuilderWidget() {
 
   return (
     <WidgetFrame
-      title="IHD & Functional Group Budget Builder"
+      title="IHD & Functional Group Budget Builder [HL]"
       tryThis={[
         "Start from **Ethanol** (`C₂H₆O`), then increase **O** from `1` to `5`: verify that **IHD stays 0** because divalent oxygen is invisible in the IHD formula!",
         "Set `C = 4, H = 8, O = 2, N = 0, Cl = 0` (`IHD = 1`) and see which carbonyl functional groups are unlocked.",
@@ -242,6 +242,8 @@ interface MsPeak {
   mz: number;
   height: number; // 0..100
   label?: string;
+  /** Write the label to the right ("start") or left ("end") of the line, clear of a taller neighbour. */
+  anchor?: "start" | "end";
 }
 
 interface IrBand {
@@ -249,6 +251,8 @@ interface IrBand {
   width: number; // cm^-1 half-width
   depth: number; // 0..100 dip
   label: string;
+  /** Shift the label sideways, clear of the next band. */
+  dx?: number;
 }
 
 interface NmrSignal {
@@ -300,6 +304,7 @@ const MYSTERIES: MysteryCompound[] = [
       { mz: 43, height: 100, label: "43 CH₃CO⁺" },
       { mz: 61, height: 22 },
       { mz: 70, height: 14 },
+      { mz: 73, height: 10, label: "73" },
       { mz: 88, height: 28, label: "88 M⁺" },
     ],
     irBands: [
@@ -358,7 +363,7 @@ const MYSTERIES: MysteryCompound[] = [
     msPeaks: [
       { mz: 29, height: 68, label: "29 C₂H₅⁺" },
       { mz: 57, height: 100, label: "57 C₂H₅CO⁺" },
-      { mz: 59, height: 42, label: "59 COOCH₃⁺" },
+      { mz: 59, height: 42, label: "59 COOCH₃⁺", anchor: "start" },
       { mz: 88, height: 34, label: "88 M⁺" },
     ],
     irBands: [
@@ -416,12 +421,12 @@ const MYSTERIES: MysteryCompound[] = [
     msPeaks: [
       { mz: 41, height: 35 },
       { mz: 43, height: 100, label: "43 C₃H₇⁺" },
-      { mz: 45, height: 48, label: "45 COOH⁺" },
+      { mz: 45, height: 48, label: "45 COOH⁺", anchor: "start" },
       { mz: 73, height: 64, label: "73 M−15" },
       { mz: 88, height: 22, label: "88 M⁺" },
     ],
     irBands: [
-      { cm: 2880, width: 320, depth: 74, label: "Acid O−H (2500–3000)" },
+      { cm: 2750, width: 190, depth: 74, label: "Acid O−H (2500–3000)" },
       { cm: 1710, width: 36, depth: 90, label: "C=O (1710)" },
       { cm: 1245, width: 55, depth: 68, label: "C−O" },
     ],
@@ -480,7 +485,7 @@ const MYSTERIES: MysteryCompound[] = [
       { mz: 60, height: 10, label: "60 M⁺" },
     ],
     irBands: [
-      { cm: 3350, width: 220, depth: 78, label: "Alcohol O−H (3350)" },
+      { cm: 3350, width: 130, depth: 78, label: "Alcohol O−H (3350)" },
       { cm: 2970, width: 65, depth: 56, label: "C−H" },
       { cm: 1130, width: 55, depth: 72, label: "C−O" },
     ],
@@ -532,14 +537,14 @@ const MYSTERIES: MysteryCompound[] = [
     msSummary: "M⁺ = 58 · Strong m/z = 29 (CHO⁺ & C₂H₅⁺) · Weak/absent m/z = 43",
     nmrSummary: "3 signals (1 : 2 : 3) — 9.8 ppm (1H triplet), 2.45 ppm (2H quartet), 1.1 ppm (3H triplet)",
     msPeaks: [
-      { mz: 28, height: 65, label: "28 CO/C₂H₄" },
+      { mz: 28, height: 65, label: "28 CO⁺/C₂H₄⁺", anchor: "end" },
       { mz: 29, height: 100, label: "29 CHO⁺/C₂H₅⁺" },
       { mz: 57, height: 26 },
       { mz: 58, height: 74, label: "58 M⁺" },
     ],
     irBands: [
       { cm: 2940, width: 70, depth: 50, label: "C−H" },
-      { cm: 2720, width: 40, depth: 36, label: "Aldehyde C−H" },
+      { cm: 2720, width: 40, depth: 36, label: "Aldehyde C−H", dx: 44 },
       { cm: 1730, width: 35, depth: 92, label: "C=O (1730)" },
     ],
     nmrSignals: [
@@ -642,7 +647,7 @@ function MsSpectrumSvg({ peaks, mr }: { peaks: MsPeak[]; mr: number }) {
   const maxX = Math.max(mr + 12, 100);
   const toX = (mz: number) => 46 + (mz / maxX) * 488;
   const toY = (h: number) => 152 - (h / 100) * 116;
-  const ticks = Array.from({ length: 6 }, (_, i) => Math.round((maxX * i) / 5));
+  const ticks = Array.from({ length: Math.floor(maxX / 20) + 1 }, (_, i) => 20 * i);
 
   return (
     <svg
@@ -679,9 +684,9 @@ function MsSpectrumSvg({ peaks, mr }: { peaks: MsPeak[]; mr: number }) {
             <line x1={x} y1="152" x2={x} y2={y} stroke={color} strokeWidth={isBase || isM ? 3 : 2.2} />
             {p.label ? (
               <text
-                x={Math.min(516, Math.max(72, x))}
+                x={p.anchor === "start" ? x + 4 : p.anchor === "end" ? x - 4 : Math.min(516, Math.max(72, x))}
                 y={Math.max(33, y - 5)}
-                textAnchor="middle"
+                textAnchor={p.anchor ?? "middle"}
                 fontSize="9.5"
                 fontWeight="700"
                 fill={color}
@@ -726,7 +731,7 @@ function IrSpectrumSvg({ bands }: { bands: IrBand[] }) {
         Infrared (IR) Spectrum — Transmittance (%) vs Wavenumber (cm⁻¹)
       </text>
       <rect x={fpX} y="30" width={536 - fpX} height="122" fill="var(--surface-2)" opacity="0.6" />
-      <text x={(fpX + 536) / 2} y="43" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="var(--ink-2)">
+      <text x={(fpX + 536) / 2} y="34" textAnchor="middle" fontSize="9.5" fontWeight="700" fill="var(--ink-2)">
         Fingerprint (&lt;1500)
       </text>
       <line x1="46" y1="152" x2="536" y2="152" stroke="var(--ink)" strokeWidth="1.5" />
@@ -740,7 +745,7 @@ function IrSpectrumSvg({ bands }: { bands: IrBand[] }) {
           return (
             <text
               key={`${b.cm}-${b.label}`}
-              x={Math.min(510, Math.max(82, x))}
+              x={Math.min(510, Math.max(82, x + (b.dx ?? 0)))}
               y={Math.min(148, y + 13)}
               textAnchor="middle"
               fontSize="9.5"
@@ -792,6 +797,9 @@ function NmrSpectrumSvg({ signals }: { signals: NmrSignal[] }) {
     >
       <text x="280" y="19" textAnchor="middle" fontSize="11.5" fontWeight="700" fill="var(--ink)">
         High-Resolution ¹H NMR Spectrum [HL] — Chemical Shift δ (ppm)
+      </text>
+      <text x="280" y="31" textAnchor="middle" fontSize="8.5" fill="var(--ink-2)">
+        Heights not to scale: use the H labels
       </text>
       <line x1="36" y1="152" x2="536" y2="152" stroke="var(--ink)" strokeWidth="1.5" />
       {/* TMS at 0 ppm */}
@@ -1005,7 +1013,7 @@ function StructureDetectiveWidget() {
 export const widgets: WidgetDef[] = [
   {
     id: "ihd-functional-group-builder",
-    title: "IHD & Functional Group Builder",
+    title: "IHD & Functional Group Builder [HL]",
     blurb: "Adjust C, H, O, N, and Cl counts to watch `IHD = (2C + 2 + N − H − X)/2` update live and unlock possible IB functional groups.",
     Component: IhDBuilderWidget,
   },

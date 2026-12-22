@@ -20,9 +20,9 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "Liquid hexane and orange-brown bromine dissolved in an inert solvent are mixed in a dark cupboard. Nothing happens for hours. The moment the flask is placed under a UV lamp, the orange colour fades and misty acidic fumes of HBr appear. Trace amounts of dodecane (C₁₂H₂₆) are also detected in the mixture! Why does UV light trigger the reaction, why does it keep going once started, and where on earth did a 12-carbon alkane come from?",
+          "Liquid hexane and orange-brown bromine dissolved in an inert solvent are mixed in a dark cupboard. Nothing happens for hours. The moment the flask is placed under a UV lamp, the orange colour fades and misty acidic fumes of HBr appear. Traces of C₁₂H₂₆ alkanes are also detected in the mixture! Why does UV light trigger the reaction, why does it keep going once started, and where on earth did a 12-carbon alkane come from?",
         idea:
-          "Alkanes lack polar bonds or π electrons, so ionic reagents bounce straight off them. UV photons supply just enough energy to split the relatively weak Br−Br bond symmetrically (**homolytic fission**) into two neutral bromine free radicals (Br•). Each radical rips a hydrogen atom from hexane to form HBr and a hexyl radical (•C₆H₁₃), which then reacts with Br₂ to regenerate Br• in a self-sustaining chain. When two •C₆H₁₃ radicals happen to collide, they couple to form dodecane (C₁₂H₂₆) — smoking-gun proof that free radicals were present!",
+          "Alkanes lack polar bonds or π electrons, so ionic reagents bounce straight off them. UV photons supply more than enough energy to split the relatively weak Br−Br bond symmetrically (**homolytic fission**) into two neutral bromine free radicals (Br•). Each radical rips a hydrogen atom from hexane to form HBr and a hexyl radical (•C₆H₁₃), which then reacts with Br₂ to regenerate Br• in a self-sustaining chain. When two •C₆H₁₃ radicals happen to collide, they couple to form a C₁₂H₂₆ alkane (dodecane or a branched isomer) — smoking-gun proof that free radicals were present!",
       },
       body: `### Why Alkanes Are Kinetically Unreactive
 Alkanes consist exclusively of strong single **σ (sigma) covalent bonds** — C−C (346 kJ mol⁻¹) and C−H (414 kJ mol⁻¹). Because carbon (χ = 2.6) and hydrogen (χ = 2.2) have very similar electronegativities, C−H bonds are essentially **non-polar**. Without a region of high electron density (no π bond or lone pairs) and without a δ⁺ carbon atom, alkanes are ignored by aqueous acids, alkalis, nucleophiles, and electrophiles under normal conditions. Apart from combustion, their signature reaction is **free-radical substitution** with halogens (Cl₂ or Br₂) under **UV light**.
@@ -72,9 +72,9 @@ Free-radical substitution is notoriously unselective for laboratory synthesis:
   <text x="138" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="var(--ink)">Cl</text>
   <!-- Fish-hook half arrows -->
   <path d="M 103 94 Q 95 75 78 85" fill="none" stroke="var(--brand)" stroke-width="2"/>
-  <polyline points="82,80 77,85 83,86" fill="none" stroke="var(--brand)" stroke-width="1.8"/>
+  <polyline points="80.5,77.5 77.5,85.3" fill="none" stroke="var(--brand)" stroke-width="1.8"/>
   <path d="M 107 94 Q 115 75 132 85" fill="none" stroke="var(--brand)" stroke-width="2"/>
-  <polyline points="128,80 133,85 127,86" fill="none" stroke="var(--brand)" stroke-width="1.8"/>
+  <polyline points="129.5,77.5 132.5,85.3" fill="none" stroke="var(--brand)" stroke-width="1.8"/>
   <text x="172" y="102" text-anchor="middle" font-size="16" font-weight="700" fill="var(--ink-2)">→</text>
   <text x="242" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="var(--brand)">Cl• + Cl•</text>
   <text x="165" y="128" text-anchor="middle" font-size="11" fill="var(--ink-2)">Fish-hook half-arrows · Neutral radicals</text>
@@ -134,7 +134,7 @@ Free-radical substitution is notoriously unselective for laboratory synthesis:
         {
           title: "Bond Enthalpy Explanation of Initiation",
           problem:
-            "Given average bond enthalpies Cl−Cl = 242 kJ mol⁻¹ and C−H = 414 kJ mol⁻¹, calculate the maximum wavelength (in nm, to 3 s.f.) of UV light capable of initiating homolytic fission of Cl₂. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, N_A = 6.02 × 10²³ mol⁻¹).",
+            "Given average bond enthalpies Cl−Cl = 242 kJ mol⁻¹ and C−H = 414 kJ mol⁻¹, calculate the maximum wavelength (in nm, to 3 s.f.) of light capable of initiating homolytic fission of Cl₂. (h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, N_A = 6.02 × 10²³ mol⁻¹).",
           steps: [
             "Energy needed to cleave ONE Cl−Cl bond: {{E = (242 * 10^3)/(6.02 * 10^23) = 4.02 * 10^(-19)}} J.",
             "Using {{E = (hc)/lambda}}, rearrange to {{lambda = (hc)/E}}.",
@@ -213,7 +213,7 @@ The C=C double bond consists of one strong **σ bond** and one weaker, exposed *
   <text x="36" y="65" font-size="12" font-weight="700" fill="var(--brand)">Nucleophilic Substitution (R−X + OH⁻ → R−OH + X⁻)</text>
   <!-- OH- -->
   <text x="64" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="var(--brand)">HO:<tspan dy="-6" font-size="11">−</tspan></text>
-  <text x="64" y="128" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">Nucleophile (e⁻ donor)</text>
+  <text x="84" y="128" text-anchor="middle" font-size="10.5" fill="var(--ink-2)">Nucleophile (e⁻ donor)</text>
   <!-- Curly arrow from HO: to C -->
   <path d="M 82 96 Q 120 68 158 94" fill="none" stroke="var(--brand)" stroke-width="2.2"/>
   <polygon points="162,97 152,96 157,89" fill="var(--brand)"/>
@@ -285,7 +285,7 @@ The C=C double bond consists of one strong **σ bond** and one weaker, exposed *
           },
         },
         {
-          title: "How Non-Polar Br₂ Acts as an Electrophile Toward Ethene",
+          title: "How Non-Polar Br₂ Acts as an Electrophile Toward Ethene [HL: mechanism]",
           problem:
             "Bromine (Br₂) is a non-polar molecule. Explain how it acts as an electrophile when reacting with ethene in the dark.",
           steps: [
@@ -303,10 +303,10 @@ The C=C double bond consists of one strong **σ bond** and one weaker, exposed *
         "Nucleophiles donate an electron pair (Lewis bases); electrophiles accept an electron pair (Lewis acids).",
         "Halogenoalkanes react by nucleophilic substitution because the polar Cδ⁺−Xδ⁻ bond creates an electrophilic carbon.",
         "Alkenes react by electrophilic addition because their exposed π electron cloud attracts electrophiles.",
-        "Bromine water turns from orange-brown to colourless instantly in the dark ONLY when an unsaturated C=C (or C≡C) bond is present.",
+        "Bromine water turns from orange-brown to colourless rapidly in the dark with an alkene (C=C) or alkyne (C≡C), but not with an alkane.",
       ],
       whyItWorks:
-        "Why do alkenes undergo *addition* whereas alkanes undergo *substitution*? A C=C double bond has one σ bond (~346 kJ mol⁻¹) and one weaker π bond (~266 kJ mol⁻¹). Breaking that weaker π bond and forming two strong σ bonds (e.g., two C−Br bonds, 2 × 285 = 570 kJ mol⁻¹) releases substantial energy, making addition both fast and strongly exothermic!",
+        "Why do alkenes undergo *addition* whereas alkanes undergo *substitution*? A C=C double bond has one σ bond (~346 kJ mol⁻¹) and one weaker π bond (~268 kJ mol⁻¹). Breaking that weaker π bond and forming two strong σ bonds (e.g., two C−Br bonds, 2 × 285 = 570 kJ mol⁻¹) releases substantial energy, making addition both fast and strongly exothermic!",
       strategies: [
         "**Arrow-Direction Sanity Check**: Before finalizing any mechanism diagram, verify that every arrow tail sits on a lone pair, negative charge, or bond line — NEVER on a `+` sign or `δ+` atom!",
         "**Charge Conservation Check**: Total net charge on the left of every step must equal total net charge on the right.",
@@ -330,6 +330,8 @@ The C=C double bond consists of one strong **σ bond** and one weaker, exposed *
           "The bulky methyl groups on tertiary 2-bromo-2-methylpropane physically block OH⁻ from attacking from behind, so it must wait for the C−Br bond to break by itself first (the slow, unimolecular **SN1** step) to form a stabilized 3° carbocation — OH⁻ only enters in a fast second step, so `[OH⁻]` does not appear in the rate law! Primary 1-bromobutane has an open backside and an unstable 1° carbocation, so OH⁻ pushes Br⁻ out in one simultaneous bimolecular **SN2** collision.",
       },
       body: `### SN2 vs SN1 Nucleophilic Substitution [HL]
+**What the 2025 guide leaves out:** the effect of the solvent on the rate (R3.4.10) and how the NO₂⁺ electrophile is made (R3.4.13) will not be assessed. Both are here as background.
+
 The structure of the halogenoalkane dictates whether nucleophilic substitution follows a concerted one-step pathway (**SN2**) or a two-step carbocation pathway (**SN1**):
 
 | Feature | SN2 (Bimolecular) | SN1 (Unimolecular) |
@@ -386,8 +388,8 @@ Although benzene (C₆H₆) has three double bonds in its Kekulé formula, its s
   <text x="170" y="75" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--brand)">TS: [HO···C···X]⁻</text>
   <text x="76" y="143" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">R−X + OH⁻</text>
   <text x="262" y="165" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">R−OH + X⁻</text>
-  <text x="170" y="128" text-anchor="middle" font-size="10" fill="var(--ink-2)">Rate = k[RX][OH⁻]</text>
-  <text x="170" y="142" text-anchor="middle" font-size="10" fill="var(--ink-2)">Walden Inversion</text>
+  <text x="170" y="160" text-anchor="middle" font-size="10" fill="var(--ink-2)">Rate = k[RX][OH⁻]</text>
+  <text x="170" y="174" text-anchor="middle" font-size="10" fill="var(--ink-2)">Walden Inversion</text>
 
   <!-- Right chart: SN1 -->
   <rect x="328" y="44" width="292" height="170" rx="10" fill="var(--surface-2)" stroke="var(--info)" stroke-width="1.4"/>
@@ -476,6 +478,8 @@ Although benzene (C₆H₆) has three double bonds in its Kekulé formula, its s
           "Use **retrosynthesis** (working backwards)! Propanone comes from oxidizing **propan-2-ol**. Where does propan-2-ol come from? **Markovnikov hydration** (or HBr addition then NaOH(aq) hydrolysis) of **propene**! And propene comes from **dehydrating propan-1-ol** with hot conc. H₂SO₄! Walking backwards unlocks a clean 3-step isomer-switching highway: propan-1-ol → propene → propan-2-ol → propanone.",
       },
       body: `### What Is Retrosynthesis?
+**What the 2025 guide asks for:** it has no separate statement on synthetic routes, and the names and formulas of specific oxidizing or reducing agents will not be assessed (R3.2.9, R3.2.10). What you do need, at SL and HL, is what each redox reaction does: 1° alcohol → aldehyde → carboxylic acid, 2° alcohol → ketone, and the reductions back again. Use the routes here as practice in linking reactions.
+
 Rather than guessing blindly forward from a starting material, synthetic chemists start at the **target molecule (TM)** and work **backwards** using open **retrosynthetic arrows (⇒)** to identify a **precursor** one functional-group interconversion away. Repeating this up to 4 steps bridges the target back to the given starting material.
 
 ### Master IB Organic Functional-Group Toolkit (Up to 4 Steps)
@@ -498,7 +502,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
 | Benzene → Nitrobenzene | **conc. HNO₃ + conc. H₂SO₄, 50 °C** | Electrophilic aromatic substitution |
 | Nitrobenzene → Phenylamine | **1. Sn + conc. HCl, reflux**; **2. NaOH(aq)** | Reduction (Stage 1 forms C₆H₅NH₃⁺; Stage 2 liberates C₆H₅NH₂) |
 
-### Crucial Selectivity & Condition Rules Examiners Test
+### Crucial Selectivity & Condition Rules
 1. **Distillation vs Reflux**: Oxidizing a 1° alcohol with K₂Cr₂O₇/H⁺ gives an **aldehyde** ONLY if you **distil off** the lower-boiling aldehyde immediately (it lacks hydrogen bonding, so its boiling point is much lower than the alcohol or carboxylic acid). Heating under **reflux** with excess oxidant traps the aldehyde in the flask until it oxidizes completely to the **carboxylic acid**.
 2. **NaBH₄ vs LiAlH₄**:
    - **NaBH₄** is milder, safe in aqueous/alcoholic solvents, and reduces **aldehydes and ketones ONLY** — it cannot reduce carboxylic acids or esters.
@@ -539,7 +543,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
 
   <!-- Aromatic strip at bottom -->
   <rect x="24" y="262" width="592" height="30" rx="8" fill="var(--surface-2)" stroke="var(--info)" stroke-width="1.3"/>
-  <text x="320" y="281" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--ink)">Aromatic Route [HL]:  <tspan fill="var(--info)">Benzene</tspan> —(conc. HNO₃/H₂SO₄, 50 °C)→ <tspan fill="var(--accent)">Nitrobenzene</tspan> —(1. Sn/conc. HCl reflux; 2. NaOH)→ <tspan fill="var(--brand)">Phenylamine</tspan></text>
+  <text x="320" y="281" text-anchor="middle" font-size="9.4" font-weight="700" fill="var(--ink)">Aromatic Route [HL]:  <tspan fill="var(--info)">Benzene</tspan> —(conc. HNO₃/H₂SO₄, 50 °C)→ <tspan fill="var(--accent)">Nitrobenzene</tspan> —(1. Sn/conc. HCl reflux; 2. NaOH)→ <tspan fill="var(--brand)">Phenylamine</tspan></text>
 
   <!-- Arrows Row 1 -->
   <!-- Alkene -> Alkane -->
@@ -550,7 +554,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
   <!-- Alkane -> RX (arc above or bottom) -->
   <path d="M 80 84 Q 80 112 435 112 Q 445 112 445 88" fill="none" stroke="var(--ink-2)" stroke-width="1.3" stroke-dasharray="4 3"/>
   <polygon points="445,84 441,91 449,91" fill="var(--ink-2)"/>
-  <text x="148" y="106" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--ink-2)">X₂, UV (FRS)</text>
+  <text x="150" y="121" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--ink-2)">X₂, UV (FRS)</text>
 
   <!-- Alkene -> RX -->
   <line x1="318" y1="66" x2="390" y2="66" stroke="var(--accent)" stroke-width="1.8"/>
@@ -565,23 +569,24 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
   <!-- RX -> Alcohol -->
   <line x1="452" y1="84" x2="380" y2="129" stroke="var(--info)" stroke-width="1.8"/>
   <polygon points="376,132 380,124 385,130" fill="var(--info)"/>
-  <text x="456" y="114" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--info)">NaOH(aq), reflux</text>
+  <text x="498" y="113" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--info)">NaOH(aq), reflux</text>
 
   <!-- Alcohol -> Aldehyde -->
   <line x1="264" y1="170" x2="105" y2="212" stroke="var(--brand)" stroke-width="1.6"/>
   <polygon points="101,213 107,207 109,215" fill="var(--brand)"/>
-  <text x="146" y="186" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--brand)">K₂Cr₂O₇/H⁺, distil</text>
-  <text x="168" y="201" text-anchor="middle" font-size="9" fill="var(--ink-2)">(back: NaBH₄)</text>
+  <text x="130" y="183" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--brand)">K₂Cr₂O₇/H⁺, distil</text>
+  <text x="106" y="195" text-anchor="middle" font-size="9" fill="var(--ink-2)">(back: NaBH₄)</text>
 
   <!-- Alcohol <-> Carboxylic acid -->
   <line x1="296" y1="170" x2="246" y2="211" stroke="var(--bad)" stroke-width="1.6"/>
   <polygon points="242,214 245,206 250,212" fill="var(--bad)"/>
-  <text x="292" y="196" text-anchor="middle" font-size="9" font-weight="600" fill="var(--bad)">reflux / LiAlH₄</text>
+  <text x="321" y="188" text-anchor="middle" font-size="9" font-weight="600" fill="var(--bad)">excess, reflux</text>
+  <text x="321" y="200" text-anchor="middle" font-size="9" fill="var(--ink-2)">(back: LiAlH₄)</text>
 
   <!-- Alcohol <-> Ketone -->
   <line x1="354" y1="170" x2="370" y2="210" stroke="var(--info)" stroke-width="1.6"/>
   <polygon points="372,214 366,208 373,206" fill="var(--info)"/>
-  <text x="414" y="196" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--info)">2°: Cr₂O₇²⁻ / NaBH₄</text>
+  <text x="434" y="200" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--info)">2°: Cr₂O₇²⁻ (back: NaBH₄)</text>
 
   <!-- Alcohol + Acid -> Ester -->
   <line x1="404" y1="151" x2="450" y2="151" stroke="var(--accent)" stroke-width="1.8"/>
@@ -644,7 +649,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
         "**Avoid Radical Traps**: Never use `alkane + Cl₂/UV` if you can reach the exact halogenoalkane cleanly via `alkene + HX`!",
       ],
       thinkDeeper:
-        "How could you convert **propanoic acid** (CH₃CH₂COOH) into **propanal** (CH₃CH₂CHO) in two high-yielding steps using only IB syllabus reagents, given that LiAlH₄ reduces carboxylic acids directly past the aldehyde all the way to the primary alcohol?",
+        "How could you convert **propanoic acid** (CH₃CH₂COOH) into **propanal** (CH₃CH₂CHO) in two high-yielding steps using only the reagents in this section, given that LiAlH₄ reduces carboxylic acids directly past the aldehyde all the way to the primary alcohol?",
     },
   ],
   learn: {
@@ -725,12 +730,12 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
       "In free-radical substitution, UV light breaks the weak X−X bond first; propagation NEVER produces an H• radical.",
       "Every curly arrow starts at an electron pair (lone pair, negative charge, or bond) and points to an electron-deficient atom.",
       "Alkenes undergo electrophilic addition (100% atom economy); halogenoalkanes undergo nucleophilic substitution.",
-      "[HL] SN2 = 1° RX, 1 step, 5-coordinate TS, rate = k[RX][Nu⁻], Walden inversion, polar aprotic solvent.",
-      "[HL] SN1 = 3° RX, 2 steps, planar R₃C⁺ intermediate, rate = k[RX], racemic product, polar protic solvent.",
+      "[HL] SN2 = 1° RX, 1 step, 5-coordinate TS, rate = k[RX][Nu⁻], Walden inversion.",
+      "[HL] SN1 = 3° RX, 2 steps, planar R₃C⁺ intermediate, rate = k[RX], racemic product.",
       "[HL] Leaving-group hydrolysis speed is ALWAYS R−I > R−Br > R−Cl > R−F (C−X bond enthalpy controls the rate).",
       "[HL] Carbocation stability 3° > 2° > 1° (+I inductive effect) explains BOTH SN1 preference and Markovnikov's major product.",
       "[HL] Benzene undergoes electrophilic substitution (NOT addition) to preserve its delocalized π electron system (~150 kJ mol⁻¹ resonance stability).",
-      "[HL] 1° alcohol oxidation: K₂Cr₂O₇/H⁺ + distillation → aldehyde; excess K₂Cr₂O₇/H⁺ + reflux → carboxylic acid. Carboxylic acid reduction requires LiAlH₄ in dry ether (then H⁺(aq)), NOT NaBH₄.",
+      "1° alcohol oxidation: K₂Cr₂O₇/H⁺ + distillation → aldehyde; excess K₂Cr₂O₇/H⁺ + reflux → carboxylic acid. Carboxylic acid reduction requires LiAlH₄ in dry ether (then H⁺(aq)), NOT NaBH₄.",
     ],
     misconceptions: [
       {
@@ -771,7 +776,7 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
     ],
     examMistakes: [
       "Drawing double-headed curly arrows instead of single-headed fish-hook arrows when showing homolytic cleavage in free-radical initiation.",
-      "Omitting partial charges (Cδ⁺−Brδ⁻, Hδ⁺−Brδ⁻) or lone pairs on nucleophiles (`:OH⁻`) in IB Paper 2 curly-arrow mechanisms — each missing detail costs a mark!",
+      "Starting a curly arrow in the wrong place. In IB Paper 2 mechanisms it must start at a lone pair, a negative charge or a bond (never at the H of OH⁻) and end at the atom being attacked. Add partial charges (Cδ⁺−Brδ⁻, Hδ⁺−Brδ⁻) to show why.",
       "Forgetting to draw square brackets and the overall negative charge `[HO···C···Br]⁻` on the SN2 transition state (or drawing solid lines instead of dotted partial bonds).",
       "Drawing the SN1 carbocation as tetrahedral instead of **trigonal planar (120°)** — examiners require planarity to explain racemic 50:50 attack from both sides.",
       "Drawing the benzene arenium-ion horseshoe pointing the wrong way (the open end MUST face the tetrahedral sp³ carbon bonded to H and NO₂) or closing it into a full circle.",
@@ -913,13 +918,13 @@ Rather than guessing blindly forward from a starting material, synthetic chemist
         name: "1° Alcohol Oxidation Control",
         formula: "RCH₂OH —(K₂Cr₂O₇/H⁺, distil)→ RCHO  |  (excess, reflux)→ RCOOH",
         note: "Orange Cr₂O₇²⁻ → green Cr³⁺; 2° alcohol → ketone (reflux); 3° alcohol unreactive.",
-        level: "HL",
+        level: "SL",
       },
       {
         name: "Carbonyl & Carboxylic Acid Reduction",
         formula: "Aldehyde/Ketone: NaBH₄(aq/EtOH)  |  RCOOH: LiAlH₄(dry ether), then H⁺(aq)",
         note: "NaBH₄ cannot reduce carboxylic acids; LiAlH₄ reacts violently with water.",
-        level: "HL",
+        level: "SL",
       },
       {
         name: "Nitrobenzene to Phenylamine",

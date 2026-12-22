@@ -50,7 +50,7 @@ export const guide: TopicGuide = {
         "**Factors increasing metallic bond strength (and melting point):**\n" +
         "1. **Higher cation charge / more delocalized electrons per atom:** Going across Period 3 (Na⁺ → Mg²⁺ → Al³⁺), each atom contributes 1, 2, then 3 valence electrons.\n" +
         "2. **Smaller ionic radius:** Higher charge density pulls the delocalized electrons more tightly (melting point falls down Group 1: Li > Na > K > Rb > Cs).\n" +
-        "3. **[HL] Transition-metal d-electron delocalization:** Because the 3d and 4s sublevels are very close in energy, transition metals (such as Fe, Cr, W) can delocalize **both 4s and unpaired 3d electrons** into the electron sea. This generates much stronger metallic bonding, higher melting points, and greater electrical/thermal conductivity than s-block metals (though zinc, with a full 3d¹⁰ sublevel, mainly delocalizes its two 4s electrons and melts at a much lower 420 °C).",
+        "3. **[HL] Transition-metal d-electron delocalization:** Because the 3d and 4s sublevels are very close in energy, transition metals (such as Ti, Cr, Fe) can delocalize **both 4s and unpaired 3d electrons** into the electron sea. This generates much stronger metallic bonding and higher melting points than in s-block metals, together with high electrical/thermal conductivity (though zinc, with a full 3d¹⁰ sublevel, mainly delocalizes its two 4s electrons and melts at a much lower 420 °C).",
       diagram:
         '<svg viewBox="0 0 640 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison of ionic lattice brittleness under shear stress and metallic lattice malleability with delocalized electrons">' +
         '<rect x="6" y="6" width="302" height="233" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
@@ -101,7 +101,7 @@ export const guide: TopicGuide = {
         '<circle cx="108" cy="134" r="5" fill="#2563eb"/><text x="108" y="137" font-size="7.5" font-weight="800" text-anchor="middle" fill="#fff">e⁻</text>' +
         '<path d="M 16 14 L 78 14" stroke="#0f766e" stroke-width="2.2"/>' +
         '<polygon points="78,10 86,14 78,18" fill="#0f766e"/>' +
-        '<text x="150" y="17" font-size="10" font-weight="700" fill="#0f766e">Top plane slides — e⁻ sea cushions cations</text>' +
+        '<text x="93" y="17" font-size="10" font-weight="700" fill="#0f766e">Top plane slides, e⁻ sea holds</text>' +
         '</g>' +
         '<text x="483" y="218" font-size="10.5" font-weight="700" text-anchor="middle" fill="#334155">Non-directional bonding · Mobile delocalized e⁻</text>' +
         '</svg>',
@@ -157,7 +157,7 @@ export const guide: TopicGuide = {
         "Never refer to 'intermolecular forces' in an ionic lattice or a metal — ionic and metallic solids have continuous lattices, not discrete molecules.",
       ],
       thinkDeeper:
-        "Mercury (Hg, [Xe] 4f¹⁴ 5d¹⁰ 6s²) is a liquid at room temperature (−39 °C) even though neighbouring gold melts at 1064 °C. Relativistic contraction stabilizes mercury's 6s² pair so strongly that Hg atoms hold onto their valence electrons tightly — behaving almost like a noble gas with very weak metallic bonding!",
+        "Mercury (Hg, [Xe] 4f¹⁴ 5d¹⁰ 6s²) is a liquid at room temperature (it melts at −39 °C) even though neighbouring gold melts at 1064 °C. Relativistic contraction stabilizes mercury's 6s² pair so strongly that Hg atoms hold onto their valence electrons tightly — behaving almost like a noble gas with very weak metallic bonding!",
     },
 
     // =========================================================================
@@ -175,7 +175,7 @@ export const guide: TopicGuide = {
       },
       body:
         "### Covalent & Coordinate (Dative) Bonding\n" +
-        "A **covalent bond** is the electrostatic attraction between a shared pair of electrons and the positively charged nuclei of both bonded atoms. In a **coordinate (dative) covalent bond**, **both** shared electrons originate from the same atom (e.g., NH₃ donating its lone pair to H⁺ to form NH₄⁺, or CO forming a triple bond where one bond is dative from O to C, or Al₂Cl₆ dimer bridges). Once formed, a coordinate bond is identical in length and strength to an ordinary covalent bond.\n\n" +
+        "A **covalent bond** is the electrostatic attraction between a shared pair of electrons and the positively charged nuclei of both bonded atoms. In a **coordinate (dative) covalent bond**, **both** shared electrons originate from the same atom (e.g., NH₃ donating its lone pair to H⁺ to form NH₄⁺, or CO forming a triple bond where one bond is dative from O to C, or Al₂Cl₆ dimer bridges). Once formed, a coordinate bond cannot be told apart from an ordinary covalent bond between the same atoms: all four N−H bonds in NH₄⁺ are identical in length and strength.\n\n" +
         "**Bond order, length & strength:** Multiple bonds pack higher electron density between two nuclei, pulling them closer and increasing bond enthalpy:\n" +
         "- **Length:** Single > Double > Triple (e.g. C−C 154 pm > C=C 134 pm > C≡C 120 pm)\n" +
         "- **Strength:** Single < Double < Triple (e.g. C−C 346 < C=C 614 < C≡C 839 kJ mol⁻¹)\n\n" +
@@ -191,16 +191,16 @@ export const guide: TopicGuide = {
         "| 4 | 3 : 1 | Tetrahedral | Trigonal pyramidal | 107° | NH₃, PCl₃, H₃O⁺ |\n" +
         "| 4 | 2 : 2 | Tetrahedral | Bent (V-shaped) | 104.5° (H₂O) | H₂O; also bent with smaller angles: H₂S (~92°), OF₂ (~103°) |\n\n" +
         "### Molecular Polarity & Intermolecular Forces (IMFs)\n" +
-        "A molecule is **polar** if and only if (1) it contains polar bonds (Δχ > 0) AND (2) its 3D geometry is **asymmetric** so individual bond dipoles do **not** cancel. Symmetric molecules with identical outer atoms (CO₂, BF₃, CCl₄) are **non-polar** despite having polar bonds.\n\n" +
+        "A molecule is **polar** when (1) it contains polar bonds (Δχ > 0) AND (2) its 3D geometry is **asymmetric** so individual bond dipoles do **not** cancel. Symmetric molecules with identical outer atoms (CO₂, BF₃, CCl₄) are **non-polar** despite having polar bonds.\n\n" +
         "Intermolecular forces act **between** discrete molecules (far weaker than covalent bonds within molecules):\n" +
         "1. **London dispersion forces (LDF):** Present in **all** molecules/atoms. Temporary fluctuations in electron distribution create instantaneous dipoles that induce dipoles in neighbours. Strength increases with **total number of electrons (molar mass)** and **surface contact area** (unbranched pentane boils higher than spherical 2,2-dimethylpropane).\n" +
         "2. **Dipole–dipole attractions:** Permanent electrostatic attractions between δ⁺ and δ⁻ ends of polar molecules (e.g., HCl, propanone). Important when comparing molecules of **similar molar mass**.\n" +
         "3. **Hydrogen bonding:** An unusually strong dipole–dipole attraction occurring when **H is covalently bonded directly to F, O, or N** and attracted to a **lone pair on an F, O, or N atom** of a neighbouring molecule (e.g. H₂O, NH₃, HF, alcohols, carboxylic acids, DNA base pairs). Water forms up to **4 H-bonds per molecule** (2 H atoms + 2 lone pairs on O), explaining its abnormally high boiling point (100 °C) and lower density of ice.\n\n" +
         "### Covalent Network Solids & Chromatography\n" +
-        "- **Diamond & Si / SiO₂:** Tetrahedral 3D covalent network (each C bonded to 4 C in diamond; each Si to 4 O and each O to 2 Si in quartz SiO₂). Very high melting point, hard, electrical insulator (no delocalized electrons).\n" +
+        "- **Diamond, Si & SiO₂:** Tetrahedral 3D covalent networks (each C bonded to 4 C in diamond and each Si to 4 Si in silicon; each Si to 4 O and each O to 2 Si in quartz SiO₂). All have very high melting points and are hard. Diamond and SiO₂ are electrical insulators (no delocalized electrons); **silicon is a semiconductor**.\n" +
         "- **Graphite & Graphene:** Planar hexagonal layers where each C bonds to **3 others** (120°), leaving 1 delocalized electron per C across the layer. Conducts electricity **parallel** to layers; graphite's layers slide due to weak London dispersion forces between planes (lubricant). **Graphene** is a single monolayer — ultra-strong, transparent, exceptional conductor.\n" +
         "- **Buckminsterfullerene (C₆₀):** Discrete spherical **molecular** cage of 60 C atoms (pentagons + hexagons), NOT a giant covalent network! It has a lower melting point, dissolves in non-polar solvents, and is a semiconductor because electrons only delocalize over individual cages.\n" +
-        "- **Paper / Thin-Layer Chromatography (TLC):** Separates mixtures by differential attraction between a **polar stationary phase** (e.g. silica/cellulose with −OH groups) and a **mobile phase** (solvent). Retention factor {{R_f = d_\"spot\" / d_\"solvent\"}} (always between 0 and 1).",
+        "- **Paper / Thin-Layer Chromatography (TLC):** Separates mixtures by differential attraction between a **polar stationary phase** (e.g. silica/cellulose with −OH groups) and a **mobile phase** (solvent). Retardation factor (also called the retention factor) {{R_f = d_\"spot\" / d_\"solvent\"}} (always between 0 and 1).",
       diagram:
         '<svg viewBox="0 0 640 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="VSEPR geometries and bond angles for 2, 3, and 4 electron domains including lone pair compression">' +
         '<rect x="4" y="4" width="632" height="237" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
@@ -565,22 +565,22 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "Pure iron is soft enough to bend easily, yet mixing just 1% carbon into iron creates high-carbon steel used for surgical scalpels and skyscraper beams. Meanwhile, aluminium chloride (AlCl₃) is made of a metal and a non-metal, yet it sublimes at just 180 °C and conducts no electricity when molten! How can bonding be a **continuum** rather than three rigid boxes, and why does adding tiny carbon atoms harden iron so dramatically?",
+          "Pure iron is soft enough to bend easily, yet mixing just 1% carbon into iron creates high-carbon steel, hard enough for scalpel blades and cutting tools. Meanwhile, aluminium chloride (AlCl₃) is made of a metal and a non-metal, yet it sublimes at just 180 °C and conducts no electricity when molten! How can bonding be a **continuum** rather than three rigid boxes, and why does adding tiny carbon atoms harden iron so dramatically?",
         idea:
           "Bonding sits on a 2D continuum — the **Van Arkel–Ketelaar bonding triangle** — mapped by both electronegativity difference (**Δχ**) and average electronegativity (**χ_avg**). AlCl₃ has χ_Al = 1.6 and χ_Cl = 3.2, giving Δχ = 1.6 and χ_avg = 2.4, placing it in the **polar covalent** region (forming molecular Al₂Cl₆ dimers in liquid/vapour!). And in steel, tiny carbon atoms fit into the **interstitial** gaps between iron cations, distorting the regular lattice planes so they can no longer slide smoothly — converting soft iron into hard steel!",
       },
       body:
         "### The Van Arkel–Ketelaar Bonding Triangle\n" +
-        "Classifying compounds purely by 'metal + non-metal = ionic' fails for species like AlCl₃, BeCl₂, and SiO₂. Instead, plot any binary substance (or element) using two Pauling electronegativity coordinates (IB Data Booklet Section 17):\n" +
+        "Classifying compounds purely by 'metal + non-metal = ionic' fails for species like AlCl₃ and BeCl₂, whose bonding is mainly covalent. Instead, plot any binary substance (or element) using two Pauling electronegativity coordinates (IB Data Booklet Section 17):\n" +
         "- **Horizontal axis (average electronegativity):** {{χ_\"avg\" = (χ_A + χ_B) / 2}}\n" +
         "- **Vertical axis (electronegativity difference):** {{Δχ = |χ_A - χ_B|}}\n\n" +
         "The three corners represent pure archetypes:\n" +
         "- **Bottom-left — Metallic** (low χ_avg, low Δχ): e.g. Cs (0.8, 0), Na (0.9, 0), CuZn brass (1.75, 0.3).\n" +
         "- **Bottom-right — Covalent** (high χ_avg, low Δχ): e.g. F₂ (4.0, 0), Cl₂ (3.2, 0), C/diamond (2.6, 0).\n" +
-        "- **Top-centre — Ionic** (intermediate χ_avg, high Δχ > 1.8): e.g. CsF (2.4, 3.2), NaCl (2.05, 2.3), MgO (2.35, 2.1).\n" +
-        "- **Middle-right — Polar Covalent** (high χ_avg, moderate Δχ ≈ 0.5–1.8): e.g. SiO₂ (2.65, 1.5), H₂O (2.8, 1.2), HCl (2.7, 1.0), AlCl₃ (2.4, 1.6).\n\n" +
+        "- **Top-centre — Ionic** (high Δχ for its χ_avg; Δχ > 1.8 is only a rough guide): e.g. CsF (2.4, 3.2), NaCl (2.05, 2.3), MgO (2.35, 2.1).\n" +
+        "- **Middle-right — Polar Covalent** (high χ_avg, moderate Δχ ≈ 0.5–1.8): e.g. SiO₂ (2.65, 1.5), H₂O (2.8, 1.2), HCl (2.7, 1.0), AlCl₃ (2.4, 1.6).\n\nA flat border at Δχ = 1.8 is a simplification. On the triangle printed in the booklet the ionic border **slopes**: it rises from about (1.7, 0.4) to (2.7, 2.35), so MgBr₂ (2.15, 1.7) and CaS (1.8, 1.6) fall in the ionic region. In the exam, plot the point and read the region from the booklet.\n\n" +
         "### Alloys: Substitutional vs Interstitial\n" +
-        "An **alloy** is a homogeneous **mixture** (solid solution) of a metal with one or more other metals or non-metals. Because bonding remains metallic and non-directional, alloys keep lustre and conductivity while gaining **hardness, tensile strength, and corrosion resistance** because foreign atoms of **different atomic radii** disrupt the regular cation layers and impede dislocation slip:\n" +
+        "An **alloy** is a homogeneous **mixture** (solid solution) of a metal with one or more other metals or non-metals. Because bonding remains metallic and non-directional, alloys keep lustre and conductivity while gaining **hardness and tensile strength**, because foreign atoms of **different atomic radii** disrupt the regular cation layers and impede dislocation slip (some, such as stainless steel, also gain **corrosion resistance**, from the oxide film that chromium forms):\n" +
         "- **Substitutional alloys:** Solute atoms have a **similar radius** to host metal atoms and replace them in lattice sites (e.g. **brass** = Cu + Zn; **bronze** = Cu + Sn; **stainless steel** Cr/Ni in Fe).\n" +
         "- **Interstitial alloys:** Much **smaller** non-metal atoms squeeze into the spaces (interstices) between metal cations (e.g. **carbon steel** = C atoms in Fe lattice).\n\n" +
         "### Addition Polymers [SL]\n" +
@@ -603,19 +603,19 @@ export const guide: TopicGuide = {
         '<polygon points="62,208 338,208 200,48" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>' +
         '<polygon points="200,48 140,118 260,118" fill="#ede9fe" fill-opacity="0.85"/>' +
         '<polygon points="62,208 175,208 136,155 107,155" fill="#fef3c7" fill-opacity="0.9"/>' +
-        '<polygon points="245,208 338,208 310,176 266,176" fill="#d1fae5" fill-opacity="0.9"/>' +
+        '<polygon points="175,208 338,208 316,183 157,183" fill="#d1fae5" fill-opacity="0.9"/>' +
         '<line x1="140" y1="118" x2="260" y2="118" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 3"/>' +
         '<line x1="175" y1="208" x2="136" y2="155" stroke="#d97706" stroke-width="1.3" stroke-dasharray="4 3"/>' +
-        '<line x1="245" y1="208" x2="266" y2="176" stroke="#059669" stroke-width="1.3" stroke-dasharray="4 3"/>' +
+        '<line x1="157" y1="183" x2="316" y2="183" stroke="#059669" stroke-width="1.3" stroke-dasharray="4 3"/>' +
         '<text x="200" y="96" font-size="11" font-weight="800" text-anchor="middle" fill="#6d28d9">IONIC</text>' +
         '<text x="116" y="192" font-size="10.5" font-weight="800" text-anchor="middle" fill="#b45309">METALLIC</text>' +
         '<text x="218" y="168" font-size="10" font-weight="800" text-anchor="middle" fill="#1d4ed8">POLAR COVALENT</text>' +
-        '<text x="294" y="197" font-size="9.5" font-weight="800" text-anchor="middle" fill="#047857">COVALENT</text>' +
+        '<text x="256" y="200" font-size="9.5" font-weight="800" text-anchor="middle" fill="#047857">COVALENT</text>' +
         '<circle cx="200" cy="48" r="4" fill="#6d28d9"/><text x="208" y="51" font-size="9" font-weight="700" fill="#1e293b">CsF (2.4, 3.2)</text>' +
-        '<circle cx="170" cy="93" r="4" fill="#6d28d9"/><text x="108" y="96" font-size="9" font-weight="700" fill="#1e293b">NaCl (2.05, 2.3)</text>' +
+        '<circle cx="170" cy="93" r="4" fill="#6d28d9"/><text x="155" y="96" font-size="9" font-weight="700" text-anchor="end" fill="#1e293b">NaCl (2.05, 2.3)</text>' +
         '<circle cx="196" cy="103" r="4" fill="#6d28d9"/><text x="203" y="106" font-size="9" font-weight="700" fill="#1e293b">MgO (2.35, 2.1)</text>' +
-        '<circle cx="200" cy="128" r="4" fill="#1d4ed8"/><text x="207" y="131" font-size="9" font-weight="700" fill="#1e293b">AlCl₃ (2.4, 1.6)</text>' +
-        '<circle cx="222" cy="133" r="4" fill="#1d4ed8"/><text x="229" y="146" font-size="9" font-weight="700" fill="#1e293b">SiO₂ (2.65, 1.5)</text>' +
+        '<circle cx="200" cy="128" r="4" fill="#1d4ed8"/><text x="194" y="131" font-size="9" font-weight="700" text-anchor="end" fill="#1e293b">AlCl₃ (2.4, 1.6)</text>' +
+        '<circle cx="222" cy="133" r="4" fill="#1d4ed8"/><text x="222" y="148" font-size="9" font-weight="700" text-anchor="middle" fill="#1e293b">SiO₂ (2.65, 1.5)</text>' +
         '<circle cx="62" cy="208" r="4" fill="#b45309"/><text x="58" y="222" font-size="9" font-weight="700" text-anchor="middle" fill="#1e293b">Cs (0.8)</text>' +
         '<circle cx="338" cy="208" r="4" fill="#047857"/><text x="338" y="222" font-size="9" font-weight="700" text-anchor="middle" fill="#1e293b">F₂ (4.0)</text>' +
         '<text x="200" y="238" font-size="10.5" font-weight="800" text-anchor="middle" fill="#334155">Average electronegativity χ_avg = (χ_A + χ_B) / 2</text>' +
@@ -624,13 +624,13 @@ export const guide: TopicGuide = {
         '<g transform="translate(398,38)">' +
         '<rect x="0" y="0" width="224" height="92" rx="8" fill="#fff" stroke="#bfdbfe"/>' +
         '<text x="112" y="16" font-size="10.5" font-weight="800" text-anchor="middle" fill="#1d4ed8">Polyester · Ester Link (−COO−)</text>' +
-        '<text x="112" y="34" font-size="9.5" font-weight="700" text-anchor="middle" fill="#475569">−COOH + HO− → −COO− + H₂O</text>' +
+        '<text x="112" y="26.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#475569">−COOH + HO− → −COO− + H₂O</text>' +
         '<line x1="28" y1="64" x2="68" y2="64" stroke="#334155" stroke-width="2.2"/>' +
         '<line x1="88" y1="64" x2="128" y2="64" stroke="#1d4ed8" stroke-width="2.8"/>' +
         '<line x1="148" y1="64" x2="192" y2="64" stroke="#334155" stroke-width="2.2"/>' +
         '<line x1="75" y1="54" x2="75" y2="41" stroke="#dc2626" stroke-width="2"/>' +
         '<line x1="81" y1="54" x2="81" y2="41" stroke="#dc2626" stroke-width="2"/>' +
-        '<rect x="66" y="36" width="84" height="40" rx="6" fill="none" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="3 2"/>' +
+        '<rect x="66" y="30" width="84" height="46" rx="6" fill="none" stroke="#1d4ed8" stroke-width="1.3" stroke-dasharray="3 2"/>' +
         '<text x="18" y="68" font-size="11" font-weight="800" fill="#334155">R</text>' +
         '<text x="78" y="68" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">C</text>' +
         '<text x="78" y="39" font-size="10.5" font-weight="800" text-anchor="middle" fill="#dc2626">O</text>' +
@@ -641,19 +641,19 @@ export const guide: TopicGuide = {
         '<g transform="translate(398,142)">' +
         '<rect x="0" y="0" width="224" height="94" rx="8" fill="#fff" stroke="#a7f3d0"/>' +
         '<text x="112" y="16" font-size="10.5" font-weight="800" text-anchor="middle" fill="#047857">Polyamide · Amide Link (−CONH−)</text>' +
-        '<text x="112" y="34" font-size="9.5" font-weight="700" text-anchor="middle" fill="#475569">−COOH + H₂N− → −CONH− + H₂O</text>' +
+        '<text x="112" y="26.5" font-size="9.5" font-weight="700" text-anchor="middle" fill="#475569">−COOH + H₂N− → −CONH− + H₂O</text>' +
         '<line x1="28" y1="64" x2="68" y2="64" stroke="#334155" stroke-width="2.2"/>' +
         '<line x1="88" y1="64" x2="128" y2="64" stroke="#047857" stroke-width="2.8"/>' +
         '<line x1="148" y1="64" x2="192" y2="64" stroke="#334155" stroke-width="2.2"/>' +
         '<line x1="75" y1="54" x2="75" y2="41" stroke="#dc2626" stroke-width="2"/>' +
         '<line x1="81" y1="54" x2="81" y2="41" stroke="#dc2626" stroke-width="2"/>' +
-        '<line x1="138" y1="71" x2="138" y2="81" stroke="#334155" stroke-width="1.8"/>' +
-        '<rect x="66" y="36" width="84" height="47" rx="6" fill="none" stroke="#047857" stroke-width="1.3" stroke-dasharray="3 2"/>' +
+        '<line x1="138" y1="69" x2="138" y2="73" stroke="#334155" stroke-width="1.8"/>' +
+        '<rect x="66" y="30" width="84" height="53" rx="6" fill="none" stroke="#047857" stroke-width="1.3" stroke-dasharray="3 2"/>' +
         '<text x="18" y="68" font-size="11" font-weight="800" fill="#334155">R</text>' +
         '<text x="78" y="68" font-size="11" font-weight="800" text-anchor="middle" fill="#1e293b">C</text>' +
         '<text x="78" y="39" font-size="10.5" font-weight="800" text-anchor="middle" fill="#dc2626">O</text>' +
         '<text x="138" y="68" font-size="11" font-weight="800" text-anchor="middle" fill="#2563eb">N</text>' +
-        '<text x="150" y="84" font-size="9.5" font-weight="800" fill="#334155">H</text>' +
+        '<text x="138" y="80.5" font-size="9.5" font-weight="800" text-anchor="middle" fill="#334155">H</text>' +
         '<text x="202" y="68" font-size="11" font-weight="800" fill="#334155">R′</text>' +
         '<text x="112" y="91" font-size="9" font-weight="700" text-anchor="middle" fill="#047857">Inter-chain H-bonds (Nylon, Kevlar)</text>' +
         '</g>' +
@@ -674,7 +674,7 @@ export const guide: TopicGuide = {
           yourTurn: {
             question:
               "Using Pauling electronegativities Al = 1.6 and Cl = 3.2, calculate the average electronegativity χ_avg of AlCl₃.",
-            answer: { type: "number", value: 2.4, tolerance: 0.01 },
+            answer: { type: "number", value: 2.4, tolerance: 0.004 },
             solution:
               "{{χ_\"avg\" = (1.6 + 3.2)/2 = 4.8/2 = 2.4}} (with Δχ = 1.6, placing AlCl₃ in the polar covalent region!).",
           },
@@ -877,7 +877,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "Gecko Adhesion via London Dispersion",
-        detail: "Millions of nanoscale keratin hairs (setae) on gecko toes maximize surface contact area with glass, turning tiny instantaneous-dipole London forces into enough adhesion to support the gecko's weight upside down.",
+        detail: "Millions of microscopic keratin hairs (setae) on gecko toes, each splitting into nanoscale tips, maximize surface contact area with glass, turning tiny instantaneous-dipole London forces into enough adhesion to support the gecko's weight upside down.",
         emoji: "🦎",
       },
       {
@@ -938,7 +938,7 @@ export const guide: TopicGuide = {
         level: "SL",
       },
       {
-        name: "Chromatography Retention Factor",
+        name: "Chromatography Retardation (Retention) Factor",
         formula: "{{R_f = d_\"spot\" / d_\"solvent\"}}",
         note: "0 ≤ R_f ≤ 1; higher R_f means stronger affinity for the mobile phase than the stationary phase.",
         level: "SL",
@@ -946,7 +946,7 @@ export const guide: TopicGuide = {
       {
         name: "Bonding Triangle Coordinates",
         formula: "{{Δχ = |χ_A - χ_B|}} and {{χ_\"avg\" = (χ_A + χ_B) / 2}}",
-        note: "Ionic: Δχ > 1.8; Metallic: low χ_avg & low Δχ; Covalent: high χ_avg & low Δχ.",
+        note: "Plot the point and read the region from the booklet's triangle (section 17): ionic at the top and upper left, metallic at the bottom left, polar covalent to covalent on the right. The ionic border slopes, so Δχ alone does not decide it (Δχ > 1.8 is only a rough guide).",
         level: "SL",
       },
       {

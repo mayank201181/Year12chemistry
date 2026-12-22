@@ -269,19 +269,19 @@ export const practice: TopicPractice = {
           level: "SL",
           commandTerm: "Calculate",
           guideRef: "particulate-nuclear-atom",
-          strategy: "A_r from non-percentage peak heights",
+          strategy: "Relative atomic mass from amounts that are not percentages",
           question:
-            "A mass spectrum of magnesium records relative peak heights (not percentages) of **100.0** at m/z = 24, **12.7** at m/z = 25, and **14.0** at m/z = 26. Calculate the relative atomic mass ({{A_r}}) of magnesium to **2 decimal places**.",
+            "The three natural isotopes of magnesium occur in relative amounts (not percentages) of **100.0** for ²⁴Mg, **12.7** for ²⁵Mg and **14.0** for ²⁶Mg. Calculate the relative atomic mass ({{A_r}}) of magnesium to **2 decimal places**.",
           answer: { type: "number", value: 24.32, tolerance: 0.02, display: "24.32" },
           traps: [
-            { spec: { type: "number", value: 30.82, tolerance: 0.05 }, feedback: "You divided by 100 instead of the total sum of peak heights (100.0 + 12.7 + 14.0 = 126.7)!" },
+            { spec: { type: "number", value: 30.82, tolerance: 0.05 }, feedback: "You divided by 100 instead of the total relative amount (100.0 + 12.7 + 14.0 = 126.7)!" },
           ],
           hints: [
-            "Check whether the three peak heights sum to 100 — they do NOT! Sum them first.",
-            "Divide [(24 × 100.0) + (25 × 12.7) + (26 × 14.0)] by total height (126.7).",
+            "Check whether the three relative amounts sum to 100 — they do NOT! Sum them first.",
+            "Divide [(24 × 100.0) + (25 × 12.7) + (26 × 14.0)] by the total (126.7).",
           ],
           solution: [
-            "Total relative peak height = {{100.0 + 12.7 + 14.0 = 126.7}}.",
+            "Total relative amount = {{100.0 + 12.7 + 14.0 = 126.7}}.",
             "Weighted sum = {{2400.0 + 317.5 + 364.0 = 3081.5}}.",
             "{{A_r = 3081.5/126.7 = 24.321 ≈ 24.32}}.",
           ],
@@ -319,7 +319,7 @@ export const practice: TopicPractice = {
             "Why doesn't the sample cool below 69.3 °C until all the liquid has frozen?",
           ],
           commonError:
-            "Writing 'heat is no longer being lost to the surroundings' — the warm acid is still losing heat to the cooler bath, but latent heat released by bond formation replaces it!",
+            "Writing 'heat is no longer being lost to the surroundings' — the warm acid is still losing heat to the cooler bath, but the energy released as intermolecular attractions form replaces it!",
         },
         {
           id: "s1-particulate-matter-p1-q04",
@@ -416,7 +416,7 @@ export const practice: TopicPractice = {
               keywords: ["closer together", "converge", "n increases"],
             },
             {
-              point: "Distinguishes Balmer (transitions to n = 2, visible) from Lyman (transitions to n = 1, ultraviolet).",
+              point: "Distinguishes Balmer from Lyman by final level (n = 2, not n = 1) or by region (visible, not ultraviolet).",
               keywords: ["n = 2", "n = 1", "ultraviolet"],
             },
           ],
@@ -624,7 +624,7 @@ export const practice: TopicPractice = {
           strategy: "Real vs ideal gas deviations",
           marks: 5,
           question:
-            "State the two core assumptions of the ideal gas model regarding molecular size and forces, and explain why real gases such as NH₃ and CO₂ deviate strongly from {{(pV)/(nRT) = 1}} under extreme pressure or cold conditions.",
+            "State the two core assumptions of the ideal gas model regarding molecular size and forces, and explain why, and in which direction, real gases such as NH₃ and CO₂ deviate from {{(pV)/(nRT) = 1}} at low temperature and at very high pressure.",
           modelAnswer:
             "The ideal gas model assumes that (1) the volume of the gas particles themselves is negligible compared with the total container volume, and (2) there are negligible intermolecular forces between particles. At low temperatures, molecules move slowly so attractive intermolecular forces (such as hydrogen bonding in NH₃ or dispersion attractions in CO₂) pull molecules inward before wall collisions, lowering the observed pressure and causing pV/(nRT) to dip below 1. At very high pressures, particles are packed close together so their finite molecular volume becomes a significant fraction of the container volume; the gas becomes less compressible and pV/(nRT) rises above 1.",
           markScheme: [
@@ -842,7 +842,7 @@ export const practice: TopicPractice = {
           ],
           hints: [
             "For (a), compare the constant nuclear charge (+14) against the shrinking number of remaining electrons.",
-            "For (b), compare IE₁ (~787) with IE₁₄ (~250 000 kJ mol⁻¹).",
+            "For (b), compare IE₁ (~787) with IE₁₄ (~258 000 kJ mol⁻¹).",
             "For (c), write silicon's shell arrangement (2, 8, 4).",
           ],
           commonError:
@@ -882,7 +882,7 @@ export const practice: TopicPractice = {
           strategy: "Chromium configuration & 4s-first ionization",
           marks: 3,
           question:
-            "Give the condensed ground-state electron configurations of neutral chromium (Z = 24) and the Cr³⁺ ion, and explain why chromium does not adopt a 4s² configuration and why Cr³⁺ loses its 4s electron before 3d electrons.",
+            "Give the condensed ground-state electron configurations of neutral chromium (Z = 24) and the Cr³⁺ ion, and explain why chromium does not adopt a 4s² configuration and why the 4s electron is lost before any 3d electrons when Cr³⁺ forms.",
           modelAnswer:
             "Neutral Cr is [Ar] 3d⁵ 4s¹ and Cr³⁺ is [Ar] 3d³. Neutral chromium adopts 3d⁵ 4s¹ because placing one electron in each of the five degenerate 3d orbitals achieves a symmetric half-filled sublevel with lower electron–electron repulsion and greater exchange stability than 3d⁴ 4s². Once the 3d sublevel contains electrons, the 4s orbital lies higher in energy and further from the nucleus than 3d, so the 4s electron is always removed first on ionization, followed by two 3d electrons to leave 3d³.",
           markScheme: [
@@ -1129,7 +1129,7 @@ export const practice: TopicPractice = {
             "Since M = mRT/(pV), any error that makes recorded volume V too small or recorded mass m too large will inflate M. First, if some injected liquid fails to vaporize completely (or re-condenses on a cooler syringe barrel), the measured gas volume V is smaller than expected, making M too high. Second, if vapour leaks out past a loose syringe plunger (or if some liquid drips onto the syringe tip after weighing so less actually enters the syringe), V is smaller than corresponds to mass m, again overestimating M. Finally, intermolecular attractions in a real vapour near its boiling point pull molecules closer together so the actual gas volume V is smaller than predicted by ideal gas law, also causing the calculated M to be higher than the true value.",
           markScheme: [
             {
-              point: "Links an overestimate of M = mRT/(pV) to an underestimated V (or overestimated m or T).",
+              point: "Links an overestimate of M = mRT/(pV) to an underestimated V (or an underestimated p, or an overestimated m or T).",
               keywords: ["v is smaller", "volume v is smaller", "underestimate", "smaller than"],
             },
             {
@@ -1413,7 +1413,7 @@ export const practice: TopicPractice = {
         "The element is chlorine (Cl), with isotopes ³⁵Cl (75%, fraction 3/4) and ³⁷Cl (25%, fraction 1/4). The five ion assignments are: m/z = 35 is ³⁵Cl⁺; m/z = 37 is ³⁷Cl⁺; m/z = 70 is (³⁵Cl—³⁵Cl)⁺; m/z = 72 is (³⁵Cl—³⁷Cl)⁺; and m/z = 74 is (³⁷Cl—³⁷Cl)⁺. Using probability combinations: P(70) = (3/4)² = 9/16; P(72) = 2 × (3/4)(1/4) = 6/16 (accounting for both ³⁵Cl—³⁷Cl and ³⁷Cl—³⁵Cl); and P(74) = (1/4)² = 1/16, giving an exact relative height ratio of 9 : 6 : 1. A small peak at m/z = 17.5 arises from doubly charged ³⁵Cl²⁺ ions, whose mass-to-charge ratio is 35 / 2 = 17.5.",
       markScheme: [
         {
-          point: "Identifies chlorine (³⁵Cl at 75% and ³⁷Cl at 25%).",
+          point: "Identifies the element as chlorine.",
           keywords: ["chlorine", "75%", "25%"],
         },
         {

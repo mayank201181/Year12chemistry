@@ -44,7 +44,7 @@ export const practice: TopicPractice = {
       ],
       solution: [
         "Total molar mass of reactants `= 40.31 + 2(36.46) = 113.23 g mol⁻¹`.",
-        "Percentage atom economy `= {{(95.21 / 113.23) * 100}} = 84.1%`.",
+        "Percentage atom economy = {{(95.21 / 113.23) * 100}} `= 84.1%`.",
       ],
       commonError: "Forgetting the coefficient `2` on `HCl`, which produces an impossible atom economy above 100%.",
     },
@@ -70,9 +70,9 @@ export const practice: TopicPractice = {
         "Since `HNO₃ : KOH = 1 : 1`, divide `n(HNO₃)` by `0.0250 dm³`.",
       ],
       solution: [
-        "`n(KOH) = 0.200 × {{18.50 / 1000}} = 0.00370 mol`.",
+        "`n(KOH) = 0.200 ×` {{18.50 / 1000}} `= 0.00370 mol`.",
         "`n(HNO₃) = n(KOH) = 0.00370 mol` (`1 : 1` stoichiometry).",
-        "`c(HNO₃) = {{0.00370 / 0.0250}} = 0.148 mol dm⁻³`.",
+        "`c(HNO₃) =` {{0.00370 / 0.0250}} `= 0.148 mol dm⁻³`.",
       ],
     },
     {
@@ -119,8 +119,8 @@ export const practice: TopicPractice = {
         "Since `2 mol H₂O₂` produce `1 mol O₂`, divide the `H₂O₂` consumption rate by `2`.",
       ],
       solution: [
-        "`rate(H₂O₂ consumed) = {{(0.600 - 0.420) / 30.0}} = 0.00600 mol dm⁻³ s⁻¹`.",
-        "From `2 H₂O₂ : 1 O₂`, `rate(O₂ formed) = {{0.00600 / 2}} = 0.00300 mol dm⁻³ s⁻¹`.",
+        "`rate(H₂O₂ consumed) =` {{(0.600 - 0.420) / 30.0}} `= 0.00600 mol dm⁻³ s⁻¹`.",
+        "From `2 H₂O₂ : 1 O₂`, `rate(O₂ formed) =` {{0.00600 / 2}} `= 0.00300 mol dm⁻³ s⁻¹`.",
       ],
     },
     {
@@ -169,7 +169,7 @@ export const practice: TopicPractice = {
         "Evaluate `(5.0 × 10⁻⁴) / (0.10² × 0.25)` carefully.",
       ],
       solution: [
-        "`k = {{(5.0 * 10^(-4)) / (0.10^2 * 0.25)}} = {{(5.0 * 10^(-4)) / 0.0025}} = 0.20 dm⁶ mol⁻² s⁻¹`.",
+        "`k =` {{(5.0 * 10^(-4)) / (0.10^2 * 0.25)}} = {{(5.0 * 10^(-4)) / 0.0025}} `= 0.20 dm⁶ mol⁻² s⁻¹`.",
       ],
     },
     {
@@ -195,7 +195,7 @@ export const practice: TopicPractice = {
       ],
       solution: [
         "`E_a = −(gradient) × R = 7200 × 8.31 = 59,832 J mol⁻¹`.",
-        "Convert to `kJ mol⁻¹`: `{{59832 / 1000}} = 59.8 kJ mol⁻¹`.",
+        "Convert to `kJ mol⁻¹`: {{59832 / 1000}} `= 59.8 kJ mol⁻¹`.",
       ],
     },
     {
@@ -281,7 +281,7 @@ export const practice: TopicPractice = {
             "Divide `n(Mg)` by `2` and `n(O₂)` by `1` to identify the limiting reactant.",
           ],
           solution: [
-            "`n(Mg) = {{4.86 / 24.31}} = 0.1999 mol`; `n(O₂) = {{6.40 / 32.00}} = 0.2000 mol`.",
+            "`n(Mg) =` {{4.86 / 24.31}} `= 0.1999 mol`; `n(O₂) =` {{6.40 / 32.00}} `= 0.2000 mol`.",
             "Compare `n / coeff`: `Mg`: `0.1999 / 2 = 0.100`; `O₂`: `0.2000 / 1 = 0.200`. Thus `Mg` is limiting.",
             "`n(MgO) = n(Mg) = 0.1999 mol` (`2 : 2` ratio), so `m(MgO) = 0.1999 × 40.31 = 8.06 g`.",
           ],
@@ -308,9 +308,9 @@ export const practice: TopicPractice = {
             "Multiply those moles by `180.16 g mol⁻¹` to find the theoretical mass of aspirin, then divide `9.90 g` by it.",
           ],
           solution: [
-            "`n(salicylic acid) = {{10.0 / 138.12}} = 0.07240 mol`.",
+            "`n(salicylic acid) =` {{10.0 / 138.12}} `= 0.07240 mol`.",
             "Theoretical mass of aspirin `= 0.07240 × 180.16 = 13.04 g`.",
-            "`% yield = {{(9.90 / 13.04) * 100}} = 75.9%`.",
+            "`% yield =` {{(9.90 / 13.04) * 100}} `= 75.9%`.",
           ],
         },
         {
@@ -330,7 +330,7 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "Total reactant mass `= 189.68 + 2(24.31) = 238.30 g mol⁻¹`.",
-            "`% atom economy = {{(47.87 / 238.30) * 100}} = 20.1%`.",
+            "`% atom economy =` {{(47.87 / 238.30) * 100}} `= 20.1%`.",
           ],
         },
         {
@@ -383,8 +383,8 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "`n(MnO₄⁻) = 0.0250 × 0.02240 = 5.60 × 10⁻⁴ mol`.",
-            "`n(C₂O₄²⁻) = {{5/2}} × 5.60 × 10⁻⁴ = 1.40 × 10⁻³ mol`.",
-            "`[C₂O₄²⁻] = {{(1.40 * 10^(-3)) / 0.0250}} = 0.0560 mol dm⁻³`.",
+            "`n(C₂O₄²⁻) =` {{5/2}} `× 5.60 × 10⁻⁴ = 1.40 × 10⁻³ mol`.",
+            "`[C₂O₄²⁻] =` {{(1.40 * 10^(-3)) / 0.0250}} `= 0.0560 mol dm⁻³`.",
           ],
         },
         {
@@ -435,7 +435,7 @@ export const practice: TopicPractice = {
             "For every `2 mol` of `H₂` consumed, `1 mol` of `N₂` forms.",
           ],
           solution: [
-            "`rate(N₂) = {{1/2}} × rate(H₂) = {{1/2}} × 0.00480 = 0.00240 mol dm⁻³ s⁻¹`.",
+            "`rate(N₂) =` {{1/2}} `× rate(H₂) =` {{1/2}} `× 0.00480 = 0.00240 mol dm⁻³ s⁻¹`.",
           ],
         },
         {
@@ -491,7 +491,7 @@ export const practice: TopicPractice = {
           strategy: "Gas-volume curve comparison (surface area + temperature + limiting reactant)",
           marks: 3,
           question:
-            "In Trial 1, `1.00 g` of marble chips (`CaCO₃`, limiting reactant) reacts with excess `50.0 cm³` of `1.00 mol dm⁻³ HCl(aq)` at `293 K`. In Trial 2, `1.00 g` of powdered `CaCO₃` reacts with excess `50.0 cm³` of `1.00 mol dm⁻³ HCl(aq)` at `313 K`. Compare the gas volume–time curves for both trials in terms of initial gradient, time to reach the plateau, and final gas volume.",
+            "In Trial 1, `1.00 g` of marble chips (`CaCO₃`, limiting reactant) reacts with excess `50.0 cm³` of `1.00 mol dm⁻³ HCl(aq)` at `293 K`. In Trial 2, `1.00 g` of powdered `CaCO₃` reacts with excess `50.0 cm³` of `1.00 mol dm⁻³ HCl(aq)` at `313 K`. Compare the gas volume–time curves for both trials in terms of initial gradient, time to reach the plateau, and final gas volume, giving a reason for what you say about the gradient and about the final volume.",
           hints: [
             "Consider both increased surface area and higher temperature on initial collision rate.",
             "Check whether the moles of the limiting reactant (`CaCO₃`) changed between Trial 1 and Trial 2.",
@@ -535,7 +535,7 @@ export const practice: TopicPractice = {
             "Multiplying an equation by `n` raises `K_c` to the power `n`.",
           ],
           solution: [
-            "`K_c' = (K_c)^(1/2) = {{sqrt(25.0)}} = 5.00`.",
+            "`K_c' = (K_c)^(1/2) =` {{sqrt(25.0)}} `= 5.00`.",
           ],
         },
         {
@@ -560,7 +560,7 @@ export const practice: TopicPractice = {
             "Evaluate `0.60² / (0.40² × 0.25)`.",
           ],
           solution: [
-            "`K_c = {{0.60^2 / (0.40^2 * 0.25)}} = {{0.36 / (0.16 * 0.25)}} = {{0.36 / 0.04}} = 9.00`.",
+            "`K_c =` {{0.60^2 / (0.40^2 * 0.25)}} = {{0.36 / (0.16 * 0.25)}} = {{0.36 / 0.04}} `= 9.00`.",
           ],
         },
         {
@@ -571,7 +571,7 @@ export const practice: TopicPractice = {
           commandTerm: "Predict",
           guideRef: "equilibrium-ice-gibbs-hl",
           strategy: "Applying Le Chatelier's Principle systematically",
-          marks: 3,
+          marks: 6,
           question:
             "In the Contact process (`2SO₂(g) + O₂(g) ⇌ 2SO₃(g)`, `ΔH⊖ = −196 kJ mol⁻¹`), predict and justify the effect on BOTH equilibrium yield of `SO₃` and `K_c` of: (i) increasing pressure, (ii) increasing temperature, and (iii) adding a `V₂O₅` catalyst.",
           hints: [
@@ -580,20 +580,7 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "(i) Increasing pressure shifts equilibrium right toward fewer moles of gas (3 mol → 2 mol), increasing SO₃ yield while K_c stays unchanged. (ii) Increasing temperature favours the endothermic reverse reaction, shifting equilibrium left so SO₃ yield decreases and K_c decreases. (iii) Adding V₂O₅ catalyst accelerates forward and reverse rates equally, reaching equilibrium faster with zero change in SO₃ yield or K_c.",
-          markScheme: [
-            {
-              point: "Higher pressure shifts right (fewer gas moles: 3 → 2), increasing yield; K_c unchanged.",
-              keywords: ["fewer moles of gas", "3 mol", "shifts right", "unchanged"],
-            },
-            {
-              point: "Higher temperature favours endothermic reverse direction, shifting left; yield decreases AND K_c decreases.",
-              keywords: ["endothermic", "shifts left", "k_c decreases", "decreases"],
-            },
-            {
-              point: "V₂O₅ catalyst speeds forward and reverse rates equally; no change to yield or K_c.",
-              keywords: ["rates equally", "faster", "zero change", "no change"],
-            },
-          ],
+          markScheme: [{"point":"(i) Higher pressure shifts the equilibrium right, towards fewer moles of gas (3 → 2), so the yield of SO₃ increases.","keywords":["fewer moles of gas","3 mol","shifts equilibrium right"]},{"point":"(i) States that K_c is unchanged by the pressure change.","keywords":["k_c stays unchanged"]},{"point":"(ii) Higher temperature favours the endothermic reverse reaction, so the equilibrium shifts left and the yield of SO₃ decreases.","keywords":["endothermic reverse","shifting equilibrium left"]},{"point":"(ii) States that K_c decreases.","keywords":["k_c decreases"]},{"point":"(iii) The V₂O₅ catalyst speeds up the forward and reverse reactions equally, so the yield of SO₃ does not change.","keywords":["rates equally","zero change"]},{"point":"(iii) States that K_c is unchanged by the catalyst.","keywords":["yield or k_c"]}],
         },
         {
           id: "r2-amount-rate-extent-p1-q13",
@@ -618,8 +605,8 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "`n_total(HCl) = 0.500 × 0.0500 = 0.02500 mol`; `n_excess(HCl) = n(NaOH) = 0.250 × 0.01800 = 0.00450 mol`.",
-            "`n_reacted(HCl) = 0.02500 − 0.00450 = 0.02050 mol`, so `n(MgCO₃) = {{0.02050 / 2}} = 0.01025 mol`.",
-            "`m(MgCO₃) = 0.01025 × 84.31 = 0.8642 g` → `% purity = {{(0.8642 / 1.20) * 100}} = 72.0%`.",
+            "`n_reacted(HCl) = 0.02500 − 0.00450 = 0.02050 mol`, so `n(MgCO₃) =` {{0.02050 / 2}} `= 0.01025 mol`.",
+            "`m(MgCO₃) = 0.01025 × 84.31 = 0.8642 g` → `% purity =` {{(0.8642 / 1.20) * 100}} `= 72.0%`.",
           ],
         },
         {
@@ -661,7 +648,7 @@ export const practice: TopicPractice = {
             { band: "0", marks: [0, 0], descriptor: "No valid identification of the disturbance or shift." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies added H₂ and shift right, without stoichiometric proportions or K_c justification." },
             { band: "3", marks: [3, 3], descriptor: "Covers disturbance, shift direction, and either 1:3:2 proportions or constant K_c." },
-            { band: "4", marks: [4, 4], descriptor: "Complete analysis: H₂ injection, shift right, exact 1:3:2 concentration changes (noting [H₂] ends above initial), and constant K_c due to fixed T." },
+            { band: "4", marks: [4, 4], descriptor: "Complete analysis: H₂ injection, shift right, exact 1:3:2 concentration changes, and constant K_c due to fixed T." },
           ],
         },
         {
@@ -752,7 +739,7 @@ export const practice: TopicPractice = {
           solution: [
             "Trials 1 → 2 (`[B]` constant): `[A] × 2`, `rate × 2` → 1st order in `A`.",
             "Trials 2 → 3 (`[A]` constant): `[B] × 3`, `rate × 9 = 3²` → 2nd order in `B`. Thus `rate = k[A][B]²`.",
-            "`k = {{(2.0 * 10^(-4)) / (0.10 * 0.10^2)}} = 0.20 dm⁶ mol⁻² s⁻¹`.",
+            "`k =` {{(2.0 * 10^(-4)) / (0.10 * 0.10^2)}} `= 0.20 dm⁶ mol⁻² s⁻¹`.",
           ],
         },
         {
@@ -781,7 +768,7 @@ export const practice: TopicPractice = {
           commandTerm: "Deduce",
           guideRef: "rate-laws-mechanisms-arrhenius-hl",
           strategy: "Proposing a slow-first-step mechanism",
-          marks: 4,
+          marks: 5,
           question:
             "Below `500 K`, the reaction `NO₂(g) + CO(g) → NO(g) + CO₂(g)` has the experimental rate equation `rate = k[NO₂]²`. Explain why this reaction cannot occur in a single elementary step, propose a consistent two-step mechanism clearly labelling the rate-determining step and any intermediate, and show that your steps sum to the overall equation.",
           hints: [
@@ -790,29 +777,12 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "A single elementary step would require one NO₂ and one CO molecule to collide, giving rate = k[NO₂][CO], which disagrees with the experimental second-order dependence on NO₂ and zero-order dependence on CO. A consistent mechanism is: Step 1 (slow, RDS): NO₂ + NO₂ → NO₃ + NO; Step 2 (fast): NO₃ + CO → NO₂ + CO₂. Here NO₃ is a reactive intermediate (formed in Step 1 and consumed in Step 2). Summing both steps cancels NO₃ and one NO₂ to regenerate the overall equation NO₂ + CO → NO + CO₂, while the slow bimolecular Step 1 directly yields rate = k[NO₂]².",
-          markScheme: [
-            {
-              point: "Explains a single step would predict rate = k[NO₂][CO], disagreeing with zero order in CO and 2nd order in NO₂.",
-              keywords: ["k[no2][co]", "zero-order", "disagrees", "one no2 and one co"],
-            },
-            {
-              point: "Proposes slow RDS Step 1: NO₂ + NO₂ → NO₃ + NO (matching rate = k[NO₂]²).",
-              keywords: ["slow", "rds", "no2 + no2", "no3 + no"],
-            },
-            {
-              point: "Proposes fast Step 2: NO₃ + CO → NO₂ + CO₂ and identifies NO₃ as the intermediate.",
-              keywords: ["fast", "no3 + co", "intermediate"],
-            },
-            {
-              point: "Verifies summing Step 1 and Step 2 cancels NO₃ (and one NO₂) to give overall NO₂ + CO → NO + CO₂.",
-              keywords: ["cancels", "summing", "overall equation"],
-            },
-          ],
+          markScheme: [{"point":"Explains that a single step would give rate = k[NO₂][CO], which disagrees with second order in NO₂ and zero order in CO.","keywords":["k[no₂][co]","zero-order","disagrees"]},{"point":"Proposes a slow first step, labelled as the rate-determining step, in which two NO₂ react, e.g. NO₂ + NO₂ → NO₃ + NO.","keywords":["slow, rds","no₂ + no₂"]},{"point":"Proposes a fast second step that uses up the intermediate, e.g. NO₃ + CO → NO₂ + CO₂.","keywords":["no₃ + co"]},{"point":"Identifies the intermediate (NO₃ in this mechanism).","keywords":["reactive intermediate"]},{"point":"Shows that the two steps add up to NO₂ + CO → NO + CO₂.","keywords":["cancels","summing"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid kinetic reasoning or mechanism." },
             { band: "1–2", marks: [1, 2], descriptor: "Notes single step fails OR writes unbalanced/inconsistent steps." },
-            { band: "3", marks: [3, 3], descriptor: "Correct two-step mechanism and RDS, missing either intermediate identification or explicit cancellation check." },
-            { band: "4", marks: [4, 4], descriptor: "Complete derivation: rejects single step, gives balanced slow RDS + fast step, identifies NO₃ intermediate, and proves overall sum." },
+            { band: "3–4", marks: [3,4], descriptor: "Correct two-step mechanism and RDS, missing either intermediate identification or explicit cancellation check." },
+            { band: "5", marks: [5,5], descriptor: "Complete derivation: rejects single step, gives balanced slow RDS + fast step, identifies NO₃ intermediate, and proves overall sum." },
           ],
         },
         {
@@ -838,8 +808,8 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "`ln(k₂/k₁) = ln(2.00 × 10⁻³ / 2.50 × 10⁻⁴) = ln(8) = 2.0794`.",
-            "`{{1/300 - 1/320}} = 2.0833 × 10⁻⁴ K⁻¹`.",
-            "`E_a = {{(2.0794 * 8.31) / (2.0833 * 10^(-4))}} = 82,944 J mol⁻¹ = 82.9 kJ mol⁻¹`.",
+            "{{1/300 - 1/320}} `= 2.0833 × 10⁻⁴ K⁻¹`.",
+            "`E_a =` {{(2.0794 * 8.31) / (2.0833 * 10^(-4))}} `= 82,944 J mol⁻¹ = 82.9 kJ mol⁻¹`.",
           ],
         },
         {
@@ -858,7 +828,7 @@ export const practice: TopicPractice = {
             "Exponentiate to get `k₂ / k₁`, then multiply by `1.50 × 10⁻³ s⁻¹`.",
           ],
           solution: [
-            "`ln(k₂ / k₁) = {{(62000 / 8.31) * (1/298 - 1/318)}} = 7460.89 × 2.1105 × 10⁻⁴ = 1.5746`.",
+            "`ln(k₂ / k₁) =` {{(62000 / 8.31) * (1/298 - 1/318)}} `= 7460.89 × 2.1105 × 10⁻⁴ = 1.5746`.",
             "`k₂ / k₁ = e^(1.5746) = 4.8289`.",
             "`k₂ = 1.50 × 10⁻³ × 4.8289 = 0.00724 s⁻¹` (`7.24 × 10⁻³ s⁻¹`).",
           ],
@@ -890,7 +860,7 @@ export const practice: TopicPractice = {
           commandTerm: "Compare and contrast",
           guideRef: "rate-laws-mechanisms-arrhenius-hl",
           strategy: "Graphical diagnostics for 0th, 1st, and 2nd order",
-          marks: 4,
+          marks: 6,
           question:
             "Compare and contrast how zero-, first-, and second-order single-reactant reactions behave on (a) concentration–time graphs (including half-life trends) and (b) rate–concentration graphs, and state the units of `k` for each order.",
           hints: [
@@ -899,29 +869,12 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "On a concentration–time graph, a zero-order reaction is a straight downward line (constant gradient −k) whose half-life shortens as concentration falls; a first-order reaction is an exponential decay curve with a strictly constant half-life; and a second-order reaction is a steeper curve that flattens more slowly with a lengthening half-life. On a rate–concentration graph, zero order is a horizontal line (rate = k), first order is a straight line through the origin (gradient k), and second order is an upward parabola (rate ∝ [A]²). The units of k are mol dm⁻³ s⁻¹ for zero order, s⁻¹ for first order, and dm³ mol⁻¹ s⁻¹ for second order.",
-          markScheme: [
-            {
-              point: "Zero order: straight downward [A] vs t line (decreasing half-life) and horizontal rate vs [A] line.",
-              keywords: ["straight downward", "horizontal", "shortens"],
-            },
-            {
-              point: "First order: exponential decay [A] vs t with constant half-life, and linear rate vs [A] through origin.",
-              keywords: ["constant half-life", "through the origin", "exponential"],
-            },
-            {
-              point: "Second order: steeper curved [A] vs t with lengthening/increasing half-life, and upward parabola on rate vs [A].",
-              keywords: ["lengthening", "parabola", "steeper curve"],
-            },
-            {
-              point: "Correct units of k for all three: mol dm⁻³ s⁻¹ (0th), s⁻¹ (1st), dm³ mol⁻¹ s⁻¹ (2nd).",
-              keywords: ["mol dm⁻³ s⁻¹", "s⁻¹", "dm³ mol⁻¹ s⁻¹"],
-            },
-          ],
+          markScheme: [{"point":"(a) Zero order: [A] against t is a straight line sloping down, and the half-life gets shorter.","keywords":["straight downward","shortens"]},{"point":"(a) First order: [A] against t is an exponential decay curve with a constant half-life.","keywords":["constant half-life","exponential"]},{"point":"(a) Second order: [A] against t is a curve that is steeper at first and then flattens more slowly, and the half-life gets longer.","keywords":["lengthening","steeper curve"]},{"point":"(b) Zero order: rate against [A] is a horizontal line. First order: it is a straight line through the origin.","keywords":["horizontal","through the origin"]},{"point":"(b) Second order: rate against [A] is an upward curve (parabola, rate ∝ [A]²).","keywords":["parabola"]},{"point":"Correct units of k for all three: mol dm⁻³ s⁻¹ (zero order), s⁻¹ (first order), dm³ mol⁻¹ s⁻¹ (second order).","keywords":["mol dm⁻³ s⁻¹","s⁻¹","dm³ mol⁻¹ s⁻¹"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate graphical or unit comparisons." },
             { band: "1–2", marks: [1, 2], descriptor: "Describes one graph set partially or misassigns half-life/units." },
-            { band: "3", marks: [3, 3], descriptor: "Accurate comparison of both graph families and half-lives, with one minor omission in units or shape." },
-            { band: "4", marks: [4, 4], descriptor: "Complete, precise comparison of [A]–t shapes, half-life trends, rate–[A] shapes, and exact units of k for 0th, 1st, and 2nd order." },
+            { band: "3–4", marks: [3,4], descriptor: "Accurate comparison of both graph families and half-lives, with one minor omission in units or shape." },
+            { band: "5–6", marks: [5,6], descriptor: "Complete, precise comparison of [A]–t shapes, half-life trends, rate–[A] shapes, and exact units of k for 0th, 1st, and 2nd order." },
           ],
         },
         {
@@ -932,7 +885,7 @@ export const practice: TopicPractice = {
           commandTerm: "Derive",
           guideRef: "rate-laws-mechanisms-arrhenius-hl",
           strategy: "Fast pre-equilibrium intermediate substitution",
-          marks: 4,
+          marks: 5,
           question:
             "For `2NO(g) + H₂(g) → N₂O(g) + H₂O(g)`, consider the proposed two-step mechanism:\nStep 1 (fast equilibrium): `2NO(g) ⇌ N₂O₂(g)`\nStep 2 (slow): `N₂O₂(g) + H₂(g) → N₂O(g) + H₂O(g)`\nDerive the rate law in terms of observable reactants only, explain why `N₂O₂` must be eliminated, and justify why this two-step pathway is more plausible than a single-step reaction.",
           hints: [
@@ -941,29 +894,12 @@ export const practice: TopicPractice = {
           ],
           modelAnswer:
             "Because Step 2 is the slow rate-determining step, rate = k₂[N₂O₂][H₂]. However, N₂O₂ is an unstable reactive intermediate whose concentration cannot be controlled directly, so it must be eliminated from the final rate law. From the fast pre-equilibrium in Step 1, K₁ = [N₂O₂] / [NO]², which rearranges to [N₂O₂] = K₁[NO]². Substituting gives rate = k₂K₁[NO]²[H₂] = k[NO]²[H₂]. This two-step bimolecular pathway is far more plausible than a single termolecular step because the probability of three gas molecules colliding simultaneously with correct geometry and sufficient energy is extremely low.",
-          markScheme: [
-            {
-              point: "Writes RDS rate equation from Step 2: rate = k₂[N₂O₂][H₂].",
-              keywords: ["k2[n2o2][h2]", "k₂[n₂o₂][h₂]", "rate-determining step"],
-            },
-            {
-              point: "Explains N₂O₂ is an intermediate that must be eliminated using Step 1 equilibrium: [N₂O₂] = K₁[NO]².",
-              keywords: ["intermediate", "eliminated", "k1[no]2", "k₁[no]²"],
-            },
-            {
-              point: "Substitutes to derive overall rate = k[NO]²[H₂] (with k = k₂K₁).",
-              keywords: ["k[no]²[h₂]", "k2k1", "k₂k₁"],
-            },
-            {
-              point: "Justifies bimolecular steps over termolecular: simultaneous three-molecule collision with proper geometry/energy is statistically very improbable.",
-              keywords: ["bimolecular", "termolecular", "three", "simultaneously", "improbable"],
-            },
-          ],
+          markScheme: [{"point":"Writes the rate of the slow Step 2: rate = k₂[N₂O₂][H₂].","keywords":["k₂[n₂o₂][h₂]"]},{"point":"Explains that N₂O₂ is an intermediate, so its concentration cannot be controlled or measured directly and it must not appear in the rate law.","keywords":["reactive intermediate","cannot be controlled"]},{"point":"Uses the Step 1 equilibrium to write [N₂O₂] = K₁[NO]².","keywords":["k₁[no]²"]},{"point":"Substitutes to reach rate = k[NO]²[H₂] (with k = k₂K₁).","keywords":["k[no]²[h₂]","k₂k₁"]},{"point":"Justifies two bimolecular steps over one termolecular step: three molecules colliding at the same moment with the right geometry and enough energy is very improbable.","keywords":["termolecular","simultaneously"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No valid derivation or mechanistic reasoning." },
             { band: "1–2", marks: [1, 2], descriptor: "Identifies Step 2 as RDS or states final rate law without showing pre-equilibrium substitution." },
-            { band: "3", marks: [3, 3], descriptor: "Complete algebraic derivation eliminating N₂O₂, missing termolecular collision justification (or vice versa)." },
-            { band: "4", marks: [4, 4], descriptor: "Rigorous derivation from RDS + pre-equilibrium substitution to k[NO]²[H₂], clearly identifying intermediate and justifying bimolecular vs termolecular collision probability." },
+            { band: "3–4", marks: [3,4], descriptor: "Complete algebraic derivation eliminating N₂O₂, missing termolecular collision justification (or vice versa)." },
+            { band: "5", marks: [5,5], descriptor: "Rigorous derivation from RDS + pre-equilibrium substitution to k[NO]²[H₂], clearly identifying intermediate and justifying bimolecular vs termolecular collision probability." },
           ],
         },
         {
@@ -982,7 +918,7 @@ export const practice: TopicPractice = {
             "Evaluate `0.40² / (0.20² × 0.50)`.",
           ],
           solution: [
-            "`Q = {{0.40^2 / (0.20^2 * 0.50)}} = {{0.16 / (0.04 * 0.50)}} = {{0.16 / 0.02}} = 8.00`.",
+            "`Q =` {{0.40^2 / (0.20^2 * 0.50)}} = {{0.16 / (0.04 * 0.50)}} = {{0.16 / 0.02}} `= 8.00`.",
           ],
         },
         {
@@ -1009,7 +945,7 @@ export const practice: TopicPractice = {
           solution: [
             "In `2.00 dm³`: `[CO]₀ = 0.300`, `[H₂]₀ = 0.500`, `[CH₃OH]_eq = 0.100 mol dm⁻³`.",
             "Using `1 : 2 : 1` stoichiometry: `[CO]_eq = 0.300 − 0.100 = 0.200`; `[H₂]_eq = 0.500 − 2(0.100) = 0.300 mol dm⁻³`.",
-            "`K_c = {{0.100 / (0.200 * 0.300^2)}} = {{0.100 / 0.0180}} = 5.56`.",
+            "`K_c =` {{0.100 / (0.200 * 0.300^2)}} = {{0.100 / 0.0180}} `= 5.56`.",
           ],
         },
         {
@@ -1028,7 +964,7 @@ export const practice: TopicPractice = {
             "Take the positive square root of both sides (`3.00 = x / (0.400 − x)`) and solve for `x`.",
           ],
           solution: [
-            "`9.00 = {{x^2 / (0.400 - x)^2}}` → taking square root: `3.00 = {{x / (0.400 - x)}}`.",
+            "`9.00 =` {{x^2 / (0.400 - x)^2}} → taking square root: `3.00 =` {{x / (0.400 - x)}}.",
             "`1.20 − 3.00x = x` → `4.00x = 1.20` → `x = [H₂]_eq = 0.300 mol dm⁻³`.",
           ],
         },
@@ -1048,7 +984,7 @@ export const practice: TopicPractice = {
             "Either apply `0.500 − 2x ≈ 0.500` (since `K_c ≪ 1`) or solve the linear equation directly!",
           ],
           solution: [
-            "Taking the square root: `{{x / (0.500 - 2x)}} = {{sqrt(1.60 * 10^(-5))}} = 4.00 × 10⁻³`.",
+            "Taking the square root: {{x / (0.500 - 2x)}} = {{sqrt(1.60 * 10^(-5))}} `= 4.00 × 10⁻³`.",
             "Using small-`x` (`0.500 − 2x ≈ 0.500`): `x ≈ 0.500 × 4.00 × 10⁻³ = 0.00200 mol dm⁻³` (exact value `0.00198 mol dm⁻³`; check `2x / 0.500 = 0.8% ≪ 5%`).",
           ],
         },
@@ -1075,7 +1011,7 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "`ΔG⊖ = −11,400 J mol⁻¹`.",
-            "`ln K = {{11400 / (8.31 * 298)}} = {{11400 / 2476.38}} = 4.6035`.",
+            "`ln K =` {{11400 / (8.31 * 298)}} = {{11400 / 2476.38}} `= 4.6035`.",
             "`K = e^(4.6035) = 99.8`.",
           ],
         },
@@ -1133,7 +1069,7 @@ export const practice: TopicPractice = {
           commandTerm: "Design",
           guideRef: "rate-laws-mechanisms-arrhenius-hl",
           strategy: "Experimental design for Arrhenius determination of E_a",
-          marks: 6,
+          marks: 7,
           question:
             "Design a laboratory investigation and graphical analysis procedure using the Arrhenius equation to determine both `E_a` and `A` for the catalytic decomposition of aqueous hydrogen peroxide (`2H₂O₂(aq) → 2H₂O(l) + O₂(g)`), and explain how the Arrhenius plot would differ if a superior catalyst were substituted.",
           hints: [
@@ -1142,38 +1078,13 @@ export const practice: TopicPractice = {
             "Explain how a better catalyst lowers `E_a`, making the line's negative slope gentler.",
           ],
           modelAnswer:
-            "Measure initial rates of O₂ evolution using a sealed conical flask attached to a gas syringe across at least five controlled temperatures (for example 293 K to 333 K) using a thermostated water bath, allowing the H₂O₂ solution to equilibrate before adding a fixed mass and particle size of catalyst. Keep [H₂O₂], solution volume, and stirring speed constant across every trial. For each temperature, find the initial rate from the tangent at t = 0 on the volume–time graph and divide by [H₂O₂] (first order) to obtain k. Convert all temperatures to Kelvin and plot ln k on the y-axis against 1/T (in K⁻¹) on the x-axis. Since ln k = −(E_a/R)(1/T) + ln A, multiply the negative gradient by −R (8.31 J K⁻¹ mol⁻¹) and divide by 1000 to obtain E_a in kJ mol⁻¹, and take e^(y-intercept) to determine A. Substituting a superior catalyst lowers E_a via a lower-energy pathway, producing a straight line with a less steep (gentler) negative gradient and higher ln k values across the temperature range.",
-          markScheme: [
-            {
-              point: "Measures O₂ evolution rate (gas syringe) across ≥5 controlled temperatures in a water bath with thermal equilibration.",
-              keywords: ["gas syringe", "five", "water bath", "equilibrate"],
-            },
-            {
-              point: "Specifies key controlled variables: constant [H₂O₂], volume, catalyst mass/surface area.",
-              keywords: ["constant", "volume", "particle size", "fixed mass"],
-            },
-            {
-              point: "Extracts initial rate (tangent at t = 0) and computes k at each temperature.",
-              keywords: ["tangent", "initial rate", "obtain k"],
-            },
-            {
-              point: "Converts T to Kelvin and plots ln k (y-axis) vs 1/T (x-axis).",
-              keywords: ["kelvin", "ln k", "1/t"],
-            },
-            {
-              point: "Extracts E_a = −R × gradient (converting J → kJ) and A = e^(y-intercept).",
-              keywords: ["negative gradient", "8.31", "y-intercept"],
-            },
-            {
-              point: "Explains a superior catalyst lowers E_a, making the negative gradient gentler (less steep).",
-              keywords: ["less steep", "gentler", "lowers e_a", "higher ln k"],
-            },
-          ],
+            "Measure initial rates of O₂ evolution using a sealed conical flask attached to a gas syringe across at least five controlled temperatures (for example 293 K to 333 K) using a thermostated water bath, allowing the H₂O₂ solution to equilibrate before adding a fixed mass and particle size of catalyst. Keep [H₂O₂], solution volume, and stirring speed constant across every trial. For each temperature, find the initial rate from the tangent at t = 0 on the volume–time graph, convert it from cm³ s⁻¹ to mol dm⁻³ s⁻¹ (using the molar gas volume and the volume of solution), and divide by [H₂O₂] (first order) to obtain k in s⁻¹. Convert all temperatures to Kelvin and plot ln k on the y-axis against 1/T (in K⁻¹) on the x-axis. Since ln k = −(E_a/R)(1/T) + ln A, multiply the negative gradient by −R (8.31 J K⁻¹ mol⁻¹) and divide by 1000 to obtain E_a in kJ mol⁻¹, and take e^(y-intercept) to determine A. Substituting a superior catalyst lowers E_a via a lower-energy pathway, producing a straight line with a less steep (gentler) negative gradient and higher ln k values across the temperature range.",
+          markScheme: [{"point":"Measures O₂ evolution rate (gas syringe) across ≥5 controlled temperatures in a water bath with thermal equilibration.","keywords":["gas syringe","five","water bath","equilibrate"]},{"point":"Specifies key controlled variables: constant [H₂O₂], volume, catalyst mass/surface area.","keywords":["constant","volume","particle size","fixed mass"]},{"point":"Extracts initial rate (tangent at t = 0) and computes k at each temperature.","keywords":["tangent","initial rate","obtain k"]},{"point":"Converts T to Kelvin and plots ln k (y-axis) vs 1/T (x-axis).","keywords":["kelvin","ln k","1/t"]},{"point":"Obtains E_a = −R × gradient (converting J to kJ).","keywords":["negative gradient","8.31"]},{"point":"Obtains A = e^(y-intercept).","keywords":["y-intercept"]},{"point":"Explains a superior catalyst lowers E_a, making the negative gradient gentler (less steep).","keywords":["less steep","gentler","lowers e_a","higher ln k"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No workable experimental or Arrhenius method." },
             { band: "1–2", marks: [1, 2], descriptor: "Basic idea of heating H₂O₂ and measuring gas, with vague controls or missing Arrhenius linearisation." },
             { band: "3–4", marks: [3, 4], descriptor: "Sound procedure and ln k vs 1/T plot, but misses Kelvin/unit conversion, extracting A, or catalyst slope comparison." },
-            { band: "5–6", marks: [5, 6], descriptor: "Complete IB IA-grade experimental design with controls, initial-rate extraction of k, linear Arrhenius analysis for E_a and A, and accurate gentler-slope comparison for a better catalyst." },
+            { band: "5–7", marks: [5,7], descriptor: "Complete IB IA-grade experimental design with controls, initial-rate extraction of k, linear Arrhenius analysis for E_a and A, and accurate gentler-slope comparison for a better catalyst." },
           ],
         },
       ],
@@ -1206,8 +1117,8 @@ export const practice: TopicPractice = {
         "`n(HCl in 25.0 cm³ aliquot) = n(NaOH) = 0.150 × 0.01400 = 0.00210 mol`.",
         "Scale to `250.0 cm³` flask (`× 10`): `n_excess(HCl) = 0.0210 mol`.",
         "`n_total(HCl) = 0.600 × 0.1000 = 0.0600 mol` → `n_reacted(HCl) = 0.0600 − 0.0210 = 0.0390 mol`.",
-        "`n(CaCO₃) = {{0.0390 / 2}} = 0.0195 mol` → `m(CaCO₃) = 0.0195 × 100.09 = 1.952 g`.",
-        "`% purity = {{(1.952 / 2.50) * 100}} = 78.1%`.",
+        "`n(CaCO₃) =` {{0.0390 / 2}} `= 0.0195 mol` → `m(CaCO₃) = 0.0195 × 100.09 = 1.952 g`.",
+        "`% purity =` {{(1.952 / 2.50) * 100}} `= 78.1%`.",
       ],
     },
     {
@@ -1234,8 +1145,8 @@ export const practice: TopicPractice = {
       ],
       solution: [
         "Trials 1 → 2 (`[B]` fixed): `[A] × 2`, `rate × 4 = 2²` → `m = 2`.",
-        "Trials 1 → 3: `3² × 2^n = {{(2.70 * 10^(-2)) / (1.50 * 10^(-3))}} = 18` → `9 × 2^n = 18` → `2^n = 2` → `n = 1`.",
-        "Thus `rate = k[A]²[B]`, and `k = {{(1.50 * 10^(-3)) / (0.10^2 * 0.10)}} = 1.50 dm⁶ mol⁻² s⁻¹`.",
+        "Trials 1 → 3: `3² × 2^n =` {{(2.70 * 10^(-2)) / (1.50 * 10^(-3))}} `= 18` → `9 × 2^n = 18` → `2^n = 2` → `n = 1`.",
+        "Thus `rate = k[A]²[B]`, and `k =` {{(1.50 * 10^(-3)) / (0.10^2 * 0.10)}} `= 1.50 dm⁶ mol⁻² s⁻¹`.",
       ],
     },
     {
@@ -1254,9 +1165,9 @@ export const practice: TopicPractice = {
         "Isolate `1/T₂ = 1/300 − (8.31 × ln 3) / 80,000`, then take the reciprocal to find `T₂`.",
       ],
       solution: [
-        "`ln(3.00) = 1.0986`; `(R ln 3) / E_a = {{(8.31 * 1.0986) / 80000}} = 1.1412 × 10⁻⁴ K⁻¹`.",
-        "`{{1 / T_2}} = {{1 / 300}} − 1.1412 × 10⁻⁴ = 3.3333 × 10⁻³ − 1.1412 × 10⁻⁴ = 3.2192 × 10⁻³ K⁻¹`.",
-        "`T₂ = {{1 / (3.2192 * 10^(-3))}} = 310.6 K ≈ 311 K`.",
+        "`ln(3.00) = 1.0986`; `(R ln 3) / E_a =` {{(8.31 * 1.0986) / 80000}} `= 1.1412 × 10⁻⁴ K⁻¹`.",
+        "{{1 / T_2}} = {{1 / 300}} `− 1.1412 × 10⁻⁴ = 3.3333 × 10⁻³ − 1.1412 × 10⁻⁴ = 3.2192 × 10⁻³ K⁻¹`.",
+        "`T₂ =` {{1 / (3.2192 * 10^(-3))}} `= 310.6 K ≈ 311 K`.",
       ],
     },
     {
@@ -1275,8 +1186,8 @@ export const practice: TopicPractice = {
         "Since `Q < K_c`, `[H₂] = [I₂] = 0.200 − x` and `[HI] = 0.500 + 2x`. Take the positive square root of `49.0 = (0.500 + 2x)² / (0.200 − x)²`.",
       ],
       solution: [
-        "`Q = {{0.500^2 / 0.200^2}} = 6.25 < K_c (49.0)`, so the reaction shifts **right**.",
-        "`49.0 = {{(0.500 + 2x)^2 / (0.200 - x)^2}}` → taking square root: `7.00 = {{(0.500 + 2x) / (0.200 - x)}}`.",
+        "`Q =` {{0.500^2 / 0.200^2}} `= 6.25 < K_c (49.0)`, so the reaction shifts **right**.",
+        "`49.0 =` {{(0.500 + 2x)^2 / (0.200 - x)^2}} → taking square root: `7.00 =` {{(0.500 + 2x) / (0.200 - x)}}.",
         "`1.400 − 7.00x = 0.500 + 2.00x` → `9.00x = 0.900` → `x = 0.100 mol dm⁻³`.",
         "`[HI]_eq = 0.500 + 2(0.100) = 0.700 mol dm⁻³`.",
       ],
@@ -1304,7 +1215,7 @@ export const practice: TopicPractice = {
       ],
       solution: [
         "`ΔG⊖ = 57,200 − 350(175.8) = 57,200 − 61,530 = −4330 J mol⁻¹`.",
-        "`ln K = {{4330 / (8.31 * 350)}} = {{4330 / 2908.5}} = 1.4887`.",
+        "`ln K =` {{4330 / (8.31 * 350)}} = {{4330 / 2908.5}} `= 1.4887`.",
         "`K = e^(1.4887) = 4.43`.",
       ],
     },

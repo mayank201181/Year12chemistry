@@ -125,7 +125,7 @@ const PERIOD3_DATA: Period3Element[] = [
     chi: 2.6,
     oxideFormula: "SO₂ / SO₃",
     oxideBonding: "Simple molecular covalent",
-    oxideNature: "Strongly acidic",
+    oxideNature: "Acidic: SO₂ pH 2–3, SO₃ pH 0–1",
     oxidePh: 1.0,
     oxideEq: "SO₂ + H₂O ⇌ H₂SO₃  |  SO₃(l) + H₂O(l) → H₂SO₄(aq)",
     note: "Classic IE₁ dip (1000 < 1012 kJ mol⁻¹): removing a paired electron from a doubly occupied 3p⁴ orbital is eased by spin–pair repulsion.",
@@ -177,7 +177,7 @@ function Period3TrendsExplorer() {
     <WidgetFrame
       title="Period 3 Trends & Oxide Acid–Base Explorer [SL]"
       tryThis={[
-        "Switch to **1st IE** and click **Mg → Al** and **P → S** to inspect the two IB ionization-energy anomalies.",
+        "Switch to **1st IE** and click **Mg → Al** and **P → S** to inspect the two ionization-energy dips (explaining them is **HL**).",
         "Switch to **Radius** and step from **Al³⁺** (`54 pm`) to **P³⁻** (`212 pm`) to see the extra-shell jump.",
         "Switch to **Oxides & pH** and compare insoluble **Al₂O₃** and **SiO₂** (`pH 7` in water) with **Na₂O** and **SO₃**.",
       ]}
@@ -485,7 +485,7 @@ function Period3TrendsExplorer() {
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           <Readout label="Covalent Radius" value={el.radius ? `${el.radius} pm` : "N/A"} />
           <Readout label={`Ion (${el.ionFormula})`} value={el.ionRadius ? `${el.ionRadius} pm` : "—"} tone="ink" />
-          <Readout label="1st IE" value={`${el.ie1} kJ`} tone="good" />
+          <Readout label="1st IE (kJ mol⁻¹)" value={`${el.ie1}`} tone="good" />
           <Readout
             label={mode === "oxide" ? "Oxide Δχ(O−E)" : "Pauling χ"}
             value={mode === "oxide" ? (deltaChiO !== null ? `${deltaChiO}` : "—") : el.chi !== null ? `${el.chi}` : "—"}
@@ -508,15 +508,16 @@ interface MetalPreset {
   label: string;
   dCount: number;
   baseDelta: number; // baseline octahedral splitting with H2O in kJ mol⁻¹
+  known?: Record<string, number>; // ΔE (kJ mol⁻¹) for ligands whose real colour is well known; used instead of baseDelta + shift
   note: string;
 }
 
 const METALS: MetalPreset[] = [
-  { id: "Ti3+", label: "Ti³⁺ (d¹)", dCount: 1, baseDelta: 235, note: "One 3d electron in t₂g absorbs green light → purple/violet solution." },
-  { id: "Cr3+", label: "Cr³⁺ (d³)", dCount: 3, baseDelta: 208, note: "Three unpaired t₂g electrons; strong ligand shifts move Cr(III) from violet to yellow." },
-  { id: "Fe2+", label: "Fe²⁺ (d⁶)", dCount: 6, baseDelta: 178, note: "Lower +2 charge density gives smaller ΔE than Fe³⁺; absorbs red → pale green." },
-  { id: "Fe3+", label: "Fe³⁺ (d⁵)", dCount: 5, baseDelta: 252, note: "Higher +3 charge pulls ligands closer, widening ΔE relative to Fe²⁺." },
-  { id: "Cu2+", label: "Cu²⁺ (d⁹)", dCount: 9, baseDelta: 194, note: "One vacancy in e_g allows d–d absorption in orange-red → classic blue copper(II)!" },
+  { id: "Ti3+", label: "Ti³⁺ (d¹)", dCount: 1, baseDelta: 235, note: "With H₂O, the single 3d electron absorbs green light. The wheel gives red; some blue/violet gets through as well, so the real solution looks purple." },
+  { id: "Cr3+", label: "Cr³⁺ (d³)", dCount: 3, baseDelta: 208, known: { "NH3": 258, "CN-": 296 }, note: "Three unpaired t₂g electrons; strong ligand shifts move Cr(III) from violet to yellow." },
+  { id: "Fe2+", label: "Fe²⁺ (d⁶)", dCount: 6, baseDelta: 178, known: { "CN-": 296 }, note: "Lower +2 charge density gives smaller ΔE than Fe³⁺; with H₂O it absorbs red → pale green." },
+  { id: "Fe3+", label: "Fe³⁺ (d⁵)", dCount: 5, baseDelta: 252, known: { "Cl-": 246 }, note: "Higher +3 charge pulls ligands closer, widening ΔE relative to Fe²⁺." },
+  { id: "Cu2+", label: "Cu²⁺ (d⁹)", dCount: 9, baseDelta: 194, known: { "NH3": 201, "CN-": 206 }, note: "One vacancy in e_g allows d–d absorption; with H₂O this is in the orange-red → classic blue copper(II)!" },
   { id: "Zn2+", label: "Zn²⁺ (d¹⁰)", dCount: 10, baseDelta: 220, note: "Completely full 3d¹⁰ sublevel: no vacant upper d orbital, so NO d–d transition (colourless)!" },
 ];
 
@@ -531,7 +532,7 @@ const LIGANDS: LigandPreset[] = [
   { id: "Cl-", label: "Cl⁻", shift: -26, desc: "Weak-field halide ligand (smaller ΔE, longer absorbed λ)." },
   { id: "H2O", label: "H₂O", shift: 0, desc: "Mid-series neutral aqua ligand." },
   { id: "NH3", label: "NH₃", shift: 34, desc: "Stronger-field ammine ligand (larger ΔE, shorter absorbed λ)." },
-  { id: "CN-", label: "CN⁻", shift: 62, desc: "Very strong-field ligand near top of spectrochemical series (largest ΔE)." },
+  { id: "CN-", label: "CN⁻", shift: 62, desc: "Very strong-field ligand near the top of the spectrochemical series (largest ΔE); in Fe²⁺ and Fe³⁺ the gap is big enough that electrons pair up in the lower set first." },
 ];
 
 interface ColourSector {
@@ -566,14 +567,15 @@ function clampDelta(v: number): number {
   return Math.max(174, Math.min(296, Math.round(v)));
 }
 
-/** High-spin octahedral d-orbital occupancy (t2g [3 boxes], eg [2 boxes]) for visual clarity. */
-function orbitalOccupancy(dCount: number): { t2g: number[]; eg: number[] } {
+/** Octahedral d-orbital occupancy (t2g [3 boxes], eg [2 boxes]). High-spin unless lowSpin (strong-field CN⁻), which fills the lower set first. */
+function orbitalOccupancy(dCount: number, lowSpin = false): { t2g: number[]; eg: number[] } {
   const t2g = [0, 0, 0];
   const eg = [0, 0];
   let rem = dCount;
   for (let i = 0; i < 3 && rem > 0; i++, rem--) t2g[i]++;
+  if (lowSpin) for (let i = 0; i < 3 && rem > 0; i++, rem--) t2g[i]++;
   for (let i = 0; i < 2 && rem > 0; i++, rem--) eg[i]++;
-  for (let i = 0; i < 3 && rem > 0; i++, rem--) t2g[i]++;
+  if (!lowSpin) for (let i = 0; i < 3 && rem > 0; i++, rem--) t2g[i]++;
   for (let i = 0; i < 2 && rem > 0; i++, rem--) eg[i]++;
   return { t2g, eg };
 }
@@ -589,19 +591,19 @@ function CrystalFieldColourLab() {
   const selectMetal = (id: string) => {
     setMetalId(id);
     const m = METALS.find((x) => x.id === id) ?? METALS[0];
-    setDeltaE(clampDelta(m.baseDelta + ligand.shift));
+    setDeltaE(clampDelta(m.known?.[ligand.id] ?? m.baseDelta + ligand.shift));
   };
 
   const selectLigand = (id: string) => {
     setLigandId(id);
     const l = LIGANDS.find((x) => x.id === id) ?? LIGANDS[1];
-    setDeltaE(clampDelta(metal.baseDelta + l.shift));
+    setDeltaE(clampDelta(metal.known?.[l.id] ?? metal.baseDelta + l.shift));
   };
 
   const isColourless = metal.dCount === 0 || metal.dCount === 10;
   const lambdaNm = Math.round(H_C_NA_KJ_NM / deltaE);
   const sector = sectorForLambda(lambdaNm);
-  const occ = orbitalOccupancy(metal.dCount);
+  const occ = orbitalOccupancy(metal.dCount, ligandId === "CN-");
 
   // Scale vertical splitting in SVG smoothly from 42px (ΔE=174) to 108px (ΔE=296)
   const gapPx = 42 + ((deltaE - 174) / (296 - 174)) * 66;
@@ -630,7 +632,7 @@ function CrystalFieldColourLab() {
     <WidgetFrame
       title="Octahedral d-Orbital Splitting & Colour Wheel [HL]"
       tryThis={[
-        "Start with **Cu²⁺ + H₂O** (orange absorbed → blue), then swap ligand to **NH₃** and **CN⁻** to watch `ΔE` widen and `λ_abs` shorten.",
+        "Start with **Cu²⁺ + H₂O** (orange absorbed → blue), then swap ligand to **NH₃**: `ΔE` widens, `λ_abs` shortens, and the real solution is a deeper blue. Then try **Cr³⁺** with **H₂O → NH₃ → CN⁻** for a bigger colour change.",
         "Compare **Fe²⁺ (d⁶)** with **Fe³⁺ (d⁵)** using **H₂O** to see how a higher oxidation state increases `ΔE`.",
         "Select **Zn²⁺ (d¹⁰)** to verify why a full `3d¹⁰` sublevel blocks `d–d` transitions and turns the solution colourless.",
       ]}
@@ -643,7 +645,7 @@ function CrystalFieldColourLab() {
               : `Absorbs ${sector.name.toLowerCase()} (${lambdaNm} nm) → transmits complementary ${sector.compName.toLowerCase()}`}
           </div>
           <p className="text-ink-2">
-            {metal.note} {ligand.desc}
+            {metal.note} {ligand.desc} Model values for one absorption band: real complexes often have more than one, so the exact shade can differ, and not every metal–ligand pair here is stable.
           </p>
         </div>
       }
@@ -829,7 +831,7 @@ function CrystalFieldColourLab() {
 
         {/* Live numeric readouts */}
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-          <Readout label="Splitting ΔE" value={`${deltaE} kJ`} />
+          <Readout label="Splitting ΔE (kJ mol⁻¹)" value={`${deltaE}`} />
           <Readout label="Absorbed λ" value={isColourless ? "None" : `${lambdaNm} nm`} tone="ink" />
           <Readout label="Absorbed Light" value={isColourless ? "None" : sector.name} tone="bad" />
           <Readout label="Observed Colour" value={isColourless ? "Colourless" : sector.compName} tone="good" />

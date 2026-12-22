@@ -44,9 +44,9 @@ const SVG_CALORIMETRY_CURVE =
   "</g>" +
   '<circle cx="238" cy="97.6" r="4.5" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/>' +
   '<g font-family="system-ui, sans-serif" font-size="11">' +
-  '<rect x="82" y="48" width="218" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
+  '<rect x="82" y="48" width="246" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
   '<text x="92" y="64" font-weight="600" fill="#dc2626">Extrapolated at t = 4.0 min: 33.2 °C</text>' +
-  '<text x="92" y="80" fill="#334155">Baseline T_i = 21.0 °C · Max obs. = 32.4 °C</text>' +
+  '<text x="92" y="80" fill="#334155">Baseline 21.0 °C · Highest reading 32.4 °C</text>' +
   '<text x="245" y="182" font-weight="600" fill="#dc2626">Zn(s) added</text>' +
   '<text x="245" y="196" fill="#dc2626">at t = 4.0 min</text>' +
   "</g>" +
@@ -55,7 +55,7 @@ const SVG_CALORIMETRY_CURVE =
 const SVG_TITRATION_CURVE =
   '<svg viewBox="0 0 540 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="pH titration curve of 25.00 cubic centimetres of ethanoic acid against 0.1000 mol per cubic decimetre sodium hydroxide showing half-equivalence at 11.80 cubic centimetres and pH 4.76, equivalence point at 23.60 cubic centimetres and pH 8.72, and indicator transition bands for phenolphthalein and methyl orange">' +
   '<rect x="0" y="0" width="540" height="330" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>' +
-  '<rect x="70" y="108" width="420" height="28.9" fill="#fce7f3" opacity="0.75"/>' +
+  '<rect x="70" y="108" width="420" height="34" fill="#fce7f3" opacity="0.75"/>' +
   '<rect x="70" y="203.2" width="420" height="22.1" fill="#fef3c7" opacity="0.75"/>' +
   '<g stroke="#e2e8f0" stroke-width="1">' +
   '<line x1="70" y1="244" x2="490" y2="244"/><line x1="70" y1="210" x2="490" y2="210"/>' +
@@ -85,7 +85,7 @@ const SVG_TITRATION_CURVE =
   '<circle cx="193.9" cy="197.1" r="4.5" fill="#059669"/>' +
   '<circle cx="317.8" cy="129.8" r="4.5" fill="#dc2626"/>' +
   '<g font-family="system-ui, sans-serif" font-size="10.5">' +
-  '<text x="330" y="126" font-weight="600" fill="#be185d">Phenolphthalein (pH 8.3–10.0)</text>' +
+  '<text x="330" y="126" font-weight="600" fill="#be185d">Phenolphthalein (pH 8.0–10.0)</text>' +
   '<text x="330" y="218" font-weight="600" fill="#b45309">Methyl orange (pH 3.1–4.4)</text>' +
   '<rect x="80" y="48" width="212" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>' +
   '<text x="90" y="65" font-weight="600" fill="#059669">Half-equiv.: V = 11.80 cm³, pH = 4.76</text>' +
@@ -229,26 +229,26 @@ export const paper: ExamPaper = {
       strategy: "Compare percentage error against random uncertainty, identify heat sinks, and justify cooling extrapolation",
       marks: 4,
       question:
-        "**Dataset 1 (continued):** The accepted literature value for `Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)` is `−217 kJ mol⁻¹`, giving a percentage discrepancy of `6.0%` from the experimental result (`−204 kJ mol⁻¹`). Evaluate the accuracy of the investigation by comparing this discrepancy with the `1.6%` thermometer uncertainty, identifying two specific physical assumptions or losses responsible for the shortfall, and explaining why extrapolating the cooling line outperforms taking the maximum observed reading.",
+        "**Dataset 1 (continued):** The enthalpy change of `Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)` was measured in a polystyrene cup from a temperature–time graph, with the cooling line extrapolated back to the moment of mixing. The result was `−204 kJ mol⁻¹`. The accepted literature value is `−217 kJ mol⁻¹`, a percentage discrepancy of `6.0%`. Evaluate the accuracy of the investigation by comparing this discrepancy with the `1.6%` thermometer uncertainty, identifying two specific energy losses or assumptions that limit its accuracy, and explaining why extrapolating the cooling line outperforms taking the maximum observed reading.",
       hints: [
         "When percentage discrepancy (`6.0%`) exceeds random measurement uncertainty (`1.6%`), what type of error dominates?",
         "Name concrete thermal sinks or approximation assumptions in `q = m c ΔT` (never write vague 'human error').",
         "Explain what happens to the solution temperature during the finite time the reaction takes to complete between `4.0` and `5.0 min`.",
       ],
       modelAnswer:
-        "Because the `6.0%` discrepancy is far greater than the `1.6%` random uncertainty, systematic error dominates the experiment and makes the measured enthalpy less exothermic than the true value. First, thermal energy is absorbed by the polystyrene calorimeter, thermometer probe, and precipitated copper metal, and escapes by convection into the surrounding air. Second, the calculation assumes the aqueous salt mixture has the same specific heat capacity and density as pure water (`4.18 J g⁻¹ K⁻¹` and `1.00 g cm⁻³`). Extrapolating the linear cooling trend back to `t = 4.0 min` compensates for continuous heat loss occurring while the reaction is still taking place, recovering the idealized instantaneous temperature rise.",
+        "Because the `6.0%` discrepancy is far greater than the `1.6%` random uncertainty, systematic error dominates the experiment and makes the measured enthalpy less exothermic than the true value. First, thermal energy escapes into the surrounding air. Second, the calculation counts only the energy gained by the `50.0 g` of solution, although some is absorbed by the polystyrene cup, the thermometer and the metal powder. (It also treats the solution as pure water, with a specific heat capacity of `4.18 J g⁻¹ K⁻¹` and a density of `1.00 g cm⁻³`, which is another valid assumption to name.) Extrapolating the linear cooling trend back to `t = 4.0 min` compensates for continuous heat loss occurring while the reaction is still taking place, recovering the idealized instantaneous temperature rise.",
       markScheme: [
         {
           point: "Concludes that systematic error dominates because the 6.0% discrepancy exceeds the 1.6% random uncertainty (giving a less exothermic result).",
           keywords: ["systematic error", "systematic"],
         },
         {
-          point: "Identifies heat absorbed by the calorimeter/apparatus or heat lost to the surrounding air/environment.",
-          keywords: ["absorbed by the polystyrene", "calorimeter", "surrounding air", "heat lost", "heat loss"],
+          point: "First energy loss or assumption, any one of: heat lost to the surrounding air; heat absorbed by the cup, thermometer or metal but not counted; the solution treated as pure water (c = 4.18 J g⁻¹ K⁻¹ or density 1.00 g cm⁻³).",
+          keywords: ["surrounding air","heat lost","heat loss","escapes","absorbed by"],
         },
         {
-          point: "Identifies the assumption that the solution has pure water's specific heat capacity (4.18) or density (1.00).",
-          keywords: ["pure water", "specific heat capacity", "density"],
+          point: "A second, different energy loss or assumption from the same list.",
+          keywords: ["pure water","specific heat capacity","density","calorimeter","polystyrene cup, the thermometer"],
         },
         {
           point: "Explains that extrapolation compensates for heat lost during the finite reaction time to estimate the instantaneous temperature rise.",
@@ -289,7 +289,7 @@ export const paper: ExamPaper = {
       strategy: "Use water mass (not fuel mass) in q = mcΔT, then divide by moles of ethanol burned",
       question:
         "**Dataset 1 — Spirit-Burner Comparison:** In a parallel experiment, a student burns `0.850 g` of ethanol (`C₂H₅OH`, `M = 46.08 g mol⁻¹`) beneath a copper can holding `150.0 g` of water (`c = 4.18 J g⁻¹ K⁻¹`). The water temperature rises from `20.5 °C` to `48.0 °C`. Calculate the experimental enthalpy of combustion `ΔH_c` of ethanol (in `kJ mol⁻¹`, to 3 significant figures, including sign).",
-      answer: { type: "number", value: -935, tolerance: 5, display: "-935 kJ mol⁻¹" },
+      answer: { type: "number", value: -935, tolerance: 3, display: "-935 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 935, tolerance: 5 },
@@ -326,7 +326,7 @@ export const paper: ExamPaper = {
       strategy: "Link three distinct physical factors (heat loss, incomplete combustion, evaporation) to smaller |ΔH|",
       marks: 3,
       question:
-        "**Dataset 1 (continued):** The IB Data Booklet value for `ΔH_c⊖(C₂H₅OH)` is `−1367 kJ mol⁻¹`, yet the spirit-burner experiment yielded only `−935 kJ mol⁻¹`. Explain **three** distinct physical reasons why the spirit-burner value is much smaller in magnitude than the literature value.",
+        "**Dataset 1 (continued):** The IB Data Booklet value for `ΔH_c⊖(C₂H₅OH)` is `−1367 kJ mol⁻¹`, yet the spirit-burner experiment (ethanol burned under a copper can of water) yielded only `−935 kJ mol⁻¹`. Explain **three** distinct physical reasons why the spirit-burner value is much smaller in magnitude than the literature value.",
       hints: [
         "Consider where heat goes instead of into the water, what black deposit often coats the bottom of the can, and what happens to volatile liquid ethanol on an uncapped wick.",
         "Explain how each factor reduces the measured `q` or inflates the recorded mass loss `Δm` (and hence `n`).",
@@ -335,19 +335,19 @@ export const paper: ExamPaper = {
         "First, large amounts of thermal energy escape into the surrounding air and heat the copper can rather than the water, reducing the measured temperature rise `ΔT`. Second, incomplete combustion occurs due to limited oxygen supply, forming black carbon soot (`C(s)`) or carbon monoxide (`CO`) and releasing less heat per mole than complete oxidation to `CO₂`. Third, volatile ethanol evaporates from the uncapped wick before or after burning, inflating the recorded mass loss `Δm` and overestimating the moles burned (`n`), which makes `|q / n|` smaller.",
       markScheme: [
         {
-          point: "Significant heat loss to the surrounding air and/or heating of the copper can/calorimeter reduces measured ΔT.",
+          point: "First reason, any one of: heat is lost to the surrounding air, so ΔT is too small; heat is absorbed by the copper can but not counted; incomplete combustion (soot or CO forms) releases less energy per mole; ethanol evaporates from the wick, so the moles burned are overestimated; some of the hot water evaporates; the water produced leaves as a gas, not as the liquid used for the literature value.",
           keywords: ["surrounding air", "copper can", "escapes", "escape"],
         },
         {
-          point: "Incomplete combustion produces carbon soot or carbon monoxide, releasing less energy per mole.",
+          point: "A second, different reason from the same list.",
           keywords: ["incomplete combustion", "soot", "carbon monoxide"],
         },
         {
-          point: "Evaporation of volatile ethanol from the wick inflates recorded mass loss / moles burned (n).",
+          point: "A third, different reason from the same list.",
           keywords: ["evaporat", "volatile", "wick"],
         },
       ],
-      commonError: "Listing three variations of heat loss instead of giving three distinct chemical/physical mechanisms (heat loss, incomplete combustion, fuel evaporation).",
+      commonError: "Giving one idea three times ('heat is lost', 'heat escapes', 'the surroundings warm up') instead of three different reasons, such as heat loss, incomplete combustion and fuel evaporation.",
     },
 
     // =========================================================================
@@ -366,7 +366,7 @@ export const paper: ExamPaper = {
       strategy: "Average only concordant titres (within ±0.10 cm³), then solve 1 : 1 titration moles",
       question:
         "**Dataset 2 — Acid–Base Titration:** A student pipettes `25.00 cm³` (`±0.04 cm³`) aliquots of diluted aqueous ethanoic acid (`CH₃COOH`) into conical flasks and titrates against standard `0.1000 mol dm⁻³ NaOH(aq)` (`CH₃COOH + NaOH → CH₃COONa + H₂O`).\n\n| Trial | Rough | 1 | 2 | 3 |\n|---|---|---|---|---|\n| Initial burette reading / `cm³` (`±0.05`) | `0.20` | `0.15` | `1.10` | `0.40` |\n| Final burette reading / `cm³` (`±0.05`) | `24.50` | `23.70` | `24.75` | `24.00` |\n| Titre / `cm³` (`±0.10`) | `24.30` | `23.55` | `23.65` | `23.60` |\n\nUsing only the concordant titres (within `±0.10 cm³`), calculate the concentration of the ethanoic acid solution (in `mol dm⁻³`, to 3 significant figures).",
-      answer: { type: "number", value: 0.0944, tolerance: 0.0005, display: "0.0944 mol dm⁻³" },
+      answer: { type: "number", value: 0.0944, tolerance: 0.0001, display: "0.0944 mol dm⁻³" },
       traps: [
         {
           spec: { type: "number", value: 0.0951, tolerance: 0.0005 },
@@ -441,7 +441,7 @@ export const paper: ExamPaper = {
         "When an air bubble leaves the tip, the burette scale drops without delivering real `NaOH` — does the recorded titre become too large or too small?",
       ],
       modelAnswer:
-        "1. Residual water inside the burette would dilute the `NaOH(aq)` titrant, lowering its true concentration and causing a larger volume to be required for neutralization. 2. Rinsing the conical flask with distilled water does not alter the fixed number of moles of `CH₃COOH` delivered by the pipette, so the same number of moles (and volume) of `NaOH` is needed at equivalence. 3. When a trapped air bubble dislodges, volume is registered on the burette scale without delivering `NaOH`, inflating the recorded titre and making the calculated acid concentration artificially too high (overestimated).",
+        "1. Residual water inside the burette would dilute the `NaOH(aq)` titrant, lowering its true concentration and causing a larger volume to be required for neutralization, so the calculated `[CH₃COOH]` would come out too high. 2. Rinsing the conical flask with distilled water does not alter the fixed number of moles of `CH₃COOH` delivered by the pipette, so the same number of moles (and volume) of `NaOH` is needed at equivalence. 3. When a trapped air bubble dislodges, volume is registered on the burette scale without delivering `NaOH`, inflating the recorded titre and making the calculated acid concentration artificially too high (overestimated).",
       markScheme: [
         {
           point: "Water in the burette dilutes the NaOH titrant (lowering its concentration and increasing the titre).",
@@ -471,8 +471,8 @@ export const paper: ExamPaper = {
       strategy: "At half-equivalence [HA] = [A⁻] so pH = pK_a; invert via K_a = 10^(−pK_a)",
       diagram: SVG_TITRATION_CURVE,
       question:
-        "**Dataset 2 (HL Extension):** The pH titration curve for this exact titration (`25.00 cm³` of the aqueous `CH₃COOH` sample with `0.1000 mol dm⁻³ NaOH`) was logged with a calibrated pH probe, as shown above. Using the half-equivalence point (`V = 11.80 cm³`, `pH = 4.76`), determine the acid dissociation constant `K_a` of ethanoic acid (give your answer in standard form to 3 significant figures, without units).",
-      answer: { type: "number", value: 1.74e-5, tolerance: 0.05e-5, standardForm: true, display: "1.74 × 10⁻⁵" },
+        "**Dataset 2 (HL Extension):** The pH titration curve for this exact titration (`25.00 cm³` of the aqueous `CH₃COOH` sample with `0.1000 mol dm⁻³ NaOH`) was logged with a calibrated pH probe, as shown below. Using the half-equivalence point (`V = 11.80 cm³`, `pH = 4.76`), determine the acid dissociation constant `K_a` of ethanoic acid (give your answer in standard form to 3 significant figures, without units).",
+      answer: { type: "number", value: 1.74e-5, tolerance: 1e-7, standardForm: true, display: "1.74 × 10⁻⁵" },
       traps: [
         {
           spec: { type: "number", value: 1.91e-9, tolerance: 0.1e-9 },
@@ -480,7 +480,7 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "At half-equivalence (`V = {{1/2}} V_eq = 11.80 cm³`), half of the weak acid has been neutralized, so `[CH₃COOH] = [CH₃COO⁻]`.",
+        "At half-equivalence (`V = ½V_eq = 11.80 cm³`), half of the weak acid has been neutralized, so `[CH₃COOH] = [CH₃COO⁻]`.",
         "By Henderson–Hasselbalch (`pH = pK_a + log([A⁻]/[HA])`), `pH = pK_a = 4.76`.",
         "Calculate `K_a = 10^(−4.76)` in standard form.",
       ],
@@ -501,16 +501,17 @@ export const paper: ExamPaper = {
       difficulty: "core",
       commandTerm: "Justify",
       strategy: "Explain conjugate-base hydrolysis for pH > 7 and match indicator range to steep vertical inflection",
+      diagram: SVG_TITRATION_CURVE,
       marks: 4,
       question:
-        "**Dataset 2 (HL Extension):** Refer to the titration curve above (`V_eq = 23.60 cm³`, `pH_eq = 8.72`, steep vertical region `pH 7.0–10.5`). Explain why the equivalence point lies above `pH 7` (include an ionic equation), and justify choosing phenolphthalein (`pH 8.3–10.0`) rather than methyl orange (`pH 3.1–4.4`) to detect the endpoint.",
+        "**Dataset 2 (HL Extension):** Refer to the titration curve below (`V_eq = 23.60 cm³`, `pH_eq = 8.72`, steep vertical region `pH 7.0–10.5`). Explain why the equivalence point lies above `pH 7` (include an ionic equation), and justify choosing phenolphthalein (`pH 8.0–10.0`) rather than methyl orange (`pH 3.1–4.4`) to detect the endpoint.",
       hints: [
         "At equivalence, all `CH₃COOH` has been converted into its conjugate base `CH₃COO⁻(aq)`. How does `CH₃COO⁻` react with water?",
         "For a sharp endpoint within a single drop of `NaOH`, where must an indicator's transition range sit on the pH curve?",
         "Look at where the amber methyl orange band intersects the blue curve on the graph.",
       ],
       modelAnswer:
-        "At equivalence, the solution contains sodium ethanoate (`CH₃COONa`), whose ethanoate conjugate base undergoes salt hydrolysis with water to produce hydroxide ions: `CH₃COO⁻(aq) + H₂O(l) ⇌ CH₃COOH(aq) + OH⁻(aq)`. Because `[OH⁻] > [H⁺]`, the solution is basic (`pH = 8.72 > 7`). Phenolphthalein is suitable because its entire transition range (`8.3–10.0`) falls cleanly inside the steep vertical rise (`7.0–10.5`), producing an abrupt colour change within one drop of titrant. Methyl orange (`3.1–4.4`) is unsuitable because it changes colour gradually inside the gently sloping buffer region well before equivalence.",
+        "At equivalence, the solution contains sodium ethanoate (`CH₃COONa`), whose ethanoate conjugate base undergoes salt hydrolysis with water to produce hydroxide ions: `CH₃COO⁻(aq) + H₂O(l) ⇌ CH₃COOH(aq) + OH⁻(aq)`. Because `[OH⁻] > [H⁺]`, the solution is basic (`pH = 8.72 > 7`). Phenolphthalein is suitable because its entire transition range (`8.0–10.0`) falls cleanly inside the steep vertical rise (`7.0–10.5`), producing an abrupt colour change within one drop of titrant. Methyl orange (`3.1–4.4`) is unsuitable because it changes colour gradually inside the gently sloping buffer region well before equivalence.",
       markScheme: [
         {
           point: "Identifies salt hydrolysis of the conjugate base CH₃COO⁻ releasing OH⁻ ions (making [OH⁻] > [H⁺]).",
@@ -576,12 +577,12 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "Find the initial and final iodine concentrations using `[I₂] = A / 500`: `[I₂]_0 = 0.80 / 500` and `[I₂]_{240} = 0.20 / 500`.",
-        "Calculate the positive rate of consumption `−Δ[I₂] / Δt = ([I₂]_0 − [I₂]_{240}) / 240`.",
+        "Find the initial and final iodine concentrations using `[I₂] = A / 500`: `[I₂]_0 = 0.80 / 500` and `[I₂]₂₄₀ = 0.20 / 500`.",
+        "Calculate the positive rate of consumption `−Δ[I₂] / Δt = ([I₂]_0 − [I₂]₂₄₀) / 240`.",
       ],
       solution: [
         "Initial concentration: `[I₂]_0 = 0.80 / 500 = 1.60 × 10⁻³ mol dm⁻³`.",
-        "Concentration at `240 s`: `[I₂]_{240} = 0.20 / 500 = 0.40 × 10⁻³ mol dm⁻³`.",
+        "Concentration at `240 s`: `[I₂]₂₄₀ = 0.20 / 500 = 0.40 × 10⁻³ mol dm⁻³`.",
         "Rate of consumption: `−Δ[I₂] / Δt = (1.60 − 0.40) × 10⁻³ / 240 = 1.20 × 10⁻³ / 240 = 5.00 × 10⁻⁶ mol dm⁻³ s⁻¹`.",
       ],
       commonError: "Reporting `|ΔA / Δt|` (`2.50 × 10⁻³ s⁻¹`) without dividing by `εl = 500 dm³ mol⁻¹`.",
@@ -597,9 +598,10 @@ export const paper: ExamPaper = {
       difficulty: "core",
       commandTerm: "Deduce",
       strategy: "Link constant gradient of [I₂] vs t to zero order, exclude I₂ from RDS, and cite complementary colour",
+      diagram: SVG_KINETICS_COLORIMETRY,
       marks: 3,
       question:
-        "**Dataset 3 (HL Extension):** From the linear absorbance–time plot above (where propanone and `H⁺` are in large excess): (a) deduce the reaction order with respect to `I₂` with graphical justification, (b) state what this implies about the involvement of `I₂` in the mechanism's rate-determining step (RDS), and (c) explain why a blue (`430 nm`) filter is chosen for yellow-brown aqueous iodine.",
+        "**Dataset 3 (HL Extension):** From the linear absorbance–time plot below for the iodination of propanone (propanone and `H⁺` are in large excess): (a) deduce the reaction order with respect to `I₂` with graphical justification, (b) state what this implies about the involvement of `I₂` in the mechanism's rate-determining step (RDS), and (c) explain why a blue (`430 nm`) filter is chosen for yellow-brown aqueous iodine.",
       hints: [
         "Because `A ∝ [I₂]`, a straight line with constant negative gradient means the rate stays completely constant even as `[I₂]` falls.",
         "If changing `[I₂]` has zero effect on the rate, can `I₂` react during or before the slow rate-determining step?",
@@ -636,7 +638,7 @@ export const paper: ExamPaper = {
       strategy: "Use Arrhenius linear gradient m = −E_a / R and convert joules to kilojoules",
       question:
         "**Dataset 3 (HL Extension):** Repeating the iodination experiment across five temperatures from `293 K` to `333 K` yields a linear Arrhenius graph of `ln k` against `1 / T` (`K⁻¹`) with a best-fit gradient of `−9.85 × 10³ K` (`R = 8.31 J K⁻¹ mol⁻¹`). Calculate the activation energy `E_a` for this reaction (in `kJ mol⁻¹`, to 3 significant figures).",
-      answer: { type: "number", value: 81.9, tolerance: 0.4, display: "81.9 kJ mol⁻¹" },
+      answer: { type: "number", value: 81.9, tolerance: 0.1, display: "81.9 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 81900, tolerance: 400 },
@@ -670,7 +672,7 @@ export const paper: ExamPaper = {
       strategy: "Divide distance travelled by spot from baseline by distance travelled by solvent front",
       question:
         "**Dataset 3 — Product Chromatography:** A student checks the purity of the organic extract by thin-layer chromatography (TLC) on a polar silica gel plate using a relatively non-polar hexane/ethyl acetate mobile phase. Measured from the pencil baseline, the solvent front travels `7.50 cm`, spot `P` travels `5.25 cm`, and spot `Q` travels `2.10 cm`. Calculate the retardation factor `R_f` of spot `P` (to 2 decimal places, without units).",
-      answer: { type: "number", value: 0.7, tolerance: 0.01, display: "0.70" },
+      answer: { type: "number", value: 0.7, tolerance: 0.005, display: "0.70" },
       traps: [
         {
           spec: { type: "number", value: 1.43, tolerance: 0.02 },
@@ -710,7 +712,7 @@ export const paper: ExamPaper = {
         "Why does the absence of `m/z = 29` (`CHO⁺` / `C₂H₅⁺`) distinguish propanone from propanal?",
       ],
       modelAnswer:
-        "(a) Spot `Q` (`R_f = 0.28`) is more polar because it forms stronger dipole–dipole or hydrogen-bonding interactions with the polar silica stationary phase, adsorbing more tightly and travelling a shorter distance than the less polar spot `P`. (b) The sharp `1715 cm⁻¹` IR absorption confirms a `C=O` carbonyl group, while the lack of broad absorption above `3100 cm⁻¹` rules out an alcohol or carboxylic acid. The `m/z = 58` molecular ion corresponds to `C₃H₆O`, and the strong `m/z = 43` fragment corresponds to `CH₃CO⁺` after losing a `−CH₃` (`15`) group (whereas propanal would produce `m/z = 29` for `C₂H₅⁺`/`CHO⁺`). The compound is therefore propanone (`CH₃COCH₃`).",
+        "(a) Spot `Q` (`R_f = 0.28`) is more polar because it forms stronger dipole–dipole or hydrogen-bonding interactions with the polar silica stationary phase, adsorbing more tightly and travelling a shorter distance than the less polar spot `P`. (b) The sharp `1715 cm⁻¹` IR absorption confirms a `C=O` carbonyl group, while the lack of broad absorption above `3100 cm⁻¹` rules out an alcohol. (A carboxylic acid absorbs broadly at `2500–3000 cm⁻¹`, below this region, but it would need two oxygen atoms.) The `m/z = 58` molecular ion corresponds to `C₃H₆O`, and the strong `m/z = 43` fragment corresponds to `CH₃CO⁺` after losing a `−CH₃` (`15`) group (whereas propanal would produce `m/z = 29` for `C₂H₅⁺`/`CHO⁺`). The compound is therefore propanone (`CH₃COCH₃`).",
       markScheme: [
         {
           point: "Identifies spot Q as more polar due to stronger intermolecular attraction/adsorption to the polar silica stationary phase.",
@@ -721,7 +723,7 @@ export const paper: ExamPaper = {
           keywords: ["carbonyl", "c=o", "rules out an alcohol"],
         },
         {
-          point: "Links m/z = 43 to CH₃CO⁺ (loss of 15 / CH₃) and uses absence of m/z = 29 to rule out propanal.",
+          point: "Uses the mass spectrum: links m/z = 43 to CH₃CO⁺ (58 − 15, loss of CH₃), or uses the missing m/z = 29 peak to rule out propanal (either is enough).",
           keywords: ["ch3co+", "loss of 15", "losing a -ch3", "propanal"],
         },
         {

@@ -345,7 +345,7 @@ export const morePapers: Paper[] = [
         guideRef: "covalent-vsepr-imfs",
         marks: 3,
         question:
-          "A student separates a two-component drug mixture on a **polar** silica TLC plate using a **weakly polar** organic mobile phase. When the solvent front has advanced `8.0 cm` from the origin, Spot A has travelled `1.6 cm` and Spot B has travelled `6.4 cm`. Calculate the retention factor (`{{R_f}}`) of each spot, and deduce which compound is more polar, justifying your answer.",
+          "A student separates a two-component drug mixture on a **polar** silica TLC plate using a **weakly polar** organic mobile phase. When the solvent front has advanced `8.0 cm` from the origin, Spot A has travelled `1.6 cm` and Spot B has travelled `6.4 cm`. Calculate the retention factor ({{R_f}}) of each spot, and deduce which compound is more polar, justifying your answer.",
         hints: [
           "Apply {{R_f = d_\"spot\" / d_\"solvent\"}} separately for Spot A and Spot B.",
           "Link stronger attraction to the polar silica stationary phase (which carries −OH groups) with a smaller R_f value.",
@@ -378,7 +378,7 @@ export const morePapers: Paper[] = [
         guideRef: "bonding-triangle-polymers",
         marks: 4,
         question:
-          "Using Pauling electronegativities (`K = 0.8`, `Cl = 3.2`, `Si = 1.9`, `C = 2.6`, `Cu = 1.9`, `Zn = 1.6`), calculate `({{χ_\"avg\"}}, {{Δχ}})` for `KCl`, `SiC`, and `CuZn` (brass), classify the dominant bonding type of each on the Van Arkel–Ketelaar bonding triangle, and explain why `{{χ_\"avg\"}}` must be used alongside `{{Δχ}}`.",
+          "Using Pauling electronegativities (`K = 0.8`, `Cl = 3.2`, `Si = 1.9`, `C = 2.6`, `Cu = 1.9`, `Zn = 1.6`), calculate ({{χ_\"avg\"}}, {{Δχ}}) for `KCl`, `SiC`, and `CuZn` (brass), classify the dominant bonding type of each on the Van Arkel–Ketelaar bonding triangle, and explain why {{χ_\"avg\"}} must be used alongside {{Δχ}}.",
         hints: [
           "Apply {{χ_\"avg\" = (χ_A + χ_B)/2}} and {{Δχ = |χ_A - χ_B|}} for each of the three pairs.",
           "Classify ionic (Δχ > 1.8), polar covalent / covalent network (high χ_avg, moderate Δχ), and metallic (low χ_avg, low Δχ).",
@@ -517,7 +517,7 @@ export const morePapers: Paper[] = [
             keywords: ["two 90", "three", "equatorial", "minimize"],
           },
           {
-            point: "PCl₅ (5:0): trigonal bipyramidal, 90°/120°/180°, non-polar.",
+            point: "PCl₅ (5:0): trigonal bipyramidal, 90° and 120° (180° may be added but is not required), non-polar.",
             keywords: ["trigonal bipyramidal", "120", "non-polar"],
           },
           {
@@ -570,7 +570,7 @@ export const morePapers: Paper[] = [
           "All three species share an octahedral electron domain geometry. SF₆ has 6 bonding pairs and 0 lone pairs, giving a symmetric octahedral molecular geometry with exact 90° and 180° F−S−F angles; all six dipoles cancel, making SF₆ non-polar. BrF₅ has 5 bonding pairs and 1 lone pair, giving an asymmetric square pyramidal molecular geometry; stronger LP–BP repulsion pushes the four equatorial F atoms slightly toward the axial F, compressing the angle below 90° (~85°) and making BrF₅ polar. ICl₄⁻ has 4 bonding pairs and 2 lone pairs; to minimize severe LP–LP repulsion, the two lone pairs sit trans (180° opposite), leaving the four Cl atoms in a symmetric square planar geometry with exact 90° and 180° angles whose dipoles cancel (non-polar).",
         markScheme: [
           {
-            point: "SF₆ (6:0): octahedral molecular geometry, 90°/180°, symmetric and non-polar.",
+            point: "SF₆ (6:0): octahedral molecular geometry, 90° (180° may be added but is not required), symmetric and non-polar.",
             keywords: ["octahedral", "90", "non-polar"],
           },
           {
@@ -582,7 +582,7 @@ export const morePapers: Paper[] = [
             keywords: ["lp-bp", "lp–bp", "85", "<90", "below 90"],
           },
           {
-            point: "ICl₄⁻ (4:2): trans (180° opposite) lone pairs minimize LP–LP repulsion, yielding symmetric square planar (90°/180°, dipoles cancel).",
+            point: "ICl₄⁻ (4:2): trans (180° opposite) lone pairs minimize LP–LP repulsion, yielding symmetric square planar (90°; 180° not required), dipoles cancel.",
             keywords: ["trans", "square planar", "lp-lp", "lp–lp"],
           },
         ],
@@ -617,7 +617,7 @@ export const morePapers: Paper[] = [
         guideRef: "expanded-octets-hybridization-hl",
         marks: 4,
         question:
-          "Cyanate salts containing `OCN⁻` (connectivity `O−C−N`) are thermally stable, whereas fulminate salts containing the isomeric `CNO⁻` ion (connectivity `C−N−O`, 16 valence electrons) are shock-sensitive explosives. Using `{{FC = V - N - (1/2)B}}` and Pauling electronegativities (`C = 2.6`, `N = 3.0`, `O = 3.4`), evaluate the formal charges of the best octet structures for both ions to explain why `OCN⁻` is far more stable than `CNO⁻`.",
+          "Cyanate salts containing `OCN⁻` (connectivity `O−C−N`) are thermally stable, whereas fulminate salts containing the isomeric `CNO⁻` ion (connectivity `C−N−O`, 16 valence electrons) are shock-sensitive explosives. Using {{FC = V - N - (1/2)B}} and Pauling electronegativities (`C = 2.6`, `N = 3.0`, `O = 3.4`), evaluate the formal charges of the best octet structures for both ions to explain why `OCN⁻` is far more stable than `CNO⁻`.",
         hints: [
           "For cyanate OCN⁻, evaluate `[O−C≡N]⁻` (3 LP on O, 1 LP on N) and `[O=C=N]⁻` (2 LP on O, 2 LP on N).",
           "For fulminate CNO⁻, evaluate `[C≡N−O]⁻` (1 LP on C, 0 LP on N, 3 LP on O) and `[C=N=O]⁻` (2 LP on C, 0 LP on N, 2 LP on O).",
@@ -639,7 +639,7 @@ export const morePapers: Paper[] = [
             keywords: ["c = -1", "n = +1", "c = -2"],
           },
           {
-            point: "Explains lower stability of CNO⁻ via large/multiple non-zero formal charges AND negative formal charge placed on least electronegative carbon (χ = 2.6).",
+            point: "Explains the lower stability of CNO⁻ (either reason scores): larger or more numerous non-zero formal charges, or a negative formal charge on carbon, the least electronegative atom (χ = 2.6).",
             keywords: ["charge separation", "least electronegative", "2.6"],
           },
         ],
@@ -1011,28 +1011,7 @@ export const morePapers: Paper[] = [
         ],
         modelAnswer:
           "Magnesium oxide (MgO) forms a giant 3D ionic crystal lattice of doubly charged Mg²⁺ and O²⁻ ions with small radii; melting at 2852 °C requires overcoming very strong electrostatic attractions between oppositely charged ions (high lattice enthalpy). MgO is an insulator as a solid (ions fixed) but conducts when molten via mobile Mg²⁺ and O²⁻ ions. Quartz (SiO₂) is a giant 3D tetrahedral covalent network (each Si bonded to 4 O, each O to 2 Si); melting at 1713 °C breaks strong covalent Si−O bonds throughout the network, and it is an insulator in both solid and molten states because all valence electrons remain localized. Aluminium (Al) forms a metallic lattice of Al³⁺ cations in a sea of 3 delocalized valence electrons per atom; melting at 660 °C disrupts strong electrostatic attraction between cations and delocalized electrons, and Al conducts in both solid and molten states via delocalized electrons. Sulfur hexafluoride (SF₆) consists of discrete symmetric octahedral molecules (6 BP, 0 LP, non-polar despite polar S−F bonds); subliming at −64 °C only overcomes very weak London dispersion forces between intact SF₆ molecules, and it is an electrical insulator in all phases with no mobile ions or delocalized electrons.",
-        markScheme: [
-          {
-            point: "MgO: giant 3D ionic lattice of Mg²⁺/O²⁻; melting overcomes strong electrostatic attractions; solid insulator, conducts when molten via mobile ions.",
-            keywords: ["ionic crystal lattice", "mobile mg", "mobile ions", "insulator as a solid"],
-          },
-          {
-            point: "SiO₂: giant 3D tetrahedral covalent network; melting breaks strong Si−O covalent bonds; insulator in both solid and molten states (electrons localized).",
-            keywords: ["tetrahedral covalent network", "si-o bonds", "localized"],
-          },
-          {
-            point: "Al: metallic lattice of Al³⁺ cations in a sea of 3 delocalized electrons per atom; conducts in both solid and molten states via delocalized electrons.",
-            keywords: ["al³+", "al3+", "both solid and molten", "delocalized electrons"],
-          },
-          {
-            point: "SF₆: discrete symmetric octahedral non-polar molecules; sublimation overcomes weak London dispersion forces (leaving S−F bonds intact); insulator in all phases.",
-            keywords: ["octahedral", "non-polar", "london dispersion", "intact"],
-          },
-          {
-            point: "Correctly links the vast melting-point spread (2852 °C down to −64 °C) to giant 3D electrostatic/covalent/metallic bonding versus weak intermolecular forces.",
-            keywords: ["very strong electrostatic", "very weak london", "intermolecular"],
-          },
-        ],
+        markScheme: [{"point":"MgO: giant 3D ionic lattice of Mg²⁺ and O²⁻ ions; melting overcomes strong electrostatic attractions between oppositely charged ions.","keywords":["ionic crystal lattice","ionic lattice","oppositely charged ions"]},{"point":"SiO₂: giant 3D (tetrahedral) covalent network; melting breaks strong Si−O covalent bonds.","keywords":["covalent network","si-o bonds","giant covalent"]},{"point":"Al: metallic lattice of Al³⁺ cations in a sea of delocalized electrons; melting overcomes the attraction between cations and delocalized electrons.","keywords":["metallic lattice","al3+","sea of"]},{"point":"SF₆: discrete (octahedral, non-polar) molecules; sublimation overcomes only weak London dispersion forces, leaving S−F bonds intact.","keywords":["octahedral","london dispersion","discrete"]},{"point":"Conductivity: MgO only when molten (mobile ions); Al both solid and molten (delocalized electrons); SiO₂ and SF₆ in neither state (no mobile ions or delocalized electrons).","keywords":["mobile mg","mobile ions","no mobile"]}],
         markbands: [
           {
             band: "0",

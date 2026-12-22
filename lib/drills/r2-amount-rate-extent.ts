@@ -16,6 +16,18 @@ function cleanTol(v: number): number {
   return clean(Number(v.toPrecision(2)));
 }
 
+/** An answer "to 3 s.f." keeps its final zeros: 61 → "61.0", 0.6 → "0.600". */
+function sf3(v: number): string {
+  const a = Math.abs(v);
+  const s = a > 0 && a < 1000 ? a.toPrecision(3) : String(clean(a));
+  return v < 0 ? `−${s}` : s;
+}
+
+/** A power of ten with a real superscript: pow10(-3) → "10⁻³". */
+function pow10(n: number): string {
+  return "10" + String(n).replace(/./g, (c) => (c === "-" ? "⁻" : "⁰¹²³⁴⁵⁶⁷⁸⁹".charAt(Number(c))));
+}
+
 function safeTrap(traps: Trap[], ans: number, tol: number, wrong: number, feedback: string) {
   const w = clean(wrong);
   if (!Number.isFinite(w)) return;
@@ -49,7 +61,7 @@ const STOICH_RXNS: readonly StoichRxn[] = [
 const limitingYieldAtomEconomy: Drill = {
   id: "r2-amount-rate-extent.limiting-yield-atom-economy",
   topicId: "r2-amount-rate-extent",
-  title: "Limiting Reactant, % Yield & Atom Economy",
+  title: "Limiting Reactant & % Yield",
   level: 1,
   ibLevel: "SL",
   guideRef: "stoichiometry-titrations",
@@ -98,13 +110,13 @@ const limitingYieldAtomEconomy: Drill = {
       safeTrap(traps, ans, tol, sigFig((mActual / mReact) * 100, 3), "Convert mass to moles first to find the theoretical mass of product — never divide product mass directly by reactant mass.");
       return {
         prompt: `In \`${rxn.eq}\`, \`${fmtDp(mReact, 2)} g\` of \`${rxn.aName}\` (\`M = ${fmtDp(rxn.aM, 2)} g mol⁻¹\`) reacts with excess \`${rxn.bName}\` to yield \`${fmtDp(mActual, 2)} g\` of \`${rxn.pName}\` (\`M = ${fmtDp(rxn.pM, 2)} g mol⁻¹\`). Calculate the percentage yield of \`${rxn.pName}\` to 3 s.f.`,
-        answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)}%` },
+        answer: { type: "number", value: ans, tolerance: tol, display: `${sf3(ans)}%` },
         traps,
         hint: `Find \`n(${rxn.aName}) = m / M\`, apply the \`${rxn.aCoeff} : ${rxn.pCoeff}\` ratio to find theoretical mass of \`${rxn.pName}\`, then compute \`(actual / theoretical) × 100%\`.`,
         solution: [
-          `\`n(${rxn.aName}) = ${fmtDp(mReact, 2)} / ${fmtDp(rxn.aM, 2)} = ${roundTo(nFromMass, 4)} mol\`.`,
-          `Theoretical \`n(${rxn.pName}) = ${roundTo(nFromMass, 4)} × (${rxn.pCoeff}/${rxn.aCoeff}) = ${roundTo(nTheor, 4)} mol\`, so \`m_theor = ${fmtDp(mTheor, 2)} g\`.`,
-          `\`% yield = (${fmtDp(mActual, 2)} / ${fmtDp(mTheor, 2)}) × 100% = ${num(ans)}%\`.`,
+          `\`n(${rxn.aName}) = ${fmtDp(mReact, 2)} / ${fmtDp(rxn.aM, 2)} = ${roundTo(nFromMass, 5)} mol\`.`,
+          `Theoretical \`n(${rxn.pName}) = ${roundTo(nFromMass, 5)} × (${rxn.pCoeff}/${rxn.aCoeff}) = ${roundTo(nTheor, 4)} mol\`, so \`m_theor = ${fmtDp(mTheor, 2)} g\`.`,
+          `\`% yield = (${fmtDp(mActual, 2)} / ${fmtDp(mTheor, 2)}) × 100% = ${sf3(ans)}%\`.`,
         ],
       };
     }
@@ -129,13 +141,13 @@ const limitingYieldAtomEconomy: Drill = {
     safeTrap(traps, ans, tol, sigFig((mActual / wrongTheor) * 100, 3), `You used the excess reactant instead of the limiting reactant (\`${limName}\`).`);
     return {
       prompt: `For \`${rxn.eq}\`, \`${fmtDp(mA, 2)} g\` of \`${rxn.aName}\` (\`M = ${fmtDp(rxn.aM, 2)}\`) reacts with \`${fmtDp(mB, 2)} g\` of \`${rxn.bName}\` (\`M = ${fmtDp(rxn.bM, 2)}\`), yielding \`${fmtDp(mActual, 2)} g\` of \`${rxn.pName}\` (\`M = ${fmtDp(rxn.pM, 2)} g mol⁻¹\`). Calculate the percentage yield of \`${rxn.pName}\` to 3 s.f.`,
-      answer: { type: "number", value: ans, tolerance: tol, display: `${num(ans)}%` },
+      answer: { type: "number", value: ans, tolerance: tol, display: `${sf3(ans)}%` },
       traps,
       hint: "Convert both masses to moles, divide each by its coefficient to find the limiting reactant, then calculate theoretical mass of product.",
       solution: [
         `\`n(${rxn.aName}) = ${fmtDp(mA, 2)} / ${fmtDp(rxn.aM, 2)} = ${roundTo(nA, 3)} mol\` (\`÷ ${rxn.aCoeff} = ${fmtDp(kA, 2)}\`); \`n(${rxn.bName}) = ${fmtDp(mB, 2)} / ${fmtDp(rxn.bM, 2)} = ${roundTo(nB, 3)} mol\` (\`÷ ${rxn.bCoeff} = ${fmtDp(kB, 2)}\`).`,
         `Limiting reactant is \`${limName}\` (\`${fmtDp(kLim, 2)}\`), giving theoretical \`m(${rxn.pName}) = ${fmtDp(kLim, 2)} × ${rxn.pCoeff} × ${fmtDp(rxn.pM, 2)} = ${fmtDp(mTheor, 2)} g\`.`,
-        `\`% yield = (${fmtDp(mActual, 2)} / ${fmtDp(mTheor, 2)}) × 100% = ${num(ans)}%\`.`,
+        `\`% yield = (${fmtDp(mActual, 2)} / ${fmtDp(mTheor, 2)}) × 100% = ${sf3(ans)}%\`.`,
       ],
     };
   },
@@ -161,18 +173,18 @@ const titrationStoichiometry: Drill = {
       const vB = roundTo(rng.int(120, 320) * 0.1, 1);
       const nB = clean(cB * (vB / 1000));
       const cA = sigFig(nB / (vA / 1000), 3);
-      const tol = cleanTol(Math.max(0.002, cA * 0.012));
+      const tol = cleanTol(cA * 0.012);
       const traps: Trap[] = [];
       safeTrap(traps, cA, tol, sigFig((cB * vA) / vB, 3), "Check which volume belongs to the analyte and which belongs to the titrant.");
       return {
-        prompt: `In the titration \`${p.eq}\`, \`${fmtDp(vA, 1)} cm³\` of \`${p.a}(aq)\` is neutralised by \`${fmtDp(vB, 1)} cm³\` of \`${fmtDp(cB, 2)} mol dm⁻³ ${p.b}(aq)\`. Calculate the concentration of \`${p.a}(aq)\` in \`mol dm⁻³\` to 3 s.f.`,
-        answer: { type: "number", value: cA, tolerance: tol, display: `${num(cA)} mol dm⁻³` },
+        prompt: `In the titration \`${p.eq}\`, \`${fmtDp(vA, 1)} cm³\` of \`${p.a}(aq)\` is neutralised by \`${fmtDp(vB, 2)} cm³\` of \`${fmtDp(cB, 3)} mol dm⁻³ ${p.b}(aq)\`. Calculate the concentration of \`${p.a}(aq)\` in \`mol dm⁻³\` to 3 s.f.`,
+        answer: { type: "number", value: cA, tolerance: tol, display: `${sf3(cA)} mol dm⁻³` },
         traps,
         hint: `Compute \`n(${p.b}) = c × V\` in \`dm³\` (divide \`cm³\` by \`1000\`), then divide by \`${fmtDp(vA / 1000, 4)} dm³\`.`,
         solution: [
-          `\`n(${p.b}) = ${fmtDp(cB, 2)} × (${fmtDp(vB, 1)} / 1000) = ${roundTo(nB, 5)} mol\`.`,
-          `Mole ratio is \`1 : 1\`, so \`n(${p.a}) = ${roundTo(nB, 5)} mol\`.`,
-          `\`c(${p.a}) = ${roundTo(nB, 5)} / ${fmtDp(vA / 1000, 4)} = ${num(cA)} mol dm⁻³\`.`,
+          `\`n(${p.b}) = ${fmtDp(cB, 3)} × (${fmtDp(vB, 2)} / 1000) = ${roundTo(nB, 6)} mol\`.`,
+          `Mole ratio is \`1 : 1\`, so \`n(${p.a}) = ${roundTo(nB, 6)} mol\`.`,
+          `\`c(${p.a}) = ${roundTo(nB, 6)} / ${fmtDp(vA / 1000, 4)} = ${sf3(cA)} mol dm⁻³\`.`,
         ],
       };
     }
@@ -191,18 +203,18 @@ const titrationStoichiometry: Drill = {
       const nTitrant = clean(cTitrant * (vTitrant / 1000));
       const nTarget = clean((nTitrant * r.tCoeff) / r.bCoeff);
       const cTarget = sigFig(nTarget / (vTarget / 1000), 3);
-      const tol = cleanTol(Math.max(0.002, cTarget * 0.015));
+      const tol = cleanTol(cTarget * 0.015);
       const traps: Trap[] = [];
       safeTrap(traps, cTarget, tol, sigFig(nTitrant / (vTarget / 1000), 3), `Remember to apply the \`${r.tCoeff} : ${r.bCoeff}\` mole ratio from the balanced equation.`);
       return {
-        prompt: `For \`${r.eq}\`, \`${fmtDp(vTarget, 1)} cm³\` of \`${r.target}(aq)\` reacts completely with \`${fmtDp(vTitrant, 1)} cm³\` of \`${num(cTitrant)} mol dm⁻³ ${r.titrant}(aq)\`. Calculate \`[${r.target}]\` in \`mol dm⁻³\` to 3 s.f.`,
-        answer: { type: "number", value: cTarget, tolerance: tol, display: `${num(cTarget)} mol dm⁻³` },
+        prompt: `For \`${r.eq}\`, \`${fmtDp(vTarget, 1)} cm³\` of \`${r.target}(aq)\` reacts completely with \`${fmtDp(vTitrant, 2)} cm³\` of \`${sf3(cTitrant)} mol dm⁻³ ${r.titrant}(aq)\`. Calculate \`[${r.target}]\` in \`mol dm⁻³\` to 3 s.f.`,
+        answer: { type: "number", value: cTarget, tolerance: tol, display: `${sf3(cTarget)} mol dm⁻³` },
         traps,
         hint: `Find \`n(${r.titrant}) = c × V\`, multiply by \`${r.tCoeff} / ${r.bCoeff}\` to get \`n(${r.target})\`, then divide by \`${fmtDp(vTarget / 1000, 4)} dm³\`.`,
         solution: [
-          `\`n(${r.titrant}) = ${num(cTitrant)} × ${fmtDp(vTitrant / 1000, 4)} = ${roundTo(nTitrant, 6)} mol\`.`,
-          `\`n(${r.target}) = (${r.tCoeff} / ${r.bCoeff}) × ${roundTo(nTitrant, 6)} = ${roundTo(nTarget, 6)} mol\`.`,
-          `\`[${r.target}] = ${roundTo(nTarget, 6)} / ${fmtDp(vTarget / 1000, 4)} = ${num(cTarget)} mol dm⁻³\`.`,
+          `\`n(${r.titrant}) = ${sf3(cTitrant)} × ${fmtDp(vTitrant / 1000, 5)} = ${roundTo(nTitrant, 6)} mol\`.`,
+          `\`n(${r.target}) = (${r.tCoeff} / ${r.bCoeff}) × ${roundTo(nTitrant, 6)} = ${roundTo(nTarget, 7)} mol\`.`,
+          `\`[${r.target}] = ${roundTo(nTarget, 7)} / ${fmtDp(vTarget / 1000, 4)} = ${sf3(cTarget)} mol dm⁻³\`.`,
         ],
       };
     }
@@ -229,14 +241,14 @@ const titrationStoichiometry: Drill = {
     const traps: Trap[] = [];
     safeTrap(traps, purity, tol, sigFig(((nTotal / 2) * salt.M / mSample) * 100, 3), "Subtract the unreacted excess `HCl` titrated by `NaOH` from total `HCl` before calculating moles of carbonate.");
     return {
-      prompt: `A \`${fmtDp(mSample, 2)} g\` sample of impure \`${salt.name}\` (\`M = ${fmtDp(salt.M, 2)} g mol⁻¹\`) reacts with \`${fmtDp(vAcid, 1)} cm³\` of \`${fmtDp(cAcid, 2)} mol dm⁻³ HCl(aq)\` (\`${salt.eq}\`). Unreacted \`HCl\` requires \`${fmtDp(vBase, 1)} cm³\` of \`${fmtDp(cBase, 2)} mol dm⁻³ NaOH(aq)\`. Calculate the percentage purity of \`${salt.name}\` to 3 s.f.`,
-      answer: { type: "number", value: purity, tolerance: tol, display: `${num(purity)}%` },
+      prompt: `A \`${fmtDp(mSample, 2)} g\` sample of impure \`${salt.name}\` (\`M = ${fmtDp(salt.M, 2)} g mol⁻¹\`) reacts with \`${fmtDp(vAcid, 1)} cm³\` of \`${fmtDp(cAcid, 3)} mol dm⁻³ HCl(aq)\` (\`${salt.eq}\`). Unreacted \`HCl\` requires \`${fmtDp(vBase, 2)} cm³\` of \`${fmtDp(cBase, 3)} mol dm⁻³ NaOH(aq)\`. Calculate the percentage purity of \`${salt.name}\` to 3 s.f.`,
+      answer: { type: "number", value: purity, tolerance: tol, display: `${sf3(purity)}%` },
       traps,
       hint: "Compute `n_total(HCl) − n(NaOH)`, divide by `2` for moles of carbonate, convert to mass, and divide by sample mass.",
       solution: [
-        `\`n_total(HCl) = ${fmtDp(cAcid, 2)} × 0.0500 = ${roundTo(nTotal, 5)} mol\`; \`n_excess(HCl) = ${fmtDp(cBase, 2)} × ${fmtDp(vBase / 1000, 4)} = ${roundTo(nExcess, 5)} mol\`.`,
-        `\`n_reacted(HCl) = ${roundTo(nReacted, 5)} mol\` → \`n(${salt.name}) = ${roundTo(nSalt, 5)} mol\` → \`m = ${roundTo(mPure, 3)} g\`.`,
-        `\`% purity = (${roundTo(mPure, 3)} / ${fmtDp(mSample, 2)}) × 100% = ${num(purity)}%\`.`,
+        `\`n_total(HCl) = ${fmtDp(cAcid, 3)} × 0.0500 = ${sf3(nTotal)} mol\`; \`n_excess(HCl) = ${fmtDp(cBase, 3)} × ${fmtDp(vBase / 1000, 5)} = ${roundTo(nExcess, 6)} mol\`.`,
+        `\`n_reacted(HCl) = ${roundTo(nReacted, 6)} mol\` → \`n(${salt.name}) = ${roundTo(nSalt, 7)} mol\` → \`m = ${roundTo(mPure, 5)} g\`.`,
+        `\`% purity = (${roundTo(mPure, 5)} / ${fmtDp(mSample, 2)}) × 100% = ${sf3(purity)}%\`.`,
       ],
     };
   },
@@ -256,14 +268,14 @@ const averageRateStoichiometry: Drill = {
       const c2 = roundTo(c1 - drop, 2);
       const dt = rng.pick([10, 20, 25, 40, 50, 80, 100]);
       const rate = sigFig(drop / dt, 3);
-      const tol = cleanTol(Math.max(0.0001, rate * 0.015));
+      const tol = cleanTol(rate * 0.015);
       return {
-        prompt: `During a reaction, the concentration of reactant \`A\` decreases from \`${fmtDp(c1, 2)} mol dm⁻³\` to \`${fmtDp(c2, 2)} mol dm⁻³\` in \`${dt} s\`. Calculate the average rate of consumption of \`A\` in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
-        answer: { type: "number", value: rate, tolerance: tol, display: `${num(rate)} mol dm⁻³ s⁻¹` },
+        prompt: `During a reaction, the concentration of reactant \`A\` decreases from \`${fmtDp(c1, 3)} mol dm⁻³\` to \`${fmtDp(c2, 3)} mol dm⁻³\` in \`${dt}.0 s\`. Calculate the average rate of consumption of \`A\` in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
+        answer: { type: "number", value: rate, tolerance: tol, display: `${sf3(rate)} mol dm⁻³ s⁻¹` },
         hint: "Use `rate = −Δ[A] / Δt = ([A]_initial − [A]_final) / Δt` (always positive).",
         solution: [
-          `\`Δ[A] = ${fmtDp(c1, 2)} − ${fmtDp(c2, 2)} = ${fmtDp(drop, 2)} mol dm⁻³\`.`,
-          `\`rate = ${fmtDp(drop, 2)} / ${dt} = ${num(rate)} mol dm⁻³ s⁻¹\`.`,
+          `\`Δ[A] = ${fmtDp(c1, 3)} − ${fmtDp(c2, 3)} = ${fmtDp(drop, 3)} mol dm⁻³\`.`,
+          `\`rate = ${fmtDp(drop, 3)} / ${dt}.0 = ${sf3(rate)} mol dm⁻³ s⁻¹\`.`,
         ],
       };
     }
@@ -285,13 +297,13 @@ const averageRateStoichiometry: Drill = {
       const traps: Trap[] = [];
       safeTrap(traps, pRate, tol, sigFig((rRate * rxn.rc) / rxn.pc, 3), `Check the direction of the ratio: multiply by \`${rxn.pc} / ${rxn.rc}\`, not \`${rxn.rc} / ${rxn.pc}\`.`);
       return {
-        prompt: `For \`${rxn.eq}\`, \`${rxn.r}\` is consumed at \`${num(rRate)} mol dm⁻³ s⁻¹\`. Calculate the rate of formation of \`${rxn.p}\` in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
-        answer: { type: "number", value: pRate, tolerance: tol, display: `${num(pRate)} mol dm⁻³ s⁻¹` },
+        prompt: `For \`${rxn.eq}\`, \`${rxn.r}\` is consumed at \`${sf3(rRate)} mol dm⁻³ s⁻¹\`. Calculate the rate of formation of \`${rxn.p}\` in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
+        answer: { type: "number", value: pRate, tolerance: tol, display: `${sf3(pRate)} mol dm⁻³ s⁻¹` },
         traps,
         hint: `Apply \`(1/${rxn.rc}) rate(${rxn.r}) = (1/${rxn.pc}) rate(${rxn.p})\`.`,
         solution: [
           `From the balanced coefficients \`${rxn.rc} ${rxn.r} : ${rxn.pc} ${rxn.p}\`:`,
-          `\`rate(${rxn.p}) = (${rxn.pc} / ${rxn.rc}) × ${num(rRate)} = ${num(pRate)} mol dm⁻³ s⁻¹\`.`,
+          `\`rate(${rxn.p}) = (${rxn.pc} / ${rxn.rc}) × ${sf3(rRate)} = ${sf3(pRate)} mol dm⁻³ s⁻¹\`.`,
         ],
       };
     }
@@ -303,17 +315,17 @@ const averageRateStoichiometry: Drill = {
     const dt = rng.pick([20, 30, 40, 50, 60, 80]);
     const rRate = clean(drop / dt);
     const pRate = sigFig((rRate * rxn.pc) / rxn.rc, 3);
-    const tol = cleanTol(Math.max(0.0001, pRate * 0.015));
+    const tol = cleanTol(pRate * 0.015);
     const traps: Trap[] = [];
     safeTrap(traps, pRate, tol, sigFig(rRate, 3), `That is the rate of consumption of \`${rxn.r}\` — scale by \`${rxn.pc} / ${rxn.rc}\` to find the rate of formation of \`${rxn.p}\`.`);
     return {
-      prompt: `For \`${rxn.eq}\`, \`[${rxn.r}]\` falls from \`${fmtDp(c1, 2)}\` to \`${fmtDp(c2, 2)} mol dm⁻³\` in \`${dt} s\`. Calculate the average rate of formation of \`${rxn.p}\` in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
-      answer: { type: "number", value: pRate, tolerance: tol, display: `${num(pRate)} mol dm⁻³ s⁻¹` },
+      prompt: `For \`${rxn.eq}\`, \`[${rxn.r}]\` falls from \`${fmtDp(c1, 3)}\` to \`${fmtDp(c2, 3)} mol dm⁻³\` in \`${dt}.0 s\`. Calculate the average rate of formation of \`${rxn.p}\` in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
+      answer: { type: "number", value: pRate, tolerance: tol, display: `${sf3(pRate)} mol dm⁻³ s⁻¹` },
       traps,
-      hint: `First compute \`rate(${rxn.r}) = (${fmtDp(c1, 2)} − ${fmtDp(c2, 2)}) / ${dt}\`, then multiply by \`${rxn.pc} / ${rxn.rc}\`.`,
+      hint: `First compute \`rate(${rxn.r}) = (${fmtDp(c1, 3)} − ${fmtDp(c2, 3)}) / ${dt}.0\`, then multiply by \`${rxn.pc} / ${rxn.rc}\`.`,
       solution: [
-        `\`rate(${rxn.r}) = (${fmtDp(c1, 2)} − ${fmtDp(c2, 2)}) / ${dt} = ${sigFig(rRate, 3)} mol dm⁻³ s⁻¹\`.`,
-        `\`rate(${rxn.p}) = (${rxn.pc} / ${rxn.rc}) × ${sigFig(rRate, 3)} = ${num(pRate)} mol dm⁻³ s⁻¹\`.`,
+        `\`rate(${rxn.r}) = (${fmtDp(c1, 3)} − ${fmtDp(c2, 3)}) / ${dt}.0 = ${sigFig(rRate, 4)} mol dm⁻³ s⁻¹\`.`,
+        `\`rate(${rxn.p}) = (${rxn.pc} / ${rxn.rc}) × ${sigFig(rRate, 4)} = ${sf3(pRate)} mol dm⁻³ s⁻¹\`.`,
       ],
     };
   },
@@ -337,14 +349,14 @@ const rateLawArrhenius: Drill = {
       const law = m === 0 ? `rate = k[B]${n === 2 ? "²" : ""}` : `rate = k[A]${m === 2 ? "²" : ""}[B]${n === 2 ? "²" : ""}`;
       const r0 = roundTo(rng.int(2, 15) * 0.001, 4);
       const rNew = sigFig(r0 * factor, 3);
-      const tol = cleanTol(Math.max(0.0001, rNew * 0.015));
+      const tol = cleanTol(rNew * 0.015);
       return {
-        prompt: `A reaction obeys \`${law}\` and has an initial rate of \`${num(r0)} mol dm⁻³ s⁻¹\`. At constant temperature, \`[A]\` is multiplied by \`${num(fA)}\` and \`[B]\` is multiplied by \`${num(fB)}\`. Calculate the new initial rate in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
-        answer: { type: "number", value: rNew, tolerance: tol, display: `${num(rNew)} mol dm⁻³ s⁻¹` },
+        prompt: `A reaction obeys \`${law}\` and has an initial rate of \`${sf3(r0)} mol dm⁻³ s⁻¹\`. At constant temperature, \`[A]\` is multiplied by \`${num(fA)}\` and \`[B]\` is multiplied by \`${num(fB)}\`. Calculate the new initial rate in \`mol dm⁻³ s⁻¹\` to 3 s.f.`,
+        answer: { type: "number", value: rNew, tolerance: tol, display: `${sf3(rNew)} mol dm⁻³ s⁻¹` },
         hint: `Multiply the original rate by \`(${num(fA)})^${m} × (${num(fB)})^${n}\`.`,
         solution: [
           `Rate scaling factor \`= (${num(fA)})^${m} × (${num(fB)})^${n} = ${num(factor)}\`.`,
-          `New rate \`= ${num(r0)} × ${num(factor)} = ${num(rNew)} mol dm⁻³ s⁻¹\`.`,
+          `New rate \`= ${sf3(r0)} × ${num(factor)} = ${sf3(rNew)} mol dm⁻³ s⁻¹\`.`,
         ],
       };
     }
@@ -373,22 +385,22 @@ const rateLawArrhenius: Drill = {
         4: "dm⁹ mol⁻³ s⁻¹",
       };
       const unitStr = unitMap[p] ?? "s⁻¹";
-      const tol = cleanTol(Math.max(0.02, kTrue * 0.02));
+      const tol = cleanTol(kTrue * 0.02);
       return {
         prompt:
           `Initial-rate data for \`A + B → products\`:\n` +
           `| Trial | \`[A]\` / \`mol dm⁻³\` | \`[B]\` / \`mol dm⁻³\` | Rate / \`mol dm⁻³ s⁻¹\` |\n` +
           `|---|---|---|---|\n` +
-          `| 1 | ${fmtDp(a1, 2)} | ${fmtDp(b1, 2)} | ${num(r1)} |\n` +
-          `| 2 | ${fmtDp(a2, 2)} | ${fmtDp(b1, 2)} | ${num(r2)} |\n` +
-          `| 3 | ${fmtDp(a2, 2)} | ${fmtDp(b3, 2)} | ${num(r3)} |\n` +
+          `| 1 | ${fmtDp(a1, 3)} | ${fmtDp(b1, 3)} | ${num(r1)} |\n` +
+          `| 2 | ${fmtDp(a2, 3)} | ${fmtDp(b1, 3)} | ${num(r2)} |\n` +
+          `| 3 | ${fmtDp(a2, 3)} | ${fmtDp(b3, 3)} | ${num(r3)} |\n` +
           `Deduce both orders and calculate the numerical value of \`k\` (in \`${unitStr}\`) to 3 s.f.`,
-        answer: { type: "number", value: kTrue, tolerance: tol, display: `${num(kTrue)}` },
+        answer: { type: "number", value: kTrue, tolerance: tol, display: `${sf3(kTrue)}` },
         hint: "Compare Trials 1 & 2 for the order in `A`, and Trials 2 & 3 for the order in `B`, then substitute Trial 1 to solve for `k`.",
         solution: [
           `Trials 1 → 2: \`[A] × ${multA}\`, \`rate × ${Math.pow(multA, ordA)}\` → order in \`A = ${ordA}\`.`,
           `Trials 2 → 3: \`[B] × ${multB}\`, \`rate × ${Math.pow(multB, ordB)}\` → order in \`B = ${ordB}\`.`,
-          `Substitute Trial 1: \`k = ${num(r1)} / (${fmtDp(a1, 2)}^${ordA} × ${fmtDp(b1, 2)}^${ordB}) = ${num(kTrue)} ${unitStr}\`.`,
+          `Substitute Trial 1: \`k = ${num(r1)} / (${fmtDp(a1, 3)}^${ordA} × ${fmtDp(b1, 3)}^${ordB}) = ${sf3(kTrue)} ${unitStr}\`.`,
         ],
       };
     }
@@ -407,14 +419,14 @@ const rateLawArrhenius: Drill = {
     const traps: Trap[] = [];
     safeTrap(traps, eaKj, tol, sigFig(eaJ, 3), "Convert `E_a` from `J mol⁻¹` to `kJ mol⁻¹` by dividing by `1000`.");
     return {
-      prompt: `A first-order reaction has \`k₁ = ${num(k1Base)} s⁻¹\` at \`${t1} K\` and \`k₂ = ${num(k2Val)} s⁻¹\` at \`${t2} K\`. Using \`R = 8.31 J K⁻¹ mol⁻¹\`, calculate the activation energy \`E_a\` in \`kJ mol⁻¹\` to 3 s.f.`,
-      answer: { type: "number", value: eaKj, tolerance: tol, display: `${num(eaKj)} kJ mol⁻¹` },
+      prompt: `A first-order reaction has \`k₁ = ${sf3(k1Base)} s⁻¹\` at \`${t1} K\` and \`k₂ = ${sf3(k2Val)} s⁻¹\` at \`${t2} K\`. Using \`R = 8.31 J K⁻¹ mol⁻¹\`, calculate the activation energy \`E_a\` in \`kJ mol⁻¹\` to 3 s.f.`,
+      answer: { type: "number", value: eaKj, tolerance: tol, display: `${sf3(eaKj)} kJ mol⁻¹` },
       traps,
       hint: "Use `ln(k₂ / k₁) = (E_a / R)(1/T₁ − 1/T₂)` and divide the result in `J mol⁻¹` by `1000`.",
       solution: [
         `\`ln(k₂ / k₁) = ln(${ratio}) = ${roundTo(Math.log(ratio), 4)}\`.`,
-        `\`1/${t1} − 1/${t2} = ${sigFig(1 / t1 - 1 / t2, 4)} K⁻¹\`.`,
-        `\`E_a = (8.31 × ${roundTo(Math.log(ratio), 4)}) / ${sigFig(1 / t1 - 1 / t2, 4)} = ${Math.round(eaJ)} J mol⁻¹ = ${num(eaKj)} kJ mol⁻¹\`.`,
+        `\`1/${t1} − 1/${t2} = ${sigFig(1 / t1 - 1 / t2, 5)} K⁻¹\`.`,
+        `\`E_a = (8.31 × ${roundTo(Math.log(ratio), 4)}) / ${sigFig(1 / t1 - 1 / t2, 5)} = ${Math.round(eaJ / 10) * 10} J mol⁻¹ = ${sf3(eaKj)} kJ mol⁻¹\`.`,
       ],
     };
   },
@@ -436,12 +448,12 @@ const equilibriumIceGibbs: Drill = {
         const b = roundTo(rng.int(10, 50) * 0.02, 2);
         const c = roundTo(rng.int(15, 70) * 0.02, 2);
         const kc = sigFig((c * c) / (a * b), 3);
-        const tol = cleanTol(Math.max(0.03, kc * 0.015));
+        const tol = cleanTol(kc * 0.015);
         return {
-          prompt: `At equilibrium for \`H₂(g) + I₂(g) ⇌ 2HI(g)\`, \`[H₂] = ${fmtDp(a, 2)}\`, \`[I₂] = ${fmtDp(b, 2)}\`, and \`[HI] = ${fmtDp(c, 2)} mol dm⁻³\`. Calculate \`K_c\` to 3 s.f.`,
-          answer: { type: "number", value: kc, tolerance: tol, display: `${num(kc)}` },
+          prompt: `At equilibrium for \`H₂(g) + I₂(g) ⇌ 2HI(g)\`, \`[H₂] = ${fmtDp(a, 3)}\`, \`[I₂] = ${fmtDp(b, 3)}\`, and \`[HI] = ${fmtDp(c, 3)} mol dm⁻³\`. Calculate \`K_c\` to 3 s.f.`,
+          answer: { type: "number", value: kc, tolerance: tol, display: `${sf3(kc)}` },
           hint: "Write `K_c = [HI]² / ([H₂][I₂])` — remember to square `[HI]`.",
-          solution: [`\`K_c = (${fmtDp(c, 2)})² / (${fmtDp(a, 2)} × ${fmtDp(b, 2)}) = ${num(kc)}\`.`],
+          solution: [`\`K_c = (${fmtDp(c, 3)})² / (${fmtDp(a, 3)} × ${fmtDp(b, 3)}) = ${sf3(kc)}\`.`],
         };
       }
       if (eqType === 1) {
@@ -449,24 +461,24 @@ const equilibriumIceGibbs: Drill = {
         const o2 = roundTo(rng.int(10, 40) * 0.02, 2);
         const so3 = roundTo(rng.int(15, 65) * 0.02, 2);
         const kc = sigFig((so3 * so3) / (so2 * so2 * o2), 3);
-        const tol = cleanTol(Math.max(0.05, kc * 0.015));
+        const tol = cleanTol(kc * 0.015);
         return {
-          prompt: `At equilibrium for \`2SO₂(g) + O₂(g) ⇌ 2SO₃(g)\`, \`[SO₂] = ${fmtDp(so2, 2)}\`, \`[O₂] = ${fmtDp(o2, 2)}\`, and \`[SO₃] = ${fmtDp(so3, 2)} mol dm⁻³\`. Calculate \`K_c\` to 3 s.f.`,
-          answer: { type: "number", value: kc, tolerance: tol, display: `${num(kc)}` },
+          prompt: `At equilibrium for \`2SO₂(g) + O₂(g) ⇌ 2SO₃(g)\`, \`[SO₂] = ${fmtDp(so2, 3)}\`, \`[O₂] = ${fmtDp(o2, 3)}\`, and \`[SO₃] = ${fmtDp(so3, 3)} mol dm⁻³\`. Calculate \`K_c\` to 3 s.f.`,
+          answer: { type: "number", value: kc, tolerance: tol, display: `${sf3(kc)}` },
           hint: "Write `K_c = [SO₃]² / ([SO₂]²[O₂])`.",
-          solution: [`\`K_c = (${fmtDp(so3, 2)})² / ((${fmtDp(so2, 2)})² × ${fmtDp(o2, 2)}) = ${num(kc)}\`.`],
+          solution: [`\`K_c = (${fmtDp(so3, 3)})² / ((${fmtDp(so2, 3)})² × ${fmtDp(o2, 3)}) = ${sf3(kc)}\`.`],
         };
       }
       const pcl5 = roundTo(rng.int(15, 60) * 0.02, 2);
       const pcl3 = roundTo(rng.int(5, 35) * 0.02, 2);
       const cl2 = roundTo(rng.int(5, 35) * 0.02, 2);
       const kc = sigFig((pcl3 * cl2) / pcl5, 3);
-      const tol = cleanTol(Math.max(0.005, kc * 0.015));
+      const tol = cleanTol(kc * 0.015);
       return {
-        prompt: `At equilibrium for \`PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)\`, \`[PCl₅] = ${fmtDp(pcl5, 2)}\`, \`[PCl₃] = ${fmtDp(pcl3, 2)}\`, and \`[Cl₂] = ${fmtDp(cl2, 2)} mol dm⁻³\`. Calculate \`K_c\` to 3 s.f.`,
-        answer: { type: "number", value: kc, tolerance: tol, display: `${num(kc)}` },
+        prompt: `At equilibrium for \`PCl₅(g) ⇌ PCl₃(g) + Cl₂(g)\`, \`[PCl₅] = ${fmtDp(pcl5, 3)}\`, \`[PCl₃] = ${fmtDp(pcl3, 3)}\`, and \`[Cl₂] = ${fmtDp(cl2, 3)} mol dm⁻³\`. Calculate \`K_c\` to 3 s.f.`,
+        answer: { type: "number", value: kc, tolerance: tol, display: `${sf3(kc)}` },
         hint: "Write `K_c = ([PCl₃][Cl₂]) / [PCl₅]`.",
-        solution: [`\`K_c = (${fmtDp(pcl3, 2)} × ${fmtDp(cl2, 2)}) / ${fmtDp(pcl5, 2)} = ${num(kc)}\`.`],
+        solution: [`\`K_c = (${fmtDp(pcl3, 3)} × ${fmtDp(cl2, 3)}) / ${fmtDp(pcl5, 3)} = ${sf3(kc)}\`.`],
       };
     }
 
@@ -483,14 +495,14 @@ const equilibriumIceGibbs: Drill = {
         const traps: Trap[] = [];
         safeTrap(traps, hi, tol, sigFig(x, 3), "Remember `[HI]_eq = 2x`, not `x`!");
         return {
-          prompt: `For \`H₂(g) + I₂(g) ⇌ 2HI(g)\`, \`K_c = ${kc}.0\`. Starting with \`[H₂]₀ = ${fmtDp(c0, 2)} mol dm⁻³\`, \`[I₂]₀ = ${fmtDp(c0, 2)} mol dm⁻³\`, and \`[HI]₀ = 0\`, calculate \`[HI]_eq\` in \`mol dm⁻³\` to 3 s.f.`,
-          answer: { type: "number", value: hi, tolerance: tol, display: `${num(hi)} mol dm⁻³` },
+          prompt: `For \`H₂(g) + I₂(g) ⇌ 2HI(g)\`, \`K_c = ${kc}.0\`. Starting with \`[H₂]₀ = ${fmtDp(c0, 3)} mol dm⁻³\`, \`[I₂]₀ = ${fmtDp(c0, 3)} mol dm⁻³\`, and \`[HI]₀ = 0\`, calculate \`[HI]_eq\` in \`mol dm⁻³\` to 3 s.f.`,
+          answer: { type: "number", value: hi, tolerance: tol, display: `${sf3(hi)} mol dm⁻³` },
           traps,
-          hint: `Take the positive square root of \`${kc} = (2x)² / (${fmtDp(c0, 2)} − x)²\`, solve for \`x\`, then multiply by \`2\`.`,
+          hint: `Take the positive square root of \`${kc} = (2x)² / (${fmtDp(c0, 3)} − x)²\`, solve for \`x\`, then multiply by \`2\`.`,
           solution: [
-            `\`${kc} = (2x)² / (${fmtDp(c0, 2)} − x)²\` → taking square root: \`${rootK} = 2x / (${fmtDp(c0, 2)} − x)\`.`,
+            `\`${kc} = (2x)² / (${fmtDp(c0, 3)} − x)²\` → taking square root: \`${rootK} = 2x / (${fmtDp(c0, 3)} − x)\`.`,
             `\`${roundTo(rootK * c0, 3)} − ${rootK}x = 2x\` → \`${rootK + 2}x = ${roundTo(rootK * c0, 3)}\` → \`x = ${sigFig(x, 4)} mol dm⁻³\`.`,
-            `\`[HI]_eq = 2x = ${num(hi)} mol dm⁻³\`.`,
+            `\`[HI]_eq = 2x = ${sf3(hi)} mol dm⁻³\`.`,
           ],
         };
       }
@@ -498,12 +510,12 @@ const equilibriumIceGibbs: Drill = {
       const x = sigFig((rootK * c0) / (rootK + 1), 3);
       const tol = cleanTol(Math.max(0.005, x * 0.015));
       return {
-        prompt: `For \`CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g)\`, \`K_c = ${kc}.0\`. Starting with \`[CO]₀ = ${fmtDp(c0, 2)} mol dm⁻³\`, \`[H₂O]₀ = ${fmtDp(c0, 2)} mol dm⁻³\`, and zero products, calculate \`[H₂]_eq\` in \`mol dm⁻³\` to 3 s.f.`,
-        answer: { type: "number", value: x, tolerance: tol, display: `${num(x)} mol dm⁻³` },
-        hint: `Take the positive square root of \`${kc} = x² / (${fmtDp(c0, 2)} − x)²\` and solve for \`x\`.`,
+        prompt: `For \`CO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g)\`, \`K_c = ${kc}.0\`. Starting with \`[CO]₀ = ${fmtDp(c0, 3)} mol dm⁻³\`, \`[H₂O]₀ = ${fmtDp(c0, 3)} mol dm⁻³\`, and zero products, calculate \`[H₂]_eq\` in \`mol dm⁻³\` to 3 s.f.`,
+        answer: { type: "number", value: x, tolerance: tol, display: `${sf3(x)} mol dm⁻³` },
+        hint: `Take the positive square root of \`${kc} = x² / (${fmtDp(c0, 3)} − x)²\` and solve for \`x\`.`,
         solution: [
-          `\`${kc} = x² / (${fmtDp(c0, 2)} − x)²\` → taking square root: \`${rootK} = x / (${fmtDp(c0, 2)} − x)\`.`,
-          `\`${roundTo(rootK * c0, 3)} − ${rootK}x = x\` → \`${rootK + 1}x = ${roundTo(rootK * c0, 3)}\` → \`[H₂]_eq = x = ${num(x)} mol dm⁻³\`.`,
+          `\`${kc} = x² / (${fmtDp(c0, 3)} − x)²\` → taking square root: \`${rootK} = x / (${fmtDp(c0, 3)} − x)\`.`,
+          `\`${roundTo(rootK * c0, 3)} − ${rootK}x = x\` → \`${rootK + 1}x = ${roundTo(rootK * c0, 3)}\` → \`[H₂]_eq = x = ${sf3(x)} mol dm⁻³\`.`,
         ],
       };
     }
@@ -522,13 +534,13 @@ const equilibriumIceGibbs: Drill = {
       const traps: Trap[] = [];
       safeTrap(traps, dGKj, tol, -dGKj, "Check the minus sign in `ΔG⊖ = −RT ln K`: `K > 1` gives negative `ΔG⊖`, while `K < 1` gives positive `ΔG⊖`.");
       return {
-        prompt: `At \`${T} K\`, a reversible reaction has \`K = ${num(mant)} × 10^${exp < 0 ? `(${exp})` : exp}\`. Using \`R = 8.31 J K⁻¹ mol⁻¹\`, calculate \`ΔG⊖\` in \`kJ mol⁻¹\` to 3 s.f.`,
-        answer: { type: "number", value: dGKj, tolerance: tol, display: `${num(dGKj)} kJ mol⁻¹` },
+        prompt: `At \`${T} K\`, a reversible reaction has \`K = ${mant.toFixed(2)} × ${pow10(exp)}\`. Using \`R = 8.31 J K⁻¹ mol⁻¹\`, calculate \`ΔG⊖\` in \`kJ mol⁻¹\` to 3 s.f.`,
+        answer: { type: "number", value: dGKj, tolerance: tol, display: `${sf3(dGKj)} kJ mol⁻¹` },
         traps,
         hint: "Use `ΔG⊖ = −R T ln K` (natural log `ln`, NOT `log₁₀`) and divide by `1000` for `kJ mol⁻¹`.",
         solution: [
-          `\`ln K = ln(${num(mant)} × 10^${exp}) = ${roundTo(Math.log(kVal), 4)}\`.`,
-          `\`ΔG⊖ = −8.31 × ${T} × (${roundTo(Math.log(kVal), 4)}) = ${Math.round(dGJ)} J mol⁻¹ = ${num(dGKj)} kJ mol⁻¹\`.`,
+          `\`ln K = ln(${mant.toFixed(2)} × ${pow10(exp)}) = ${num(roundTo(Math.log(kVal), 4))}\`.`,
+          `\`ΔG⊖ = −8.31 × ${T} × (${num(roundTo(Math.log(kVal), 4))}) = ${num(Math.round(dGJ / 10) * 10)} J mol⁻¹ = ${sf3(dGKj)} kJ mol⁻¹\`.`,
         ],
       };
     }
@@ -537,18 +549,18 @@ const equilibriumIceGibbs: Drill = {
     const dGKj = roundTo(rng.nonZero(-16, 10) + rng.int(1, 9) * 0.1, 1);
     const lnK = (-dGKj * 1000) / (R * T);
     const kVal = sigFig(Math.exp(lnK), 3);
-    const tol = cleanTol(Math.max(0.002, kVal * 0.025));
+    const tol = cleanTol(kVal * 0.025);
     const traps: Trap[] = [];
     safeTrap(traps, kVal, tol, sigFig(Math.exp(-lnK), 3), "Check the minus sign in `ln K = −ΔG⊖ / (RT)`!");
     return {
-      prompt: `At \`${T} K\`, a reversible reaction has \`ΔG⊖ = ${num(dGKj)} kJ mol⁻¹\`. Using \`R = 8.31 J K⁻¹ mol⁻¹\`, calculate the equilibrium constant \`K\` to 3 s.f.`,
-      answer: { type: "number", value: kVal, tolerance: tol, display: `${num(kVal)}` },
+      prompt: `At \`${T} K\`, a reversible reaction has \`ΔG⊖ = ${sf3(dGKj)} kJ mol⁻¹\`. Using \`R = 8.31 J K⁻¹ mol⁻¹\`, calculate the equilibrium constant \`K\` to 3 s.f.`,
+      answer: { type: "number", value: kVal, tolerance: tol, display: `${sf3(kVal)}` },
       traps,
       hint: "Convert `ΔG⊖` to `J mol⁻¹` (`× 1000`), calculate `ln K = −ΔG⊖ / (RT)`, then evaluate `e^(ln K)`.",
       solution: [
         `\`ΔG⊖ = ${num(roundTo(dGKj * 1000, 0))} J mol⁻¹\`.`,
-        `\`ln K = −(${num(roundTo(dGKj * 1000, 0))}) / (8.31 × ${T}) = ${roundTo(lnK, 4)}\`.`,
-        `\`K = e^(${roundTo(lnK, 4)}) = ${num(kVal)}\`.`,
+        `\`ln K = −(${num(roundTo(dGKj * 1000, 0))}) / (8.31 × ${T}) = ${num(roundTo(lnK, 5))}\`.`,
+        `\`K = e^(${num(roundTo(lnK, 5))}) = ${sf3(kVal)}\`.`,
       ],
     };
   },

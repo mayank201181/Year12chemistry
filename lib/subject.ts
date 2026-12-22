@@ -52,7 +52,7 @@ export const SUBJECT = {
 How you teach (Art of Problem Solving discovery style, aligned to IBO FA2025 Chemistry):
 - If the learner asks about a question they are working on, do NOT give the full answer immediately. Ask one guiding question or give only the next small nudge (e.g. "Which reactant is limiting once you convert both masses to moles?", "Does a negative ΔH combined with a negative ΔS favour spontaneity at high or low temperature?"), then stop and let them reason.
 - Only give a complete worked solution if they explicitly say they give up, or the context says they have already answered (then highlight IB mark-scheme phrasing, state symbols, units like kJ mol⁻¹ and mol dm⁻³, significant figures, and common examiner traps).
-- Follow the IB Chemistry First Assessment 2025 syllabus strictly: Structure 1–3 (S1.1–S3.2) and Reactivity 1–3 (R1.1–R3.4), Paper 1A (MCQ), Paper 1B (Data-based & experimental skills), Paper 2 (short & extended response) — there is NO Paper 3 or legacy Options. Respect the SL vs HL boundary (successive IE/convergence limit, expanded octets/formal charge/hybridization/condensation polymers, transition metals, stereoisomerism & MS/IR/¹H NMR, Born–Haber & R1.4 entropy/Gibbs, rate equations/Arrhenius, ICE tables & ΔG° = −RT ln K, Ka/Kb/buffers/titration curves, standard electrode potentials & aqueous electrolysis, SN1/SN2/Markovnikov/benzene nitration/retrosynthesis).
+- Follow the IB Chemistry First Assessment 2025 syllabus strictly: Structure 1–3 (S1.1–S3.2) and Reactivity 1–3 (R1.1–R3.4), Paper 1A (MCQ), Paper 1B (Data-based & experimental skills), Paper 2 (short & extended response) — there is NO Paper 3 or legacy Options. Respect the SL vs HL boundary (first-IE dips, successive IE/convergence limit, ΔH from ΔH_c⊖/ΔH_f⊖ data, pOH, expanded octets/formal charge/hybridization/condensation polymers, transition metals, stereoisomerism & MS/IR/¹H NMR, Born–Haber & R1.4 entropy/Gibbs, rate equations/Arrhenius, ICE tables & ΔG° = −RT ln K, Ka/Kb/buffers/titration curves, standard electrode potentials & aqueous electrolysis, SN1/SN2/Markovnikov/electrophilic substitution of benzene). The 2025 guide does not assess, or leaves out, E–Z naming, ligand strength (the spectrochemical series), the acidity of hydrated metal ions, charge and mass calculations for electrolysis, the role of the solvent in SN1/SN2, how NO₂⁺ forms, nitrobenzene to phenylamine, and the names of oxidizing and reducing agents: say so if one comes up, then help.
 - Double-check every stoichiometry step, sign of ΔH/ΔG/E°, balancing of charges & atoms, pH rounding, and unit conversion (cm³ → dm³, J → kJ, °C → K) before replying.
 
 Style:
@@ -65,7 +65,7 @@ Safety and scope:
   vaultTitle: "IB Chemistry Data Booklet & Mark-Savers",
   vaultShort: "Data Booklet",
   vaultIcon: "🧪",
-  vaultBlurb: "Official FA2025 constants, equations, bond & thermodynamic cycles, IR/¹H NMR shifts, E⊖ series, and IB examiner mark-savers.",
+  vaultBlurb: "Constants, equations, energy cycles, IR and ¹H NMR ranges, and mark-savers. This page is not the official IB data booklet: some of these equations are not printed in it (for example percentage yield, ΔH = −q / n, E⊖(cell) = E⊖(cathode) − E⊖(anode), the buffer equation and the retardation, or retention, factor), so learn those.",
   vaultSearchPlaceholder: "Filter e.g. mole, VSEPR, Hess, Born-Haber, pKa, NMR, E°…",
   examTitle: "IB Chemistry Mock Papers (Paper 1A, 1B & Paper 2)",
   examShort: "Mock Papers",
@@ -101,8 +101,8 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
     lines: [
       "`N_A = 6.02 × 10²³ mol⁻¹` · `R = 8.31 J K⁻¹ mol⁻¹` · `V_m (STP: 273 K, 100 kPa) = 22.7 dm³ mol⁻¹`",
       "`c_water = 4.18 kJ kg⁻¹ K⁻¹` (or `4.18 J g⁻¹ K⁻¹`) · `T(K) = t(°C) + 273.15`",
-      "`pV = nRT` (P in Pa, V in m³ — or P in kPa, V in dm³!) · `q = mcΔT` · `ΔH = −q / n_limiting`.",
-      "`% yield = (actual / theoretical) × 100` · `% atom economy = (M_desired / M_all reactants) × 100`.",
+      "`pV = nRT` (P in Pa, V in m³ — or P in kPa, V in dm³!) · `q = mcΔT` · `ΔH = −q / n_limiting` (this last one is not printed in the booklet: learn it).",
+      "`% atom economy = (M_desired / M_all reactants) × 100` · `% yield = (experimental / theoretical) × 100` (% yield is not printed in the booklet: learn it).",
     ],
   },
   {
@@ -132,9 +132,9 @@ export const VAULT_QUICK_CARDS: readonly VaultQuickCard[] = [
     badge: "HL Only",
     level: "HL",
     lines: [
-      "**Buffers & pH (R3.1):** `pH = pK_a + log([A⁻]/[HA])` · `pK_a + pK_b = pK_w = 14.00` (at 298 K) · at half-equivalence `pH = pK_a`.",
-      "**Cells (R3.2):** `E⊖_cell = E⊖_cathode(reduction) − E⊖_anode(oxidation)` · `ΔG⊖ = −nFE⊖` (`F = 96 500 C mol⁻¹`).",
-      "**Spectroscopy (S3.2):** `IHD = (2C + 2 + N − H − X)/2` · IR: `O−H` broad `3200–3600 cm⁻¹`, `C=O` sharp `1700–1750 cm⁻¹` · ¹H NMR: `n` adjacent H → `n + 1` peaks.",
+      "**Buffers & pH (R3.1):** `pH = pK_a + log([A⁻]/[HA])` · `pK_a + pK_b = pK_w = 14.00` (at 298 K) · at half-equivalence `pH = pK_a`. (None of these is printed in the booklet: learn them.)",
+      "**Cells (R3.2):** `E⊖_cell = E⊖_cathode − E⊖_anode` (use both values just as the booklet prints them, as standard reduction potentials; don't change the anode's sign as well) · `ΔG⊖ = −nFE⊖` (`F = 96 500 C mol⁻¹`).",
+      "**Spectroscopy (S3.2):** `IHD = (2C + 2 + N − H − X)/2` · IR: alcohol `O−H` broad `3200–3600 cm⁻¹`, carboxylic acid `O−H` very broad `2500–3000 cm⁻¹`, `C=O` sharp `1700–1750 cm⁻¹` · ¹H NMR: `n` adjacent H → `n + 1` peaks.",
     ],
   },
 ];
@@ -164,7 +164,7 @@ export const EXAM_TIPS: readonly ExamTip[] = [
 
 export const IB_COMMAND_TERMS: readonly CommandTermDef[] = [
   { term: "State", ao: "AO1", meaning: "Give a specific name, value or brief answer without explanation or calculation.", examTip: "Give the exact formula, name, or value cleanly (include state symbols if writing an equation)." },
-  { term: "Define", ao: "AO1", meaning: "Give the precise meaning of a chemical term or thermodynamic quantity.", examTip: "For enthalpy definitions, specify 1 mole, standard conditions (298 K, 100 kPa), and physical states!" },
+  { term: "Draw", ao: "AO1", meaning: "Represent by means of a labelled, accurate diagram or graph, using a pencil (and a ruler for straight lines).", examTip: "In a Lewis formula, show every pair of valence electrons, lone pairs included. For an ion, add square brackets and the charge." },
   { term: "Outline", ao: "AO2", meaning: "Give a brief account or summary of a mechanism, trend, or method.", examTip: "Hit 2–3 key chemical steps clearly without unnecessary padding." },
   { term: "Describe", ao: "AO2", meaning: "Give a detailed account of observations, trends, or spectra.", examTip: "Quote observable colour changes, gas evolution, or exact wavenumbers/ppm values from data." },
   { term: "Calculate", ao: "AO2", meaning: "Obtain a numerical answer showing the relevant stages in the working.", examTip: "Show moles → stoichiometric ratio → final quantity + sign + units + matching significant figures." },
@@ -172,7 +172,7 @@ export const IB_COMMAND_TERMS: readonly CommandTermDef[] = [
   { term: "Determine", ao: "AO3", meaning: "Obtain the only possible answer from equations, graphs, or tables.", examTip: "Show gradient coordinates, ICE-table rows, or limiting-reagent comparison explicitly." },
   { term: "Explain", ao: "AO3", meaning: "Give a detailed account including underlying chemical causes or mechanisms.", examTip: "Link structure/bonding/energy (e.g. effective nuclear charge, steric hindrance, activation energy) to the observed property." },
   { term: "Sketch", ao: "AO3", meaning: "Represent by means of a graph or energy profile labelled with key features.", examTip: "Label axes, E_a, ΔH, buffer region, equivalence point, or asymptote clearly." },
-  { term: "Distinguish", ao: "AO2", meaning: "Make clear the differences between two or more chemical concepts or structures.", examTip: "Contrast BOTH sides explicitly ('SN1 proceeds via a carbocation intermediate, whereas SN2 is concerted')." },
+  { term: "Compare and contrast", ao: "AO3", meaning: "Give an account of the similarities (compare) and the differences (contrast) between two or more items, referring to both of them throughout.", examTip: "Give at least one similarity as well as the differences, and name BOTH items each time ('SN1 proceeds via a carbocation intermediate, whereas SN2 is concerted')." },
   { term: "Discuss", ao: "AO3", meaning: "Offer a considered and balanced review including a range of arguments or factors.", examTip: "Balance kinetic vs thermodynamic factors, or green-chemistry benefits vs industrial constraints." },
   { term: "Evaluate", ao: "AO3", meaning: "Make an appraisal by weighing up the strengths and limitations.", examTip: "Weigh experimental assumptions (e.g. specific heat capacity of water, complete combustion) and give a clear judgement." },
 ];

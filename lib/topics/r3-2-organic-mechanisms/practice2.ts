@@ -303,21 +303,21 @@ export const morePapers: Paper[] = [
         strategy: "Combine π-bond exposure, bond-enthalpy favourability, and single-product atom economy",
         marks: 3,
         question:
-          "Explain, in terms of covalent bonding and average bond enthalpies (`C=C` π bond ≈ `266`, `Br−Br = 193`, `C−Br = 285 kJ mol⁻¹`), why alkenes readily undergo **addition** reactions with **100% atom economy** rather than substitution reactions.",
+          "Explain, in terms of covalent bonding and average bond enthalpies (`C=C` π bond ≈ `268`, `Br−Br = 193`, `C−Br = 285 kJ mol⁻¹`), why alkenes readily undergo **addition** reactions with **100% atom economy** rather than substitution reactions.",
         hints: [
           "Describe the geometric accessibility and lower strength of the exposed π bond compared with σ bonds.",
           "Calculate `ΔH` for breaking the π bond + `Br−Br` and forming two strong `C−Br` σ bonds, and relate single-product formation to atom economy.",
         ],
         modelAnswer:
-          "A `C=C` double bond contains one strong σ bond (~346 kJ mol⁻¹) and one weaker, exposed **π electron cloud** (~266 kJ mol⁻¹) lying above and below the molecular plane, which readily attracts electrophiles. Breaking that weaker π bond and `Br−Br` (`266 + 193 = 459 kJ mol⁻¹`) while forming **two strong C−Br σ bonds** (`2 × 285 = 570 kJ mol⁻¹`) is strongly exothermic (`ΔH ≈ −111 kJ mol⁻¹`), driving fast addition. Because both reactants combine into a **single saturated product** with zero waste byproducts, every reactant atom is retained, yielding 100% atom economy.",
+          "A `C=C` double bond contains one strong σ bond (~346 kJ mol⁻¹) and one weaker, exposed **π electron cloud** (~268 kJ mol⁻¹) lying above and below the molecular plane, which readily attracts electrophiles. Breaking that weaker π bond and `Br−Br` (`268 + 193 = 461 kJ mol⁻¹`) while forming **two strong C−Br σ bonds** (`2 × 285 = 570 kJ mol⁻¹`) is strongly exothermic (`ΔH ≈ −109 kJ mol⁻¹`), driving fast addition. Because both reactants combine into a **single saturated product** with zero waste byproducts, every reactant atom is retained, yielding 100% atom economy.",
         markScheme: [
           {
             point: "Notes the weaker, exposed π electron cloud above and below the plane attracts electrophiles readily.",
             keywords: ["exposed", "π electron", "pi electron", "weaker"],
           },
           {
-            point: "Shows energetically that forming two strong C−Br σ bonds (570 kJ mol⁻¹) releases more energy than breaking the π and Br−Br bonds (459 kJ mol⁻¹), giving ΔH ≈ −111 kJ mol⁻¹ (exothermic).",
-            keywords: ["-111", "−111", "570", "exothermic"],
+            point: "Shows energetically that forming two strong C−Br σ bonds (570 kJ mol⁻¹) releases more energy than breaking the π and Br−Br bonds (461 kJ mol⁻¹), giving ΔH ≈ −109 kJ mol⁻¹ (exothermic).",
+            keywords: ["-109", "−109", "570", "exothermic"],
           },
           {
             point: "Explains 100% atom economy because all reactant atoms combine into one single product with no byproducts.",
@@ -325,7 +325,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Claiming that a C=C double bond is weaker overall than a C−C single bond — in fact C=C (612 kJ mol⁻¹) is stronger overall, and ONLY its π component (266 kJ mol⁻¹) is weaker than a σ bond.",
+          "Claiming that a C=C double bond is weaker overall than a C−C single bond — in fact C=C (614 kJ mol⁻¹) is stronger overall, and ONLY its π component (268 kJ mol⁻¹) is weaker than a σ bond.",
       },
       {
         id: "r3-2-organic-mechanisms-p3-q09",
@@ -337,7 +337,7 @@ export const morePapers: Paper[] = [
         strategy: "Contrast dark vs UV bromine observations, litmus test, and mechanisms for alkane vs alkene",
         marks: 4,
         question:
-          "Bromine dissolved in hexane is added separately to samples of liquid **pentane** and liquid **pent-1-ene**. Describe the visual colour observations and the result of holding damp blue litmus paper above each tube (a) **in complete darkness** and (b) **under bright UV light**, naming the mechanism for each active reaction.",
+          "Bromine dissolved in an inert organic solvent is added separately to samples of liquid **pentane** and liquid **pent-1-ene**. Describe the visual colour observations and the result of holding damp blue litmus paper above each tube (a) **in complete darkness** and (b) **under bright UV light**, naming the mechanism for each active reaction.",
         hints: [
           "In the dark, only the unsaturated alkene reacts; does electrophilic addition evolve any acidic gas?",
           "Under UV light, pentane can now react by free-radical substitution — what acidic gas turns damp blue litmus red?",
@@ -481,7 +481,7 @@ export const morePapers: Paper[] = [
             keywords: ["second order", "2nd order", "k[ch₃ch₂ch₂i][oh⁻]", "k[rx][oh-]"],
           },
           {
-            point: "States Cδ⁺−Iδ⁻ polarity and backside (180°) curly arrow from lone pair on O of OH⁻ to Cδ⁺.",
+            point: "States Cδ⁺−Iδ⁻ polarity and a curly arrow from a lone pair (or the negative charge) on O of OH⁻ to Cδ⁺. (Backside attack is good detail but is not needed for the mark.)",
             keywords: ["backside", "180°", "lone pair on oxygen", "cδ+"],
           },
           {

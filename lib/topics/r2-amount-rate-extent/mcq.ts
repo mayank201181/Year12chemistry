@@ -234,7 +234,7 @@ export const mcqPapers: Paper[] = [
           "Compare the tiny rise in collision speed (`∝ √T`) with the exponential expansion of the high-energy tail past `E_a`.",
         ],
         explanation:
-          "Higher temperature shifts the Maxwell–Boltzmann distribution rightward, dramatically enlarging the fraction of particles with `E ≥ E_a`. Temperature does NOT lower `E_a` (only a catalyst does that), and collision speed grows by only ~1.6% for a `10 K` rise near `300 K`.",
+          "Higher temperature shifts the Maxwell–Boltzmann distribution rightward, dramatically enlarging the fraction of particles with `E ≥ E_a`. Temperature does NOT lower `E_a` (only a catalyst does that), and collision speed grows by only ~1.7% for a `10 K` rise near `300 K`.",
       },
       {
         id: "r2-amount-rate-extent-m1-q12",
@@ -414,7 +414,7 @@ export const mcqPapers: Paper[] = [
           "Check how many particles have zero kinetic energy and whether there is a strict upper cut-off to kinetic energy.",
         ],
         explanation:
-          "A Maxwell–Boltzmann curve starts at `(0, 0)` (no particles have zero energy), is positively skewed so the mean energy lies slightly to the right of the most probable energy peak `E_mp`, and approaches the energy axis asymptotically without touching it. A common mistake is thinking the peak height — rather than the total area — represents particle number.",
+          "A Maxwell–Boltzmann curve starts at `(0, 0)` (no particles have zero energy), is positively skewed so the mean energy lies to the right of the most probable energy peak `E_mp`, and approaches the energy axis asymptotically without touching it. A common mistake is thinking the peak height — rather than the total area — represents particle number.",
       },
       {
         id: "r2-amount-rate-extent-m1-q20",
@@ -492,7 +492,7 @@ export const mcqPapers: Paper[] = [
           "Pure solids and pure liquids have constant density/concentration and are omitted from `K_c`.",
         ],
         explanation:
-          "Both `CaCO₃(s)` and `CaO(s)` are pure solids whose activities are constant and excluded from `K_c`. Only the gaseous product `CO₂(g)` appears, leaving `K_c = [CO₂]`. Including solids gives the first distractor.",
+          "Both `CaCO₃(s)` and `CaO(s)` are pure solids whose activities are constant and excluded from `K_c`. Only the gaseous product `CO₂(g)` appears, leaving `K_c = [CO₂]`. Writing the solids in gives `([CaO][CO₂]) / [CaCO₃]`, which is wrong.",
       },
       {
         id: "r2-amount-rate-extent-m2-q03",
@@ -627,7 +627,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Compare equilibrium yield (thermodynamics) with reaction speed (kinetics) at `100 °C` vs `450 °C`.",
-          "Think about the huge bond enthalpy of the `N≡N` triple bond and how low temperature affects the activation-energy barrier.",
+          "Think about the huge bond enthalpy of the `N≡N` triple bond and how few molecules have enough energy to cross that activation-energy barrier at a low temperature.",
         ],
         explanation:
           "Although `100 °C` gives a higher equilibrium yield (larger `K_c`) for this exothermic synthesis, the high activation energy of breaking `N≡N` makes the rate unacceptably slow. Running at `450 °C` with an Fe catalyst balances fast rate with reasonable conversion.",
@@ -1134,7 +1134,7 @@ export const mcqPapers: Paper[] = [
         level: "HL",
         commandTerm: "Calculate",
         guideRef: "equilibrium-ice-gibbs-hl",
-        strategy: "Volume conversion in heterogeneous-mole K_c",
+        strategy: "Volume conversion in K_c when Δn_gas ≠ 0",
         question:
           "At equilibrium in a `2.00 dm³` container, `A(g) + B(g) ⇌ C(g)` contains `0.40 mol` of `A`, `0.40 mol` of `B`, and `0.80 mol` of `C`. What is the value of `K_c`?",
         options: ["2.5", "5.0", "20.0", "10.0"],
@@ -1580,7 +1580,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "stoichiometry-titrations",
         strategy: "Mass of unreacted excess reactant",
         question:
-          "Solid sulfur burns in fluorine gas: `S(s) + 3F₂(g) → SF₆(g)`. Given `M(S) = 32.07 g mol⁻¹` and `M(F₂) = 38.00 g mol⁻¹`, if `6.414 g` of `S` reacts completely with `11.40 g` of `F₂`, what mass of excess reactant remains unreacted?",
+          "Solid sulfur burns in fluorine gas: `S(s) + 3F₂(g) → SF₆(g)`. Given `M(S) = 32.07 g mol⁻¹` and `M(F₂) = 38.00 g mol⁻¹`, if `6.414 g` of `S` is mixed with `11.40 g` of `F₂` and the reaction goes to completion, what mass of excess reactant remains unreacted?",
         options: ["4.99 g of F₂", "3.21 g of S", "3.80 g of F₂", "1.07 g of S"],
         answerIndex: 1,
         hints: [
@@ -2207,7 +2207,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "stoichiometry-titrations",
         strategy: "Limiting reactant to gas volume at IB STP",
         question:
-          "Ammonia reacts with oxygen according to `4NH₃(g) + 3O₂(g) → 2N₂(g) + 6H₂O(l)`. If `0.200 mol` of `NH₃` reacts completely with `0.120 mol` of `O₂`, what volume of `N₂(g)` forms at IB STP (`V_m = 22.7 dm³ mol⁻¹`)?",
+          "Ammonia reacts with oxygen according to `4NH₃(g) + 3O₂(g) → 2N₂(g) + 6H₂O(l)`. If `0.200 mol` of `NH₃` is mixed with `0.120 mol` of `O₂` and the reaction goes to completion, what volume of `N₂(g)` forms at IB STP (`V_m = 22.7 dm³ mol⁻¹`)?",
         options: ["2.27 dm³", "2.72 dm³", "1.92 dm³", "1.82 dm³"],
         answerIndex: 3,
         hints: [

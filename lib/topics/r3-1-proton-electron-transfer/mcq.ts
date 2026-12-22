@@ -213,7 +213,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "redox-voltaic-electrolytic",
         question:
-          "A 100.0 cm³ sample of pond water is analysed by the Winkler method. The iodine liberated reacts completely with 10.0 cm³ of 0.00500 mol dm⁻³ Na₂S₂O₃(aq). What is the dissolved O₂ concentration in mg dm⁻³ (M(O₂) = 32.00 g mol⁻¹)?",
+          "*Extension (the Winkler method is not named in the 2025 guide):* a 100.0 cm³ sample of pond water is analysed by the Winkler method. The iodine liberated reacts completely with 10.0 cm³ of 0.00500 mol dm⁻³ Na₂S₂O₃(aq). What is the dissolved O₂ concentration in mg dm⁻³ (M(O₂) = 32.00 g mol⁻¹)?",
         options: ["4.00 mg dm⁻³", "8.00 mg dm⁻³", "16.0 mg dm⁻³", "1.00 mg dm⁻³"],
         answerIndex: 0,
         hints: [
@@ -1099,7 +1099,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "weak-acids-buffers-titrations-hl",
         question:
-          "Why does an aqueous solution of aluminium chloride, AlCl₃(aq), have a pH around 3 at 298 K?",
+          "*Extension (not required by the 2025 guide):* why does an aqueous solution of aluminium chloride, AlCl₃(aq), have a pH around 3 at 298 K?",
         options: [
           "Chloride ions hydrolyse water strongly to release free HCl molecules",
           "High charge density of Al³⁺ polarises coordinated water O−H bonds, releasing H⁺",
@@ -1835,7 +1835,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "weak-acids-buffers-titrations-hl",
         question:
-          "Why is `0.10 mol dm⁻³` aqueous chromium(III) nitrate, `Cr(NO₃)₃(aq)`, significantly more acidic than `0.10 mol dm⁻³` aqueous sodium nitrate, `NaNO₃(aq)`, at 298 K?",
+          "*Extension (not required by the 2025 guide):* why is `0.10 mol dm⁻³` aqueous chromium(III) nitrate, `Cr(NO₃)₃(aq)`, significantly more acidic than `0.10 mol dm⁻³` aqueous sodium nitrate, `NaNO₃(aq)`, at 298 K?",
         options: [
           "Cr(NO₃)₃ supplies three nitrate ions per formula unit that hydrolyse water to HNO₃",
           "Na⁺ ions strongly donate electrons to water molecules, generating concentrated NaOH",
@@ -1962,7 +1962,7 @@ export const mcqPapers: Paper[] = [
           "Balance 4 H atoms with 4 H⁺ on the left, then check net charge: (−1) + (+4) = +3 on the left versus 0 on the right.",
         ],
         explanation:
-          "Adding 2H₂O balances O, adding 4H⁺ balances H, and adding 3e⁻ balances the +3 charge on the left to match 0 on the right (N drops from +5 to +2, gaining 3 electrons). Using 5e⁻ assumes N drops to 0 rather than +2, while 2e⁻ forgets the negative charge on NO₃⁻.",
+          "Adding 2H₂O balances O, adding 4H⁺ balances H, and adding 3e⁻ balances the +3 charge on the left to match 0 on the right (N drops from +5 to +2, gaining 3 electrons). Using 5e⁻ assumes N drops to 0 rather than +2, while 2e⁻ leaves a net charge of +1 on the left.",
       },
       {
         id: "r3-1-proton-electron-transfer-m5-q05",
@@ -2041,7 +2041,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "redox-voltaic-electrolytic",
         question:
-          "In the 5-day Winkler method for Biochemical Oxygen Demand (BOD), why is the second river-water bottle completely filled, sealed airtight, and incubated in the **dark**?",
+          "*Extension (the Winkler method is not named in the 2025 guide):* in the 5-day Winkler method for Biochemical Oxygen Demand (BOD), why is the second river-water bottle completely filled, sealed airtight, and incubated in the **dark**?",
         options: [
           "To prevent dissolved O₂ from reacting with Mn²⁺ before Day 5 arrives",
           "To block photosynthesis from adding O₂ and prevent atmospheric O₂ exchange",
@@ -2233,7 +2233,7 @@ export const mcqPapers: Paper[] = [
           "At the anode, the species with the LESS positive E⊖ is oxidised: compare I⁻ (+0.54 V) with H₂O (+1.23 V).",
         ],
         explanation:
-          "At the cathode, water (−0.83 V) is far easier to reduce than K⁺ (−2.93 V), evolving H₂(g) and OH⁻(aq). At the anode, I⁻ (+0.54 V) is much easier to oxidise than water (+1.23 V), forming brown I₂(aq). Predicting potassium metal ignores water reduction, while predicting O₂ ignores the lower oxidation potential of I⁻.",
+          "At the cathode, water (−0.83 V) is far easier to reduce than K⁺ (−2.93 V), evolving H₂(g) and OH⁻(aq). At the anode, I⁻ (+0.54 V) is much easier to oxidise than water (+1.23 V), forming brown I₂(aq). Predicting potassium metal ignores water reduction, while predicting O₂ ignores that I₂/I⁻ has the less positive E⊖, so I⁻ is oxidised more easily than water.",
       },
       {
         id: "r3-1-proton-electron-transfer-m5-q17",
@@ -2591,7 +2591,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "redox-voltaic-electrolytic",
         question:
-          "A `50.0 cm³` river-water sample has a Day 0 dissolved `O₂` concentration of `9.60 mg dm⁻³` and a 5-day BOD of `6.40 mg dm⁻³`. What volume of `0.00500 mol dm⁻³ Na₂S₂O₃(aq)` was required in the Day 5 Winkler titration (`M(O₂) = 32.00 g mol⁻¹`)?",
+          "*Extension (the Winkler method is not named in the 2025 guide):* a `50.0 cm³` river-water sample has a Day 0 dissolved `O₂` concentration of `9.60 mg dm⁻³` and a 5-day BOD of `6.40 mg dm⁻³`. What volume of `0.00500 mol dm⁻³ Na₂S₂O₃(aq)` was required in the Day 5 Winkler titration (`M(O₂) = 32.00 g mol⁻¹`)?",
         options: ["1.00 cm³", "8.00 cm³", "4.00 cm³", "12.0 cm³"],
         answerIndex: 2,
         hints: [

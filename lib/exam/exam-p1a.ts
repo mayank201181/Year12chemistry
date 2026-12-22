@@ -76,7 +76,7 @@ export const paper: ExamPaper = {
         "Calculate `n = pV / (RT)` and then divide the sample mass `m = 1.16 g` by `n`.",
       ],
       explanation:
-        "Using `V = 0.582 dm³` with `p = 100 kPa`, the amount of gas is `n = (100 × 0.582) / (8.31 × 350) = 58.2 / 2908.5 = 0.02001 mol`. The molar mass is therefore `M = m / n = 1.16 / 0.02001 = 58.0 g mol⁻¹`. Failing to convert `cm³` to `dm³` introduces a factor-of-1000 error, while halving the temperature or inverting `pV/(RT)` gives `29.0 g mol⁻¹`.",
+        "Using `V = 0.582 dm³` with `p = 100 kPa`, the amount of gas is `n = (100 × 0.582) / (8.31 × 350) = 58.2 / 2908.5 = 0.02001 mol`. The molar mass is therefore `M = m / n = 1.16 / 0.02001 = 58.0 g mol⁻¹`. Failing to convert `cm³` to `dm³` introduces a factor-of-1000 error, while using half the temperature (or twice the amount of gas) gives `29.0 g mol⁻¹`.",
     },
 
     // ===================== Q04: S1.3 Successive Ionization Energies (HL) ====
@@ -149,7 +149,7 @@ export const paper: ExamPaper = {
       answerIndex: 3,
       hints: [
         "Calculate `Δχ = |χ_A − χ_B|` and `χ_avg = (χ_A + χ_B) / 2` for each pair.",
-        "Ionic compounds have large `Δχ` (`≥ 1.8`), metallic alloys have small `Δχ` and low `χ_avg`, while polar covalent compounds have moderate `Δχ` and high `χ_avg`.",
+        "Find each pair on the booklet's triangle (section 17): ionic compounds have a large `Δχ` for their average and lie towards the top left, metallic alloys have small `Δχ` and low `χ_avg` (bottom left), while polar covalent compounds have moderate `Δχ` and high `χ_avg` (right).",
       ],
       explanation:
         "For `PCl₃`, `Δχ = 3.2 − 2.2 = 1.0` and `χ_avg = 2.7`, placing it clearly in the polar covalent region. By contrast, `NaF` (`Δχ = 3.1`) and `MgCl₂` (`Δχ = 1.9`) have large electronegativity differences characteristic of ionic lattices, while `NaMg` has both a small `Δχ` (`0.4`) and a low `χ_avg` (`1.1`), placing it in the metallic bonding corner.",
@@ -257,10 +257,10 @@ export const paper: ExamPaper = {
       answerIndex: 2,
       hints: [
         "A ligand higher in the spectrochemical series causes a greater energy splitting `ΔE` between the two sets of `3d` orbitals.",
-        "Use `ΔE = hν = hc / λ`: larger `ΔE` means higher frequency (shorter wavelength) light is absorbed, changing the transmitted complementary colour.",
+        "Use `ΔE = hf = hc / λ`: larger `ΔE` means higher frequency (shorter wavelength) light is absorbed, changing the transmitted complementary colour.",
       ],
       explanation:
-        "Because `NH₃` is a stronger-field ligand than `H₂O`, substituting `NH₃` into the coordination sphere increases the d-orbital splitting `ΔE`. By `ΔE = hν`, electrons undergoing `d–d` transitions absorb higher-frequency (shorter-wavelength, orange-yellow instead of red) visible light, shifting the complementary transmitted colour from pale blue to deep royal blue. Transition-metal solution colours arise from light absorption and complementary transmission, not emission.",
+        "Because `NH₃` is a stronger-field ligand than `H₂O`, substituting `NH₃` into the coordination sphere increases the d-orbital splitting `ΔE`. By `ΔE = hf`, electrons undergoing `d–d` transitions absorb higher-frequency (shorter-wavelength, orange-yellow instead of red) visible light, shifting the complementary transmitted colour from pale blue to deep royal blue. Transition-metal solution colours arise from light absorption and complementary transmission, not emission.",
     },
 
     // ===================== Q11: S3.2 IUPAC Nomenclature (SL) ================
@@ -311,7 +311,7 @@ export const paper: ExamPaper = {
       answerIndex: 1,
       hints: [
         "Check the molecular formula `C₃H₆O` and calculate its Index of Hydrogen Deficiency: `IHD = (2×3 + 2 − 6)/2 = 1`.",
-        "A strong sharp band near `1715 cm⁻¹` indicates `C=O`, while the absence of broad absorption above `3200 cm⁻¹` rules out an `O−H` group.",
+        "A strong sharp band near `1715 cm⁻¹` indicates `C=O`, while the absence of broad absorption above `3200 cm⁻¹` rules out an alcohol `O−H` group (an acid absorbs at `2500–3000 cm⁻¹`, but an acid needs two oxygen atoms).",
       ],
       explanation:
         "The formula `C₃H₆O` has `IHD = 1` (one `π` bond or ring). The sharp absorption at `1715 cm⁻¹` is diagnostic of a `C=O` stretch, and the absence of any broad `O−H` band (`3200–3600 cm⁻¹`) eliminates alcohols such as `prop-2-en-1-ol`. `Propan-1-ol` has formula `C₃H₈O` (`IHD = 0`) and an `O−H` bond, while `propanoic acid` has two oxygen atoms (`C₃H₆O₂`). Only `propanone` (`CH₃COCH₃`) fits every datum.",
@@ -372,7 +372,7 @@ export const paper: ExamPaper = {
       kind: "mcq",
       topicId: "r1-energetics-spontaneity",
       guideRef: "hess-bond-enthalpies-fuels",
-      level: "SL",
+      level: "HL",
       difficulty: "core",
       commandTerm: "Calculate",
       strategy: "Apply ΔH⊖_rxn = ΣΔH_c⊖(reactants) − ΣΔH_c⊖(products)",
@@ -427,7 +427,7 @@ export const paper: ExamPaper = {
       hints: [
         "Calculate both reactant amounts: `n(Mg) = 0.243 / 24.31 = 0.0100 mol` and `n(HCl) = 0.0300 × 0.500 = 0.0150 mol`.",
         "Because `1 mol Mg` requires `2 mol HCl`, `0.0100 mol Mg` would need `0.0200 mol HCl` — so `HCl` is limiting!",
-        "Use `n(H₂) = {{1/2}} n(HCl)` and multiply by `22.7 dm³ mol⁻¹` (`22 700 cm³ mol⁻¹`).",
+        "Use `n(H₂) = ½ n(HCl)` and multiply by `22.7 dm³ mol⁻¹` (`22 700 cm³ mol⁻¹`).",
       ],
       explanation:
         "We have `n(Mg) = 0.243 / 24.31 = 0.0100 mol` and `n(HCl) = 0.0300 × 0.500 = 0.0150 mol`. Complete reaction of the magnesium would require `0.0200 mol HCl`, so `HCl` is the limiting reactant. From the `2 : 1` mole ratio, `n(H₂) = 0.0150 / 2 = 0.00750 mol`, giving `V(H₂) = 0.00750 × 22.7 = 0.170 dm³ = 170 cm³`. Assuming `Mg` is limiting gives `227 cm³`, while ignoring the `2 : 1` ratio for `HCl` gives `341 cm³`.",
@@ -523,17 +523,17 @@ export const paper: ExamPaper = {
       level: "SL",
       difficulty: "warmup",
       commandTerm: "Calculate",
-      strategy: "Account for 2 OH⁻ ions per Ba(OH)₂ formula unit, then use pH = 14.00 − pOH",
+      strategy: "Account for 2 OH⁻ ions per Ba(OH)₂ formula unit, then use [H⁺] = K_w / [OH⁻]",
       question:
         "Barium hydroxide, `Ba(OH)₂`, is a strong base that dissociates completely in water. What is the pH of a `0.0050 mol dm⁻³ Ba(OH)₂(aq)` solution at `298 K` (`K_w = 1.00 × 10⁻¹⁴`)?",
       options: ["11.70", "12.00", "2.00", "12.30"],
       answerIndex: 1,
       hints: [
         "Each mole of `Ba(OH)₂` releases **two** moles of `OH⁻` ions: `[OH⁻] = 2 × 0.0050 mol dm⁻³`.",
-        "Calculate `pOH = −log₁₀[OH⁻]` and subtract from `pK_w = 14.00` at `298 K`.",
+        "Find `[H⁺] = K_w / [OH⁻]`, then `pH = −log₁₀[H⁺]` (at HL you can use `pH = 14.00 − pOH` instead).",
       ],
       explanation:
-        "Complete dissociation of `Ba(OH)₂ → Ba²⁺ + 2OH⁻` produces `[OH⁻] = 2 × 0.0050 = 0.010 mol dm⁻³ = 1.0 × 10⁻² mol dm⁻³`. Therefore `pOH = −log₁₀(1.0 × 10⁻²) = 2.00`, and `pH = 14.00 − 2.00 = 12.00`. Giving `2.00` forgets to convert `pOH` to `pH`, while `11.70` forgets the stoichiometric factor of `2` for `OH⁻`.",
+        "Complete dissociation of `Ba(OH)₂ → Ba²⁺ + 2OH⁻` produces `[OH⁻] = 2 × 0.0050 = 0.010 mol dm⁻³ = 1.0 × 10⁻² mol dm⁻³`. Therefore `[H⁺] = K_w / [OH⁻] = (1.00 × 10⁻¹⁴) / (1.0 × 10⁻²) = 1.0 × 10⁻¹² mol dm⁻³`, and `pH = −log₁₀(1.0 × 10⁻¹²) = 12.00`. (HL route: `pOH = 2.00`, so `pH = 14.00 − 2.00 = 12.00`.) Giving `2.00` takes `−log₁₀[OH⁻]` as the pH, while `11.70` forgets the stoichiometric factor of `2` for `OH⁻`.",
     },
 
     // ===================== Q22: R3.1–3.2 Voltaic Cell Operation (SL) ========

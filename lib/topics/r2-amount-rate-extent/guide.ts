@@ -26,19 +26,19 @@ export const guide: TopicGuide = {
         "A balanced chemical equation conserves both **atoms** and **total charge**, and specifies physical states: `(s)`, `(l)`, `(g)`, `(aq)`. In aqueous reactions, ions that remain unchanged on both sides are **spectator ions**; cancelling them leaves the **net ionic equation**, e.g. `H⁺(aq) + OH⁻(aq) → H₂O(l)` for any strong acid–strong base neutralisation.\n\n" +
         "### Limiting Reactant, Theoretical Yield & Percentage Yield\n" +
         "When reactants are not mixed in exact stoichiometric proportions, the **limiting reactant** is consumed completely first and determines the **theoretical yield** of every product.\n\n" +
-        "- **Quick identification test:** convert each reactant to moles `n` and divide by its stoichiometric coefficient (`{{n / \"coeff\"}}`). The reactant with the **smallest quotient** is limiting.\n" +
-        "- **Percentage yield:** `{{ \"% yield\" = (\"experimental yield\" / \"theoretical yield\") * 100% }}`.\n" +
+        "- **Quick identification test:** convert each reactant to moles `n` and divide by its stoichiometric coefficient ({{n / \"coeff\"}}). The reactant with the **smallest quotient** is limiting.\n" +
+        "- **Percentage yield:** {{ \"% yield\" = (\"experimental yield\" / \"theoretical yield\") * 100% }}.\n" +
         "- Practical yields are usually below 100% because of incomplete reaction (reversible equilibrium), competing side reactions, impure reagents, or mechanical losses during filtration, transfer, and recrystallisation.\n\n" +
         "### Atom Economy & Green Chemistry\n" +
         "Industrial chemists minimise waste by maximising **percentage atom economy**, calculated purely from the balanced equation and molar masses:\n\n" +
-        "`{{ \"% atom economy\" = (\"total molar mass of desired product\" / \"total molar mass of all reactants\") * 100% }}`\n\n" +
+        "{{ \"% atom economy\" = (\"total molar mass of desired product\" / \"total molar mass of all reactants\") * 100% }}\n\n" +
         "- **Addition reactions** (e.g. `CH₂=CH₂ + H₂O → CH₃CH₂OH`) form a single product and therefore have **100% atom economy**.\n" +
         "- **Substitution, elimination, and fermentation** reactions generate stoichiometric co-products (`CO₂`, `NaBr`, `H₂O`), lowering atom economy even if percentage yield is 100%.\n\n" +
         "### Reacting Gas Volumes (Avogadro's Law)\n" +
         "At constant temperature and pressure, equal volumes of any ideal gases contain equal numbers of moles (`V ∝ n`). Therefore, for gases measured under the same `T` and `p`, the **volume ratio equals the mole ratio**. At IB STP (`273 K` and `100 kPa`), the molar volume of an ideal gas is `V_m = 22.7 dm³ mol⁻¹`.\n\n" +
         "### Volumetric Analysis: Direct & Back-Titrations\n" +
         "In a **titration**, a solution of accurately known concentration (**standard solution**) is delivered from a burette into a measured pipette aliquot until the equivalence point is signalled by an indicator or pH meter. Always average only **concordant titres** (within `0.10 cm³`) and convert volumes from `cm³` to `dm³` by dividing by `1000`:\n\n" +
-        "`{{n = c * V}}` (with `c` in `mol dm⁻³` and `V` in `dm³`).\n\n" +
+        "{{n = c * V}} (with `c` in `mol dm⁻³` and `V` in `dm³`).\n\n" +
         "Use a **back-titration** when a sample is insoluble (e.g. `CaCO₃` in limestone or antacid tablets), reacts too slowly for a direct endpoint, or is volatile:\n" +
         "1. React the sample with a **known excess** of standard reagent A (`n_total(A)`).\n" +
         "2. Titrate the **unreacted excess** of A with standard reagent B to find `n_excess(A)`.\n" +
@@ -62,7 +62,7 @@ export const guide: TopicGuide = {
         '<rect x="478" y="42" width="142" height="72" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>' +
         '<text x="549" y="64" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#15803d">Target Substance B</text>' +
         '<text x="549" y="82" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#0f172a">m = n × M  |  c = n / V</text>' +
-        '<text x="549" y="99" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#0f172a">% Yield = exp / theor × 100</text>' +
+        '<text x="549" y="99" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#0f172a">% yield = exp / theor × 100</text>' +
         '<line x1="20" y1="134" x2="620" y2="134" stroke="#cbd5e1" stroke-dasharray="5 4"/>' +
         '<text x="320" y="156" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#334155">Back-Titration Bar Model (Excess Reagent A)</text>' +
         '<rect x="40" y="170" width="560" height="34" rx="6" fill="#e2e8f0" stroke="#64748b"/>' +
@@ -81,11 +81,11 @@ export const guide: TopicGuide = {
           problem:
             "Iron(III) oxide reacts with carbon monoxide in a blast furnace: `Fe₂O₃(s) + 3CO(g) → 2Fe(l) + 3CO₂(g)`. A mixture of `31.94 g` of `Fe₂O₃` (`M = 159.70 g mol⁻¹`) and `14.01 g` of `CO` (`M = 28.01 g mol⁻¹`) produces `15.83 g` of `Fe` (`M = 55.85 g mol⁻¹`). Identify the limiting reactant, calculate the percentage yield of `Fe`, and calculate the percentage atom economy for iron production.",
           steps: [
-            "Convert each reactant to moles: `n(Fe₂O₃) = {{31.94 / 159.70}} = 0.2000 mol`; `n(CO) = {{14.01 / 28.01}} = 0.5002 mol`.",
-            "Divide by stoichiometric coefficients: `Fe₂O₃`: `{{0.2000 / 1}} = 0.2000`; `CO`: `{{0.5002 / 3}} = 0.1667`. Since `0.1667 < 0.2000`, `CO` is the **limiting reactant**.",
-            "Calculate theoretical moles and mass of `Fe` from `CO` (`3 CO : 2 Fe`): `n(Fe) = {{(2/3) * 0.5002}} = 0.3335 mol`; `m_theor(Fe) = 0.3335 × 55.85 = 18.62 g`.",
-            "Percentage yield: `{{(15.83 / 18.62) * 100}} = 85.0%`.",
-            "Percentage atom economy: total reactant molar mass `= 159.70 + 3(28.01) = 243.73 g mol⁻¹`; desired product `2 Fe = 2(55.85) = 111.70 g mol⁻¹`; atom economy `= {{(111.70 / 243.73) * 100}} = 45.8%`.",
+            "Convert each reactant to moles: `n(Fe₂O₃) =` {{31.94 / 159.70}} `= 0.2000 mol`; `n(CO) =` {{14.01 / 28.01}} `= 0.5002 mol`.",
+            "Divide by stoichiometric coefficients: `Fe₂O₃`: {{0.2000 / 1}} `= 0.2000`; `CO`: {{0.5002 / 3}} `= 0.1667`. Since `0.1667 < 0.2000`, `CO` is the **limiting reactant**.",
+            "Calculate theoretical moles and mass of `Fe` from `CO` (`3 CO : 2 Fe`): `n(Fe) =` {{(2/3) * 0.5002}} `= 0.3335 mol`; `m_theor(Fe) = 0.3335 × 55.85 = 18.62 g`.",
+            "Percentage yield: {{(15.83 / 18.62) * 100}} `= 85.0%`.",
+            "Percentage atom economy: total reactant molar mass `= 159.70 + 3(28.01) = 243.73 g mol⁻¹`; desired product `2 Fe = 2(55.85) = 111.70 g mol⁻¹`; atom economy = {{(111.70 / 243.73) * 100}} `= 45.8%`.",
           ],
           answer: "Limiting reactant = CO; percentage yield = 85.0%; atom economy = 45.8%",
           yourTurn: {
@@ -102,11 +102,11 @@ export const guide: TopicGuide = {
             "A `0.600 g` sample of impure limestone (`CaCO₃`, `M = 100.09 g mol⁻¹`) is dissolved in `50.0 cm³` of `0.250 mol dm⁻³ HCl(aq)` (excess). The unreacted acid requires `22.50 cm³` of `0.100 mol dm⁻³ NaOH(aq)` for complete neutralisation. Calculate the percentage by mass of `CaCO₃` in the limestone sample.",
           steps: [
             "Write balanced equations: `CaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + H₂O(l) + CO₂(g)` and `HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)`.",
-            "Total initial moles of `HCl`: `n_total(HCl) = 0.250 × {{50.0 / 1000}} = 0.01250 mol`.",
-            "Excess `HCl` titrated (`1:1` with `NaOH`): `n_excess(HCl) = n(NaOH) = 0.100 × {{22.50 / 1000}} = 0.002250 mol`.",
+            "Total initial moles of `HCl`: `n_total(HCl) = 0.250 ×` {{50.0 / 1000}} `= 0.01250 mol`.",
+            "Excess `HCl` titrated (`1:1` with `NaOH`): `n_excess(HCl) = n(NaOH) = 0.100 ×` {{22.50 / 1000}} `= 0.002250 mol`.",
             "Moles of `HCl` that reacted with `CaCO₃`: `n_reacted(HCl) = 0.01250 − 0.002250 = 0.01025 mol`.",
-            "From the `1:2` mole ratio: `n(CaCO₃) = {{0.01025 / 2}} = 0.005125 mol`, so `m(CaCO₃) = 0.005125 × 100.09 = 0.5130 g`.",
-            "Percentage purity `= {{(0.5130 / 0.600) * 100}} = 85.5%`.",
+            "From the `1:2` mole ratio: `n(CaCO₃) =` {{0.01025 / 2}} `= 0.005125 mol`, so `m(CaCO₃) = 0.005125 × 100.09 = 0.5130 g`.",
+            "Percentage purity = {{(0.5130 / 0.600) * 100}} `= 85.5%`.",
           ],
           answer: "85.5% CaCO₃",
           yourTurn: {
@@ -140,15 +140,15 @@ export const guide: TopicGuide = {
       level: "SL",
       discovery: {
         problem:
-          "Raising a gas mixture from `300 K` to `310 K` increases the average kinetic energy of molecules by only `3.3%` (`310 / 300`) and their average speed by only `1.6%` (`√(310/300)`). Yet many reactions **double** in rate for every `10 K` rise! How can a tiny `1.6%` increase in collision frequency double the reaction rate?",
+          "Raising a gas mixture from `300 K` to `310 K` increases the average kinetic energy of molecules by only `3.3%` (`310 / 300`) and their average speed by only `1.7%` (`√(310/300)`). Yet many reactions **double** in rate for every `10 K` rise! How can a tiny `1.7%` increase in collision frequency double the reaction rate?",
         idea:
           "Only a tiny high-energy tail of molecules has kinetic energy `E ≥ E_a`. Raising the temperature flattens and shifts the Maxwell–Boltzmann energy distribution to the right, causing the **fraction of particles with `E ≥ E_a`** in that exponential tail to roughly double — a far bigger effect than the modest rise in total collision frequency.",
       },
       body:
         "### Defining & Measuring Reaction Rate\n" +
         "The **rate of reaction** is the change in concentration of a reactant or product per unit time (always expressed as a positive quantity, units `mol dm⁻³ s⁻¹`):\n\n" +
-        "`{{ \"rate\" = - (Delta [\"R\"]) / (Delta t) = + (Delta [\"P\"]) / (Delta t) }}`\n\n" +
-        "For a balanced reaction `aA + bB → cC + dD`, the rates of individual species scale with their coefficients: `{{ -(1/a) (Delta [\"A\"])/(Delta t) = +(1/c) (Delta [\"C\"])/(Delta t) }}`. On a concentration–time (or gas volume–time) graph:\n" +
+        "{{ \"rate\" = - (Delta [\"R\"]) / (Delta t) = + (Delta [\"P\"]) / (Delta t) }}\n\n" +
+        "For a balanced reaction `aA + bB → cC + dD`, the rates of individual species scale with their coefficients: {{ -(1/a) (Delta [\"A\"])/(Delta t) = +(1/c) (Delta [\"C\"])/(Delta t) }}. On a concentration–time (or gas volume–time) graph:\n" +
         "- The **instantaneous rate** at time `t` is the magnitude of the **gradient of the tangent** at `t`.\n" +
         "- The **initial rate** is the gradient of the tangent at `t = 0` (steepest, because reactant concentration is highest).\n" +
         "- As reactants are consumed, the gradient decreases until the curve flattens horizontally when the limiting reactant runs out.\n\n" +
@@ -170,7 +170,7 @@ export const guide: TopicGuide = {
         "- **Catalyst:** provides an **alternative reaction pathway with a lower activation energy (`E_a(cat) < E_a`)**, increasing the fraction of particles with `E ≥ E_a(cat)` without being chemically consumed.\n\n" +
         "### Features of the Maxwell–Boltzmann Distribution\n" +
         "- Starts at the origin `(0, 0)` — zero particles have zero kinetic energy.\n" +
-        "- Asymmetric curve with a peak at the **most probable energy (`E_mp`)**; the **mean energy** lies slightly to the right of `E_mp`.\n" +
+        "- Asymmetric curve with a peak at the **most probable energy (`E_mp`)**; the **mean energy** lies to the right of `E_mp`.\n" +
         "- Approaches the energy axis asymptotically at high energy (never touches it).\n" +
         "- **Total area under the curve** equals the total number of particles (remains constant when `T` changes at fixed `n`).\n" +
         "- **Temperature increase (`T₂ > T₁`):** peak shifts right and **drops lower** (to preserve area), while the high-energy tail rises so the area past `E_a` grows sharply.\n" +
@@ -185,19 +185,19 @@ export const guide: TopicGuide = {
         '<polygon points="64,42 68,32 72,42" fill="#334155"/>' +
         '<text x="340" y="258" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#334155">Kinetic Energy (E)</text>' +
         '<text x="24" y="138" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#334155" transform="rotate(-90 24 138)">Number of particles</text>' +
-        '<path d="M 355 228 L 355 156 C 400 176, 465 206, 588 221 L 588 228 Z" fill="#10b981" opacity="0.22"/>' +
-        '<path d="M 445 228 L 445 186 C 485 202, 535 215, 588 221 L 588 228 Z" fill="#ef4444" opacity="0.30"/>' +
-        '<path d="M 68 228 C 102 224, 138 64, 192 64 C 248 64, 295 162, 375 204 C 440 222, 515 225, 588 226" fill="none" stroke="#2563eb" stroke-width="2.8"/>' +
-        '<path d="M 68 228 C 118 225, 178 106, 258 106 C 335 106, 395 170, 468 199 C 515 214, 555 219, 588 222" fill="none" stroke="#ea580c" stroke-width="2.8"/>' +
+        '<path d="M 355 228 L 355 140.2 L 365 144.6 L 375 149.1 L 385 153.4 L 395 157.8 L 405 162.0 L 415 166.1 L 425 170.1 L 435 173.9 L 445 177.6 L 445 228 Z" fill="#10b981" opacity="0.30"/>' +
+        '<path d="M 445 228 L 445 177.6 L 456 181.4 L 467 185.0 L 478 188.5 L 489 191.7 L 500 194.7 L 511 197.5 L 522 200.1 L 533 202.6 L 544 204.8 L 555 206.9 L 566 208.8 L 577 210.6 L 588 212.2 L 588 228 Z" fill="#ef4444" opacity="0.30"/>' +
+        '<path d="M 68 228.0 L 71 227.9 L 74 227.2 L 77 226.0 L 80 224.0 L 84 220.5 L 88 215.8 L 93 208.6 L 98 200.1 L 103 190.7 L 108 180.7 L 113 170.2 L 118 159.6 L 123 149.0 L 128 138.7 L 138 119.3 L 148 102.4 L 158 88.5 L 168 77.8 L 178 70.3 L 188 65.8 L 198 64.0 L 208 64.7 L 218 67.5 L 228 71.9 L 238 77.7 L 248 84.5 L 258 92.1 L 268 100.2 L 278 108.5 L 288 116.9 L 298 125.3 L 308 133.5 L 318 141.4 L 328 148.9 L 338 156.1 L 348 162.8 L 358 169.1 L 368 175.0 L 388 185.3 L 408 194.0 L 428 201.2 L 448 207.0 L 468 211.6 L 488 215.3 L 508 218.3 L 528 220.5 L 548 222.3 L 568 223.7 L 588 224.7" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linejoin="round"/>' +
+        '<path d="M 68 228.0 L 71 228.0 L 74 227.7 L 77 227.3 L 80 226.6 L 84 225.3 L 88 223.6 L 93 220.8 L 98 217.4 L 103 213.5 L 108 209.1 L 113 204.3 L 118 199.2 L 123 193.8 L 128 188.3 L 138 177.2 L 148 166.1 L 158 155.6 L 168 145.9 L 178 137.2 L 188 129.6 L 198 123.2 L 208 118.1 L 218 114.2 L 228 111.4 L 238 109.7 L 248 109.1 L 258 109.3 L 268 110.4 L 278 112.2 L 288 114.6 L 298 117.6 L 308 120.9 L 318 124.6 L 328 128.6 L 338 132.8 L 348 137.1 L 358 141.5 L 368 146.0 L 388 154.8 L 408 163.2 L 428 171.2 L 448 178.6 L 468 185.4 L 488 191.4 L 508 196.8 L 528 201.5 L 548 205.6 L 568 209.1 L 588 212.2" fill="none" stroke="#ea580c" stroke-width="2.8" stroke-linejoin="round"/>' +
         '<line x1="355" y1="54" x2="355" y2="228" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>' +
         '<line x1="445" y1="54" x2="445" y2="228" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>' +
         '<text x="355" y="244" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#047857">Ea (catalysed)</text>' +
         '<text x="445" y="244" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">Ea (uncat.)</text>' +
         '<text x="192" y="54" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1d4ed8">T₁ (cooler)</text>' +
-        '<text x="275" y="96" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#c2410c">T₂ &gt; T₁ (hotter)</text>' +
+        '<text x="288" y="99" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#c2410c">T₂ (hotter)</text>' +
         '<rect x="462" y="48" width="142" height="58" rx="8" fill="#ffffff" stroke="#cbd5e1"/>' +
         '<rect x="472" y="59" width="12" height="12" rx="2" fill="#10b981" opacity="0.45"/>' +
-        '<text x="490" y="69" font-family="system-ui,sans-serif" font-size="10" fill="#0f172a">Extra particles (cat.)</text>' +
+        '<text x="490" y="69" font-family="system-ui,sans-serif" font-size="10" fill="#0f172a">Extra with cat. (T₂)</text>' +
         '<rect x="472" y="79" width="12" height="12" rx="2" fill="#ef4444" opacity="0.50"/>' +
         '<text x="490" y="89" font-family="system-ui,sans-serif" font-size="10" fill="#0f172a">Particles E ≥ Ea (T₂)</text>' +
         '<text x="68" y="243" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#334155">0</text>' +
@@ -210,7 +210,7 @@ export const guide: TopicGuide = {
           problem:
             "Dinitrogen pentoxide decomposes according to `2N₂O₅(g) → 4NO₂(g) + O₂(g)`. Over an interval of `60.0 s`, `[N₂O₅]` decreases from `0.400 mol dm⁻³` to `0.280 mol dm⁻³`. Calculate the average rate of consumption of `N₂O₅`, the average rate of formation of `NO₂`, and the average rate of formation of `O₂`.",
           steps: [
-            "Rate of consumption of `N₂O₅`: `{{ -Delta [\"N₂O₅\"] / Delta t = -(0.280 - 0.400) / 60.0 = 0.120 / 60.0 = 2.00 * 10^(-3) }}` `mol dm⁻³ s⁻¹`.",
+            "Rate of consumption of `N₂O₅`: {{ -Delta [\"N₂O₅\"] / Delta t = -(0.280 - 0.400) / 60.0 = 0.120 / 60.0 = 2.00 * 10^(-3) }} `mol dm⁻³ s⁻¹`.",
             "Use stoichiometric coefficients (`2 N₂O₅ : 4 NO₂ : 1 O₂`): `NO₂` forms at twice the rate of `N₂O₅` disappearance → `2 × 2.00 × 10⁻³ = 4.00 × 10⁻³ mol dm⁻³ s⁻¹`.",
             "`O₂` forms at half the rate of `N₂O₅` disappearance → `0.5 × 2.00 × 10⁻³ = 1.00 × 10⁻³ mol dm⁻³ s⁻¹`.",
           ],
@@ -263,7 +263,7 @@ export const guide: TopicGuide = {
       body:
         "### Rate Equations, Orders & Units of `k`\n" +
         "For `aA + bB → products`, the experimental **rate equation (rate law)** has the form:\n\n" +
-        "`{{ \"rate\" = k [\"A\"]^m [\"B\"]^n }}`\n\n" +
+        "{{ \"rate\" = k [\"A\"]^m [\"B\"]^n }}\n\n" +
         "- Exponents `m` and `n` are the **orders of reaction** with respect to `A` and `B`, determined **exclusively by experiment** (not from balanced coefficients). The **overall order** is `p = m + n`.\n" +
         "- The **rate constant `k`** is independent of concentration and changes ONLY with **temperature** or the addition of a **catalyst**.\n" +
         "- Units of `k` depend on overall order `p`: `mol^(1−p) dm^(3p−3) s⁻¹`:\n" +
@@ -275,20 +275,20 @@ export const guide: TopicGuide = {
         "| First (`m = 1`) | Smooth exponential decay | Straight line through origin (gradient `k`) | **Constant** (`t₁/₂ = ln 2 / k`) |\n" +
         "| Second (`m = 2`) | Steeper curve flattening slowly | Upward parabola (`rate ∝ [A]²`) | Increases (doubles each half-life) |\n\n" +
         "### Reaction Mechanisms, Molecularity & Rate-Determining Step (RDS)\n" +
-        "A reaction mechanism is a sequence of **elementary steps** whose sum equals the overall balanced equation. **Molecularity** (unimolecular, bimolecular, rarely termolecular) is the number of colliding species in a single elementary step.\n" +
+        "A reaction mechanism is a sequence of **elementary steps** whose sum equals the overall balanced equation. **Molecularity** (unimolecular, bimolecular, rarely termolecular) is the number of reacting particles taking part in a single elementary step.\n" +
         "- **Intermediates** are produced in an earlier step and consumed in a later step (never appear in the overall equation or final rate law).\n" +
         "- **Catalysts** are consumed in an earlier step and regenerated later (absent from the overall equation, but CAN appear in the rate law).\n" +
         "- **Case 1 (Slow Step 1 = RDS):** the rate law equals the rate of Step 1 directly.\n" +
         "- **Case 2 (Fast pre-equilibrium Step 1, Slow Step 2 = RDS):** write `rate = k₂[intermediate][reactant]`, then replace `[intermediate]` using Step 1's equilibrium expression `K₁ = [intermediate] / [reactants]`. The experimental orders match the stoichiometry of ALL species entering up to and including the RDS!\n\n" +
         "### The Arrhenius Equation & Graphical Determination of `E_a`\n" +
         "Svante Arrhenius quantified how `k` grows exponentially with absolute temperature `T` (in **Kelvin**):\n\n" +
-        "`{{ k = A * e^(-E_a / (R T)) }}`\n\n" +
+        "{{ k = A * e^(-E_a / (R T)) }}\n\n" +
         "- `A` is the **Arrhenius (pre-exponential) factor**, incorporating total collision frequency and the steric/orientation probability (same units as `k`).\n" +
         "- `e^(−E_a/RT)` is the fraction of collisions possessing `E ≥ E_a` (`R = 8.31 J K⁻¹ mol⁻¹`, `E_a` in **`J mol⁻¹`**!).\n" +
         "- Taking natural logarithms gives the straight-line form `y = mx + c`:\n\n" +
-        "`{{ ln(k) = -(E_a / R) * (1 / T) + ln(A) }}`\n\n" +
+        "{{ ln(k) = -(E_a / R) * (1 / T) + ln(A) }}\n\n" +
         "Plotting `ln k` against `1/T` (in `K⁻¹`) yields a straight line of **gradient `= −E_a / R`** (so `E_a = −R × gradient`) and **y-intercept `= ln A`**. Comparing two temperatures `T₁` and `T₂` eliminates `A`:\n\n" +
-        "`{{ ln(k_2 / k_1) = (E_a / R) * (1/T_1 - 1/T_2) }}`",
+        "{{ ln(k_2 / k_1) = (E_a / R) * (1/T_1 - 1/T_2) }}",
       diagram:
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 275" role="img" aria-label="Rate versus concentration graphs for 0th, 1st and 2nd order alongside an Arrhenius plot of ln k versus 1 over T">' +
         '<rect width="640" height="275" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>' +
@@ -300,7 +300,7 @@ export const guide: TopicGuide = {
         '<line x1="48" y1="176" x2="276" y2="176" stroke="#0284c7" stroke-width="2.6"/>' +
         '<text x="235" y="168" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#0369a1">0th order</text>' +
         '<line x1="48" y1="226" x2="276" y2="86" stroke="#16a34a" stroke-width="2.6"/>' +
-        '<text x="220" y="102" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#15803d">1st order</text>' +
+        '<text x="232" y="136" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#15803d">1st order</text>' +
         '<path d="M 48 226 Q 170 222 252 52" fill="none" stroke="#dc2626" stroke-width="2.6"/>' +
         '<text x="186" y="64" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">2nd order</text>' +
         '<line x1="316" y1="22" x2="316" y2="256" stroke="#cbd5e1" stroke-dasharray="4 4"/>' +
@@ -313,7 +313,7 @@ export const guide: TopicGuide = {
         '<line x1="366" y1="68" x2="594" y2="146" stroke="#059669" stroke-width="2.4" stroke-dasharray="6 4"/>' +
         '<circle cx="366" cy="68" r="4" fill="#0f172a"/>' +
         '<text x="374" y="62" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#0f172a">intercept = ln A</text>' +
-        '<text x="494" y="198" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#6d28d9">slope = −Ea / R</text>' +
+        '<text x="398" y="166" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#6d28d9">slope = −Ea / R</text>' +
         '<text x="496" y="106" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#047857">Catalysed (gentler slope)</text>' +
         '<polygon points="434,109 494,145 434,145" fill="#7c3aed" opacity="0.16" stroke="#7c3aed" stroke-width="1"/>' +
         '</svg>',
@@ -333,7 +333,7 @@ export const guide: TopicGuide = {
           steps: [
             "Compare Trials 1 and 2 (`[O₂]` constant): `[NO]` doubles (`×2`) and rate quadruples (`2.84 × 10⁻⁵ / 7.1 × 10⁻⁶ = 4 = 2²`), so **2nd order in `NO`**.",
             "Compare Trials 2 and 3 (`[NO]` constant): `[O₂]` doubles (`×2`) and rate doubles (`5.68 / 2.84 = 2 = 2¹`), so **1st order in `O₂`**. Rate equation: `rate = k[NO]²[O₂]` (overall order `3`).",
-            "Substitute Trial 1: `k = {{(7.1 * 10^(-6)) / (0.010^2 * 0.010)}} = {{(7.1 * 10^(-6)) / 10^(-6)}} = 7.1 dm⁶ mol⁻² s⁻¹`.",
+            "Substitute Trial 1: `k =` {{(7.1 * 10^(-6)) / (0.010^2 * 0.010)}} = {{(7.1 * 10^(-6)) / 10^(-6)}} `= 7.1 dm⁶ mol⁻² s⁻¹`.",
             "Mechanism: Step 1 (fast equilibrium) `2NO ⇌ N₂O₂` (`K₁ = [N₂O₂]/[NO]²`, so `[N₂O₂] = K₁[NO]²`); Step 2 (slow RDS) `N₂O₂ + O₂ → 2NO₂`. Then `rate = k₂[N₂O₂][O₂] = k₂K₁[NO]²[O₂] = k[NO]²[O₂]`, matching experiment without requiring an unlikely 3-body collision!",
           ],
           answer: "rate = k[NO]²[O₂]; k = 7.1 dm⁶ mol⁻² s⁻¹",
@@ -349,10 +349,10 @@ export const guide: TopicGuide = {
           problem:
             "A first-order decomposition has `k₁ = 1.20 × 10⁻³ s⁻¹` at `300 K` and `k₂ = 9.60 × 10⁻³ s⁻¹` at `330 K`. Using `R = 8.31 J K⁻¹ mol⁻¹`, calculate the activation energy `E_a` in `kJ mol⁻¹` to 3 significant figures.",
           steps: [
-            "Use the two-temperature Arrhenius equation: `{{ ln(k_2 / k_1) = (E_a / R) * (1/T_1 - 1/T_2) }}`.",
+            "Use the two-temperature Arrhenius equation: {{ ln(k_2 / k_1) = (E_a / R) * (1/T_1 - 1/T_2) }}.",
             "Compute the ratio logarithm: `ln(9.60 × 10⁻³ / 1.20 × 10⁻³) = ln(8) = 2.0794`.",
-            "Compute the reciprocal temperature difference: `{{1/300 - 1/330}} = 3.0303 × 10⁻⁴ K⁻¹`.",
-            "Solve for `E_a`: `E_a = {{(2.0794 * 8.31) / (3.0303 * 10^(-4))}} = 57,025 J mol⁻¹ = 57.0 kJ mol⁻¹`.",
+            "Compute the reciprocal temperature difference: {{1/300 - 1/330}} `= 3.0303 × 10⁻⁴ K⁻¹`.",
+            "Solve for `E_a`: `E_a =` {{(2.0794 * 8.31) / (3.0303 * 10^(-4))}} `= 57,025 J mol⁻¹ = 57.0 kJ mol⁻¹`.",
           ],
           answer: "E_a = 57.0 kJ mol⁻¹",
           yourTurn: {
@@ -375,7 +375,7 @@ export const guide: TopicGuide = {
       strategies: [
         "When no two trials hold a reactant constant, form the full ratio `r₂/r₁ = ([A]₂/[A]₁)^m ([B]₂/[B]₁)^n` after finding one order first.",
         "Check your units of `k` by substituting `mol dm⁻³ s⁻¹` for rate and `mol dm⁻³` for each concentration, then cancelling powers.",
-        "Sanity-check Arrhenius answers: typical covalent chemical reactions have `E_a` between `30` and `250 kJ mol⁻¹`; getting `0.057 kJ mol⁻¹` means you forgot to divide `J` by `1000` or inverted `1/T`.",
+        "Sanity-check Arrhenius answers: typical covalent chemical reactions have `E_a` between `30` and `250 kJ mol⁻¹`; getting `57,000 kJ mol⁻¹` means you forgot to divide `J` by `1000`, and `0.057 kJ mol⁻¹` means you divided by `1000` twice.",
       ],
       thinkDeeper:
         "Can an experimental reaction order ever be fractional (such as `0.5`) or negative (such as `−1`)? Explain what a negative order in a product tells you about a reversible pre-equilibrium step before the RDS.",
@@ -396,10 +396,10 @@ export const guide: TopicGuide = {
         "1. The rate of the forward reaction equals the rate of the reverse reaction (both continue occurring microscopically).\n" +
         "2. Macroscopic properties (concentrations, pressure, colour) remain **constant** (not necessarily equal!).\n\n" +
         "For `aA + bB ⇌ cC + dD`, the equilibrium law is:\n\n" +
-        "`{{ K_c = ([\"C\"]^c [\"D\"]^d) / ([\"A\"]^a [\"B\"]^b) }}`\n\n" +
+        "{{ K_c = ([\"C\"]^c [\"D\"]^d) / ([\"A\"]^a [\"B\"]^b) }}\n\n" +
         "- Pure solids `(s)` and pure liquids `(l)` are omitted from heterogeneous `K_c` expressions because their concentration/activity is constant.\n" +
         "- **Magnitude of `K_c`:** `K_c ≫ 1` means products dominate (lies to the right); `K_c ≪ 1` means reactants dominate (lies to the left).\n" +
-        "- **Algebra of `K_c`:** reversing an equation inverts `K_c → {{1 / K_c}}`; multiplying coefficients by `n` raises `K_c → (K_c)^n`; adding two equilibria multiplies their constants (`K_total = K₁ × K₂`).\n\n" +
+        "- **Algebra of `K_c`:** reversing an equation inverts `K_c →` {{1 / K_c}}; multiplying coefficients by `n` raises `K_c → (K_c)^n`; adding two equilibria multiplies their constants (`K_total = K₁ × K₂`).\n\n" +
         "### Le Chatelier's Principle & Industrial Compromises\n" +
         "When an equilibrium system is disturbed, its position shifts to **partially oppose** the imposed change:\n" +
         "- **Concentration:** adding a reactant shifts right; removing a product shifts right. **`K_c` is unchanged.**\n" +
@@ -414,7 +414,7 @@ export const guide: TopicGuide = {
         "To compute unknown equilibrium concentrations or `K_c`, build an **ICE table** (**I**nitial, **C**hange in stoichiometric multiples of `x`, **E**quilibrium), converting moles to `mol dm⁻³` via `c = n / V` before plugging into `K_c`. When `K_c ≪ 1` (typically `K_c < 10⁻⁴`), you may test the small-`x` approximation (`c₀ − x ≈ c₀`), valid if `x / c₀ < 5%`.\n\n" +
         "### [HL] Gibbs Free Energy & Equilibrium: `ΔG⊖ = −RT ln K`\n" +
         "Thermodynamics and equilibrium are linked quantitatively by:\n\n" +
-        "`{{ Delta G^⊖ = -R T ln(K) }}`\n\n" +
+        "{{ Delta G^⊖ = -R T ln(K) }}\n\n" +
         "- Use `R = 8.31 J K⁻¹ mol⁻¹`, `T` in Kelvin, and convert `ΔG⊖` from `kJ mol⁻¹` to **`J mol⁻¹`** (`× 1000`) before solving for `ln K`!\n" +
         "- `ΔG⊖ < 0` ⇔ `ln K > 0` ⇔ `K > 1` (products favoured at equilibrium).\n" +
         "- `ΔG⊖ = 0` ⇔ `ln K = 0` ⇔ `K = 1` (neither side favoured).\n" +
@@ -433,12 +433,12 @@ export const guide: TopicGuide = {
         '<text x="140" y="58" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#475569">Equilibrium 1</text>' +
         '<text x="325" y="58" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b45309">Shift right (Q &lt; Kc)</text>' +
         '<text x="515" y="58" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#475569">Equilibrium 2 (same Kc)</text>' +
-        '<path d="M 62 128 L 220 128 L 220 68 C 260 90, 340 104, 430 106 L 594 106" fill="none" stroke="#2563eb" stroke-width="2.8"/>' +
-        '<text x="546" y="99" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">[N₂] (−x)</text>' +
-        '<path d="M 62 96 L 220 96 C 275 112, 345 142, 430 148 L 594 148" fill="none" stroke="#dc2626" stroke-width="2.8"/>' +
-        '<text x="540" y="164" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">[H₂] (−3x)</text>' +
-        '<path d="M 62 188 L 220 188 C 275 174, 345 132, 430 126 L 594 126" fill="none" stroke="#16a34a" stroke-width="2.8"/>' +
-        '<text x="536" y="121" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#15803d">[NH₃] (+2x)</text>' +
+        '<path d="M 62 188 L 220 188 L 220 68.3 L 235 70.9 L 250 72.8 L 265 74.2 L 280 75.3 L 295 76.1 L 310 76.7 L 325 77.1 L 340 77.5 L 355 77.7 L 370 77.9 L 385 78.1 L 400 78.2 L 415 78.3 L 430 78.3 L 594 78.3" fill="none" stroke="#2563eb" stroke-width="2.8" stroke-linejoin="round"/>' +
+        '<text x="546" y="94" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#1d4ed8">[N₂] (−x)</text>' +
+        '<path d="M 62 94 L 220 94 L 235 101.6 L 250 107.3 L 265 111.6 L 280 114.8 L 295 117.2 L 310 119.1 L 325 120.4 L 340 121.5 L 355 122.2 L 370 122.8 L 385 123.2 L 400 123.6 L 415 123.8 L 430 124.0 L 594 124" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linejoin="round"/>' +
+        '<text x="540" y="118" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">[H₂] (−3x)</text>' +
+        '<path d="M 62 168 L 220 168 L 235 162.9 L 250 159.1 L 265 156.3 L 280 154.1 L 295 152.5 L 310 151.3 L 325 150.4 L 340 149.7 L 355 149.2 L 370 148.8 L 385 148.5 L 400 148.3 L 415 148.1 L 430 148.0 L 594 148" fill="none" stroke="#16a34a" stroke-width="2.8" stroke-linejoin="round"/>' +
+        '<text x="536" y="163" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#15803d">[NH₃] (+2x)</text>' +
         '<text x="220" y="239" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#0f172a">t₁ (N₂ spike)</text>' +
         '<text x="430" y="239" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#0f172a">t₂ (new eq.)</text>' +
         '</svg>',
@@ -450,10 +450,10 @@ export const guide: TopicGuide = {
           problem:
             "At `700 K`, `K_c = 49.0` for `H₂(g) + I₂(g) ⇌ 2HI(g)`. Initially `0.400 mol` of `H₂(g)` and `0.400 mol` of `I₂(g)` are sealed in a `2.00 dm³` flask with no `HI`. Calculate the equilibrium concentration of `HI(g)`.",
           steps: [
-            "Convert initial moles to concentrations: `[H₂]₀ = [I₂]₀ = {{0.400 / 2.00}} = 0.200 mol dm⁻³`; `[HI]₀ = 0`.",
+            "Convert initial moles to concentrations: `[H₂]₀ = [I₂]₀ =` {{0.400 / 2.00}} `= 0.200 mol dm⁻³`; `[HI]₀ = 0`.",
             "Set up ICE concentrations: `[H₂]_eq = 0.200 − x`, `[I₂]_eq = 0.200 − x`, `[HI]_eq = 2x`.",
-            "Substitute into `K_c`: `49.0 = {{ (2x)^2 / (0.200 - x)^2 }}`.",
-            "Take the positive square root of both sides: `7.00 = {{ (2x) / (0.200 - x) }}` → `1.40 − 7.00x = 2.00x` → `9.00x = 1.40` → `x = 0.1556 mol dm⁻³`.",
+            "Substitute into `K_c`: `49.0 =` {{ (2x)^2 / (0.200 - x)^2 }}.",
+            "Take the positive square root of both sides: `7.00 =` {{ (2x) / (0.200 - x) }} → `1.40 − 7.00x = 2.00x` → `9.00x = 1.40` → `x = 0.1556 mol dm⁻³`.",
             "Therefore `[HI]_eq = 2x = 2 × 0.1556 = 0.311 mol dm⁻³`.",
           ],
           answer: "[HI]_eq = 0.311 mol dm⁻³",
@@ -471,7 +471,7 @@ export const guide: TopicGuide = {
             "At `298 K`, a reversible reaction has `ΔG⊖ = −16.5 kJ mol⁻¹`. Using `R = 8.31 J K⁻¹ mol⁻¹`, calculate the equilibrium constant `K` to 3 significant figures.",
           steps: [
             "Convert `ΔG⊖` to `J mol⁻¹`: `ΔG⊖ = −16.5 × 1000 = −16,500 J mol⁻¹`.",
-            "Rearrange `ΔG⊖ = −RT ln K`: `ln K = {{ -Delta G^⊖ / (R T) }} = {{ 16500 / (8.31 * 298) }} = {{ 16500 / 2476.38 }} = 6.663`.",
+            "Rearrange `ΔG⊖ = −RT ln K`: `ln K =` {{ -Delta G^⊖ / (R T) }} = {{ 16500 / (8.31 * 298) }} = {{ 16500 / 2476.38 }} `= 6.663`.",
             "Exponentiate: `K = e^(6.663) = 783` (since `ΔG⊖ < 0`, `K > 1` as expected!).",
           ],
           answer: "K = 783",
@@ -643,7 +643,7 @@ export const guide: TopicGuide = {
       {
         topic: "Collision Theory Marks",
         device: "F-E-O (Frequency · Energy ≥ Ea · Orientation)",
-        explanation: "Every full-mark IB kinetics explanation mentions collision **F**requency, fraction with **E**nergy `≥ E_a`, and steric **O**rientation.",
+        explanation: "Collision theory rests on three ideas: collision **F**requency, the fraction of particles with **E**nergy `≥ E_a`, and correct **O**rientation. In an answer, say which of them the change affects: usually **F**, **E** or both, not **O**.",
         level: "SL",
       },
       {
@@ -654,8 +654,8 @@ export const guide: TopicGuide = {
       },
       {
         topic: "Q vs K Direction",
-        device: "Alphabetical Pac-Man (Q < K → right; K < Q → left)",
-        explanation: "Write `Q` and `K` in alphabetical order (`Q` vs `K`): the inequality arrow `<` or `>` literally points in the direction the reaction shifts! (`Q < K` shifts right; `Q > K` shifts left — or put `K` on the number line and move `Q` toward `K`!)",
+        device: "Pac-Man Rule (Q < K → right; Q > K → left)",
+        explanation: "Write `Q` first, then `K`. The sign is Pac-Man's open mouth, and the reaction shifts the way the mouth opens: `Q < K` opens to the right → shifts right (forward); `Q > K` opens to the left → shifts left (reverse). Or put `K` on a number line and move `Q` toward it.",
         level: "HL",
       },
     ],

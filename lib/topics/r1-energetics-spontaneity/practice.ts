@@ -109,7 +109,7 @@ export const practice: TopicPractice = {
       id: "r1-energetics-spontaneity-quiz-q05",
       kind: "mcq",
       difficulty: "core",
-      level: "SL",
+      level: "HL",
       commandTerm: "Identify",
       guideRef: "hess-bond-enthalpies-fuels",
       strategy: "Hess combustion vs formation cycles",
@@ -188,7 +188,7 @@ export const practice: TopicPractice = {
       answer: { type: "number", value: 21, tolerance: 0.5, display: "+21 kJ mol⁻¹" },
       traps: [
         { spec: { type: "number", value: -21, tolerance: 0.5 }, feedback: "Check the sign: +720 − 699 is positive (+21 kJ mol⁻¹, endothermic)." },
-        { spec: { type: "number", value: 1419, tolerance: 2 }, feedback: "Hydration enthalpies are exothermic (negative) and must be subtracted from +ΔH_lat⊖." },
+        { spec: { type: "number", value: 1419, tolerance: 2 }, feedback: "Hydration enthalpies are negative, so add them as negative numbers: +720 + (−340) + (−359)." },
       ],
       hints: [
         "Apply ΔH_sol⊖ = ΔH_lat⊖ + ΔH_hyd⊖(K⁺) + ΔH_hyd⊖(Cl⁻).",
@@ -533,7 +533,7 @@ export const practice: TopicPractice = {
           id: "r1-energetics-spontaneity-p1-q11",
           kind: "short",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Calculate",
           guideRef: "hess-bond-enthalpies-fuels",
           strategy: "Hess's Law from ΔH_f⊖",
@@ -558,7 +558,7 @@ export const practice: TopicPractice = {
           id: "r1-energetics-spontaneity-p1-q12",
           kind: "short",
           difficulty: "core",
-          level: "SL",
+          level: "HL",
           commandTerm: "Calculate",
           guideRef: "hess-bond-enthalpies-fuels",
           strategy: "Hess's Law from ΔH_c⊖ for glucose",
@@ -629,7 +629,7 @@ export const practice: TopicPractice = {
           commandTerm: "Evaluate",
           guideRef: "hess-bond-enthalpies-fuels",
           strategy: "Extended evaluation of fuels & fuel cells",
-          marks: 6,
+          marks: 7,
           question:
             "Evaluate the use of **acidic PEM hydrogen fuel cells** compared with **bioethanol internal combustion engines** for powering urban public buses. Include both PEM fuel-cell electrode half-equations, energy efficiency, specific energy vs volumetric energy density, and lifecycle carbon emissions.",
           hints: [
@@ -644,19 +644,12 @@ export const practice: TopicPractice = {
             "4. Lifecycle carbon balance: Bioethanol releases CO₂ on combustion that was recently absorbed via photosynthesis, approaching carbon neutrality, though fertiliser manufacture, distillation energy, and arable land-use competition limit sustainability.\n" +
             "5. Hydrogen upstream impact: Hydrogen is only truly zero-carbon when produced as green H₂ via renewable electrolysis; grey H₂ from steam reforming of methane still emits large amounts of CO₂.\n" +
             "6. Overall judgement: For dense cities prioritising clean air and quiet efficiency, PEM fuel-cell buses are superior provided green hydrogen supply and refuelling infrastructure exist, whereas bioethanol offers an immediate drop-in transition fuel.",
-          markScheme: [
-            { point: "Correct acidic PEM anode half-equation: H₂ → 2H⁺ + 2e⁻.", keywords: ["2h+", "2e-", "anode"] },
-            { point: "Correct acidic PEM cathode half-equation: O₂ + 4H⁺ + 4e⁻ → 2H₂O.", keywords: ["4h+", "4e-", "cathode", "tailpipe"] },
-            { point: "Fuel cells achieve higher efficiency (~50–60%) via direct electrical conversion than heat engines (~25–30%).", keywords: ["50", "direct", "waste heat", "efficiency"] },
-            { point: "Contrasts H₂ high specific energy / low volumetric energy density (pressurised tanks) with liquid bioethanol's compact storage.", keywords: ["142", "pressurised", "pressurized", "volumetric", "existing"] },
-            { point: "Evaluates bioethanol photosynthesis carbon uptake against land use / fertiliser / distillation costs.", keywords: ["photosynthesis", "land", "fertiliser", "fertilizer", "distillation"] },
-            { point: "Distinguishes green H₂ (renewable electrolysis) from grey H₂ (steam methane reforming) with a justified conclusion.", keywords: ["electrolysis", "steam reforming", "green", "superior"] },
-          ],
+          markScheme: [{"point":"Correct acidic PEM anode half-equation: H₂ → 2H⁺ + 2e⁻.","keywords":["2h+","2e-","anode"]},{"point":"Correct acidic PEM cathode half-equation: O₂ + 4H⁺ + 4e⁻ → 2H₂O.","keywords":["4h+","4e-","cathode","tailpipe"]},{"point":"Fuel cells achieve higher efficiency (~50–60%) via direct electrical conversion than heat engines (~25–30%).","keywords":["50","direct","waste heat","efficiency"]},{"point":"Contrasts H₂ high specific energy / low volumetric energy density (pressurised tanks) with liquid bioethanol's compact storage.","keywords":["142","pressurised","pressurized","volumetric","existing"]},{"point":"Evaluates bioethanol photosynthesis carbon uptake against land use / fertiliser / distillation costs.","keywords":["photosynthesis","land","fertiliser","fertilizer","distillation"]},{"point":"Life-cycle carbon of hydrogen depends on its source: green H₂ (electrolysis with renewable electricity) is low-carbon, grey H₂ (steam methane reforming) is not.","keywords":["electrolysis","steam reforming","green"]},{"point":"Ends with a judgement that follows from the comparison (either choice can score if justified).","keywords":["superior","overall judgement"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No relevant chemical or energetic evaluation." },
             { band: "1–2", marks: [1, 2], descriptor: "Lists isolated facts (e.g. H₂ emits water) with incomplete or missing half-equations and no balanced evaluation.", indicators: ["Gives one advantage or one half-equation only."] },
             { band: "3–4", marks: [3, 4], descriptor: "Provides accurate half-equations and compares efficiency or energy density, with partial lifecycle carbon discussion.", indicators: ["Both electrode equations correct plus 2 valid comparative criteria."] },
-            { band: "5–6", marks: [5, 6], descriptor: "Comprehensive, well-balanced IB evaluation integrating exact PEM electrochemistry, efficiency, specific energy vs volumetric density, green vs grey H₂, bioethanol carbon neutrality limits, and a reasoned judgement.", indicators: ["Explicitly weighs upstream H₂ production and bioethanol land/energy costs before concluding."] },
+            { band: "5–7", marks: [5,7], descriptor: "Comprehensive, well-balanced IB evaluation integrating exact PEM electrochemistry, efficiency, specific energy vs volumetric density, green vs grey H₂, bioethanol carbon neutrality limits, and a reasoned judgement.", indicators: ["Explicitly weighs upstream H₂ production and bioethanol land/energy costs before concluding."] },
           ],
         },
       ],
@@ -678,7 +671,7 @@ export const practice: TopicPractice = {
           commandTerm: "Define",
           guideRef: "born-haber-solution-hl",
           strategy: "Exact IB HL enthalpy definitions with state symbols",
-          marks: 3,
+          marks: 6,
           question:
             "Define each term and write a representative equation including **state symbols**: (a) lattice enthalpy (IB convention), (b) enthalpy of atomisation of chlorine, and (c) first electron affinity of chlorine.",
           hints: [
@@ -689,11 +682,7 @@ export const practice: TopicPractice = {
             "(a) Lattice enthalpy: enthalpy change when 1 mole of a solid ionic compound is separated into its gaseous ions under standard conditions; e.g. NaCl(s) → Na⁺(g) + Cl⁻(g) (endothermic, > 0).\n" +
             "(b) Enthalpy of atomisation: enthalpy change when 1 mole of gaseous atoms is formed from the element in its standard state; ½Cl₂(g) → Cl(g).\n" +
             "(c) First electron affinity: enthalpy change when 1 mole of electrons is added to 1 mole of gaseous atoms to form 1 mole of gaseous 1− ions; Cl(g) + e⁻ → Cl⁻(g).",
-          markScheme: [
-            { point: "Lattice enthalpy: 1 mol solid ionic compound separated into gaseous ions + equation e.g. NaCl(s) → Na⁺(g) + Cl⁻(g).", keywords: ["gaseous ions", "separated", "nacl(s)"] },
-            { point: "Enthalpy of atomisation: 1 mol gaseous atoms from element in standard state + ½Cl₂(g) → Cl(g).", keywords: ["gaseous atoms", "standard state", "½cl", "0.5cl"] },
-            { point: "First electron affinity: adding 1 mol electrons to 1 mol gaseous atoms forming 1 mol gaseous 1− ions + Cl(g) + e⁻ → Cl⁻(g).", keywords: ["1− ions", "cl(g) + e", "gaseous atoms to form"] },
-          ],
+          markScheme: [{"point":"Lattice enthalpy defined: enthalpy change when 1 mole of a solid ionic compound is separated into its gaseous ions.","keywords":["into its gaseous ions","separated"]},{"point":"Lattice enthalpy equation with state symbols, e.g. NaCl(s) → Na⁺(g) + Cl⁻(g).","keywords":["nacl(s)"]},{"point":"Enthalpy of atomisation defined: enthalpy change when 1 mole of gaseous atoms is formed from the element in its standard state.","keywords":["gaseous atoms is formed","standard state"]},{"point":"Atomisation equation with state symbols: ½Cl₂(g) → Cl(g).","keywords":["½cl₂","½ cl₂","1/2 cl₂","1/2cl₂","0.5cl₂","0.5 cl₂"]},{"point":"First electron affinity defined: enthalpy change when 1 mole of electrons is added to 1 mole of gaseous atoms to form 1 mole of gaseous 1− ions.","keywords":["1− ions","gaseous atoms to form"]},{"point":"Electron affinity equation with state symbols: Cl(g) + e⁻ → Cl⁻(g).","keywords":["cl(g) + e"]}],
         },
         {
           id: "r1-energetics-spontaneity-p2-q02",
@@ -1038,16 +1027,16 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "States spontaneity condition ΔG < 0 (and ΔG = 0 at equilibrium, ΔG > 0 non-spontaneous).", keywords: ["equilibrium", "non-spontaneous", "δg < 0"] },
             { point: "Explains both temperature-independent cases: (−,+) always spontaneous; (+,−) never spontaneous.", keywords: ["all temperatures", "never spontaneous"] },
-            { point: "Explains both temperature-dependent cases: (−,−) low T only; (+,+) high T only, with relevant examples.", keywords: ["low temperatures", "high temperatures", "caco"] },
+            { point: "Explains both temperature-dependent cases: (−,−) low T only; (+,+) high T only.", keywords: ["low temperatures", "high temperatures", "caco"] },
             { point: "Maps linear ΔG vs T graph: y-intercept = ΔH⊖ and gradient = −ΔS⊖.", keywords: ["y-intercept", "gradient", "downward"] },
-            { point: "Identifies x-intercept (ΔG = 0) as crossover temperature T* = ΔH/ΔS with matching kJ/J units.", keywords: ["horizontal axis", "matching energy", "t*"] },
+            { point: "Identifies x-intercept (ΔG = 0) as the crossover temperature T* = ΔH/ΔS.", keywords: ["horizontal axis", "matching energy", "t*"] },
             { point: "Contrasts thermodynamic feasibility (ΔG < 0) with kinetic stability (high activation energy barrier, e.g. diamond/graphite or H₂ + O₂).", keywords: ["activation energy", "diamond", "negligible rate"] },
           ],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No relevant thermodynamic discussion." },
             { band: "1–2", marks: [1, 2], descriptor: "States ΔG < 0 or describes 1–2 sign combinations without graphical analysis or kinetic contrast.", indicators: ["Partial coverage of sign rules only."] },
             { band: "3–4", marks: [3, 4], descriptor: "Covers all four sign regimes accurately and identifies at least one graph feature (intercept or gradient) or kinetic stability.", indicators: ["All 4 quadrants right, plus partial graph/kinetics discussion."] },
-            { band: "5–6", marks: [5, 6], descriptor: "Cohesive IB HL synthesis covering all four sign combinations with chemical examples, full ΔG vs T intercept/gradient/crossover-T analysis, and rigorous contrast between thermodynamic feasibility and kinetic stability.", indicators: ["Explicitly notes gradient = −ΔS (negative slope ⇒ ΔS > 0) and unit consistency."] },
+            { band: "5–6", marks: [5, 6], descriptor: "Cohesive IB HL synthesis covering all four sign combinations, full ΔG vs T intercept/gradient/crossover-T analysis, and rigorous contrast between thermodynamic feasibility and kinetic stability.", indicators: ["Explicitly notes gradient = −ΔS (negative slope ⇒ ΔS > 0)."] },
           ],
         },
       ],
@@ -1086,7 +1075,7 @@ export const practice: TopicPractice = {
       id: "r1-energetics-spontaneity-ch-q02",
       kind: "short",
       difficulty: "challenge",
-      level: "SL",
+      level: "HL",
       commandTerm: "Calculate",
       guideRef: "hess-bond-enthalpies-fuels",
       strategy: "Resonance stabilisation energy of benzene",
@@ -1117,7 +1106,7 @@ export const practice: TopicPractice = {
         "Calculate the lattice enthalpy `ΔH_lat⊖` (IB endothermic dissociation convention, in **kJ mol⁻¹**, include sign) of aluminium oxide, `Al₂O₃(s)`, using (`kJ mol⁻¹`): `ΔH_f⊖(Al₂O₃) = −1676`, `ΔH_at⊖(Al) = +330`, `(IE₁ + IE₂ + IE₃)(Al) = +5139`, `ΔH_at⊖(½O₂) = +249`, `EA₁(O) = −141`, `EA₂(O) = +753`.",
       answer: { type: "number", value: 15197, tolerance: 10, display: "+15 197 kJ mol⁻¹" },
       traps: [
-        { spec: { type: "number", value: 7758, tolerance: 10 }, feedback: "Check stoichiometry carefully: 1 mol Al₂O₃ contains 2 mol Al³⁺ and 3 mol O²⁻!" },
+        { spec: { type: "number", value: 8006, tolerance: 10 }, feedback: "Check stoichiometry carefully: 1 mol Al₂O₃ contains 2 mol Al³⁺ and 3 mol O²⁻!" },
       ],
       hints: [
         "Formation equation: 2Al(s) + 3/2 O₂(g) → Al₂O₃(s) requires 2×(Al atomisation + IE sum) and 3×(O atomisation + EA₁ + EA₂).",
@@ -1182,7 +1171,7 @@ export const practice: TopicPractice = {
       kind: "written",
       difficulty: "challenge",
       level: "SL",
-      commandTerm: "Evaluate",
+      commandTerm: "Explain",
       guideRef: "enthalpy-calorimetry",
       strategy: "Weak vs strong acid calorimetry design",
       marks: 4,
@@ -1201,12 +1190,12 @@ export const practice: TopicPractice = {
         { point: "Weak acid CH₃COOH is only partially ionised/dissociated (unlike fully ionised HCl).", keywords: ["partially", "weak acid", "completely ionised", "completely ionized"] },
         { point: "Endothermic energy is absorbed to dissociate / break the O−H bond in CH₃COOH, lowering |ΔH|.", keywords: ["endothermic", "dissociat", "o-h", "o−h"] },
         { point: "Doubling concentration doubles ΔT while thermometer absolute uncertainty is unchanged, halving % uncertainty.", keywords: ["doubles", "halved", "percentage uncertainty", "absolute uncertainty"] },
-        { point: "Polystyrene has lower thermal conductivity / better insulation AND lower heat capacity than glass.", keywords: ["conductivity", "heat capacity", "insulat"] },
+        { point: "Polystyrene insulates better (lower thermal conductivity) and/or has a lower heat capacity than a glass beaker, so less heat is lost.", keywords: ["conductivity", "heat capacity", "insulat"] },
       ],
       markbands: [
         { band: "0", marks: [0, 0], descriptor: "No valid energetic or experimental reasoning." },
         { band: "1–2", marks: [1, 2], descriptor: "Explains one aspect (e.g. polystyrene insulation or weak-acid dissociation) without full quantitative/uncertainty justification.", indicators: ["Partial coverage of 1–2 parts."] },
-        { band: "3–4", marks: [3, 4], descriptor: "Thoroughly explains endothermic weak-acid dissociation, percentage-uncertainty halving at higher ΔT, and both thermal-insulation and heat-capacity advantages of polystyrene.", indicators: ["Explicitly connects endothermic ionisation and fixed absolute thermometer uncertainty."] },
+        { band: "3–4", marks: [3, 4], descriptor: "Thoroughly explains endothermic weak-acid dissociation, percentage-uncertainty halving at higher ΔT, and why polystyrene loses less heat than glass.", indicators: ["Explicitly connects endothermic ionisation and fixed absolute thermometer uncertainty."] },
       ],
     },
     {

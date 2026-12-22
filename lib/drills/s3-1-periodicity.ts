@@ -286,7 +286,7 @@ const periodicTrendsOxidesDrill: Drill = {
         const win = wantLarger ? (a.ie1 > b.ie1 ? a : b) : a.ie1 < b.ie1 ? a : b;
         const lose = win === a ? b : a;
         return {
-          prompt: `Which element has the **${wantLarger ? "higher" : "lower"}** first ionization energy (\`IE₁\`): **${a.sym}** or **${b.sym}**? Type the element symbol.`,
+          prompt: `${(a.z - b.z) * (a.ie1 - b.ie1) < 0 ? "**[HL]** " : ""}Which element has the **${wantLarger ? "higher" : "lower"}** first ionization energy (\`IE₁\`): **${a.sym}** or **${b.sym}**? Type the element symbol.`,
           answer: { type: "text", accept: [win.sym, win.name], display: win.sym },
           solution: [
             `Compare IB Data Booklet \`IE₁\` values: \`${a.sym} = ${a.ie1} kJ mol⁻¹\`, \`${b.sym} = ${b.ie1} kJ mol⁻¹\`.`,
@@ -350,7 +350,7 @@ const periodicTrendsOxidesDrill: Drill = {
       const prompt =
         rxn.ask === "product"
           ? `When \`${num(nOx)} mol\` of \`${rxn.oxide}\` reacts completely with excess \`${rxn.reagent}\`, how many **moles of \`${rxn.product}\`** are formed?`
-          : `What is the minimum number of **moles of \`${rxn.reagent}\`** required to react completely with \`${num(nOx)} mol\` of \`${rxn.oxide}\`?`;
+          : `What is the minimum number of **moles of \`${rxn.reagent}\`** required to convert \`${num(nOx)} mol\` of \`${rxn.oxide}\` completely into \`${rxn.product}\`?`;
       return {
         prompt,
         answer: { type: "number", value: ans, tolerance: 0.02, display: `${num(ans)} mol` },
@@ -394,13 +394,13 @@ const periodicTrendsOxidesDrill: Drill = {
 
     // Volume (cm³) of HCl or NaOH needed to react with n mol of Period 3 oxide
     const VOL_RXNS = [
-      { oxide: "MgO", reagent: "HCl", ratio: 2, eq: "MgO + 2HCl → MgCl₂ + H₂O" },
-      { oxide: "Na₂O", reagent: "HCl", ratio: 2, eq: "Na₂O + 2HCl → 2NaCl + H₂O" },
-      { oxide: "Al₂O₃", reagent: "HCl", ratio: 6, eq: "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O" },
-      { oxide: "Al₂O₃", reagent: "NaOH", ratio: 2, eq: "Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄" },
-      { oxide: "SiO₂", reagent: "NaOH", ratio: 2, eq: "SiO₂ + 2NaOH → Na₂SiO₃ + H₂O" },
-      { oxide: "SO₃", reagent: "NaOH", ratio: 2, eq: "SO₃ + 2NaOH → Na₂SO₄ + H₂O" },
-      { oxide: "SO₂", reagent: "NaOH", ratio: 2, eq: "SO₂ + 2NaOH → Na₂SO₃ + H₂O" },
+      { oxide: "MgO", reagent: "HCl", product: "MgCl₂", ratio: 2, eq: "MgO + 2HCl → MgCl₂ + H₂O" },
+      { oxide: "Na₂O", reagent: "HCl", product: "NaCl", ratio: 2, eq: "Na₂O + 2HCl → 2NaCl + H₂O" },
+      { oxide: "Al₂O₃", reagent: "HCl", product: "AlCl₃", ratio: 6, eq: "Al₂O₃ + 6HCl → 2AlCl₃ + 3H₂O" },
+      { oxide: "Al₂O₃", reagent: "NaOH", product: "NaAl(OH)₄", ratio: 2, eq: "Al₂O₃ + 2NaOH + 3H₂O → 2NaAl(OH)₄" },
+      { oxide: "SiO₂", reagent: "NaOH", product: "Na₂SiO₃", ratio: 2, eq: "SiO₂ + 2NaOH → Na₂SiO₃ + H₂O" },
+      { oxide: "SO₃", reagent: "NaOH", product: "Na₂SO₄", ratio: 2, eq: "SO₃ + 2NaOH → Na₂SO₄ + H₂O" },
+      { oxide: "SO₂", reagent: "NaOH", product: "Na₂SO₃", ratio: 2, eq: "SO₂ + 2NaOH → Na₂SO₃ + H₂O" },
     ];
     const r = rng.pick(VOL_RXNS);
     const nOx = clean(rng.int(1, 15) * 0.01); // 0.01 to 0.15 mol
@@ -408,7 +408,7 @@ const periodicTrendsOxidesDrill: Drill = {
     const volCm3 = roundTo(((nOx * r.ratio) / cReag) * 1000, 1);
     const volDm3 = roundTo((nOx * r.ratio) / cReag, 4);
     return {
-      prompt: `Calculate the minimum volume (in \`cm³\`) of \`${num(cReag)} mol dm⁻³\` \`${r.reagent}(aq)\` required to react completely with \`${num(nOx)} mol\` of \`${r.oxide}\`.`,
+      prompt: `Calculate the minimum volume (in \`cm³\`) of \`${num(cReag)} mol dm⁻³\` \`${r.reagent}(aq)\` required to convert \`${num(nOx)} mol\` of \`${r.oxide}\` completely into \`${r.product}\`.`,
       answer: { type: "number", value: volCm3, tolerance: roundTo(Math.max(0.5, volCm3 * 0.01), 2), display: `${num(volCm3)} cm³` },
       solution: [
         `Balanced equation: \`${r.eq}\` (ratio \`1 : ${r.ratio}\`).`,
@@ -610,7 +610,7 @@ const dSplittingColourDrill: Drill = {
       const lam = rng.pick(band.lambdas);
       return {
         prompt: `An octahedral transition-metal complex shows its maximum visible absorption at \`λ = ${lam} nm\`. Using the IB colour wheel, state the **observed** (transmitted) colour of the solution.`,
-        answer: { type: "text", accept: band.accept, display: band.observed },
+        answer: { type: "text", accept: [...band.accept, ...band.accept.flatMap((colour) => [`${colour} light`, `${colour} solution`])], display: band.observed },
         solution: [
           `On the IB 6-sector colour wheel, \`${lam} nm\` lies in the **${band.absorbed}** region.`,
           `The solution transmits the complementary colour directly opposite ${band.absorbed}: **${band.observed}**.`,
@@ -665,7 +665,7 @@ const dSplittingColourDrill: Drill = {
       hint: "Convert `ΔE` to `J mol⁻¹` (`× 1000`), solve `λ = N_A h c / ΔE` in metres, then multiply by `10⁹` for `nm`.",
       traps: [
         {
-          spec: { type: "number", value: roundTo(ans / 1000, 3), tolerance: 0.02 },
+          spec: { type: "number", value: Math.round(exactNm * 1000), tolerance: Math.round(exactNm * 10) },
           feedback: "Did you forget to convert `kJ mol⁻¹` into `J mol⁻¹` (`× 1000`)?",
         },
       ],

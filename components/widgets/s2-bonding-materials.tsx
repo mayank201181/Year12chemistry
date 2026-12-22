@@ -51,7 +51,7 @@ const VSEPR_TABLE: Record<string, VseprConfig> = {
     angles: "180°",
     hybridization: "sp",
     symmetricPolar: false,
-    examples: "CO₂, CS₂, BeCl₂(g), HCN",
+    examples: "CO₂, CS₂, BeCl₂(g)",
     note: "Two bonding domains sit 180° apart. Equal opposite dipoles cancel completely unless one ligand is substituted (e.g. O=C=S or H−C≡N).",
     bonds: [
       { dx: -95, dy: 0, style: "solid" },
@@ -112,14 +112,14 @@ const VSEPR_TABLE: Record<string, VseprConfig> = {
     hybridization: "sp³",
     symmetricPolar: true,
     examples: "NH₃, PCl₃, H₃O⁺",
-    note: "Greater LP–BP repulsion compresses the three bonds from 109.5° down to 107°. All three dipoles point slightly downwards away from the lone pair → polar.",
+    note: "Greater LP–BP repulsion compresses the three bonds from 109.5° down to 107°. In NH₃ the three N−H dipoles add up to a net dipole towards N and its lone pair, as drawn (in PCl₃ it points the other way, towards the Cl atoms) → polar.",
     bonds: [
       { dx: -72, dy: 44, style: "solid" },
       { dx: 68, dy: 52, style: "wedge", isSub: true },
       { dx: 18, dy: 58, style: "dash" },
     ],
     lonePairs: [{ dx: 0, dy: -56, rot: 0 }],
-    netDipole: { dx: 0, dy: 58 },
+    netDipole: { dx: 0, dy: -58 },
   },
   "4-2": {
     edg: "Tetrahedral",
@@ -128,7 +128,7 @@ const VSEPR_TABLE: Record<string, VseprConfig> = {
     hybridization: "sp³",
     symmetricPolar: true,
     examples: "H₂O (also bent but narrower: H₂S ~92°, OF₂ ~103°)",
-    note: "Two bulky lone pairs exert LP–LP > LP–BP > BP–BP repulsion, compressing the angle to 104.5° and creating a strong net dipole moment (polar).",
+    note: "Two bulky lone pairs exert LP–LP > LP–BP > BP–BP repulsion, compressing the angle to 104.5°. In H₂O the two O−H dipoles add up to a strong net dipole towards O, as drawn (polar).",
     bonds: [
       { dx: -66, dy: 50, style: "solid" },
       { dx: 66, dy: 50, style: "solid", isSub: true },
@@ -137,7 +137,7 @@ const VSEPR_TABLE: Record<string, VseprConfig> = {
       { dx: -44, dy: -46, rot: -35 },
       { dx: 44, dy: -46, rot: 35 },
     ],
-    netDipole: { dx: 0, dy: 58 },
+    netDipole: { dx: 0, dy: -58 },
   },
   "5-0": {
     edg: "Trigonal bipyramidal",
@@ -163,7 +163,7 @@ const VSEPR_TABLE: Record<string, VseprConfig> = {
     hybridization: "Expanded octet [HL]",
     symmetricPolar: true,
     examples: "SF₄, SeF₄, TeCl₄",
-    note: "The lone pair occupies an **equatorial** site (only two 90° neighbours instead of three), bending axial and equatorial bonds away → asymmetric and polar.",
+    note: "The lone pair occupies an equatorial site (only two 90° neighbours instead of three), bending axial and equatorial bonds away → asymmetric and polar.",
     bonds: [
       { dx: 8, dy: -80, style: "solid", isSub: true },
       { dx: 8, dy: 80, style: "solid" },
@@ -466,7 +466,7 @@ function VseprExplorer() {
             {isPolar && dipoleVec ? (
               <g transform="translate(382, 128)">
                 <text x={0} y={-52} fontSize={10} fontWeight={800} textAnchor="middle" fill="#dc2626">
-                  Net dipole μ
+                  Net dipole μ (→ δ⁻)
                 </text>
                 <line
                   x1={-dipoleVec.dx * 0.35}
@@ -576,15 +576,15 @@ const PRESETS: readonly PresetPoint[] = [
 
 const LANDMARKS: readonly { label: string; avg: number; diff: number; dx?: number; dy?: number }[] = [
   { label: "CsF", avg: 2.4, diff: 3.2, dx: 8, dy: 3 },
-  { label: "NaCl", avg: 2.05, diff: 2.3, dx: -32, dy: 3 },
+  { label: "NaCl", avg: 2.05, diff: 2.3, dx: -38, dy: 3 },
   { label: "MgO", avg: 2.35, diff: 2.1, dx: 8, dy: 4 },
-  { label: "AlCl₃", avg: 2.4, diff: 1.6, dx: 8, dy: 3 },
+  { label: "AlCl₃", avg: 2.4, diff: 1.6, dx: 6, dy: -3.5 },
   { label: "SiO₂", avg: 2.65, diff: 1.5, dx: 8, dy: 5 },
   { label: "HCl", avg: 2.7, diff: 1.0, dx: 8, dy: 3 },
-  { label: "Si", avg: 1.9, diff: 0.0, dx: 0, dy: -8 },
-  { label: "CuZn", avg: 1.75, diff: 0.3, dx: -34, dy: -4 },
+  { label: "Cu", avg: 1.9, diff: 0.0, dx: 0, dy: -8 },
+  { label: "CuZn", avg: 1.75, diff: 0.3, dx: -8, dy: -7 },
   { label: "Cs", avg: 0.8, diff: 0.0, dx: -6, dy: 14 },
-  { label: "F₂", avg: 4.0, diff: 0.0, dx: 4, dy: 14 },
+  { label: "F₂", avg: 4.0, diff: 0.0, dx: -3, dy: -8 },
 ];
 
 const CHI_REF: readonly [number, string][] = [
@@ -631,12 +631,13 @@ function classifyBonding(avg: number, diff: number): {
         "Large Δχ drives electron transfer into a 3D lattice of cations and anions: high melting point, brittle, conducts only when molten or aqueous.",
     };
   }
-  if (avg <= 2.05 && diff <= 0.85) {
+  // Same sloping border as the one drawn: (2.05, 0) to (1.9, 0.85).
+  if (diff <= 0.85 && avg <= 2.05 - (0.15 / 0.85) * diff + 1e-9) {
     return {
       region: "Metallic",
       tone: "brand",
       summary:
-        "Low χ_avg and low Δχ mean valence electrons delocalize freely across a cation lattice: malleable, lustrous, conducts electricity in solid and molten states.",
+        "Low χ_avg and low Δχ mean valence electrons delocalize freely across a cation lattice: malleable, lustrous, conducts electricity in solid and molten states. Near the covalent border (χ_avg ≈ 1.9–2.1) the model is blurred: Cu (1.9) is a metal, but Si (also 1.9) is a covalent network semiconductor.",
     };
   }
   if (diff < 0.45) {
@@ -651,7 +652,8 @@ function classifyBonding(avg: number, diff: number): {
     region: "Polar Covalent",
     tone: "ink",
     summary:
-      "High χ_avg and intermediate Δχ produce unequal covalent sharing (δ⁺/δ⁻ dipoles): either polar molecular liquids/gases (H₂O, HCl, Al₂Cl₆) or polar covalent networks (SiO₂).",
+      "High χ_avg and intermediate Δχ produce unequal covalent sharing (δ⁺/δ⁻ dipoles): either polar molecular liquids/gases (H₂O, HCl, Al₂Cl₆) or polar covalent networks (SiO₂)." +
+      (diff >= 1.5 && avg < 2.2 ? " This point is close to the ionic border, where the model is only approximate: Na₂S and Mg₃N₂ (both Δχ = 1.7) are ionic compounds." : ""),
   };
 }
 
@@ -660,7 +662,7 @@ function BondingTrianglePlotter() {
   const [chiB, setChiB] = useState<number>(3.2);
 
   const avg = (chiA + chiB) / 2;
-  const diff = Math.abs(chiA - chiB);
+  const diff = Math.round(Math.abs(chiA - chiB) * 10) / 10; // 3.4 − 1.6 is 1.7999… in floating point
   const pctIonic = 100 * (1 - Math.exp(-0.25 * diff * diff));
   const cls = classifyBonding(avg, diff);
 
@@ -753,7 +755,7 @@ function BondingTrianglePlotter() {
 
             {/* Non-polar covalent bottom-right zone */}
             <polygon
-              points={`${px(2.25)},${py(0)} ${px(4.0)},${py(0)} ${px(3.775)},${py(0.45)} ${px(2.35)},${py(0.45)}`}
+              points={`${px(2.05)},${py(0)} ${px(4.0)},${py(0)} ${px(3.775)},${py(0.45)} ${px(1.97)},${py(0.45)}`}
               fill="#d1fae5"
               fillOpacity={0.92}
             />
@@ -762,7 +764,7 @@ function BondingTrianglePlotter() {
             <line x1={px(1.7)} y1={py(1.8)} x2={px(3.1)} y2={py(1.8)} stroke="#7c3aed" strokeWidth={1.3} strokeDasharray="4 3" />
             <line x1={px(2.05)} y1={py(0)} x2={px(1.9)} y2={py(0.85)} stroke="#d97706" strokeWidth={1.3} strokeDasharray="4 3" />
             <line x1={px(1.225)} y1={py(0.85)} x2={px(1.9)} y2={py(0.85)} stroke="#d97706" strokeWidth={1.3} strokeDasharray="4 3" />
-            <line x1={px(2.35)} y1={py(0.45)} x2={px(3.775)} y2={py(0.45)} stroke="#059669" strokeWidth={1.3} strokeDasharray="4 3" />
+            <line x1={px(1.97)} y1={py(0.45)} x2={px(3.775)} y2={py(0.45)} stroke="#059669" strokeWidth={1.3} strokeDasharray="4 3" />
 
             {/* Re-stroke triangle outline crisply */}
             <polygon

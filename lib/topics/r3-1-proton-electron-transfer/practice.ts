@@ -346,7 +346,7 @@ export const practice: TopicPractice = {
           guideRef: "bronsted-ph-strong-weak",
           marks: 4,
           question:
-            "Outline two experimental tests that distinguish 0.10 mol dm⁻³ HCl(aq) from 0.10 mol dm⁻³ CH₃COOH(aq), and explain why titration against standard NaOH(aq) cannot distinguish them by equivalence volume.",
+            "Outline two experimental tests that distinguish 0.10 mol dm⁻³ HCl(aq) from 0.10 mol dm⁻³ CH₃COOH(aq), explain why the two acids give different results, and explain why titration against standard NaOH(aq) cannot distinguish them by equivalence volume.",
           hints: [
             "Contrast complete dissociation of HCl with partial dissociation of CH₃COOH.",
             "Give concrete observable differences (pH, conductivity, or rate with Mg/CaCO₃), then use Le Chatelier's principle to explain why neutralisation volumes match.",
@@ -450,7 +450,7 @@ export const practice: TopicPractice = {
           guideRef: "weak-acids-buffers-titrations-hl",
           marks: 4,
           question:
-            "Predict and explain the relative pH (acidic, basic, or neutral) of 0.10 mol dm⁻³ aqueous solutions of `CH₃COONa`, `NH₄Cl`, and `FeCl₃` at 298 K, including ionic hydrolysis equations.",
+            "Predict and explain the relative pH (acidic, basic, or neutral) of 0.10 mol dm⁻³ aqueous solutions of `CH₃COONa`, `NH₄Cl`, and `FeCl₃` at 298 K, with ionic hydrolysis equations. (The `FeCl₃` part is extension: the 2025 guide does not require it.)",
           hints: [
             "Identify which ion in each salt hydrolyses water (conjugate base of a weak acid, conjugate acid of a weak base, or high charge-density metal complex).",
             "Write a balanced equilibrium showing either OH⁻ or H₃O⁺ / H⁺ formation for all three salts.",
@@ -634,7 +634,7 @@ export const practice: TopicPractice = {
             "First, the curve starts around pH 2.9 (higher than strong HCl because ethanoic acid only dissociates partially). Second, between roughly 5 and 20 cm³ of NaOH, the slope flattens across the buffer region, passing through the half-equivalence point at 12.5 cm³ where [CH₃COOH] = [CH₃COO⁻] and pH = pK_a = 4.76. Third, a sharp vertical inflection occurs at the equivalence volume of 25.0 cm³ spanning roughly pH 7 to 10.5, with an alkaline equivalence pH (~8.7) caused by ethanoate hydrolysis (CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻). Fourth, beyond equivalence the pH levels off asymptotically near 13 as excess strong base dominates. Phenolphthalein (8.3–10.0) is suitable because its entire transition interval falls within the steep vertical jump, giving a sharp end-point, whereas methyl orange (3.1–4.4) changes colour gradually inside the acidic buffer zone well before equivalence.",
           markScheme: [
             {
-              point: "Notes initial pH around 2.9 due to partial dissociation",
+              point: "Notes starting pH around 2.9 due to partial dissociation (or, if this is missing, that the pH levels off near 13 once NaOH is in excess)",
               keywords: ["2.9", "partial", "starts around"],
             },
             {
@@ -717,7 +717,7 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "redox-voltaic-electrolytic",
           question:
-            "In a Winkler BOD assay on 50.0 cm³ river water samples, the Day 0 titration requires 12.50 cm³ of 0.00400 mol dm⁻³ Na₂S₂O₃(aq), whereas an identical sample incubated in the dark for 5 days requires 7.50 cm³. Calculate the 5-day BOD in mg dm⁻³ (ppm) given M(O₂) = 32.00 g mol⁻¹.",
+            "*Extension (the Winkler method is not named in the 2025 guide):* in a Winkler BOD assay on 50.0 cm³ river water samples, the Day 0 titration requires 12.50 cm³ of 0.00400 mol dm⁻³ Na₂S₂O₃(aq), whereas an identical sample incubated in the dark for 5 days requires 7.50 cm³. Calculate the 5-day BOD in mg dm⁻³ (ppm) given M(O₂) = 32.00 g mol⁻¹.",
           answer: { type: "number", value: 3.2, tolerance: 0.05, display: "3.20" },
           hints: [
             "You can take the difference in titrant volume directly: ΔV = 12.50 − 7.50 = 5.00 cm³.",
@@ -1170,7 +1170,7 @@ export const practice: TopicPractice = {
       guideRef: "weak-acids-buffers-titrations-hl",
       marks: 5,
       question:
-        "Human arterial blood is maintained strictly at pH 7.40 using the carbonic acid / hydrogencarbonate system (`H₂CO₃ / HCO₃⁻`), whose physiological `pK_a` is 6.10. Calculate the `[HCO₃⁻] / [H₂CO₃]` ratio and evaluate how blood buffers metabolic acid effectively despite sitting outside the standard `pK_a ± 1` laboratory rule.",
+        "Human arterial blood is maintained close to pH 7.40 using the carbonic acid / hydrogencarbonate system (`H₂CO₃ / HCO₃⁻`), whose physiological `pK_a` is 6.10. Calculate the `[HCO₃⁻] / [H₂CO₃]` ratio and evaluate how blood buffers metabolic acid effectively despite sitting outside the standard `pK_a ± 1` laboratory rule.",
       hints: [
         "Use Henderson–Hasselbalch to find 10^(7.40 − 6.10) = 10^(1.30) ≈ 20.",
         "Explain why a 20 : 1 excess of conjugate base HCO₃⁻ actually excels at mopping up metabolic acid (lactic acid/H⁺), AND why lungs exhaling CO₂ make blood an open buffer.",
@@ -1255,7 +1255,7 @@ export const practice: TopicPractice = {
       guideRef: "redox-voltaic-electrolytic",
       marks: 5,
       question:
-        "Two river samples are analysed by the Winkler method. Upstream water gives BOD = 1.8 mg dm⁻³, whereas water 2 km downstream of a farm gives BOD = 18.5 mg dm⁻³. Derive the overall `1 O₂ : 4 S₂O₃²⁻` Winkler mole ratio from its three balanced reactions and analyse the environmental cause and ecological consequence of the downstream BOD spike.",
+        "*Extension (the Winkler method is not named in the 2025 guide):* two river samples are analysed by this method. Upstream water gives BOD = 1.8 mg dm⁻³, whereas water 2 km downstream of a farm gives BOD = 18.5 mg dm⁻³. Derive the overall `1 O₂ : 4 S₂O₃²⁻` Winkler mole ratio from its three balanced reactions and analyse the environmental cause and ecological consequence of the downstream BOD spike.",
       hints: [
         "Write the three linked Winkler steps (Mn²⁺ + O₂ → MnO₂; MnO₂ + I⁻ → I₂; I₂ + S₂O₃²⁻ → S₄O₆²⁻) and trace coefficients from 1 mol O₂.",
         "Link agricultural fertiliser/organic runoff to algal blooms, aerobic bacterial decomposition, and aquatic hypoxia.",

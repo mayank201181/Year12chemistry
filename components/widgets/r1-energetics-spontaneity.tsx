@@ -37,7 +37,7 @@ const CAL_PRESETS: Record<ReactionKey, CalorimetryPreset> = {
     key: "mg-acid",
     label: "Mg + 2HCl",
     equation: "Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)",
-    dH: -452,
+    dH: -467,
     defaultN: 0.01,
     minN: 0.002,
     maxN: 0.025,
@@ -62,7 +62,7 @@ const CAL_PRESETS: Record<ReactionKey, CalorimetryPreset> = {
     dH: -1367,
     defaultN: 0.01,
     minN: 0.003,
-    maxN: 0.02,
+    maxN: 0.011,
     stepN: 0.001,
     defaultM: 200,
   },
@@ -93,7 +93,8 @@ function CalorimetryWidget() {
   const lossFrac = heatLossPct / 100;
   const dTRaw = dTTrue * (1 - lossFrac);
   const tPeakRaw = tBase + dTRaw;
-  const dTAt10 = dTRaw * (1 - 0.55 * lossFrac);
+  // The cooling line runs from the full ΔT at mixing (3.0 min) through the raw peak (4.5 min), so extending it back recovers the full ΔT.
+  const dTAt10 = dTTrue * (1 - (lossFrac / 1.5) * 7.0);
   const tAt10 = tBase + dTAt10;
 
   const qRawKJ = (mass * cWater * dTRaw) / 1000;
@@ -105,7 +106,7 @@ function CalorimetryWidget() {
   const plotRight = 576;
   const plotTop = 30;
   const plotBot = 186;
-  const tMinPlot = Math.min(8, Math.floor(Math.min(tBase, tExtrap) - 4));
+  const tMinPlot = Math.min(8, Math.floor(Math.min(tBase, tExtrap) - 8));
   const tMaxPlot = Math.max(42, Math.ceil(Math.max(tBase, tExtrap) + 5));
   const mapX = (timeMin: number) => plotLeft + (timeMin / 10) * (plotRight - plotLeft);
   const mapY = (tempC: number) => {
@@ -136,15 +137,15 @@ function CalorimetryWidget() {
       title="Calorimetry & Cooling-Curve Extrapolation Lab (SL)"
       tryThis={[
         "Switch between **HCl + NaOH** (exothermic) and **NH₄NO₃(s)** (endothermic cold pack) to watch the sign of `ΔH` flip opposite to `ΔT`.",
-        "Increase **heat loss** to 24%: compare the raw thermometer peak with the red dashed back-extrapolation line at `t_mix = 3.0 min`.",
+        "Increase the **ΔT lost** to 20%: compare the raw thermometer peak with the red dashed back-extrapolation line at `t_mix = 3.0 min`.",
         "Double BOTH mass and moles simultaneously — verify that `ΔT` stays unchanged!",
       ]}
       caption={
         <span>
           <strong>{preset.equation}</strong> · True <M>{"ΔH"}</M> ={" "}
-          <strong>{fmtSigned(preset.dH, 1)} kJ mol⁻¹</strong>. Because heat leaks during mixing ({heatLossPct}% loss), the raw peak gives{" "}
+          <strong>{fmtSigned(preset.dH, 1)} kJ mol⁻¹</strong>. Because heat leaks {isExo ? "out" : "in"} while the reaction is still running ({heatLossPct}% of ΔT lost), the raw {isExo ? "peak" : "minimum"} gives{" "}
           <strong>{fmtSigned(dHRaw, 1)} kJ mol⁻¹</strong> ({isExo ? "less exothermic" : "less endothermic"} than true), while linear back-extrapolation to{" "}
-          <M>{"t_mix = 3.0"}</M> min recovers much of the lost temperature change.
+          <M>{"t_mix = 3.0"}</M> min gives back the full change, <strong>{fmtSigned(tBackExtrap - tBase, 1)} °C</strong>.
         </span>
       }
     >
@@ -176,10 +177,10 @@ function CalorimetryWidget() {
             format={(v) => `${v.toFixed(3)} mol`}
           />
           <Slider
-            label="Heat-loss factor"
+            label="ΔT lost before the peak"
             value={heatLossPct}
             min={0}
-            max={30}
+            max={20}
             step={2}
             onChange={setHeatLossPct}
             format={(v) => `${v}%`}
@@ -228,9 +229,9 @@ function CalorimetryWidget() {
               fill={isExo ? "#dc2626" : "#7c3aed"}
             />
             <text
-              x={118}
+              x={126}
               y={(reactY + prodY) / 2 + 4}
-              textAnchor="middle"
+              textAnchor="start"
               fontSize={10.5}
               fontWeight={700}
               fill={isExo ? "#b91c1c" : "#6d28d9"}
@@ -243,7 +244,7 @@ function CalorimetryWidget() {
 
             {/* Right panel: Cooling curve */}
             <text x={426} y={18} textAnchor="middle" fontSize={12} fontWeight={700} className="fill-ink">
-              Temperature vs Time (Mixing at t = 3.0 min)
+              Temperature vs Time ({rxn === "ethanol" ? "Burner lit" : "Mixing"} at t = 3.0 min)
             </text>
             <line x1={plotLeft} y1={plotBot} x2={plotLeft} y2={plotTop} className="stroke-ink-2" strokeWidth={1.6} />
             <line x1={plotLeft} y1={plotBot} x2={plotRight} y2={plotBot} className="stroke-ink-2" strokeWidth={1.6} />
@@ -288,18 +289,18 @@ function CalorimetryWidget() {
             {/* Back-extrapolated dashed line to t_mix */}
             <line x1={xMix} y1={yBack} x2={xPeak} y2={yPeak} stroke="#dc2626" strokeWidth={2} strokeDasharray="5 3" />
             <circle cx={xMix} cy={yBack} r={4} fill="#dc2626" />
-            <text x={xMix - 6} y={yBack + (isExo ? 4 : 4)} textAnchor="end" fontSize={9.5} fontWeight={700} fill="#b91c1c">
+            <text x={xMix - 6} y={yBack + (isExo ? -6 : 14)} textAnchor="end" fontSize={9.5} fontWeight={700} fill="#b91c1c">
               Extrap: {tBackExtrap.toFixed(1)}°
             </text>
             <text x={xPeak + 8} y={yPeak + (isExo ? -5 : 12)} fontSize={9.5} fontWeight={600} fill="#c2410c">
-              Peak: {tPeakRaw.toFixed(1)}°
+              {isExo ? "Peak" : "Lowest"}: {tPeakRaw.toFixed(1)}°
             </text>
           </svg>
         </div>
 
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
           <Readout label="Ideal ΔT (0% loss)" value={`${fmtSigned(dTTrue, 1)} °C`} tone={isExo ? "bad" : "brand"} />
-          <Readout label="Raw Peak ΔT" value={`${fmtSigned(dTRaw, 1)} °C`} tone="ink" />
+          <Readout label={isExo ? "Raw Peak ΔT" : "Raw Minimum ΔT"} value={`${fmtSigned(dTRaw, 1)} °C`} tone="ink" />
           <Readout label="Heat q_ideal" value={`${Math.abs(qTrueKJ).toFixed(2)} kJ`} tone="brand" />
           <Readout label="Apparent ΔH_raw" value={`${fmtSigned(dHRaw, 1)} kJ mol⁻¹`} tone={isExo ? "good" : "brand"} />
         </div>
@@ -346,7 +347,8 @@ function GibbsSpontaneityWidget() {
   const tStar = hasCrossover ? (dH * 1000) / dS : null;
 
   let regime = "Equilibrium boundary";
-  if (dH <= 0 && dS >= 0) regime = "Always spontaneous";
+  if (dH === 0 && dS === 0) regime = "ΔG = 0 at every T";
+  else if (dH <= 0 && dS >= 0) regime = "Always spontaneous";
   else if (dH >= 0 && dS <= 0) regime = "Never spontaneous";
   else if (dH < 0 && dS < 0) regime = "Spontaneous at LOW T";
   else if (dH > 0 && dS > 0) regime = "Spontaneous at HIGH T";
@@ -468,9 +470,9 @@ function GibbsSpontaneityWidget() {
                 {t}
               </text>
             ))}
-            {[-300, -150, 150, 300].map((g) => (
+            {[-200, 0, 200].map((g) => (
               <text key={`ty-${g}`} x={px(0) - 6} y={py(g) + 3} textAnchor="end" fontSize={9.5} className="fill-ink-2">
-                {g}
+                {g < 0 ? `−${-g}` : g}
               </text>
             ))}
             <text x={px(1400)} y={py(0) - 6} textAnchor="end" fontSize={10} fontWeight={700} className="fill-ink">

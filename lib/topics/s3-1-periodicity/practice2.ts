@@ -18,7 +18,7 @@ export const morePapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "periodic-trends-nuclear-charge",
         question:
-          "Explain why covalent atomic radius decreases across Period 3 from `Na` (`160 pm`) to `Cl` (`100 pm`), and state why argon (`Ar`) has no listed covalent radius value. [2]",
+          "Explain why covalent atomic radius decreases across Period 3 from `Na` (`160 pm`) to `Cl` (`100 pm`), and state why a covalent radius cannot be measured for argon (`Ar`). [2]",
         modelAnswer:
           "Moving left to right from sodium to chlorine, nuclear charge (`Z`) rises from `+11` to `+17` while each added electron occupies the same `n = 3` principal energy level, so core shielding (`10` inner electrons) stays nearly constant. This rising effective nuclear charge (`Z_eff`) pulls the outer shell steadily closer to the nucleus. Argon (`3s² 3p⁶`) has a complete valence octet and does not normally form covalent bonds, so no covalent internuclear distance can be measured.",
         markScheme: [
@@ -254,27 +254,14 @@ export const morePapers: Paper[] = [
         kind: "written",
         difficulty: "core",
         level: "SL",
-        marks: 3,
+        marks: 4,
         commandTerm: "Explain",
         guideRef: "group-trends-period3-oxides",
         question:
-          "Unpolluted rainwater has `pH ≈ 5.6`, whereas aqueous `SO₂` has `pH ≈ 2–3` and aqueous `SO₃` has `pH ≈ 0–1`. Write balanced chemical equations for the reaction of `CO₂`, `SO₂`, and `SO₃` with water, and explain the difference in `pH` between the three solutions (including the oxidation state of sulfur in both sulfur acids). [3]",
+          "Unpolluted rainwater has `pH ≈ 5.6`, whereas aqueous `SO₂` has `pH ≈ 2–3` and aqueous `SO₃` has `pH ≈ 0–1`. Write balanced chemical equations for the reaction of `CO₂`, `SO₂`, and `SO₃` with water, and explain the difference in `pH` between the three solutions (including the oxidation state of sulfur in both sulfur acids). [4]",
         modelAnswer:
           "Natural rainwater is mildly acidic (`pH ≈ 5.6`) because atmospheric carbon dioxide forms weak carbonic acid: `CO₂(g) + H₂O(l) ⇌ H₂CO₃(aq)`. Sulfur dioxide dissolves reversibly to form weak sulfurous acid (`SO₂(g) + H₂O(l) ⇌ H₂SO₃(aq)`, sulfur oxidation state `+4`), which dissociates further than `H₂CO₃` to give `pH ≈ 2–3`. Sulfur trioxide reacts completely to form strong sulfuric acid (`SO₃(l) + H₂O(l) → H₂SO₄(aq)`, sulfur oxidation state `+6`), ionizing fully in its first dissociation to produce a high `[H⁺]` concentration and `pH ≈ 0–1`.",
-        markScheme: [
-          {
-            point: "Balanced equation for natural rainwater: `CO₂ + H₂O ⇌ H₂CO₃` (weak carbonic acid).",
-            keywords: ["h2co3", "h₂co₃", "carbonic acid"],
-          },
-          {
-            point: "Balanced equations for both sulfur oxides: `SO₂ + H₂O ⇌ H₂SO₃` (weak acid) and `SO₃ + H₂O → H₂SO₄` (strong acid).",
-            keywords: ["h2so3", "h₂so₃", "h2so4", "h₂so₄"],
-          },
-          {
-            point: "States sulfur oxidation states (`+4` in `H₂SO₃`, `+6` in `H₂SO₄`) and links stronger acid dissociation (`H₂SO₄ > H₂SO₃ > H₂CO₃`) to lower `pH`.",
-            keywords: ["+4", "+6", "strong sulfuric acid", "ionizing fully"],
-          },
-        ],
+        markScheme: [{"point":"Balanced equation for natural rainwater: `CO₂ + H₂O ⇌ H₂CO₃` (weak carbonic acid).","keywords":["h2co3","h₂co₃","carbonic acid"]},{"point":"Balanced equations for both sulfur oxides: `SO₂ + H₂O ⇌ H₂SO₃` and `SO₃ + H₂O → H₂SO₄`.","keywords":["h2so3","h₂so₃","h2so4","h₂so₄"]},{"point":"States the oxidation states of sulfur: `+4` in `H₂SO₃` and `+6` in `H₂SO₄`.","keywords":["+4","+6"]},{"point":"Links `pH` to acid strength: `H₂SO₄` is a strong acid, `H₂SO₃` is weak but stronger than `H₂CO₃`, so more dissociation gives higher `[H⁺]` and lower `pH`.","keywords":["strong sulfuric acid","ionizing fully","strong acid","dissociates further"]}],
         hints: [
           "Write all three equations clearly (`H₂CO₃`, `H₂SO₃`, and `H₂SO₄`), using reversible `⇌` for the weak-acid equilibria.",
           "Check the oxidation state of `S` in `H₂SO₃` (`+4`) vs `H₂SO₄` (`+6`), and contrast weak vs strong acid ionization.",
@@ -293,10 +280,10 @@ export const morePapers: Paper[] = [
         question:
           "A student shakes aqueous bromine (`Br₂(aq)`) separately with aqueous `NaCl(aq)` and aqueous `KI(aq)`, then adds a layer of non-polar hexane to both tubes. Predict the observations in both tubes, write the balanced net ionic equation for any reaction that occurs, and explain the difference in outcome using Group 17 atomic trends. [4]",
         modelAnswer:
-          "With `NaCl(aq)`, no reaction occurs because bromine cannot oxidize chloride ions, so the orange bromine colour remains unchanged. With `KI(aq)`, a spontaneous displacement occurs: the aqueous layer turns brown as iodine forms, and the non-polar hexane layer turns bright violet as `I₂` dissolves into it. The balanced net ionic equation is `Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)`. Oxidizing power decreases down Group 17 (`Cl₂ > Br₂ > I₂`) because increasing atomic radius and core shielding weaken nuclear attraction for an incoming electron; thus `Br₂` is a stronger oxidizing agent than `I₂` (displacing `I⁻`), yet a weaker oxidizing agent than `Cl₂` (unable to displace `Cl⁻`).",
+          "With `NaCl(aq)`, no reaction occurs because bromine cannot oxidize chloride ions, so the bromine colour remains unchanged: non-polar `Br₂` simply moves into the hexane layer, which turns orange. With `KI(aq)`, a spontaneous displacement occurs: the aqueous layer turns brown as iodine forms, and the non-polar hexane layer turns bright violet as `I₂` dissolves into it. The balanced net ionic equation is `Br₂(aq) + 2I⁻(aq) → 2Br⁻(aq) + I₂(aq)`. Oxidizing power decreases down Group 17 (`Cl₂ > Br₂ > I₂`) because increasing atomic radius and core shielding weaken nuclear attraction for an incoming electron; thus `Br₂` is a stronger oxidizing agent than `I₂` (displacing `I⁻`), yet a weaker oxidizing agent than `Cl₂` (unable to displace `Cl⁻`).",
         markScheme: [
           {
-            point: "Predicts no reaction with `NaCl(aq)` (orange colour stays unchanged).",
+            point: "Predicts no reaction with `NaCl(aq)`: only the orange colour of bromine is seen (it may move into the hexane layer).",
             keywords: ["no reaction", "remains unchanged", "cannot oxidize chloride"],
           },
           {
@@ -455,7 +442,7 @@ export const morePapers: Paper[] = [
         ],
         hints: [
           "Cover all five parts systematically: (1) bonding/structure, (2) melting-point forces, (3) three balanced equations, (4) `O²⁻ + H₂O` base mechanism, (5) `δ+` non-metal acid mechanism.",
-          "Remember IB requires molecular `P₄O₁₀` (not empirical `P₂O₅`) giving `4H₃PO₄`.",
+          "Use the molecular formula `P₄O₁₀` (`P₂O₅` is only the empirical formula), giving `4H₃PO₄`.",
         ],
         commonError:
           "Describing `SiO₂` as a simple covalent molecule like `CO₂`, writing `P₂O₅` instead of `P₄O₁₀`, or calling `SiO₂` a neutral oxide because it does not dissolve in water.",
@@ -581,7 +568,7 @@ export const morePapers: Paper[] = [
         question:
           "Compare and contrast **diamagnetism**, **paramagnetism**, and **ferromagnetism** in first-row `d`-block species, naming one valid example for each and explaining why `Mn²⁺` is more strongly paramagnetic than `Ni²⁺`. [4]",
         modelAnswer:
-          "Diamagnetic species (such as `Zn²⁺`, `Sc³⁺`, or `Cu⁺`) have all electrons spin-paired and are weakly repelled by an external magnetic field. Paramagnetic species (such as `Mn²⁺`, `Fe³⁺`, or `Ni²⁺`) possess one or more unpaired `3d` electrons and are temporarily attracted into a magnetic field, losing alignment once the field is removed. Ferromagnetism—observed uniquely in solid iron (`Fe`), cobalt (`Co`), and nickel (`Ni`)—also requires unpaired `d` electrons, but the spins align cooperatively across long-range magnetic domains so permanent magnetism is retained after the external field is removed. Comparing the two cations, `Mn²⁺` (`[Ar] 3d⁵`) contains `5` unpaired electrons whereas `Ni²⁺` (`[Ar] 3d⁸`) has only `2` unpaired electrons, so `Mn²⁺` experiences stronger magnetic attraction.",
+          "Diamagnetic species (such as `Zn²⁺`, `Sc³⁺`, or `Cu⁺`) have all electrons spin-paired and are weakly repelled by an external magnetic field. Paramagnetic species (such as `Mn²⁺`, `Fe³⁺`, or `Ni²⁺`) possess one or more unpaired `3d` electrons and are temporarily attracted into a magnetic field, losing alignment once the field is removed. Ferromagnetism—shown at room temperature by solid iron (`Fe`), cobalt (`Co`), and nickel (`Ni`)—also requires unpaired `d` electrons, but the spins align cooperatively across long-range magnetic domains so permanent magnetism is retained after the external field is removed. Comparing the two cations, `Mn²⁺` (`[Ar] 3d⁵`) contains `5` unpaired electrons whereas `Ni²⁺` (`[Ar] 3d⁸`) has only `2` unpaired electrons, so `Mn²⁺` experiences stronger magnetic attraction.",
         markScheme: [
           {
             point: "Diamagnetism: all electrons paired, weakly repelled by a magnetic field + valid example (`Zn²⁺`, `Sc³⁺`, `Cu⁺`).",

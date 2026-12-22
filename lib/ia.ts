@@ -41,7 +41,7 @@ export const IA_GUIDE = {
   keyChanges2025: [
     "Old 'Personal Engagement' and 'Communication' standalone criteria are GONE — replaced by 4 equally weighted 6-mark criteria (A Research Design, B Data Analysis, C Conclusion, D Evaluation).",
     "Strict **3,000-word cap** replaces the old 12-page limit (data tables, graphs, chemical equations, sample calculations, citations, and bibliography are excluded; examiners stop reading at 3,000 words).",
-    "Collaborative data collection (groups up to 3 sharing an experimental protocol) is allowed ONLY if every student has a distinct **independent or dependent variable** and writes a 100% independent report.",
+    "Working in a group (up to 3 students) is allowed ONLY if every student answers their **own research question**: with a different independent variable, or the same independent variable and a different dependent variable, or different data from a larger shared set. No two students may present the same raw data, and each writes the whole report alone, including the method.",
     "Wet-lab investigations, validated simulations, or open chemical databases (e.g. NIST WebBook, Cambridge Structural Database, atmospheric CO₂ datasets) are all eligible.",
   ],
   criteria: [
@@ -108,7 +108,7 @@ export const IA_GUIDE = {
         "Classifies each error as **systematic** (state direction! e.g. calorimeter heat loss makes measured |ΔH| systematically TOO SMALL / less exothermic; incomplete combustion lowers |ΔH|) or **random** (increases scatter/error bars).",
         "Ranks the **relative significance** of each source of error (e.g. heat loss ~15% dwarfs burette uncertainty ~0.4%).",
         "Proposes concrete, realistic lab improvements directly targeting each weakness (e.g. bomb calorimeter or cooling-curve extrapolation, spectrophotometer instead of visual endpoint, thermostatted water bath, analytical standardization of NaOH against KHP).",
-        "Brief, realistic extension investigating a related chemical variable (within the 3,000-word limit).",
+        "No extension is needed. The 2025 criterion asks only for weaknesses or limitations (with their relative impact) and improvements, so spend the words there.",
       ],
       bands: [
         { marks: "5–6", descriptor: "Specific methodological weaknesses and limitations are explained clearly with their relative impact and direction of effect; realistic, directly linked improvements are justified." },
@@ -151,16 +151,16 @@ export const IA_GUIDE = {
       tasks: [
         "Verify decimal-place consistency, state symbols, signs (+/−) on ΔH/ΔG/E⊖, and exact chemical terminology.",
         "Confirm word count is safely under 3,000 words (tables, equations, graphs & references excluded).",
-        "Complete final self-audit checklist below before uploading to ManageBac.",
+        "Put the title, your IB candidate code (and those of any group partners) and the word count at the start, finish the checklist below, then submit it the way your teacher asks.",
       ],
     },
   ] as IaMilestone[],
   exemplarStructure: [
     { heading: "1. Research Question & Chemical Context", targetWords: "350–450 words", whatToInclude: "Focused RQ (IV, DV, units, chemical system), balanced reaction equations, theoretical model predicting the trend, and concise context." },
-    { heading: "2. Variables, Apparatus, Method & Safety", targetWords: "650–800 words", whatToInclude: "IV/DV/Control table (what/how/why), exact reagent concentrations & glassware uncertainties, numbered reproducible steps, and specific GHS safety/environmental disposal." },
-    { heading: "3. Raw & Processed Data + Uncertainties", targetWords: "450–600 words", whatToInclude: "Clean raw tables with ± uncertainties, qualitative observations, one full worked calculation + uncertainty propagation, and linearized graph with error bars + max/min gradients." },
+    { heading: "2. Variables, Apparatus, Method & Safety", targetWords: "600–700 words", whatToInclude: "IV/DV/Control table (what/how/why), exact reagent concentrations & glassware uncertainties, numbered reproducible steps, and specific GHS safety/environmental disposal." },
+    { heading: "3. Raw & Processed Data + Uncertainties", targetWords: "400–500 words", whatToInclude: "Clean raw tables with ± uncertainties, qualitative observations, one full worked calculation + uncertainty propagation, and linearized graph with error bars + max/min gradients." },
     { heading: "4. Conclusion & Literature Comparison", targetWords: "450–550 words", whatToInclude: "Direct answer to RQ with values ± uncertainty, % error vs total % uncertainty comparison against a cited reference, and theoretical justification." },
-    { heading: "5. Evaluation & Targeted Improvements", targetWords: "650–800 words", whatToInclude: "Ranked table/prose of 3–5 specific systematic & random errors (with direction of bias on the result!), realistic lab improvements targeting each, and a short extension." },
+    { heading: "5. Evaluation & Targeted Improvements", targetWords: "650–750 words", whatToInclude: "Ranked table/prose of 3–5 specific systematic & random errors (with direction of bias on the result!), and realistic lab improvements targeting each." },
   ] as IaSectionGuide[],
   moderatorTraps: [
     "Writing 'human error' or 'parallax error' instead of quantifying specific chemical/instrumental systematic errors (like heat loss, CO₂ absorption by NaOH, or indicator overshoot).",

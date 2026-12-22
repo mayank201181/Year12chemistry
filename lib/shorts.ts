@@ -854,7 +854,7 @@ export const SHORTS: ShortClip[] = [
     "index": 4,
     "totalInTopic": 4,
     "title": "Keep Full Working, Sign On ΔH & Least Sig Figs!",
-    "summary": "IB DP2 Takeaway — Never write: Skip intermediate steps and write 56.142 kJ/mol from data 25.0 cm³, 1.00 mol/dm³, and 8.4 °C. → Write instead: Show mole ratio & steps for ECF marks, add explicit minus sign (−), and match least sig figs (8.4 → −56 kJ/mol)!",
+    "summary": "IB DP2 Takeaway — Never write: Skip intermediate steps and write 56.142 kJ/mol when one of the readings has only 2 significant figures. → Write instead: Show mole ratio & steps for ECF marks, add explicit minus sign (−), and match the least sig figs (2 s.f. → −56 kJ/mol)!",
     "src": "",
     "poster": "https://i.ytimg.com/vi/NYA_o-YeQTA/hqdefault.jpg",
     "startSec": 0,

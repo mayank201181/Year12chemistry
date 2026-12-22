@@ -726,7 +726,7 @@ export const mcqPapers: Paper[] = [
           "Which pressure makes empty space huge compared to particle size, and which temperature makes kinetic energy swamp attractions?",
         ],
         explanation:
-          "At **low pressure**, particles are far apart so their own volume is negligible compared with the container volume. At **high temperature**, high kinetic energy overcomes intermolecular attractions so collisions behave elastically.",
+          "At **low pressure**, particles are far apart so their own volume is negligible compared with the container volume. At **high temperature**, particles have so much kinetic energy that intermolecular attractions have almost no effect.",
       },
       {
         id: "s1-particulate-matter-m2-q10",
@@ -972,7 +972,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 2,
         hints: [
           "Retention factor R_f = (distance travelled by spot) / (distance travelled by solvent front).",
-          "Remember that R_f must always lie strictly between 0 and 1!",
+          "Remember that R_f can never be greater than 1!",
         ],
         explanation:
           "{{R_f = 5.2/8.0 = 0.65}} (dimensionless). Dividing solvent distance by spot distance gives 1.54, which is impossible because a solute cannot outrun the mobile phase ({{R_f <= 1}}), while 0.35 comes from wrongly using the remaining distance {{8.0 - 5.2 = 2.8}} cm in the numerator.",
@@ -1018,7 +1018,7 @@ export const mcqPapers: Paper[] = [
           "Each mole of MgCl₂ dissociates to release 2 moles of Cl⁻ ions.",
         ],
         explanation:
-          "{{n(MgCl_2) = 4.76/95.21 = 0.0500}} mol, so {{[MgCl_2] = 0.0500/0.2500 = 0.200}} mol dm⁻³. Since {{MgCl_2(aq) → Mg^{2+}(aq) + 2Cl^-(aq)}}, {{[Cl^-] = 2 * 0.200 = 0.400}} mol dm⁻³. Giving 0.200 mol dm⁻³ forgets the 1 : 2 stoichiometry of chloride ions.",
+          "{{n(MgCl_2) = 4.76/95.21 = 0.0500}} mol, so {{[MgCl_2] = 0.0500/0.2500 = 0.200}} mol dm⁻³. Since {{MgCl_2(aq) → Mg^{2+}(aq) + 2Cl^{-}(aq)}}, {{[Cl^-] = 2 * 0.200 = 0.400}} mol dm⁻³. Giving 0.200 mol dm⁻³ forgets the 1 : 2 stoichiometry of chloride ions.",
       },
       {
         id: "s1-particulate-matter-m2-q23",
@@ -1307,7 +1307,7 @@ export const mcqPapers: Paper[] = [
           "Each mole of FeCl₃ dissociates completely to release 3 moles of Cl⁻ ions.",
         ],
         explanation:
-          "{{[FeCl_3] = 0.150/0.3000 = 0.500}} mol dm⁻³. Because {{FeCl_3(s) → Fe^{3+}(aq) + 3Cl^-(aq)}}, {{[Cl^-] = 3 * 0.500 = 1.50}} mol dm⁻³. Forgetting the 3× stoichiometry gives 0.500 mol dm⁻³.",
+          "{{[FeCl_3] = 0.150/0.3000 = 0.500}} mol dm⁻³. Because {{FeCl_3(s) → Fe^{3+}(aq) + 3Cl^{-}(aq)}}, {{[Cl^-] = 3 * 0.500 = 1.50}} mol dm⁻³. Forgetting the 3× stoichiometry gives 0.500 mol dm⁻³.",
       },
       {
         id: "s1-particulate-matter-m3-q11",
@@ -1356,7 +1356,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "mole-ideal-gases",
         strategy: "Interpreting compressibility factor pV/(nRT) curves",
         question:
-          "At 300 K, the ratio {{(pV)/(nRT)}} for real CO₂ gas first drops below 1.0 at moderate pressures and then climbs steeply above 1.0 at very high pressures. What causes these two opposing deviations?",
+          "At 350 K, the ratio {{(pV)/(nRT)}} for real CO₂ gas first drops below 1.0 at moderate pressures and then climbs steeply above 1.0 at very high pressures. What causes these two opposing deviations?",
         options: [
           "Intermolecular attractions dominate at moderate pressure; finite molecular volume dominates at very high pressure",
           "Finite molecular volume dominates at moderate pressure; intermolecular attractions dominate at very high pressure",
@@ -1380,7 +1380,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "ionization-energy-hl",
         strategy: "Scaling convergence limit frequency to molar IE",
         question:
-          "The Lyman convergence-limit frequency of the one-electron ion He⁺ is exactly four times that of hydrogen ({{f_{H} = 3.29 * 10^{15}}} s⁻¹). Using {{h = 6.63 * 10^(-34)}} J s and {{N_A = 6.02 * 10^{23}}} mol⁻¹, what is the second ionization energy of helium ({{He^+(g) → He^{2+}(g) + e^-}}) to 3 significant figures?",
+          "The Lyman convergence-limit frequency of the one-electron ion He⁺ is exactly four times that of hydrogen ({{f_{H} = 3.29 * 10^{15}}} s⁻¹). Using {{h = 6.63 * 10^(-34)}} J s and {{N_A = 6.02 * 10^{23}}} mol⁻¹, what is the second ionization energy of helium ({{He^{+}(g) → He^{2+}(g) + e^{-}}}) to 3 significant figures?",
         options: [
           "1310 kJ mol⁻¹",
           "2630 kJ mol⁻¹",
@@ -1461,7 +1461,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "ionization-energy-hl",
         strategy: "Threshold wavelength for atomic ionization",
         question:
-          "The ionization convergence limit of gaseous sodium atoms corresponds to a wavelength of 242 nm. Which electromagnetic radiation is capable of ionizing a ground-state gaseous sodium atom?",
+          "The ionization convergence limit of gaseous sodium atoms corresponds to a wavelength of 241 nm. Which electromagnetic radiation is capable of ionizing a ground-state gaseous sodium atom?",
         options: [
           "Ultraviolet radiation of wavelength 290 nm",
           "Ultraviolet radiation of wavelength 210 nm",
@@ -1471,10 +1471,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "How does photon energy E = hc/λ depend on wavelength λ?",
-          "To supply MORE energy than the threshold IE₁, must the incident wavelength be shorter or longer than 242 nm?",
+          "To supply MORE energy than the threshold IE₁, must the incident wavelength be shorter or longer than 241 nm?",
         ],
         explanation:
-          "Because {{E = (hc)/λ}} is **inversely** proportional to wavelength, a photon can ionize sodium only if its wavelength is equal to or **shorter** than 242 nm. Therefore **210 nm** photons have energy greater than {{IE_1(Na)}} and cause ionization. Selecting 290 nm falls into the classic trap of thinking a larger numerical wavelength means greater photon energy.",
+          "Because {{E = (hc)/λ}} is **inversely** proportional to wavelength, a photon can ionize sodium only if its wavelength is equal to or **shorter** than 241 nm. Therefore **210 nm** photons have energy greater than {{IE_1(Na)}} and cause ionization. Selecting 290 nm falls into the classic trap of thinking a larger numerical wavelength means greater photon energy.",
       },
       {
         id: "s1-particulate-matter-m3-q19",
@@ -1648,7 +1648,7 @@ export const mcqPapers: Paper[] = [
           "Dissolved Na⁺ and Cl⁻ ions pass straight through filter paper — why can't filtration separate them?",
         ],
         explanation:
-          "**Simple distillation** vaporizes volatile water boiling at 100 °C away from non-volatile dissolved salts melting above 800 °C and condenses the steam back to pure liquid water. Evaporation in an open basin loses the water vapour to the air (recovering only the salt), while filtration fails because dissolved ions pass effortlessly through filter paper.",
+          "**Simple distillation** vaporizes volatile water boiling at 100 °C away from non-volatile dissolved salts (NaCl, for example, melts at 801 °C and boils far higher still) and condenses the steam back to pure liquid water. Evaporation in an open basin loses the water vapour to the air (recovering only the salt), while filtration fails because dissolved ions pass effortlessly through filter paper.",
       },
       {
         id: "s1-particulate-matter-m4-q06",
@@ -1745,7 +1745,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "particulate-nuclear-atom",
         strategy: "Finding an unknown isotope mass number from A_r",
         question:
-          "A metal element E consists of two naturally occurring isotopes: 70.0% of ⁵⁴E and 30.0% of a heavier isotope ^AE. Given that the relative atomic mass of E is 54.60, what is the mass number **A** of the heavier isotope?",
+          "A metal element E consists of two naturally occurring isotopes: 70.0% of ⁵⁴E and 30.0% of a heavier isotope ᴬE. Given that the relative atomic mass of E is 54.60, what is the mass number **A** of the heavier isotope?",
         options: ["56", "55", "57", "58"],
         answerIndex: 0,
         hints: [
@@ -1807,7 +1807,7 @@ export const mcqPapers: Paper[] = [
         id: "s1-particulate-matter-m4-q13",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "electron-configurations",
         strategy: "Wave equation c = fλ with nm conversion",
@@ -2782,7 +2782,7 @@ export const mcqPapers: Paper[] = [
         id: "s1-particulate-matter-m6-q14",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "particulate-nuclear-atom",
         strategy: "Calculating A_r from base-peak normalized heights",

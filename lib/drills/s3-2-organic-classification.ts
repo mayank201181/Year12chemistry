@@ -1,3 +1,4 @@
+import type { AnswerSpec } from "../types.ts";
 import type { Drill, DrillItem, Rng } from "./types.ts";
 
 const SUB = ["₀", "₁", "₂", "₃", "₄", "₅", "₆", "₇", "₈", "₉"];
@@ -33,15 +34,35 @@ function acidChain(n: number): string {
   return alkylCondensed(n - 1);
 }
 
+/**
+ * The answer to a naming question. One letter out is another compound (butanol for butanal), so there is no typo
+ * tolerance; harmless ways of typing the right name are listed instead: "1-propanol" for "propan-1-ol",
+ * "4-bromo-1-butene" for "4-bromobut-1-ene", "3-methyl butane", and spaces for hyphens.
+ */
+function nameAnswer(name: string, ...also: string[]): AnswerSpec {
+  const forms = new Set<string>();
+  for (const n of [name, ...also]) {
+    const older = n.replace(
+      /^(\d-(?:methyl|fluoro|chloro|bromo|iodo))?(meth|eth|prop|but|pent|hex)(an)?-(\d)-(ol|one|ene)$/,
+      (_m, pre: string | undefined, root: string, an: string | undefined, at: string, end: string) => `${pre ? `${pre}-` : ""}${at}-${root}${an ?? ""}${end}`,
+    );
+    for (const f of [n, older]) {
+      const joined = /(fluoro|chloro|bromo|iodo|methyl|oxy)(?=[a-z])/g;
+      for (const v of [f, f.replace(joined, "$1 "), f.replace(joined, "$1-")]) forms.add(v).add(v.replace(/-/g, " "));
+    }
+  }
+  return { type: "text", exact: true, accept: Array.from(forms), display: name };
+}
+
 // =============================================================================
-// DRILL 1 (SL, Level 1): Index of Hydrogen Deficiency (IHD)
+// DRILL 1 (HL, Level 1): Index of Hydrogen Deficiency (IHD)
 // =============================================================================
 const ihdDrill: Drill = {
   id: "s3-2-organic-classification.ihd-calculation",
   topicId: "s3-2-organic-classification",
-  title: "Index of Hydrogen Deficiency (IHD)",
+  title: "Index of Hydrogen Deficiency (IHD) [HL]",
   level: 1,
-  ibLevel: "SL",
+  ibLevel: "HL",
   guideRef: "ihd-ms-ir-spectroscopy",
   generate(rng: Rng, tier: 1 | 2 | 3): DrillItem {
     if (tier === 1) {
@@ -138,7 +159,7 @@ const ihdDrill: Drill = {
         ["O", o],
         [hal, x],
       ]);
-      const skeleton = `C${sub(c)}H_x${rest}`;
+      const skeleton = `C${sub(c)}Hₓ${rest}`;
       return {
         prompt: `An organic molecule with formula \`${skeleton}\` has an Index of Hydrogen Deficiency of **${ihd}**. Determine the number of hydrogen atoms (\`x\`) in one molecule. Enter a whole number.`,
         answer: { type: "number", value: h, display: String(h) },
@@ -188,7 +209,7 @@ const iupacDrill: Drill = {
         const name = `${ROOTS[c]}anal`;
         return {
           prompt: `State the IUPAC name of the aldehyde \`${formula}\`.`,
-          answer: { type: "text", accept: [name, `${ROOTS[c]}an-1-al`], display: name },
+          answer: nameAnswer(name, `${ROOTS[c]}an-1-al`),
           hint: "Count ALL carbons including the carbon inside `−CHO`, then add `-anal`.",
           solution: [
             `Terminal \`−CHO\` is an aldehyde at C-1; total carbons = ${c} (\`${ROOTS[c]}an-\`).`,
@@ -202,7 +223,7 @@ const iupacDrill: Drill = {
         const name = `${ROOTS[c]}anoic acid`;
         return {
           prompt: `State the IUPAC name of the carboxylic acid \`${formula}\`.`,
-          answer: { type: "text", accept: [name], display: name },
+          answer: nameAnswer(name),
           hint: "Include the carboxyl carbon (`−COOH`) in the chain count and add `-anoic acid`.",
           solution: [
             `Terminal \`−COOH\` gives suffix \`-oic acid\`; total carbons = ${c} (\`${ROOTS[c]}an-\`).`,
@@ -211,12 +232,12 @@ const iupacDrill: Drill = {
         };
       }
       if (kind === "nitrile") {
-        const c = rng.int(1, 6);
-        const formula = c === 1 ? "HCN" : `${alkylCondensed(c - 1)}CN`;
+        const c = rng.int(2, 6);
+        const formula = `${alkylCondensed(c - 1)}CN`;
         const name = `${ROOTS[c]}anenitrile`;
         return {
           prompt: `State the IUPAC name of the nitrile \`${formula}\`.`,
-          answer: { type: "text", accept: [name], display: name },
+          answer: nameAnswer(name),
           hint: "Include the carbon atom inside `−C≡N` in the total chain length and keep the `e` in `-anenitrile`.",
           solution: [
             `Total carbons including \`−CN\` = ${c} (\`${ROOTS[c]}ane-\`) + \`nitrile\`.`,
@@ -230,7 +251,7 @@ const iupacDrill: Drill = {
         const name = `${ROOTS[c]}anamide`;
         return {
           prompt: `State the IUPAC name of the primary amide \`${formula}\`.`,
-          answer: { type: "text", accept: [name], display: name },
+          answer: nameAnswer(name),
           hint: "Count the carbonyl carbon of `−CONH₂` in the parent chain and add `-anamide`.",
           solution: [
             `Total carbons including \`−CONH₂\` = ${c} → **${name}**.`,
@@ -241,10 +262,9 @@ const iupacDrill: Drill = {
         const c = rng.int(1, 6);
         const formula = `${alkylCondensed(c)}OH`;
         const name = c <= 2 ? `${ROOTS[c]}anol` : `${ROOTS[c]}an-1-ol`;
-        const accept = c <= 2 ? [name, `${ROOTS[c]}an-1-ol`] : [name, `1-${ROOTS[c]}anol`];
         return {
           prompt: `State the IUPAC name of the straight-chain alcohol \`${formula}\`.`,
-          answer: { type: "text", accept, display: name },
+          answer: nameAnswer(name, `${ROOTS[c]}an-1-ol`),
           hint: c <= 2 ? "Count the carbons and add `-anol`." : "Number from the `−OH` carbon (C-1) so it receives the lowest locant.",
           solution: [
             `${c}-carbon chain carrying \`−OH\` at C-1 → **${name}**.`,
@@ -261,10 +281,9 @@ const iupacDrill: Drill = {
       ] as const);
       const formula = `${alkylCondensed(c)}${hal[0]}`;
       const name = c === 2 ? `${hal[1]}ethane` : `1-${hal[1]}${ROOTS[c]}ane`;
-      const accept = c === 2 ? [name, `1-${hal[1]}ethane`] : [name];
       return {
         prompt: `State the IUPAC name of the halogenoalkane \`${formula}\`.`,
-        answer: { type: "text", accept, display: name },
+        answer: nameAnswer(name, `1-${hal[1]}${ROOTS[c]}ane`),
         hint: `Number from the carbon carrying \`−${hal[0]}\` (locant 1 for chains ≥ 3 carbons).`,
         solution: [
           `Chain length = ${c} (\`${ROOTS[c]}ane\`) with \`${hal[1]}\` at C-1 → **${name}**.`,
@@ -291,7 +310,7 @@ const iupacDrill: Drill = {
             : [];
         return {
           prompt: `Deduce the IUPAC name of the ester \`${formula}\`.`,
-          answer: { type: "text", accept: [name], display: name },
+          answer: nameAnswer(name, ...(cAlc >= 3 ? [`${ROOTS[cAlc]}an-1-yl ${ROOTS[cAcid]}anoate`] : [])),
           hint: "Slice `R−C(=O) | O−R'`: name the `−O−R'` alcohol half first (`alkyl`), then the `R−COO` acid half (`-oate`).",
           traps,
           solution: [
@@ -313,7 +332,7 @@ const iupacDrill: Drill = {
         const k = rng.pick(ketones);
         return {
           prompt: `State the IUPAC name of the ketone \`${k.f}\`.`,
-          answer: { type: "text", accept: k.accept, display: k.name },
+          answer: nameAnswer(k.name, ...k.accept),
           hint: "Number from the end nearest the `C=O` carbon to give the carbonyl carbon the lowest locant.",
           solution: [`Numbering from the end closest to \`C=O\` gives **${k.name}**.`],
         };
@@ -329,7 +348,7 @@ const iupacDrill: Drill = {
         ]);
         return {
           prompt: `State the IUPAC name of the secondary alcohol \`${alc.f}\`.`,
-          answer: { type: "text", accept: alc.accept, display: alc.name },
+          answer: nameAnswer(alc.name, ...alc.accept),
           hint: "Find the longest carbon chain and number so the `−OH` carbon gets the lowest possible locant.",
           solution: [`Parent chain with \`−OH\` numbered from the nearer end → **${alc.name}**.`],
         };
@@ -340,10 +359,18 @@ const iupacDrill: Drill = {
       const swap = rng.bool();
       const formula = swap ? `${alkylCondensed(b)}O${alkylRight(a)}` : `${alkylCondensed(a)}O${alkylRight(b)}`;
       const name = b >= 3 ? `1-${ROOTS[a]}oxy${ROOTS[b]}ane` : `${ROOTS[a]}oxy${ROOTS[b]}ane`;
-      const accept = b >= 3 ? [name, `${ROOTS[a]}oxy${ROOTS[b]}ane`] : [name];
       return {
         prompt: `State the IUPAC name of the ether \`${formula}\` (using alkoxyalkane nomenclature).`,
-        answer: { type: "text", accept, display: name },
+        answer: nameAnswer(name),
+        traps:
+          b >= 3
+            ? [
+                {
+                  spec: { type: "text", exact: true, accept: [`${ROOTS[a]}oxy${ROOTS[b]}ane`] },
+                  feedback: `Nearly: the name needs its number. \`1-${ROOTS[a]}oxy${ROOTS[b]}ane\` and \`2-${ROOTS[a]}oxy${ROOTS[b]}ane\` are different compounds.`,
+                },
+              ]
+            : [],
         hint: "Name the shorter chain + `oxy` as a substituent on the longer parent alkane chain.",
         solution: [
           `Shorter chain (${a} C) gives \`${ROOTS[a]}oxy-\`; longer chain (${b} C) gives \`${ROOTS[b]}ane\`.`,
@@ -397,7 +424,7 @@ const iupacDrill: Drill = {
       const name = `${subs[0][1]}-${subs[0][0]}-${subs[1][1]}-${subs[1][0]}${ROOTS[chainLen]}ane`;
       return {
         prompt: `Deduce the full IUPAC name of \`${formula}\`.`,
-        answer: { type: "text", accept: [name], display: name },
+        answer: nameAnswer(name),
         hint: "Choose the numbering direction that gives the lowest locant set (alphabetical order breaks ties), then list substituents alphabetically.",
         solution: [
           `Longest chain = ${chainLen} carbons (\`${ROOTS[chainLen]}ane\`).`,
@@ -427,7 +454,7 @@ const iupacDrill: Drill = {
       const name = `${posX}-${hal[1]}${ROOTS[c]}-1-ene`;
       return {
         prompt: `Deduce the IUPAC name of \`${formula}\`.`,
-        answer: { type: "text", accept: [name], display: name },
+        answer: nameAnswer(name),
         hint: "The `C=C` alkene double bond has higher priority than a halogen substituent, so number from the `C=C` end!",
         solution: [
           `Parent chain = ${c} carbons with \`C=C\` at C-1 (\`${ROOTS[c]}-1-ene\`).`,
@@ -451,7 +478,7 @@ const iupacDrill: Drill = {
     const name = `${posM}-methyl${ROOTS[c]}an-1-ol`;
     return {
       prompt: `Deduce the IUPAC name of \`${formula}\`.`,
-      answer: { type: "text", accept: [name], display: name },
+      answer: nameAnswer(name),
       hint: "Number from the carbon bonded to `−OH` (principal functional group gets C-1).",
       solution: [
         `Longest chain containing \`−OH\` has ${c} carbons (\`${ROOTS[c]}an-1-ol\`), with a methyl branch at C-${posM}.`,
@@ -645,7 +672,7 @@ const CIP_GROUPS: Array<{ label: string; rank: number; reason: string }> = [
 const stereoDrill: Drill = {
   id: "s3-2-organic-classification.stereoisomers-cip-hl",
   topicId: "s3-2-organic-classification",
-  title: "CIP E/Z Rules & Stereoisomer Counting [HL]",
+  title: "CIP E/Z Rules & Stereoisomer Counting [HL extension]",
   level: 2,
   ibLevel: "HL",
   guideRef: "structural-isomers-stereoisomers-hl",
@@ -730,7 +757,7 @@ const stereoDrill: Drill = {
     const chiral = rng.int(1, 5);
     const ez = rng.int(0, 3);
     const total = Math.pow(2, chiral + ez);
-    const nameTag = rng.pick(["natural terpene", "synthetic drug candidate", "polyunsaturated fatty acid", "pharmaceutical ester", "chiral alkaloid"]);
+    const nameTag = rng.pick(["natural terpene", "synthetic drug candidate", "fragrance molecule", "pharmaceutical ester", "chiral alkaloid"]);
     return {
       prompt: `An unsymmetrical ${nameTag} (with no internal plane of symmetry) contains **${chiral} chiral carbon${chiral === 1 ? "" : "s"}** and **${ez} E/Z-capable \`C=C\` double bond${ez === 1 ? "" : "s"}**. Calculate the total number of configurational stereoisomers possible. Enter a whole number.`,
       answer: { type: "number", value: total, display: String(total) },

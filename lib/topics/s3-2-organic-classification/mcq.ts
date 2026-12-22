@@ -51,7 +51,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         hints: [
-          "All three isomers are non-polar alkanes with identical molar mass (`72.15 g mol⁻¹`), so only London dispersion forces act between molecules.",
+          "All three isomers are non-polar alkanes with identical molar mass (`72.17 g mol⁻¹`), so only London dispersion forces act between molecules.",
           "More branching makes a molecule more compact and spherical, reducing surface contact area between neighbouring molecules.",
         ],
         explanation:
@@ -169,7 +169,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         level: "SL",
         commandTerm: "Determine",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Systematic isomer enumeration by carbon skeleton",
         question: "How many **structural isomers** with molecular formula `C₄H₁₀O` are **alcohols**?",
         options: ["2 alcohol isomers", "3 alcohol isomers", "5 alcohol isomers", "4 alcohol isomers"],
@@ -187,7 +187,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         level: "SL",
         commandTerm: "Identify",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Match molecular formulas across functional groups",
         question: "Which pair of compounds are **functional-group isomers** of one another?",
         options: [
@@ -250,7 +250,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m1-q12",
         kind: "mcq",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Apply IHD = (2C + 2 + N − H − X)/2",
@@ -268,7 +268,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m1-q13",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Nitrogen adds +1 in IHD formula",
@@ -313,7 +313,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 1,
         hints: [
           "Count total carbons: `pent-` (5) + `methyl` (1) = **6 carbons**.",
-          "A non-cyclic alkene with one `C=C` bond follows the general formula `CₙH₂ₙ` (`IHD = 1`).",
+          "A non-cyclic alkene with one `C=C` bond follows the general formula `CₙH₂ₙ`.",
         ],
         explanation:
           "`2-methylpent-2-ene` has formula `(CH₃)₂C=CHCH₂CH₃`, which totals `C₆H₁₂` (**12 hydrogen atoms**). Using `C₅H₁₀` (forgetting the methyl carbon) wrongly gives `10`; using the alkane formula `C₆H₁₄` wrongly gives `14`.",
@@ -472,7 +472,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m2-q01",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Handle C, H, N, O, and X together in IHD",
@@ -666,7 +666,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Combine MS fragmentation with IR carbonyl check",
         question:
-          "An unknown compound of formula `C₄H₈O` (`M_r = 72`; `C = 12, H = 1, O = 16`) shows a strong sharp IR peak at `1715 cm⁻¹` (no broad `O−H`), and major MS peaks at `m/z = 57` and `m/z = 43`. Which compound is it?",
+          "An unknown compound of formula `C₄H₈O` (`M_r = 72`; `C = 12, H = 1, O = 16`) shows a strong sharp IR peak at `1715 cm⁻¹` (no broad `O−H`), and MS peaks at `m/z = 57` and `m/z = 43`. Which compound is it?",
         options: ["But-3-en-1-ol", "Ethoxyethene", "2-methylpropanal", "Butanone"],
         answerIndex: 3,
         hints: [
@@ -787,7 +787,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m2-q16",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Omit divalent sulfur and include +N in the IHD equation",
@@ -799,7 +799,7 @@ export const mcqPapers: Paper[] = [
           "Just like oxygen, divalent sulfur (`S`) does NOT alter the saturated hydrogen count and is excluded from the formula.",
         ],
         explanation:
-          "Ignoring divalent sulfur and adding `+1` for nitrogen gives `IHD = (2(6) + 2 + 1 − 7) / 2 = 8 / 2 = 4`. Treating sulfur as a halogen (`−1`) wrongly yields `3.5` or `3`, while subtracting nitrogen instead of adding it wrongly gives `3`.",
+          "Ignoring divalent sulfur and adding `+1` for nitrogen gives `IHD = (2(6) + 2 + 1 − 7) / 2 = 8 / 2 = 4`. Treating sulfur as a halogen (`−1`) wrongly yields `3.5`, while subtracting nitrogen instead of adding it wrongly gives `3`.",
       },
       {
         id: "s3-2-organic-classification-m2-q17",
@@ -1717,7 +1717,7 @@ export const mcqPapers: Paper[] = [
         question:
           "A sample of `butan-1-ol` (`CH₃CH₂CH₂CH₂OH`) is shaken with `D₂O` (`²H₂O`) before re-recording its ¹H NMR spectrum. Which change is observed?",
         options: [
-          "All four signals shift downfield by 2.0 ppm due to hydrogen bonding.",
+          "All the signals shift downfield by 2.0 ppm due to hydrogen bonding.",
           "The broad 1H `−OH` singlet disappears because `¹H` exchanges rapidly for `²H`.",
           "The `−CH₂−OH` triplet splits into a quartet as deuterium couples to carbon.",
           "The `−CH₃` triplet vanishes because `D₂O` reacts with terminal methyl groups.",
@@ -1832,11 +1832,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         hints: [
-          "Check the number of oxygen atoms (`O₂`) and the degree of unsaturation (`IHD = 1` for `CₙH₂ₙO₂`).",
+          "Check the number of oxygen atoms (`O₂`), then the hydrogens: `CₙH₂ₙO₂` has two fewer than a saturated chain, so there is one double bond.",
           "Test `n = 2` (`C₂H₄O₂`): ethanoic acid (`CH₃COOH`) and methyl methanoate (`HCOOCH₃`).",
         ],
         explanation:
-          "Both **carboxylic acids** (`R−COOH`) and **esters** (`R−COO−R'`) contain two oxygen atoms and one `C=O` double bond (`IHD = 1`), giving the shared general formula **`CₙH₂ₙO₂`**. Aldehydes/ketones have only one oxygen (`CₙH₂ₙO`), and alcohols/ethers follow `CₙH₂ₙ₊₂O`.",
+          "Both **carboxylic acids** (`R−COOH`) and **esters** (`R−COO−R'`) contain two oxygen atoms and one `C=O` double bond, giving the shared general formula **`CₙH₂ₙO₂`**. Aldehydes/ketones have only one oxygen (`CₙH₂ₙO`), and alcohols/ethers follow `CₙH₂ₙ₊₂O`.",
       },
       {
         id: "s3-2-organic-classification-m4-q03",
@@ -2124,7 +2124,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "warmup",
         level: "SL",
         commandTerm: "Identify",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Classify structural isomer pairs as chain, position, or functional-group",
         question: "What type of isomerism is shown by the pair `but-1-ene` (`CH₂=CHCH₂CH₃`) and `cyclobutane` (`C₄H₈`)?",
         options: [
@@ -2135,7 +2135,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Check both molecular formulas: both are `C₄H₈` (`IHD = 1`).",
+          "Check both molecular formulas: both are `C₄H₈`.",
           "One is an unsaturated alkene (`C=C`), while the other is a saturated cycloalkane (only single bonds).",
         ],
         explanation:
@@ -2147,7 +2147,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         level: "SL",
         commandTerm: "Determine",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Systematically shorten the longest chain from C6 → C5 → C4",
         question: "How many **structural isomers** exist for the saturated alkane with molecular formula `C₆H₁₄`?",
         options: [
@@ -2170,7 +2170,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         level: "SL",
         commandTerm: "Determine",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Count aldehydes and ketones separately for C₄H₈O",
         question:
           "How many **structural isomers** with molecular formula `C₄H₈O` contain a **carbonyl group (`C=O`)** (aldehydes and ketones combined)?",
@@ -2194,7 +2194,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         level: "SL",
         commandTerm: "Determine",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Partition 4 carbons across R−O−R' including branched alkyl groups",
         question: "How many **structural isomers** with molecular formula `C₄H₁₀O` are **ethers**?",
         options: [
@@ -2233,7 +2233,7 @@ export const mcqPapers: Paper[] = [
           "Now trace the true longest continuous carbon chain through the ethyl group—how many carbons long is it?",
         ],
         explanation:
-          "Expanding `CH₃−CH(CH₂CH₃)−CH₂−CH₃` reveals a continuous **5-carbon** parent chain (`pentane`) running from the ethyl branch through C-2 to C-4, leaving a single methyl group on C-3 → **3-methylpentane**. An ethyl group can never sit on C-2 of a parent chain because it always extends the chain by one carbon.",
+          "Expanding `CH₃−CH(CH₂CH₃)−CH₂−CH₃` reveals a continuous **5-carbon** parent chain (`pentane`) running from the ethyl branch through C-2 to C-4, leaving a single methyl group on C-3 → **3-methylpentane**. In an alkane, an ethyl group can never sit on C-2, because counting through it always gives a chain one carbon longer.",
       },
       {
         id: "s3-2-organic-classification-m4-q20",
@@ -2241,7 +2241,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         level: "SL",
         commandTerm: "Determine",
-        guideRef: "structural-isomers-stereoisomers-hl",
+        guideRef: "homologous-series-iupac",
         strategy: "Count distinct alkene connectivities only (excluding stereoisomers and rings)",
         question:
           "How many **structural isomers** of molecular formula `C₄H₈` are **alkenes** (excluding cis–trans stereoisomers and cycloalkanes)?",
@@ -2275,7 +2275,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m5-q01",
         kind: "mcq",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "Deduce",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Translate IHD into rings plus π bonds for an acyclic hydrocarbon",
@@ -2299,7 +2299,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m5-q02",
         kind: "mcq",
         difficulty: "warmup",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Subtract monovalent halogens (F, Cl, Br, I) in the IHD formula",
@@ -2317,7 +2317,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m5-q03",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Determine",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Sum structural IHD contributions directly without needing the formula",
@@ -2336,7 +2336,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m5-q04",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Rearrange the IHD equation to solve for the number of hydrogen atoms",
@@ -2360,7 +2360,7 @@ export const mcqPapers: Paper[] = [
         id: "s3-2-organic-classification-m5-q05",
         kind: "mcq",
         difficulty: "core",
-        level: "SL",
+        level: "HL",
         commandTerm: "Calculate",
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Apply +N and −X together with multiple nitrogens and halogens",
@@ -2384,7 +2384,7 @@ export const mcqPapers: Paper[] = [
         strategy: "Distinguish the base peak from the molecular ion peak in MS",
         question: "In an organic mass spectrum, what does the **base peak** represent?",
         options: [
-          "The most abundant fragment ion detected, assigned `100%` relative intensity.",
+          "The most abundant ion detected, assigned `100%` relative intensity.",
           "The highest `m/z` peak in the spectrum, corresponding to the intact molecular ion.",
           "The uncharged free radical produced when the molecular ion undergoes cleavage.",
           "The lowest `m/z` peak formed by complete atomization of the organic sample.",
@@ -2395,7 +2395,7 @@ export const mcqPapers: Paper[] = [
           "Is the tallest peak always the molecular ion `M⁺`, or is it the most stable/abundant ion formed?",
         ],
         explanation:
-          "The **base peak** is the tallest peak (`100%` relative intensity), corresponding to the **most stable and abundant fragment ion** detected. Students frequently confuse the base peak with the **molecular ion peak (`M⁺`)**, which is the highest major `m/z` peak (often much shorter than the base peak).",
+          "The **base peak** is the tallest peak (`100%` relative intensity), corresponding to the **most abundant ion** detected: usually a stable fragment, but sometimes `M⁺` itself, as for benzene. Students frequently confuse the base peak with the **molecular ion peak (`M⁺`)**, which is the highest major `m/z` peak (often much shorter than the base peak).",
       },
       {
         id: "s3-2-organic-classification-m5-q07",
@@ -2550,7 +2550,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "ihd-ms-ir-spectroscopy",
         strategy: "Match medium, narrower 3300–3500 cm⁻¹ IR band in an oxygen-free formula to N−H",
         question:
-          "An organic liquid with molecular formula `C₄H₁₁N` shows medium-intensity, relatively narrow IR bands between `3300` and `3500 cm⁻¹` and no absorption between `1600` and `2500 cm⁻¹`. Which bond causes the `3300–3500 cm⁻¹` absorption?",
+          "An organic liquid with molecular formula `C₄H₁₁N` shows medium-intensity, relatively narrow IR bands between `3300` and `3500 cm⁻¹` and no absorption between `1700` and `2500 cm⁻¹`. Which bond causes the `3300–3500 cm⁻¹` absorption?",
         options: [
           "Alkyl `C−H` stretch",
           "Nitrile `C≡N` stretch",
@@ -2818,16 +2818,16 @@ export const mcqPapers: Paper[] = [
         options: [
           "Alkynyl and ketone",
           "Alkenyl and carboxyl",
-          "Alkenyl and aldehyde",
+          "Alkenyl and carbonyl (aldehyde)",
           "Alkoxy and aldehyde",
         ],
         answerIndex: 2,
         hints: [
           "`C=C` is a carbon–carbon double bond (`alkenyl`), not a triple bond (`alkynyl`).",
-          "Distinguish terminal `−CHO` (`aldehyde`) from internal `R−CO−R'` (`ketone`) and `−COOH` (`carboxyl`).",
+          "The `C=O` in `−CHO` and in `R−CO−R'` is a `carbonyl` group; `−COOH` is a `carboxyl` group.",
         ],
         explanation:
-          "The molecule `CH₂=CHCH₂CHO` (`but-3-enal`) contains a `C=C` double bond (**alkenyl**) and a terminal `−CHO` group (the **aldehyde** group, a carbonyl at the end of the chain). Choosing `carboxyl` mistakes `−CHO` for `−COOH`, while `alkoxy` refers to an ether linkage (`−O−R`).",
+          "The molecule `CH₂=CHCH₂CHO` (`but-3-enal`) contains a `C=C` double bond (**alkenyl**) and a terminal `−CHO` group (a **carbonyl** group at the end of the chain, which makes the compound an aldehyde). Choosing `carboxyl` mistakes `−CHO` for `−COOH`, while `alkoxy` refers to an ether linkage (`−O−R`).",
       },
       {
         id: "s3-2-organic-classification-m5-q25",
@@ -2850,7 +2850,7 @@ export const mcqPapers: Paper[] = [
           "Number from the left end so the `C=C` double bond gets locant `1` instead of `4`.",
         ],
         explanation:
-          "The longest chain containing `C=C` has 5 carbons (`pent-`). Numbering from the left assigns `C-1` to the double bond (`pent-1-ene`) and places the methyl branch on `C-3`, giving **3-methylpent-1-ene**. Numbering from the right wrongly gives `3-methylpent-4-ene`, while `2-ethylbut-1-ene` fails to choose the longest 5-carbon chain.",
+          "The longest chain containing `C=C` has 5 carbons (`pent-`). Numbering from the left assigns `C-1` to the double bond (`pent-1-ene`) and places the methyl branch on `C-3`, giving **3-methylpent-1-ene**. Numbering from the right wrongly gives `3-methylpent-4-ene`, while `2-ethylbut-1-ene` is a different isomer, `CH₂=C(CH₂CH₃)₂`.",
       },
       {
         id: "s3-2-organic-classification-m5-q26",

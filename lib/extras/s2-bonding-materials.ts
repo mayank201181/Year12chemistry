@@ -2,12 +2,12 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "How can pure carbon be both the hardest transparent insulator on Earth (diamond) and the slippery black conductor inside your pencil (graphite)? How does a Tokay gecko sprint upside down across a wet Singapore ceiling using the weakest intermolecular force in chemistry, while a 2 mm layer of Kevlar stops a bullet using the same amide hydrogen bonds found in silk? Welcome to Structure 2 — where electron domains, electronegativity continua, and 3D architecture turn atomic rules into real-world materials.",
+    "How can pure carbon be both the hardest transparent insulator on Earth (diamond) and the slippery black conductor inside your pencil (graphite)? How does a Tokay gecko sprint upside down across a smooth Singapore ceiling using the weakest intermolecular force in chemistry, while a vest made of many layers of Kevlar can stop a handgun bullet using the same amide hydrogen bonds found in silk? Welcome to Structure 2 — where electron domains, electronegativity continua, and 3D architecture turn atomic rules into real-world materials.",
   didYouKnow: [
     "A single Tokay gecko foot carries roughly 500,000 microscopic keratin hairs (setae), each splitting into hundreds of nanoscale spatulae. That astronomical surface area multiplies tiny London dispersion forces until one gecko could theoretically support over 100 kg on clean glass!",
-    "Liquid water is denser than solid ice because tetrahedral hydrogen bonding (up to 4 H-bonds per H₂O) locks ice into an open hexagonal cage ~9% larger in volume. If ice sank like almost every other solid, Earth's oceans and lakes would freeze from the bottom up and complex aquatic life could never have evolved.",
-    "Graphene — a single one-atom-thick sheet of sp²-hybridized carbon peeled off graphite with ordinary Scotch tape in 2004 — is ~200 times stronger than structural steel by weight and conducts electricity and heat faster than copper, earning Andre Geim and Konstantin Novoselov the 2010 Nobel Prize in Physics.",
-    "Although stratospheric ozone (O₃) would form a layer barely 3 mm thick if compressed to sea-level pressure, its delocalized 1.5-order O–O bonds absorb over 97% of DNA-damaging UV-B radiation (280–315 nm) — while a single CFC-derived Cl• radical can catalytically destroy up to 100,000 O₃ molecules before termination.",
+    "Liquid water is denser than solid ice because tetrahedral hydrogen bonding (up to 4 H-bonds per H₂O) locks ice into an open hexagonal cage ~9% larger in volume. If ice sank like almost every other solid, many lakes would freeze from the bottom up and aquatic life would struggle to survive the winter.",
+    "Graphene — a single one-atom-thick sheet of sp²-hybridized carbon peeled off graphite with ordinary Scotch tape in 2004 — is ~200 times stronger than structural steel of the same thickness and conducts electricity and heat better than copper, earning Andre Geim and Konstantin Novoselov the 2010 Nobel Prize in Physics.",
+    "Although stratospheric ozone (O₃) would form a layer barely 3 mm thick if compressed to sea-level pressure, its delocalized 1.5-order O–O bonds absorb about 97–99% of the Sun's ultraviolet light between roughly 200 and 315 nm — while a single CFC-derived Cl• radical can catalytically destroy up to 100,000 O₃ molecules before termination.",
     "Pure 24-karat gold is so malleable that 1 gram can be beaten into a translucent sheet 1 m² wide — which is why jewellers alloy gold with copper and silver (18k = 75% Au) so differently sized substitutional atoms jam the sliding lattice planes and make rings scratch-resistant.",
   ],
   activities: [
@@ -23,7 +23,7 @@ export const extras: TopicExtras = {
         "Turn the tap on very gently until a steady, narrow laminar stream (about 2 mm wide) flows smoothly downwards.",
         "Rub the plastic comb briskly through dry hair or against a wool jumper for 10 seconds to build up a negative static charge.",
         "Slowly bring the charged comb within 1–2 cm of the side of the falling water stream (without touching the water) and watch the stream curve sharply toward the comb!",
-        "Think like an IB chemist: what would happen if you repeated the same test in a fume hood with a thin stream of non-polar hexane (C₆H₁₄)?",
+        "Think like an IB chemist (thought experiment only: hexane is highly flammable and a static spark could ignite it): what would happen to a thin stream of non-polar hexane (C₆H₁₄)?",
       ],
       maths:
         "Because H₂O has a bent 104.5° geometry (2 BP, 2 LP) and polar O−H bonds ({{Δχ = 3.4 - 2.2 = 1.2}}), each molecule carries a permanent dipole ({{δ^+}} on H, {{δ^-}} on O). The negatively charged comb rotates water dipoles so their {{δ^+}} hydrogens face the comb, creating a net attractive electrostatic force! Non-polar hexane ({{Δχ_\"C-H\" = 0.4}}, symmetric) passes straight down undeflected.",
@@ -118,8 +118,8 @@ export const extras: TopicExtras = {
         '<g transform="translate(304,8)">' +
         '<rect x="0" y="0" width="138" height="168" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>' +
         '<text x="69" y="22" font-size="12" font-weight="800" text-anchor="middle" fill="#1e293b">Graphene</text>' +
-        '<polygon points="40,46 60,46 70,62 60,78 40,78 30,62" fill="#dbeafe" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8"/>' +
-        '<polygon points="78,46 98,46 108,62 98,78 78,78 68,62" fill="#dbeafe" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8"/>' +
+        '<polygon points="44,38 64,38 74,54 64,70 44,70 34,54" fill="#dbeafe" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8"/>' +
+        '<polygon points="74,54 94,54 104,70 94,86 74,86 64,70" fill="#dbeafe" fill-opacity="0.6" stroke="#2563eb" stroke-width="1.8"/>' +
         '<text x="69" y="106" font-size="10" font-weight="800" text-anchor="middle" fill="#2563eb">Single Monolayer · sp²</text>' +
         '<text x="69" y="122" font-size="9.5" text-anchor="middle" fill="#334155">1 atom thick (120°)</text>' +
         '<text x="69" y="138" font-size="9.5" text-anchor="middle" fill="#059669">Extreme conductor</text>' +

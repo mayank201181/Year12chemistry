@@ -102,25 +102,25 @@ const SVG_BORN_HABER_MGO =
   '<polygon points="100,170 95,179 105,179" fill="#2563eb"/>' +
   '<line x1="100" y1="166" x2="100" y2="96" stroke="#2563eb" stroke-width="2"/>' +
   '<polygon points="100,92 95,101 105,101" fill="#2563eb"/>' +
-  '<line x1="280" y1="90" x2="280" y2="108" stroke="#059669" stroke-width="2"/>' +
-  '<polygon points="280,111 275,103 285,103" fill="#059669"/>' +
+  '<line x1="260" y1="90" x2="260" y2="108" stroke="#059669" stroke-width="2"/>' +
+  '<polygon points="260,111 255,103 265,103" fill="#059669"/>' +
   '<line x1="345" y1="110" x2="345" y2="42" stroke="#dc2626" stroke-width="2"/>' +
   '<polygon points="345,38 340,47 350,47" fill="#dc2626"/>' +
   '<line x1="450" y1="272" x2="450" y2="42" stroke="#7c3aed" stroke-width="2.4"/>' +
   '<polygon points="450,38 445,47 455,47" fill="#7c3aed"/>' +
   '<g font-family="system-ui, sans-serif" font-size="11">' +
   '<text x="270" y="293" font-weight="700" fill="#0f172a" text-anchor="middle">MgO(s)</text>' +
-  '<text x="165" y="233" font-weight="600" fill="#0f172a" text-anchor="middle">Mg(s) + ½O₂(g)</text>' +
-  '<text x="165" y="184" font-weight="600" fill="#0f172a" text-anchor="middle">Mg(g) + O(g)</text>' +
+  '<text x="165" y="210" font-weight="600" fill="#0f172a" text-anchor="middle">Mg(s) + ½O₂(g)</text>' +
+  '<text x="165" y="162" font-weight="600" fill="#0f172a" text-anchor="middle">Mg(g) + O(g)</text>' +
   '<text x="165" y="82" font-weight="600" fill="#0f172a" text-anchor="middle">Mg²⁺(g) + 2e⁻ + O(g)</text>' +
   '<text x="305" y="128" font-size="10" fill="#334155" text-anchor="middle">Mg²⁺(g) + e⁻ + O⁻(g)</text>' +
   '<text x="410" y="26" font-weight="700" fill="#0f172a" text-anchor="middle">Mg²⁺(g) + O²⁻(g)</text>' +
-  '<text x="108" y="250" font-weight="600" fill="#059669">ΔH_f⊖ = −602</text>' +
-  '<text x="108" y="198" font-weight="600" fill="#2563eb">+148 + 249</text>' +
+  '<text x="108" y="250" font-weight="600" fill="#059669">ΔH<tspan dy="3" font-size="8">f</tspan><tspan dy="-3">⊖ = −602</tspan></text>' +
+  '<text x="108" y="188" font-weight="600" fill="#2563eb">+148 + 249</text>' +
   '<text x="108" y="135" font-weight="600" fill="#2563eb">IE₁ + IE₂ = +738 + 1451</text>' +
-  '<text x="288" y="102" font-weight="600" fill="#059669">EA₁ = −141</text>' +
+  '<text x="271" y="103" font-weight="600" fill="#059669">EA₁ = −141</text>' +
   '<text x="353" y="78" font-weight="600" fill="#dc2626">EA₂ = +753</text>' +
-  '<text x="458" y="160" font-weight="700" fill="#7c3aed">ΔH_lat⊖ = ?</text>' +
+  '<text x="458" y="160" font-weight="700" fill="#7c3aed">ΔH<tspan dy="3" font-size="8">lat</tspan><tspan dy="-3">⊖ = ?</tspan></text>' +
   '<text x="458" y="176" font-size="10" fill="#6b21a8">(kJ mol⁻¹)</text>' +
   "</g>" +
   "</svg>";
@@ -142,7 +142,7 @@ const SVG_SN1_SN2_PROFILES =
   '<g font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">' +
   '<text x="145" y="26" font-weight="700" fill="#1d4ed8">Pathway A: 1-bromobutane + OH⁻</text>' +
   '<text x="144" y="48" font-weight="600" fill="#dc2626">Transition state ‡</text>' +
-  '<text x="72" y="140" fill="#334155">Reactants</text><text x="218" y="166" fill="#334155">Products</text>' +
+  '<text x="78" y="165" fill="#334155">Reactants</text><text x="222" y="190" fill="#334155">Products</text>' +
   '<text x="145" y="218" font-weight="600" fill="#0f172a">Reaction coordinate</text>' +
   '<text x="410" y="26" font-weight="700" fill="#047857">Pathway B: 2-bromo-2-methylpropane + OH⁻</text>' +
   '<text x="380" y="48" font-weight="600" fill="#dc2626">TS₁ (RDS)</text>' +
@@ -170,10 +170,10 @@ export const paper: ExamPaper = {
       level: "HL",
       difficulty: "core",
       commandTerm: "Calculate",
-      strategy: "Multiply photon energy E = hν by Avogadro's constant N_A and convert J to kJ",
+      strategy: "Multiply photon energy E = hf by Avogadro's constant N_A and convert J to kJ",
       question:
-        "The ultraviolet Lyman series of the hydrogen emission spectrum converges at a frequency of `ν = 3.29 × 10¹⁵ s⁻¹`. Using Planck's constant `h = 6.63 × 10⁻³⁴ J s` and the Avogadro constant `N_A = 6.02 × 10²³ mol⁻¹`, calculate the first ionization energy of hydrogen (in `kJ mol⁻¹`, to 3 significant figures).",
-      answer: { type: "number", value: 1310, tolerance: 10, display: "1310 kJ mol⁻¹" },
+        "The ultraviolet Lyman series of the hydrogen emission spectrum converges at a frequency of `f = 3.29 × 10¹⁵ s⁻¹`. Using Planck's constant `h = 6.63 × 10⁻³⁴ J s` and the Avogadro constant `N_A = 6.02 × 10²³ mol⁻¹`, calculate the first ionization energy of hydrogen (in `kJ mol⁻¹`, to 3 significant figures).",
+      answer: { type: "number", value: 1310, tolerance: 5, display: "1310 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 1310000, tolerance: 10000 },
@@ -185,11 +185,11 @@ export const paper: ExamPaper = {
         },
       ],
       hints: [
-        "First find the energy of one convergence photon: `E = hν = 6.63 × 10⁻³⁴ × 3.29 × 10¹⁵` (in joules).",
+        "First find the energy of one convergence photon: `E = hf = 6.63 × 10⁻³⁴ × 3.29 × 10¹⁵` (in joules).",
         "Multiply by `N_A = 6.02 × 10²³ mol⁻¹` to scale to 1 mole of atoms, then divide by `1000` for `kJ mol⁻¹`.",
       ],
       solution: [
-        "Single-atom ionization energy: `E = hν = 6.63 × 10⁻³⁴ × 3.29 × 10¹⁵ = 2.181 × 10⁻¹⁸ J`.",
+        "Single-atom ionization energy: `E = hf = 6.63 × 10⁻³⁴ × 3.29 × 10¹⁵ = 2.181 × 10⁻¹⁸ J`.",
         "Molar ionization energy: `IE₁ = 2.181 × 10⁻¹⁸ × 6.02 × 10²³ / 1000 = 1313 kJ mol⁻¹ ≈ 1310 kJ mol⁻¹`.",
       ],
       commonError: "Reporting single-atom energy (`2.18 × 10⁻¹⁸ J`) or forgetting the `÷ 1000` conversion from `J mol⁻¹` to `kJ mol⁻¹`.",
@@ -269,7 +269,7 @@ export const paper: ExamPaper = {
       question:
         "(a) Two possible octet Lewis structures for linear nitrous oxide (`N₂O`, atom connectivity `N−N−O`) are Structure I (`:N≡N−O:` with 3 lone pairs on O and 1 on terminal N) and Structure II (`:N=N=O:` with 2 lone pairs on terminal N and 2 on O). Calculate the formal charge on every atom in both structures and deduce which is preferred. (b) Explain why all three `C−O` bonds in the carbonate ion (`CO₃²⁻`) have identical lengths intermediate between `C−O` single and `C=O` double bonds, specifying the hybridization of the central carbon atom.",
       hints: [
-        "Use `FC = V − N − {{1/2}} B` (valence electrons minus non-bonding electrons minus number of bonds; `V(N) = 5`, `V(O) = 6`).",
+        "Use `FC = V − N − ½B` (valence electrons minus non-bonding electrons minus number of bonds; `V(N) = 5`, `V(O) = 6`).",
         "Both structures have charges summing to zero with magnitudes `0, +1, −1` — which electronegative atom should carry the negative formal charge?",
         "For `CO₃²⁻`, count the 3 electron domains on C (`sp²`), describe the sideways overlap of unhybridized `p` orbitals forming a delocalized `π` system across 3 resonance contributors, and compute the bond order (`4 / 3 = 1.33`).",
       ],
@@ -289,11 +289,11 @@ export const paper: ExamPaper = {
           keywords: ["more electronegative oxygen", "electronegative oxygen", "structure i is preferred"],
         },
         {
-          point: "Identifies sp² hybridization of carbon in CO₃²⁻ with three σ bonds and unhybridized p-orbital sideways overlap.",
+          point: "Identifies the carbon in CO₃²⁻ as sp² hybridized. (Three σ bonds or the unhybridized p orbital are supporting detail, not required.)",
           keywords: ["sp²", "sp2", "unhybridized p"],
         },
         {
-          point: "Explains π electron delocalization across three resonance structures giving identical C−O bond order 1.33 (4/3).",
+          point: "Explains that the π electrons are delocalized over all three C−O bonds (resonance), so the bonds are identical. (The value of the bond order, 4/3, is not required.)",
           keywords: ["delocalize", "delocalise", "1.33", "4/3", "resonance"],
         },
       ],
@@ -312,13 +312,13 @@ export const paper: ExamPaper = {
         {
           band: "3–4",
           marks: [3, 4],
-          descriptor: "Accurately calculates formal charges and selects Structure I via electronegativity, and explains CO₃²⁻ delocalization missing only sp² hybridization or bond order 1.33.",
+          descriptor: "Accurately calculates formal charges and selects Structure I via electronegativity, and explains CO₃²⁻ delocalization, missing only the sp² hybridization.",
           indicators: ["Correct formal charges and delocalized π system clearly explained."],
         },
         {
           band: "5",
           marks: [5, 5],
-          descriptor: "Complete, exact HL analysis of both N₂O structures with electronegativity justification and full sp² / σ / delocalized π / bond-order 1.33 explanation for CO₃²⁻.",
+          descriptor: "Complete HL analysis of both N₂O structures with the electronegativity justification, plus sp² hybridization and π delocalization over three equivalent bonds in CO₃²⁻.",
           indicators: ["Accurately describes resonance hybrid delocalization rather than oscillating bonds."],
         },
       ],
@@ -334,25 +334,25 @@ export const paper: ExamPaper = {
       level: "HL",
       difficulty: "core",
       commandTerm: "Explain",
-      strategy: "Cover partially filled 3d⁶, octahedral splitting ΔE, visible d–d absorption, complementary transmission, and spectrochemical series",
+      strategy: "Cover partially filled 3d⁶, splitting ΔE, visible d–d absorption, complementary transmission, and the larger ΔE for CN⁻",
       diagram: SVG_CFSE_SPLITTING,
       marks: 5,
       question:
-        "Both `[Fe(H₂O)₆]²⁺(aq)` (pale green) and `[Fe(CN)₆]⁴⁻(aq)` (pale yellow) are octahedral complexes of iron(II) (`Fe²⁺`, `[Ar] 3d⁶`). Refer to the crystal-field splitting diagram above to explain why these complexes are coloured and why replacing `H₂O` with `CN⁻` changes the transmitted colour from pale green to pale yellow.",
+        "Both `[Fe(H₂O)₆]²⁺(aq)` (pale green) and `[Fe(CN)₆]⁴⁻(aq)` (pale yellow) are octahedral complexes of iron(II) (`Fe²⁺`, `[Ar] 3d⁶`). Refer to the crystal-field splitting diagram below to explain why these complexes are coloured and why replacing `H₂O` with `CN⁻` changes the transmitted colour from pale green to pale yellow.",
       hints: [
         "Explain why five degenerate `3d` orbitals split into two energy levels when six ligands approach along the octahedral axes.",
-        "Explain how an electron in a lower-energy `d` orbital absorbs a visible photon (`ΔE = hν = hc / λ`) to jump to a higher-energy `d` orbital (`d–d` transition), requiring a partially filled `3d` sublevel.",
-        "Connect the observed colour to the **complementary** colour of the wavelength absorbed (colour wheel), then compare `CN⁻` vs `H₂O` in the spectrochemical series.",
+        "Explain how an electron in a lower-energy `d` orbital absorbs a visible photon (`ΔE = hf = hc / λ`) to jump to a higher-energy `d` orbital (`d–d` transition), requiring a partially filled `3d` sublevel.",
+        "Connect the observed colour to the **complementary** colour of the wavelength absorbed (colour wheel), then compare `ΔE₁` (`H₂O`) with `ΔE₂` (`CN⁻`) on the diagram.",
       ],
       modelAnswer:
-        "In an octahedral ligand field, electrostatic repulsion between ligand lone pairs and `Fe²⁺` `3d` electrons splits the five degenerate `3d` orbitals into two energy levels separated by an energy gap `ΔE`. Because `Fe²⁺` has a partially filled `3d⁶` sublevel, electrons in the lower `d` orbitals can absorb photons of visible light whose energy matches `ΔE = hν = hc / λ` to promote into vacant higher `d` orbitals (`d–d` transitions). The remaining unabsorbed wavelengths are transmitted, giving the solution the complementary colour to the light absorbed. Because `CN⁻` is a much stronger-field ligand than `H₂O` (higher in the spectrochemical series), `[Fe(CN)₆]⁴⁻` has a larger splitting `ΔE₂ > ΔE₁`. Consequently, `[Fe(CN)₆]⁴⁻` absorbs higher-frequency, shorter-wavelength violet light (transmitting complementary yellow), whereas `[Fe(H₂O)₆]²⁺` absorbs lower-frequency, longer-wavelength red light (transmitting complementary green).",
+        "In an octahedral ligand field, electrostatic repulsion between ligand lone pairs and `Fe²⁺` `3d` electrons splits the five degenerate `3d` orbitals into two energy levels separated by an energy gap `ΔE`. Because `Fe²⁺` has a partially filled `3d⁶` sublevel, electrons in the lower `d` orbitals can absorb photons of visible light whose energy matches `ΔE = hf = hc / λ` to promote into vacant higher `d` orbitals (`d–d` transitions). The remaining unabsorbed wavelengths are transmitted, giving the solution the complementary colour to the light absorbed. Because `CN⁻` is a much stronger-field ligand than `H₂O` (higher in the spectrochemical series), `[Fe(CN)₆]⁴⁻` has a larger splitting `ΔE₂ > ΔE₁`. Consequently, `[Fe(CN)₆]⁴⁻` absorbs higher-frequency, shorter-wavelength violet light (transmitting complementary yellow), whereas `[Fe(H₂O)₆]²⁺` absorbs lower-frequency, longer-wavelength red light (transmitting complementary green).",
       markScheme: [
         {
           point: "Ligand field splits the five degenerate 3d orbitals into two energy levels separated by ΔE.",
           keywords: ["splits the five", "two energy levels", "energy gap"],
         },
         {
-          point: "Fe²⁺ has a partially filled 3d⁶ sublevel enabling d–d electronic transitions by absorbing visible photons of energy ΔE = hν.",
+          point: "Fe²⁺ has a partially filled 3d⁶ sublevel enabling d–d electronic transitions by absorbing visible photons of energy ΔE = hf.",
           keywords: ["partially filled", "d–d", "d-d", "promote"],
         },
         {
@@ -360,7 +360,7 @@ export const paper: ExamPaper = {
           keywords: ["complementary", "transmitted", "unabsorbed"],
         },
         {
-          point: "CN⁻ is a stronger-field ligand higher in the spectrochemical series than H₂O, producing a larger splitting ΔE₂ > ΔE₁.",
+          point: "States that CN⁻ causes a larger splitting than H₂O (ΔE₂ > ΔE₁, as the diagram shows). (The terms 'stronger-field ligand' and 'spectrochemical series' are not required.)",
           keywords: ["spectrochemical", "stronger-field", "larger splitting"],
         },
         {
@@ -384,12 +384,12 @@ export const paper: ExamPaper = {
           band: "3–4",
           marks: [3, 4],
           descriptor: "Explains octahedral d-orbital splitting, d–d visible absorption, complementary transmission, and larger ΔE for CN⁻, omitting only exact wavelength/colour mapping.",
-          indicators: ["Clearly links ΔE = hν to the spectrochemical series."],
+          indicators: ["Clearly links ΔE = hf to the spectrochemical series."],
         },
         {
           band: "5",
           marks: [5, 5],
-          descriptor: "Complete, rigorous HL crystal-field explanation covering partially filled 3d⁶, octahedral splitting, visible d–d absorption, complementary transmission, spectrochemical series, and red→green vs violet→yellow shift.",
+          descriptor: "Complete HL explanation covering partially filled 3d⁶, octahedral splitting, visible d–d absorption, complementary transmission, the larger ΔE for CN⁻, and the red→green vs violet→yellow shift.",
           indicators: ["Accurately contrasts absorbed vs transmitted colours for both complexes."],
         },
       ],
@@ -402,7 +402,7 @@ export const paper: ExamPaper = {
       kind: "short",
       topicId: "s3-2-organic-classification",
       guideRef: "ihd-ms-ir-spectroscopy",
-      level: "SL",
+      level: "HL",
       difficulty: "warmup",
       commandTerm: "Calculate",
       strategy: "Apply IHD = (2C + 2 + N − H − X) / 2, remembering to ADD nitrogen atoms and ignore oxygen",
@@ -441,9 +441,9 @@ export const paper: ExamPaper = {
       commandTerm: "Deduce",
       strategy: "Combine IHD = 1, IR C=O (no O−H), MS fragments, and ¹H NMR septet/doublet isopropyl + deshielding at 4.98 ppm",
       diagram: SVG_PROTON_NMR_ISOPROPYL,
-      marks: 6,
+      marks: 7,
       question:
-        "An unknown fragrant liquid `Z` has empirical formula `C₅H₁₀O₂` and a mass-spectrum molecular ion peak at `m/z = 102` with prominent fragments at `m/z = 43` and `m/z = 59`. Its IR spectrum shows a strong sharp band at `1740 cm⁻¹` and no broad absorption between `2500` and `3600 cm⁻¹`. Its high-resolution `¹H NMR` spectrum is shown above. Deduce the structural formula and IUPAC name of `Z`, justifying your assignment from IHD, IR, MS, and every `¹H NMR` signal (and explaining why the isomer `methyl 2-methylpropanoate`, `(CH₃)₂CHCOOCH₃`, is ruled out).",
+        "An unknown fragrant liquid `Z` has empirical formula `C₅H₁₀O₂` and a mass-spectrum molecular ion peak at `m/z = 102` with prominent fragments at `m/z = 43` and `m/z = 59`. Its IR spectrum shows a strong sharp band at `1740 cm⁻¹` and no broad absorption between `2500` and `3600 cm⁻¹`. Its high-resolution `¹H NMR` spectrum is shown below. Deduce the structural formula of `Z` (naming it is an extension: the 2025 guide does not ask for ester names), justifying your assignment from IHD, IR, MS, and every `¹H NMR` signal (and explaining why the isomer `methyl 2-methylpropanoate`, `(CH₃)₂CHCOOCH₃`, is ruled out).",
       hints: [
         "Verify the molecular formula is `C₅H₁₀O₂` (`M_r = 102`) with `IHD = 1`, and use IR (`1740 cm⁻¹`, no `O−H`) to identify the ester functional group.",
         "In the `¹H NMR`, a `6H` doublet (`n+1 = 2`, 1 adjacent H) coupled to a `1H` septet (`n+1 = 7`, 6 adjacent H) is the unmistakable fingerprint of an isopropyl group `−CH(CH₃)₂`!",
@@ -451,32 +451,7 @@ export const paper: ExamPaper = {
       ],
       modelAnswer:
         "Since `C₅H₁₀O₂` has molar mass `102`, the molecular formula equals the empirical formula and `IHD = (2×5 + 2 − 10) / 2 = 1` (one `C=O` double bond). The sharp IR peak at `1740 cm⁻¹` confirms a `C=O` carbonyl bond, while the absence of any broad `O−H` absorption (`2500–3600 cm⁻¹`) rules out carboxylic acids and hydroxy-carbonyls, identifying an ester. In the `¹H NMR` spectrum, the `6H` doublet at `1.24 ppm` (coupled to 1 neighbouring H) and `1H` septet at `4.98 ppm` (coupled to 6 equivalent methyl H) reveal an isopropyl group, `−CH(CH₃)₂`. The strong downfield shift of the `1H` septet to `4.98 ppm` shows the `CH` carbon is bonded directly to the electronegative ester oxygen (`−O−CH(CH₃)₂`), while the `3H` singlet at `2.02 ppm` (0 neighbours) matches `CH₃−C=O`. This is corroborated by MS fragments `CH₃CO⁺` / `(CH₃)₂CH⁺` (`m/z = 43`) and `(CH₃)₂CHO⁺` (`m/z = 59`). Compound `Z` is therefore propan-2-yl ethanoate (isopropyl ethanoate), `CH₃COOCH(CH₃)₂`. The isomer `(CH₃)₂CHCOOCH₃` is eliminated because its `−OCH₃` singlet would be strongly deshielded near `3.7 ppm` and its methine septet would lie much further upfield near `2.5 ppm`.",
-      markScheme: [
-        {
-          point: "Confirms molecular formula C₅H₁₀O₂ with IHD = 1 (one π bond / C=O).",
-          keywords: ["ihd = (2×5", "ihd = 1", "ihd=1", "one c=o"],
-        },
-        {
-          point: "Uses IR (sharp 1740 cm⁻¹ C=O, no broad O−H) to confirm an ester functional group.",
-          keywords: ["identifying an ester", "ester", "o−h", "o-h"],
-        },
-        {
-          point: "Assigns the 6H doublet (1.24 ppm) and 1H septet (4.98 ppm) to an isopropyl group −CH(CH₃)₂ via n + 1 splitting.",
-          keywords: ["isopropyl", "−ch(ch₃)₂", "-ch(ch3)2", "6 equivalent"],
-        },
-        {
-          point: "Assigns the 3H singlet (2.02 ppm) to CH₃−C=O and links the downfield 4.98 ppm shift to direct bonding to ester oxygen (−O−CH).",
-          keywords: ["downfield", "ester oxygen", "ch₃−c=o", "ch3-c=o"],
-        },
-        {
-          point: "Matches MS fragments m/z = 43 (CH₃CO⁺ / C₃H₇⁺) and/or m/z = 59 ((CH₃)₂CHO⁺) AND rules out (CH₃)₂CHCOOCH₃ via swapped chemical shifts (~3.7 ppm singlet / ~2.5 ppm septet).",
-          keywords: ["3.7 ppm", "2.5 ppm", "ch₃co⁺", "ch3co+"],
-        },
-        {
-          point: "Deduces structural formula CH₃COOCH(CH₃)₂ and IUPAC name propan-2-yl ethanoate (accept isopropyl ethanoate / 1-methylethyl ethanoate).",
-          keywords: ["propan-2-yl ethanoate", "isopropyl ethanoate", "ch₃cooch(ch₃)₂", "ch3cooch(ch3)2"],
-        },
-      ],
+      markScheme: [{"point":"Confirms molecular formula C₅H₁₀O₂ with IHD = 1 (one π bond / C=O).","keywords":["ihd = (2×5","ihd = 1","ihd=1","one c=o"]},{"point":"Uses IR (sharp 1740 cm⁻¹ C=O, no broad O−H) to identify an ester functional group.","keywords":["identifying an ester","ester","o−h","o-h"]},{"point":"Assigns the 6H doublet (1.24 ppm) and 1H septet (4.98 ppm) to an isopropyl group −CH(CH₃)₂ via n + 1 splitting.","keywords":["isopropyl","−ch(ch₃)₂","-ch(ch3)2","6 equivalent"]},{"point":"Assigns the 3H singlet (2.02 ppm) to CH₃−C=O (no H atoms on the neighbouring carbon).","keywords":["ch₃−c=o","ch3-c=o"]},{"point":"Explains from the chemical shifts why the isomer (CH₃)₂CHCOOCH₃ is ruled out: at 4.98 ppm the CH must be joined to the ester oxygen (−O−CH). (Or: the isomer would show an OCH₃ singlet near 3.7 ppm, or a CH septet near 2.5 ppm.)","keywords":["downfield","ester oxygen","3.7 ppm","2.5 ppm"]},{"point":"Matches one MS fragment to the structure: m/z = 43 (CH₃CO⁺ or C₃H₇⁺) or m/z = 59 ((CH₃)₂CHO⁺).","keywords":["ch₃co⁺","ch3co+","(ch₃)₂ch⁺","c₃h₇⁺","(ch₃)₂cho⁺"]},{"point":"Deduces the structural formula CH₃COOCH(CH₃)₂. (Its name, propan-2-yl ethanoate or isopropyl ethanoate, is an extension and is not required for the mark.)","keywords":["propan-2-yl ethanoate","isopropyl ethanoate","ch₃cooch(ch₃)₂","ch3cooch(ch3)2"]}],
       markbands: [
         {
           band: "0",
@@ -496,8 +471,8 @@ export const paper: ExamPaper = {
           indicators: ["Correct structure deduced without proving why 4.98 ppm rules out (CH₃)₂CHCOOCH₃."],
         },
         {
-          band: "5–6",
-          marks: [5, 6],
+          band: "5–7",
+          marks: [5,7],
           descriptor: "Authoritative HL elucidation integrating IHD = 1, IR ester assignment, MS fragments (43 & 59), n + 1 coupling of all three ¹H NMR signals, downfield −O−CH deshielding at 4.98 ppm, and clear elimination of (CH₃)₂CHCOOCH₃.",
           indicators: ["Explicitly contrasts 4.98/2.02 ppm with the expected ~3.7/2.5 ppm shifts of the isomer."],
         },
@@ -517,8 +492,8 @@ export const paper: ExamPaper = {
       strategy: "Sum atomization, ionization, and electron affinity steps, then subtract ΔH_f⊖ to get endothermic ΔH_lat⊖",
       diagram: SVG_BORN_HABER_MGO,
       question:
-        "Using the Born–Haber cycle above and standard enthalpy values (`kJ mol⁻¹`): `ΔH_f⊖[MgO(s)] = −602`, `ΔH_at⊖[Mg(s)] = +148`, `IE₁(Mg) = +738`, `IE₂(Mg) = +1451`, `ΔH_at⊖[O] = {{1/2}} E(O=O) = +249`, `EA₁(O) = −141`, and `EA₂(O) = +753`, calculate the lattice enthalpy of dissociation `ΔH_lat⊖` for `MgO(s) → Mg²⁺(g) + O²⁻(g)` (in `kJ mol⁻¹`, including sign).",
-      answer: { type: "number", value: 3800, tolerance: 10, display: "+3800 kJ mol⁻¹" },
+        "Using the Born–Haber cycle below and standard enthalpy values (`kJ mol⁻¹`): `ΔH_f⊖[MgO(s)] = −602`, `ΔH_at⊖[Mg(s)] = +148`, `IE₁(Mg) = +738`, `IE₂(Mg) = +1451`, `ΔH_at⊖[O] = ½E(O=O) = +249`, `EA₁(O) = −141`, and `EA₂(O) = +753`, calculate the lattice enthalpy of dissociation `ΔH_lat⊖` for `MgO(s) → Mg²⁺(g) + O²⁻(g)` (in `kJ mol⁻¹`, including sign).",
+      answer: { type: "number", value: 3800, tolerance: 1, display: "+3800 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 2596, tolerance: 10 },
@@ -651,7 +626,7 @@ export const paper: ExamPaper = {
       strategy: "Deduce orders in NO (2) and H₂ (1) from paired trials, then solve k = rate / ([NO]²[H₂])",
       question:
         "Initial-rate data at `1100 K` for `2NO(g) + 2H₂(g) → N₂(g) + 2H₂O(g)` are shown below:\n\n| Experiment | `[NO] / mol dm⁻³` | `[H₂] / mol dm⁻³` | Initial rate `/ mol dm⁻³ s⁻¹` |\n|---|---|---|---|\n| 1 | `0.10` | `0.10` | `1.20 × 10⁻³` |\n| 2 | `0.20` | `0.10` | `4.80 × 10⁻³` |\n| 3 | `0.20` | `0.20` | `9.60 × 10⁻³` |\n\nDeduce the rate equation and calculate the rate constant `k` at `1100 K` (in `dm⁶ mol⁻² s⁻¹`, to 3 significant figures).",
-      answer: { type: "number", value: 1.2, tolerance: 0.03, display: "1.20 dm⁶ mol⁻² s⁻¹" },
+      answer: { type: "number", value: 1.2, tolerance: 0.005, display: "1.20 dm⁶ mol⁻² s⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 12, tolerance: 0.3 },
@@ -687,7 +662,7 @@ export const paper: ExamPaper = {
       strategy: "Apply ln(k₂ / k₁) = (E_a / R)(1/T₁ − 1/T₂) and convert E_a from J to kJ",
       question:
         "A first-order decomposition has rate constant `k₁ = 2.00 × 10⁻³ s⁻¹` at `300 K` and `k₂ = 1.60 × 10⁻² s⁻¹` at `320 K` (`R = 8.31 J K⁻¹ mol⁻¹`). Using the Arrhenius equation `ln(k₂ / k₁) = (E_a / R)(1/T₁ − 1/T₂)`, calculate the activation energy `E_a` (in `kJ mol⁻¹`, to 3 significant figures).",
-      answer: { type: "number", value: 82.9, tolerance: 0.5, display: "82.9 kJ mol⁻¹" },
+      answer: { type: "number", value: 82.9, tolerance: 0.2, display: "82.9 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: 82900, tolerance: 500 },
@@ -723,11 +698,11 @@ export const paper: ExamPaper = {
       strategy: "Build an ICE table in mol dm⁻³ (or moles since Δn_gas = 0) and substitute into K_c = [HI]² / ([H₂][I₂])",
       question:
         "Exactly `0.400 mol` of `H₂(g)` and `0.400 mol` of `I₂(g)` are sealed in an empty `2.00 dm³` flask at `700 K` and allowed to equilibrate: `H₂(g) + I₂(g) ⇌ 2HI(g)`. At equilibrium, `0.620 mol` of `HI(g)` is present. Calculate the equilibrium constant `K_c` at `700 K` (to 3 significant figures).",
-      answer: { type: "number", value: 47.5, tolerance: 0.5, display: "47.5" },
+      answer: { type: "number", value: 47.5, tolerance: 0.1, display: "47.5" },
       traps: [
         {
           spec: { type: "number", value: 7.9, tolerance: 0.3 },
-          feedback: "Check the stoichiometry: forming 0.620 mol HI consumes 0.310 mol of H₂ and 0.310 mol of I₂ (leaving 0.090 mol each, not 0.620/2 wrong subtraction).",
+          feedback: "Check the stoichiometry: forming 0.620 mol of HI uses only half as much of each reactant, 0.310 mol of H₂ and 0.310 mol of I₂, so 0.400 − 0.310 = 0.090 mol of each is left. Taking away the full 0.620 mol would leave less than nothing.",
         },
         {
           spec: { type: "number", value: 153, tolerance: 2 },
@@ -760,7 +735,7 @@ export const paper: ExamPaper = {
       strategy: "Substitute R = 8.31, T = 298, and ln(4.00) into ΔG⊖ = −RT ln K and divide by 1000 for kJ mol⁻¹",
       question:
         "An esterification equilibrium at `298 K` has equilibrium constant `K_c = 4.00` (`R = 8.31 J K⁻¹ mol⁻¹`). Using `ΔG⊖ = −RT ln K`, calculate `ΔG⊖` for the reaction at `298 K` (in `kJ mol⁻¹`, to 3 significant figures, including sign).",
-      answer: { type: "number", value: -3.43, tolerance: 0.04, display: "-3.43 kJ mol⁻¹" },
+      answer: { type: "number", value: -3.43, tolerance: 0.01, display: "-3.43 kJ mol⁻¹" },
       traps: [
         {
           spec: { type: "number", value: -3430, tolerance: 40 },
@@ -798,7 +773,7 @@ export const paper: ExamPaper = {
       strategy: "Neutralize HA with OH⁻ first to find remaining n(HA) and formed n(A⁻), then apply Henderson–Hasselbalch",
       question:
         "A buffer is prepared at `298 K` by mixing `40.0 cm³` of `0.250 mol dm⁻³` propanoic acid (`CH₃CH₂COOH`, `pK_a = 4.87`) with `20.0 cm³` of `0.200 mol dm⁻³ NaOH(aq)`. Calculate the pH of the resulting buffer solution (to 2 decimal places).",
-      answer: { type: "number", value: 4.69, tolerance: 0.02, display: "4.69" },
+      answer: { type: "number", value: 4.69, tolerance: 0.005, display: "4.69" },
       traps: [
         {
           spec: { type: "number", value: 4.47, tolerance: 0.02 },
@@ -834,7 +809,7 @@ export const paper: ExamPaper = {
       strategy: "Give ionic buffer equations for added H⁺ and OH⁻, then explain Fe³⁺ charge-density polarization of coordinated H₂O",
       marks: 4,
       question:
-        "(a) Explain how the propanoic acid (`HA`) / propanoate (`A⁻`) buffer resists large pH changes when small amounts of (i) strong acid (`H⁺`) and (ii) strong base (`OH⁻`) are added, writing ionic equations for both reactions. (b) Explain why an aqueous solution of iron(III) chloride (`FeCl₃(aq)`) has a pH around `2`, including an equation involving the hydrated complex ion `[Fe(H₂O)₆]³⁺`.",
+        "(a) Explain how the propanoic acid (`HA`) / propanoate (`A⁻`) buffer resists large pH changes when small amounts of (i) strong acid (`H⁺`) and (ii) strong base (`OH⁻`) are added, writing ionic equations for both reactions. (b) Extension (the 2025 guide does not require the acidity of hydrated metal ions): explain why an aqueous solution of iron(III) chloride (`FeCl₃(aq)`) has a pH around `2`, including an equation involving the hydrated complex ion `[Fe(H₂O)₆]³⁺`.",
       hints: [
         "In the buffer, large reservoirs of BOTH `A⁻` (to mop up added `H⁺`) and `HA` (to neutralize added `OH⁻`) keep the ratio `[A⁻] / [HA]` nearly constant.",
         "For `FeCl₃(aq)`, describe how the small, highly charged `Fe³⁺` cation pulls electron density away from the `O−H` bonds of its six coordinated water ligands.",
@@ -892,8 +867,8 @@ export const paper: ExamPaper = {
       commandTerm: "Calculate",
       strategy: "Convert time to seconds, find Q = It, divide by F for n(e⁻), divide by 2 for Cu²⁺ + 2e⁻ → Cu, then multiply by A_r(Cu)",
       question:
-        "A steady current of `2.50 A` is passed through aqueous copper(II) sulfate, `CuSO₄(aq)`, for `32.0 minutes` (`F = 96 500 C mol⁻¹`, `A_r(Cu) = 63.55`). Calculate the mass of copper deposited at the cathode (in `g`, to 3 significant figures).",
-      answer: { type: "number", value: 1.58, tolerance: 0.03, display: "1.58 g" },
+        "Extension (electrolysis calculations with charge and mass are not in the 2025 guide): a steady current of `2.50 A` is passed through aqueous copper(II) sulfate, `CuSO₄(aq)`, for `32.0 minutes` (`F = 96 500 C mol⁻¹`, `A_r(Cu) = 63.55`). Calculate the mass of copper deposited at the cathode (in `g`, to 3 significant figures).",
+      answer: { type: "number", value: 1.58, tolerance: 0.01, display: "1.58 g" },
       traps: [
         {
           spec: { type: "number", value: 3.16, tolerance: 0.05 },
@@ -930,7 +905,7 @@ export const paper: ExamPaper = {
       strategy: "Use E⊖ values, brine Cl⁻ concentration/overpotential effect + OH⁻ buildup, and active Cu anode oxidation",
       marks: 5,
       question:
-        "Standard electrode potentials (`V`) are: `Na⁺/Na = −2.71`, `H₂O/H₂ = −0.83`, `Cu²⁺/Cu = +0.34`, `O₂/H₂O = +1.23`, and `Cl₂/Cl⁻ = +1.36`. Compare and contrast the electrolysis of (1) **concentrated aqueous `NaCl(aq)` (brine)** using inert graphite electrodes and (2) **aqueous `CuSO₄(aq)`** using **active copper** electrodes, stating electrode products, half-equations, and resulting electrolyte changes in both cells.",
+        "Standard electrode potentials (`V`) are: `Na⁺/Na = −2.71`, `H₂O/H₂ = −0.83`, `Cu²⁺/Cu = +0.34`, `O₂/H₂O = +1.23`, and `Cl₂/Cl⁻ = +1.36`. Compare and contrast the electrolysis of (1) **concentrated aqueous `NaCl(aq)` (brine)** using inert graphite electrodes and (2) **aqueous `CuSO₄(aq)`** using **active copper** electrodes, stating the electrode products with half-equations, explaining why each species reacts (use the `E⊖` values), and giving the resulting electrolyte changes in both cells.",
       hints: [
         "In brine cathode: compare `Na⁺` (`−2.71 V`) vs `H₂O` (`−0.83 V`) — which has the less negative (more positive) `E⊖` and is preferentially reduced, and what happens to solution pH?",
         "In brine anode: although `O₂/H₂O` (`+1.23 V`) is slightly less positive than `Cl₂/Cl⁻` (`+1.36 V`), why is `Cl₂(g)` discharged in **concentrated** `NaCl(aq)`?",
@@ -940,8 +915,8 @@ export const paper: ExamPaper = {
         "In concentrated `NaCl(aq)` (graphite electrodes), at the cathode water is preferentially reduced over `Na⁺` (`−0.83 V > −2.71 V`): `2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq)`, leaving `OH⁻` ions that make the electrolyte alkaline (`NaOH(aq)`). At the brine anode, despite `E⊖(O₂/H₂O) = +1.23 V` being slightly lower than `E⊖(Cl₂/Cl⁻) = +1.36 V`, the high `Cl⁻` concentration and higher overpotential for `O₂` evolution cause preferential chloride oxidation: `2Cl⁻(aq) → Cl₂(g) + 2e⁻`. By contrast, in `CuSO₄(aq)` with active copper electrodes, `Cu²⁺` is preferentially reduced over water at the cathode (`+0.34 V > −0.83 V`), plating copper (`Cu²⁺(aq) + 2e⁻ → Cu(s)`). At the active anode, copper metal itself is much more easily oxidized than water (`+0.34 V` vs `+1.23 V`): `Cu(s) → Cu²⁺(aq) + 2e⁻`, so the anode dissolves at the exact rate copper plates at the cathode, keeping `[Cu²⁺]` and the blue colour constant.",
       markScheme: [
         {
-          point: "Brine cathode: water reduced over Na⁺ (−0.83 V > −2.71 V) via 2H₂O + 2e⁻ → H₂ + 2OH⁻, turning solution alkaline.",
-          keywords: ["h₂(g) + 2oh⁻", "h2 + 2oh-", "alkaline", "preferentially reduced over"],
+          point: "Brine cathode: H₂ forms because water is reduced in preference to Na⁺ (−0.83 V > −2.71 V): 2H₂O + 2e⁻ → H₂ + 2OH⁻.",
+          keywords: ["h₂(g) + 2oh⁻","h2 + 2oh-","preferentially reduced over"],
         },
         {
           point: "Brine anode: Cl₂ formed via 2Cl⁻ → Cl₂ + 2e⁻ due to high Cl⁻ concentration and/or oxygen overpotential despite +1.36 V vs +1.23 V.",
@@ -956,7 +931,7 @@ export const paper: ExamPaper = {
           keywords: ["copper metal itself", "anode dissolves", "cu(s) → cu²⁺", "cu -> cu2+"],
         },
         {
-          point: "Electrolyte contrast: brine becomes alkaline NaOH(aq) (pH rises), whereas CuSO₄ maintains constant [Cu²⁺] and constant blue colour.",
+          point: "Electrolyte contrast: brine becomes alkaline as NaOH(aq) forms (pH rises), whereas [Cu²⁺] in the CuSO₄ stays constant (so its blue colour does not change).",
           keywords: ["blue colour constant", "blue color constant", "constant", "naoh(aq)"],
         },
       ],
@@ -1001,7 +976,7 @@ export const paper: ExamPaper = {
       diagram: SVG_SN1_SN2_PROFILES,
       marks: 5,
       question:
-        "Refer to the two potential-energy profiles above for the nucleophilic substitution of `1-bromobutane` (Pathway A) and `2-bromo-2-methylpropane` (Pathway B) with hydroxide ions (`OH⁻`). Compare and contrast the `SN2` and `SN1` mechanisms in terms of: (1) rate laws and molecularity, (2) transition state vs intermediate geometry, (3) stereochemical outcome if a chiral carbon is substituted, (4) steric hindrance and inductive effects, and (5) preferred solvent class.",
+        "Refer to the two potential-energy profiles below for the nucleophilic substitution of `1-bromobutane` (Pathway A) and `2-bromo-2-methylpropane` (Pathway B) with hydroxide ions (`OH⁻`). Compare and contrast the `SN2` and `SN1` mechanisms in terms of: (1) rate laws and molecularity, (2) transition state vs intermediate geometry, (3) stereochemical outcome if a chiral carbon is substituted, (4) steric hindrance and inductive effects, and (5) preferred solvent class (extension: the 2025 guide says the role of the solvent will not be assessed).",
       hints: [
         "Pathway A (`1°` halogenoalkane) is concerted bimolecular `SN2` (`rate = k[RX][OH⁻]`), while Pathway B (`3°`) is two-step unimolecular `SN1` (`rate = k[RX]`).",
         "Compare the trigonal bipyramidal pentacoordinate transition state (backside attack → Walden inversion) against the trigonal planar carbocation intermediate (equal attack from both faces → racemic mixture).",
@@ -1071,7 +1046,7 @@ export const paper: ExamPaper = {
       strategy: "Explain 2° vs 1° carbocation inductive stabilization for propene + HBr, then nitronium generation and aromaticity preservation in benzene",
       marks: 4,
       question:
-        "(a) Electrophilic addition of `HBr` to propene (`CH₃CH=CH₂`) produces `2-bromopropane` as the major product rather than `1-bromopropane`. Explain this regioselectivity mechanistically. (b) Benzene (`C₆H₆`) reacts with a nitrating mixture of concentrated `HNO₃` and concentrated `H₂SO₄` at `50 °C` to form nitrobenzene (`C₆H₅NO₂`). Write the equation showing formation of the active electrophile and explain why benzene undergoes electrophilic substitution rather than addition.",
+        "(a) Electrophilic addition of `HBr` to propene (`CH₃CH=CH₂`) produces `2-bromopropane` as the major product rather than `1-bromopropane`. Explain this regioselectivity mechanistically. (b) Benzene (`C₆H₆`) reacts with a nitrating mixture of concentrated `HNO₃` and concentrated `H₂SO₄` at `50 °C` to form nitrobenzene (`C₆H₅NO₂`). Write the equation showing formation of the active electrophile (extension: the 2025 guide says this will not be assessed) and explain why benzene undergoes electrophilic substitution rather than addition.",
       hints: [
         "When the `C=C` `π` electrons attack `H^δ+` of `HBr`, compare the two possible carbocations: secondary `CH₃CH⁺CH₃` vs primary `CH₃CH₂CH₂⁺`.",
         "Which carbocation has more electron-donating alkyl groups exerting a positive inductive effect (`+I`) to disperse the positive charge?",
@@ -1131,7 +1106,7 @@ export const paper: ExamPaper = {
       strategy: "Map reagents, conditions, and intermediates for (a) ethene → ethyl ethanoate and (b) benzene → phenylamine",
       marks: 6,
       question:
-        "Design multi-step organic synthesis pathways specifying every intermediate structure, reagent, catalyst, and reaction condition for:\n(a) Preparing **ethyl ethanoate** (`CH₃COOCH₂CH₃`) starting solely from **ethene** (`CH₂=CH₂`) and inorganic reagents (3 steps).\n(b) Converting **benzene** (`C₆H₆`) into **phenylamine** (`C₆H₅NH₂`) (2 steps, including the final neutralization step).",
+        "Design multi-step organic synthesis pathways specifying every intermediate structure, reagent, catalyst, and reaction condition for:\n(a) Preparing **ethyl ethanoate** (`CH₃COOCH₂CH₃`) starting solely from **ethene** (`CH₂=CH₂`) and inorganic reagents (3 steps).\n(b) Extension (not in the 2025 guide): converting **benzene** (`C₆H₆`) into **phenylamine** (`C₆H₅NH₂`) (2 steps, including the final neutralization step).",
       hints: [
         "Work backwards (retrosynthesis) from `CH₃COOCH₂CH₃`: an ester requires BOTH `CH₃COOH` (carboxylic acid) and `CH₃CH₂OH` (ethanol) — and BOTH come from ethanol!",
         "Check Step 1 (`CH₂=CH₂ → CH₃CH₂OH`: steam + `H₃PO₄` catalyst, `300 °C`, `60 atm`), Step 2 (reflux oxidation of half the ethanol with acidified `K₂Cr₂O₇` — NOT distillation, which stops at ethanal!), and Step 3 (esterification with `conc. H₂SO₄` under reflux).",
@@ -1141,11 +1116,11 @@ export const paper: ExamPaper = {
         "(a) Step 1 (hydration / electrophilic addition): React ethene with steam (`H₂O(g)`) over a concentrated phosphoric(V) acid catalyst (`H₃PO₄`, `300 °C`, `60 atm`) to produce ethanol (`CH₃CH₂OH`). Step 2 (complete oxidation): Heat half of the ethanol under reflux with excess acidified potassium dichromate(VI) (`K₂Cr₂O₇ / H₂SO₄(aq)`) to oxidize it completely to ethanoic acid (`CH₃COOH`) (orange `Cr₂O₇²⁻` turns green `Cr³⁺`). Step 3 (esterification / condensation): Heat the ethanoic acid with the remaining ethanol under reflux with a concentrated `H₂SO₄` catalyst to yield ethyl ethanoate (`CH₃COOCH₂CH₃` + `H₂O`). (b) Step 1 (electrophilic aromatic nitration): Warm benzene at `50 °C` with a nitrating mixture of concentrated `HNO₃` and concentrated `H₂SO₄` to produce nitrobenzene (`C₆H₅NO₂`). Step 2 (reduction and liberation of free amine): Heat nitrobenzene under reflux with tin and concentrated hydrochloric acid (`Sn / conc. HCl`) to form the phenylammonium ion (`C₆H₅NH₃⁺`), then add aqueous sodium hydroxide (`NaOH(aq)`) to deprotonate the salt and liberate free phenylamine (`C₆H₅NH₂`).",
       markScheme: [
         {
-          point: "Route (a) Step 1: Ethene + steam (H₂O(g)) with H₃PO₄ catalyst (heat/pressure) → ethanol (CH₃CH₂OH).",
+          point: "Route (a) Step 1: Ethene + steam with an acid catalyst (e.g. H₃PO₄, with heat and pressure) → ethanol (CH₃CH₂OH).",
           keywords: ["h₃po₄", "h3po4", "steam", "ethanol"],
         },
         {
-          point: "Route (a) Step 2: Oxidize half the ethanol under reflux with acidified K₂Cr₂O₇ / H₂SO₄ → ethanoic acid (CH₃COOH).",
+          point: "Route (a) Step 2: Heat part of the ethanol under reflux with excess acidified oxidizing agent (e.g. K₂Cr₂O₇ / H₂SO₄) → ethanoic acid (CH₃COOH).",
           keywords: ["k₂cr₂o₇", "k2cr2o7", "dichromate", "ethanoic acid"],
         },
         {

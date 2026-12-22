@@ -34,10 +34,10 @@ export const guide: TopicGuide = {
         "The Plimsoll symbol **⊖** denotes **standard conditions**: **298 K** (25 °C), **100 kPa**, **1.00 mol dm⁻³** for solutions, and all substances in their standard physical states.\n\n" +
         "| Standard enthalpy | Symbol | IB Definition (always per 1 mole specified!) |\n" +
         "|---|---|---|\n" +
-        "| Enthalpy of combustion | ΔH_c⊖ | Enthalpy change when **1 mole of a substance** is burned completely in excess oxygen under standard conditions. |\n" +
-        "| Enthalpy of formation | ΔH_f⊖ | Enthalpy change when **1 mole of a compound** is formed from its elements in their standard states under standard conditions. (ΔH_f⊖ of any element in its standard state = **0 kJ mol⁻¹**.) |\n" +
+        "| Enthalpy of combustion **[HL]** | ΔH_c⊖ | Enthalpy change when **1 mole of a substance** is burned completely in excess oxygen under standard conditions. |\n" +
+        "| Enthalpy of formation **[HL]** | ΔH_f⊖ | Enthalpy change when **1 mole of a compound** is formed from its elements in their standard states under standard conditions. (ΔH_f⊖ of any element in its standard state = **0 kJ mol⁻¹**.) |\n" +
         "| Enthalpy of neutralisation | ΔH_neut⊖ | Enthalpy change when **1 mole of water** is formed by the reaction of an acid with a base under standard conditions (~−57.3 kJ mol⁻¹ for strong acid + strong base). |\n\n" +
-        "### Calorimetry: Measuring q and Molar ΔH\n\n" +
+        "**SL or HL?** Everyone works out ΔH from a temperature change (R1.1.4), including for a burning fuel. The formal definitions of ΔH_c⊖ and ΔH_f⊖, and calculations from tables of them, are **HL only** (R1.2.3–R1.2.4).\n\n### Calorimetry: Measuring q and Molar ΔH\n\n" +
         "In a **coffee-cup (solution) calorimeter** or **spirit-burner calorimeter**, heat transferred to or from the water/solution is calculated using:\n\n" +
         "{{q = m c ΔT}}\n\n" +
         "where **m** is the mass of the substance whose temperature changes (in g; for dilute aqueous solutions, assume density = 1.00 g cm⁻³ so 1 cm³ = 1 g), **c = 4.18 J g⁻¹ K⁻¹** is the specific heat capacity of water, and **ΔT = T_final − T_initial** (identical in °C or K because a 1 °C interval equals 1 K).\n\n" +
@@ -55,12 +55,12 @@ export const guide: TopicGuide = {
         `<line x1="28" y1="225" x2="28" y2="42" stroke="#334155" stroke-width="1.8"/>` +
         `<polygon points="28,36 24,45 32,45" fill="#334155"/>` +
         `<line x1="28" y1="225" x2="205" y2="225" stroke="#334155" stroke-width="1.8"/>` +
-        `<text x="16" y="135" text-anchor="middle" font-size="11" fill="#475569" transform="rotate(-90 16 135)">Enthalpy, H</text>` +
-        `<text x="116" y="245" text-anchor="middle" font-size="11" fill="#475569">Reaction pathway</text>` +
+        `<text x="16" y="135" text-anchor="middle" font-size="11" fill="#475569" transform="rotate(-90 16 135)">Potential energy</text>` +
+        `<text x="116" y="245" text-anchor="middle" font-size="11" fill="#475569">Reaction coordinate</text>` +
         `<line x1="42" y1="108" x2="96" y2="108" stroke="#2563eb" stroke-width="3"/>` +
         `<text x="69" y="100" text-anchor="middle" font-size="11" font-weight="600" fill="#1d4ed8">Reactants</text>` +
         `<line x1="140" y1="186" x2="196" y2="186" stroke="#059669" stroke-width="3"/>` +
-        `<text x="168" y="178" text-anchor="middle" font-size="11" font-weight="600" fill="#047857">Products</text>` +
+        `<text x="168" y="203" text-anchor="middle" font-size="11" font-weight="600" fill="#047857">Products</text>` +
         `<path d="M96 108 C108 108, 110 56, 118 56 C126 56, 128 186, 140 186" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4 3"/>` +
         `<line x1="96" y1="108" x2="148" y2="108" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/>` +
         `<line x1="118" y1="108" x2="118" y2="61" stroke="#d97706" stroke-width="2"/>` +
@@ -74,7 +74,7 @@ export const guide: TopicGuide = {
         `<line x1="246" y1="225" x2="246" y2="42" stroke="#334155" stroke-width="1.8"/>` +
         `<polygon points="246,36 242,45 250,45" fill="#334155"/>` +
         `<line x1="246" y1="225" x2="418" y2="225" stroke="#334155" stroke-width="1.8"/>` +
-        `<text x="332" y="245" text-anchor="middle" font-size="11" fill="#475569">Reaction pathway</text>` +
+        `<text x="332" y="245" text-anchor="middle" font-size="11" fill="#475569">Reaction coordinate</text>` +
         `<line x1="260" y1="186" x2="312" y2="186" stroke="#2563eb" stroke-width="3"/>` +
         `<text x="286" y="203" text-anchor="middle" font-size="11" font-weight="600" fill="#1d4ed8">Reactants</text>` +
         `<line x1="356" y1="108" x2="412" y2="108" stroke="#059669" stroke-width="3"/>` +
@@ -103,11 +103,11 @@ export const guide: TopicGuide = {
         `<line x1="522" y1="83" x2="522" y2="194" stroke="#dc2626" stroke-width="1.6"/>` +
         `<polygon points="522,83 519,90 525,90" fill="#dc2626"/><polygon points="522,196 519,189 525,189" fill="#dc2626"/>` +
         `<text x="497" y="142" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">True ΔT</text>` +
-        `<text x="582" y="76" font-size="10" font-weight="700" fill="#b91c1c">Extrapolated T_max</text>` +
-        `<line x1="534" y1="82" x2="578" y2="74" stroke="#dc2626" stroke-width="1"/>` +
+        `<text x="668" y="75" text-anchor="end" font-size="10" font-weight="700" fill="#b91c1c">Extrapolated T_max</text>` +
+        `<line x1="534" y1="82" x2="566" y2="74" stroke="#dc2626" stroke-width="1"/>` +
         `</svg>`,
       diagramCaption:
-        "Left & centre: Enthalpy-level diagrams show relative bond stability (exothermic products sit lower; endothermic products sit higher). Right: Back-extrapolating the linear cooling line to t_mix corrects for heat lost during mixing.",
+        "Left & centre: Energy profiles show relative stability (exothermic products sit lower; endothermic products sit higher). In the exam, label the axes potential energy (y) and reaction coordinate (x). Right: Back-extrapolating the linear cooling line to t_mix corrects for heat lost during mixing.",
       workedExamples: [
         {
           title: "Solution Calorimetry with a Limiting Reactant",
@@ -148,12 +148,12 @@ export const guide: TopicGuide = {
         "In q = mcΔT, m is ONLY the mass of the substance experiencing ΔT (total aqueous solution volume in coffee-cup calorimetry; water in the can for a spirit burner).",
         "Always divide q (converted to kJ!) by the moles of the **limiting reactant** and assign the thermodynamic sign from the direction of ΔT.",
         "Back-extrapolating a cooling curve to t_mix corrects for heat lost during the reaction, giving a larger, more accurate ΔT.",
-        "ΔH_f⊖ of any element in its standard state (O₂(g), C(s, graphite), Br₂(l), I₂(s)) is strictly 0 kJ mol⁻¹.",
+        "[HL] ΔH_f⊖ of any element in its standard state (O₂(g), C(s, graphite), Br₂(l), I₂(s)) is strictly 0 kJ mol⁻¹.",
       ],
       whyItWorks:
         "Enthalpy H = U + pV is a **state function** designed for open benchtop flasks at constant atmospheric pressure: under constant pressure, the heat transferred equals ΔH exactly, even if gases expand and do pressure–volume work. Conservation of energy requires q_system + q_surroundings = 0, which is why ΔH carries the opposite sign to q_water.",
       strategies: [
-        "Before touching your calculator, write two headings: **Mass heating up (for q)** and **Limiting moles reacting (for n)**. That single habit eliminates 80% of IB calorimetry mistakes.",
+        "Before touching your calculator, write two headings: **Mass heating up (for q)** and **Limiting moles reacting (for n)**. That single habit prevents two of the most common calorimetry mistakes: the wrong mass and the wrong number of moles.",
         "Always check significant figures: if ΔT = 6.8 °C (2 s.f.), check whether the question specifies 3 s.f. or expects rounding to the lowest s.f. in the data.",
         "In Paper 1B error questions, never write vague “human error” — name a specific systematic error (heat loss to surroundings, heat absorbed by the calorimeter/beaker, incomplete combustion) and state its exact directional effect on |ΔH|.",
       ],
@@ -178,11 +178,11 @@ export const guide: TopicGuide = {
         "### Hess's Law & Indirect Enthalpy Cycles\n\n" +
         "**Hess's Law** states that the total enthalpy change of a chemical reaction is **independent of the route taken**, provided the initial and final conditions are identical. This lets us compute ΔH for slow, explosive, or incomplete reactions in three equivalent ways:\n\n" +
         "1. **Algebraic manipulation:** Reverse an equation ⇒ flip the sign of ΔH; multiply an equation by k ⇒ multiply ΔH by k; add equations ⇒ add their ΔH values.\n" +
-        "2. **From standard enthalpies of formation (ΔH_f⊖)** (arrows point **UP from elements** to reactants and products):\n" +
+        "2. **[HL] From standard enthalpies of formation (ΔH_f⊖)** (arrows point **UP from elements** to reactants and products):\n" +
         "{{ΔH_r = Σ ΔH_f(products) - Σ ΔH_f(reactants)}}\n" +
-        "3. **From standard enthalpies of combustion (ΔH_c⊖)** (arrows point **DOWN from reactants and products** to CO₂ + H₂O):\n" +
+        "3. **[HL] From standard enthalpies of combustion (ΔH_c⊖)** (arrows point **DOWN from reactants and products** to CO₂ + H₂O):\n" +
         "{{ΔH_r = Σ ΔH_c(reactants) - Σ ΔH_c(products)}}\n\n" +
-        "Notice the crucial reversal! Formation cycles take **Products − Reactants**; combustion cycles take **Reactants − Products**. Never guess — sketch the two arrows so the vector head-to-tail sum tells you the sign automatically.\n\n" +
+        "**Methods 2 and 3 are HL only** (R1.2.3–R1.2.4). At SL you need method 1 and average bond enthalpies.\n\nNotice the crucial reversal! Formation cycles take **Products − Reactants**; combustion cycles take **Reactants − Products**. Never guess — sketch the two arrows so the vector head-to-tail sum tells you the sign automatically.\n\n" +
         "### Average Bond Enthalpies\n\n" +
         "**Bond enthalpy** is the enthalpy change when **1 mole of covalent bonds** is broken homolytically in the **gaseous state** (always **endothermic**, > 0). Breaking bonds costs energy (+); forming bonds releases energy (−):\n\n" +
         "{{ΔH ≈ Σ E(bonds broken) - Σ E(bonds formed)}}\n\n" +
@@ -190,18 +190,18 @@ export const guide: TopicGuide = {
         "1. Data Booklet bond enthalpies are **average values** across many different molecular environments (except diatomic molecules like H−H or Cl−Cl, which have exact bond dissociation enthalpies).\n" +
         "2. Bond enthalpies strictly apply only when **all reactants and products are gases** — they ignore enthalpies of vaporisation/condensation if a liquid (such as H₂O(l) or ethanol(l)) is present.\n\n" +
         "### R1.3 Energy from Fuels, Specific Energy & Fuel Cells\n\n" +
-        "- **Complete combustion** (excess O₂) of hydrocarbons yields **CO₂ + H₂O** and maximum heat; **incomplete combustion** (limited O₂) yields **CO(g)** (toxic — binds irreversibly to haemoglobin) and/or **C(s) soot** (particulate haze) with lower heat output.\n" +
+        "- **Complete combustion** (excess O₂) of hydrocarbons yields **CO₂ + H₂O** and maximum heat; **incomplete combustion** (limited O₂) yields **CO(g)** (toxic — it binds to haemoglobin about 200 times more strongly than O₂ does) and/or **C(s) soot** (particulate haze) with lower heat output.\n" +
         "- **Specific energy** = energy released per unit **mass** (`kJ g⁻¹` or `MJ kg⁻¹`): {{Specific energy = |ΔH_c| / M}}. Crucial for aviation/rocketry (H₂ has ~142 kJ g⁻¹, the highest of any chemical fuel!).\n" +
         "- **Energy density** = energy released per unit **volume** (`kJ dm⁻³` or `kJ cm⁻³`): {{Energy density = Specific energy * ρ}}. Crucial for compact car fuel tanks (liquid petrol/octane beats compressed H₂ gas by volume!).\n" +
         "- **Fossil fuels** (coal, crude oil, natural gas) are non-renewable and add ancient sequestered carbon to the atmosphere; **methane (natural gas)** emits less CO₂ per kJ than coal because it has a higher H : C ratio.\n" +
         "- **Biofuels** (bioethanol from fermented sugars, biodiesel from transesterified vegetable oils) absorb CO₂ during photosynthesis so are closer to **carbon neutral**, though land use, fertiliser energy, and food-vs-fuel competition reduce net sustainability.\n" +
         "- **Fuel cells** (e.g. H₂–O₂ PEM or alkaline fuel cell, and direct methanol fuel cell) convert chemical energy **directly to electrical energy** at higher efficiency (~50–60%) than combustion engines (~25–30%), with water as the only exhaust for H₂ cells:\n" +
         "  - Acidic PEM anode (oxidation): H₂(g) → 2H⁺(aq) + 2e⁻\n" +
-        "  - Acidic PEM cathode (reduction): O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)",
+        "  - Acidic PEM cathode (reduction): O₂(g) + 4H⁺(aq) + 4e⁻ → 2H₂O(l)\n  - For the exam, learn the half-equations. How the proton exchange membrane (PEM) itself works is not assessed (R1.3.5).",
       diagram:
         `<svg viewBox="0 0 680 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hess Law enthalpy cycles using enthalpies of formation and combustion side by side with arrow directions" style="width:100%;height:auto;display:block">` +
         `<rect x="0" y="0" width="680" height="260" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>` +
-        `<text x="170" y="26" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Formation Cycle (Arrows UP)</text>` +
+        `<text x="170" y="26" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Formation Cycle (Arrows UP) [HL]</text>` +
         `<rect x="28" y="54" width="112" height="36" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>` +
         `<text x="84" y="77" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">Reactants</text>` +
         `<rect x="202" y="54" width="112" height="36" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>` +
@@ -219,7 +219,7 @@ export const guide: TopicGuide = {
         `<text x="275" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">ΣΔH_f(P)</text>` +
         `<text x="171" y="240" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">ΔH_r = ΣΔH_f(P) − ΣΔH_f(R)</text>` +
         `<line x1="340" y1="20" x2="340" y2="246" stroke="#e2e8f0" stroke-width="1.5"/>` +
-        `<text x="510" y="26" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Combustion Cycle (Arrows DOWN)</text>` +
+        `<text x="510" y="26" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Combustion Cycle (Arrows DOWN) [HL]</text>` +
         `<rect x="368" y="54" width="112" height="36" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>` +
         `<text x="424" y="77" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">Reactants</text>` +
         `<rect x="542" y="54" width="112" height="36" rx="8" fill="#d1fae5" stroke="#059669" stroke-width="1.8"/>` +
@@ -260,7 +260,7 @@ export const guide: TopicGuide = {
           },
         },
         {
-          title: "Hess's Law Combustion Cycle for ΔH_f⊖ of Ethanol",
+          title: "[HL] Hess's Law Combustion Cycle for ΔH_f⊖ of Ethanol",
           problem:
             "Calculate ΔH_f⊖ of liquid ethanol, 2C(s) + 3H₂(g) + ½O₂(g) → C₂H₅OH(l), given ΔH_c⊖ (kJ mol⁻¹): C(s) = −394, H₂(g) = −286, C₂H₅OH(l) = −1367.",
           steps: [
@@ -273,7 +273,7 @@ export const guide: TopicGuide = {
         },
       ],
       keyPoints: [
-        "Formation cycle: ΔH_r = ΣΔH_f⊖(products) − ΣΔH_f⊖(reactants). Combustion cycle: ΔH_r = ΣΔH_c⊖(reactants) − ΣΔH_c⊖(products).",
+        "[HL] Formation cycle: ΔH_r = ΣΔH_f⊖(products) − ΣΔH_f⊖(reactants). Combustion cycle: ΔH_r = ΣΔH_c⊖(reactants) − ΣΔH_c⊖(products).",
         "Bond enthalpy: ΔH ≈ Σ(bonds broken) − Σ(bonds formed) — remember it is Reactants minus Products, the opposite order from ΔH_f⊖!",
         "When comparing bond-enthalpy ΔH with Hess/calorimetry ΔH, always check two causes of discrepancy: (1) average bond enthalpies vs specific molecule, and (2) non-gaseous state (e.g. H₂O(l) vs H₂O(g)).",
         "Specific energy = |ΔH_c| / M (kJ g⁻¹); Energy density = Specific energy × density (kJ dm⁻³ or kJ cm⁻³).",
@@ -287,7 +287,7 @@ export const guide: TopicGuide = {
         "Check signs with double negatives explicitly written in brackets: `−1646 − (−1367)` prevents careless sign slips under exam pressure.",
       ],
       thinkDeeper:
-        "Benzene (C₆H₆) has an experimental enthalpy of hydrogenation of −208 kJ mol⁻¹, whereas 3× the hydrogenation of cyclohexene (−120 kJ mol⁻¹ each) predicts −360 kJ mol⁻¹. What does the 152 kJ mol⁻¹ difference prove? Benzene is 152 kJ mol⁻¹ **lower in energy (more stable)** than hypothetical cyclohexa-1,3,5-triene due to π-electron delocalisation (resonance energy)!",
+        "[HL] Benzene (C₆H₆) has an experimental enthalpy of hydrogenation of −208 kJ mol⁻¹, whereas 3× the hydrogenation of cyclohexene (−120 kJ mol⁻¹ each) predicts −360 kJ mol⁻¹. What does the 152 kJ mol⁻¹ difference prove? Benzene is 152 kJ mol⁻¹ **lower in energy (more stable)** than hypothetical cyclohexa-1,3,5-triene due to π-electron delocalisation (resonance energy)!",
     },
 
     // =========================================================================
@@ -304,12 +304,12 @@ export const guide: TopicGuide = {
           "As water molecules surround the freed Na⁺ and Cl⁻ ions, strong **ion–dipole attractions** release huge **enthalpies of hydration** (ΔH_hyd⊖(Na⁺) = −424 and ΔH_hyd⊖(Cl⁻) = −359, totalling **−783 kJ mol⁻¹**). Hydration pays back almost all of the +790 kJ mol⁻¹ lattice cost, leaving ΔH_sol⊖ = +7 kJ mol⁻¹ — tiny enough that the entropy gain of dissolving drives it spontaneously!",
       },
       body:
-        "### The IB Convention for Lattice Enthalpy\n\n" +
+        "> **What the 2025 guide asks for (R1.2.5):** read a Born–Haber cycle and work out missing values, for compounds of 1+ or 2+ and 1− or 2− ions. You will not be asked to build a whole cycle. Two parts below go further than the guide: the comparison with the pure ionic model, and the enthalpies of hydration and solution. Use them as extra practice with Hess's Law.\n\n### The IB Convention for Lattice Enthalpy\n\n" +
         "In the IB Chemistry Data Booklet, **lattice enthalpy (ΔH_lat⊖)** is strictly defined in the **endothermic dissociation** direction:\n\n" +
         "**MX(s) → M⁺(g) + X⁻(g)    ΔH_lat⊖ > 0**\n\n" +
         "That is, the enthalpy change when **1 mole of a solid ionic compound is separated into its gaseous ions** under standard conditions. (Warning: some A-level or university textbooks define lattice *formation* as negative — always check arrow direction and stick to the IB Data Booklet positive convention!)\n\n" +
         "### Every Step in a Born–Haber Cycle\n\n" +
-        "A Born–Haber cycle applies Hess's Law to relate ΔH_f⊖ of an ionic solid to its gaseous ions via five measurable atomic steps:\n\n" +
+        "A Born–Haber cycle applies Hess's Law to relate ΔH_f⊖ of an ionic solid to its gaseous ions via five steps:\n\n" +
         "| Step | Equation (example: MgCl₂) | Sign | Watch out! |\n" +
         "|---|---|---|---|\n" +
         "| Atomisation of metal | Mg(s) → Mg(g) | **+** (endo) | Breaking metallic bonds (1 mol gaseous atoms). |\n" +
@@ -324,8 +324,8 @@ export const guide: TopicGuide = {
         "{{ΔH_lat ∝ (q_+ * q_-) / (r_+ + r_-)}}\n\n" +
         "- Higher charges produce dramatically larger ΔH_lat⊖ (MgO, 2+/2−, +3791 kJ mol⁻¹ vs NaF, 1+/1−, +930 kJ mol⁻¹).\n" +
         "- Smaller ionic radii give shorter inter-ionic distances and larger ΔH_lat⊖ (LiF > NaF > KF > RbF).\n" +
-        "- **Experimental (Born–Haber) vs Theoretical (pure ionic model) ΔH_lat⊖:** For NaCl and KF, the two values agree within ~1%. For **AgI** or **MgI₂**, the experimental ΔH_lat⊖ is **significantly larger** than the theoretical value because a cation with high **charge density** (or non-noble-gas d-subshell like Ag⁺) **polarises** the large, soft I⁻ electron cloud, introducing **covalent character** that adds extra bond strength.\n\n" +
-        "### Enthalpy of Solution & Enthalpy of Hydration\n\n" +
+        "- **Going further: experimental (Born–Haber) vs theoretical (pure ionic model) ΔH_lat⊖:** For NaCl and KF, the two values agree within about 3%. For **AgI** or **MgI₂**, the experimental ΔH_lat⊖ is **significantly larger** than the theoretical value because a cation with high **charge density** (or non-noble-gas d-subshell like Ag⁺) **polarises** the large, soft I⁻ electron cloud, introducing **covalent character** that adds extra bond strength.\n\n" +
+        "### Going Further: Enthalpy of Solution & Enthalpy of Hydration\n\n" +
         "Dissolving an ionic salt can be split into (1) breaking the lattice into gaseous ions (+ΔH_lat⊖) and (2) hydrating every gaseous ion into aqueous ions (ΣΔH_hyd⊖, always **exothermic**, < 0):\n\n" +
         "{{ΔH_sol = ΔH_lat + Σ ΔH_hyd}}\n\n" +
         "Just like lattice enthalpy, **hydration enthalpy becomes more exothermic** (larger magnitude) as **ionic charge increases** and **ionic radius decreases** (higher charge density ⇒ stronger ion–dipole attraction to water).",
@@ -336,7 +336,7 @@ export const guide: TopicGuide = {
         `<line x1="36" y1="274" x2="36" y2="38" stroke="#334155" stroke-width="1.6"/>` +
         `<polygon points="36,32 32,41 40,41" fill="#334155"/>` +
         `<text x="21" y="158" text-anchor="middle" font-size="11" fill="#475569" transform="rotate(-90 21 158)">Enthalpy, H</text>` +
-        `<line x1="62" y1="48" x2="236" y2="48" stroke="#0f172a" stroke-width="2.4"/>` +
+        `<line x1="62" y1="48" x2="290" y2="48" stroke="#0f172a" stroke-width="2.4"/>` +
         `<text x="149" y="42" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">Na⁺(g) + e⁻ + Cl(g)</text>` +
         `<line x1="258" y1="106" x2="404" y2="106" stroke="#7c3aed" stroke-width="2.4"/>` +
         `<text x="331" y="99" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">Na⁺(g) + Cl⁻(g)</text>` +
@@ -349,9 +349,9 @@ export const guide: TopicGuide = {
         `<line x1="62" y1="266" x2="404" y2="266" stroke="#059669" stroke-width="2.8"/>` +
         `<text x="233" y="284" text-anchor="middle" font-size="11.5" font-weight="700" fill="#047857">NaCl(s)</text>` +
         `<line x1="80" y1="202" x2="80" y2="169" stroke="#d97706" stroke-width="2"/><polygon points="80,164 76,171 84,171" fill="#d97706"/>` +
-        `<text x="90" y="187" font-size="9.5" font-weight="600" fill="#b45309">+108 ΔH_at(Na)</text>` +
+        `<text x="90" y="178" font-size="9.5" font-weight="600" fill="#b45309">+108 ΔH_at(Na)</text>` +
         `<line x1="80" y1="164" x2="80" y2="131" stroke="#d97706" stroke-width="2"/><polygon points="80,126 76,133 84,133" fill="#d97706"/>` +
-        `<text x="90" y="148" font-size="9.5" font-weight="600" fill="#b45309">+121 ΔH_at(Cl)</text>` +
+        `<text x="90" y="140" font-size="9.5" font-weight="600" fill="#b45309">+121 ΔH_at(Cl)</text>` +
         `<line x1="80" y1="126" x2="80" y2="53" stroke="#d97706" stroke-width="2"/><polygon points="80,48 76,55 84,55" fill="#d97706"/>` +
         `<text x="90" y="88" font-size="9.5" font-weight="600" fill="#b45309">+496 IE₁(Na)</text>` +
         `<line x1="274" y1="48" x2="274" y2="101" stroke="#059669" stroke-width="2"/><polygon points="274,106 270,99 278,99" fill="#059669"/>` +
@@ -423,12 +423,12 @@ export const guide: TopicGuide = {
       whyItWorks:
         "You cannot directly pack isolated gaseous Na⁺ and Cl⁻ ions into a calorimeter without huge electrostatic explosions. Max Born and Fritz Haber realised in 1919 that connecting the solid to its gaseous ions via spectroscopy (IE, EA) and thermochemistry (ΔH_at, ΔH_f) turns an unmeasurable quantity into simple arithmetic — and comparing it against Born–Landé electrostatic theory reveals how covalent a 'salt' really is.",
       strategies: [
-        "Write state symbols on EVERY line of a Born–Haber diagram — IB examiners routinely dock a mark for omitting `(g)` or `(s)` or balancing electrons (`+ 2e⁻`).",
+        "Write state symbols in EVERY Born–Haber equation, and the electrons (`+ 2e⁻`) wherever ions form: leaving out `(g)` or `(s)` changes which enthalpy change you have described and can cost the mark.",
         "Check whether the prompt gives **bond enthalpy E(X−X)** (for X₂ → 2X) or **enthalpy of atomisation ΔH_at⊖(X)** (for ½X₂ → X) — they differ by a factor of 2!",
         "In ΔH_sol⊖ = ΔH_lat⊖ + ΣΔH_hyd⊖, remember ΔH_lat⊖ is positive and ΔH_hyd⊖ is negative, so ΔH_sol⊖ is the narrow balance between two huge opposing terms.",
       ],
       thinkDeeper:
-        "Why is anhydrous CuSO₄(s) strongly exothermic when dissolved in water (ΔH_sol = −66 kJ mol⁻¹) whereas hydrated blue CuSO₄·5H₂O(s) is slightly endothermic (+11 kJ mol⁻¹)? Because in CuSO₄·5H₂O, the Cu²⁺ ion is already coordinated to water ligands inside the crystal — so most of the exothermic hydration energy has already been released!",
+        "Why is anhydrous CuSO₄(s) strongly exothermic when dissolved in water (ΔH_sol = −66.5 kJ mol⁻¹) whereas hydrated blue CuSO₄·5H₂O(s) is slightly endothermic (+11.7 kJ mol⁻¹)? Because in CuSO₄·5H₂O, the Cu²⁺ ion is already coordinated to water ligands inside the crystal — so most of the exothermic hydration energy has already been released!",
     },
 
     // =========================================================================
@@ -452,7 +452,7 @@ export const guide: TopicGuide = {
         "**How to predict the sign of ΔS⊖ without data:**\n" +
         "1. **Change in moles of gas (Δn_gas)** dominates all other factors! More moles of gas on the product side ⇒ **ΔS > 0** (e.g. CaCO₃(s) → CaO(s) + CO₂(g), Δn_gas = +1 ⇒ ΔS > 0). Fewer moles of gas ⇒ **ΔS < 0** (e.g. N₂(g) + 3H₂(g) → 2NH₃(g), Δn_gas = −2 ⇒ ΔS < 0).\n" +
         "2. **State changes:** S(gas) ≫ S(liquid) > S(solid).\n" +
-        "3. **Dissolving a solid** usually increases entropy (ΔS > 0), though highly charged small ions (like Mg²⁺ or Al³⁺) can order surrounding water shells so tightly that ΔS_sol is slightly negative.\n" +
+        "3. **Dissolving a solid** usually increases entropy (ΔS > 0), though highly charged small ions (like Mg²⁺ or Al³⁺) can order surrounding water shells so tightly that ΔS_sol is negative.\n" +
         "4. **Temperature & molecular complexity:** Higher T or larger, more flexible molecules have higher absolute S⊖.\n\n" +
         "### Gibbs Free Energy (ΔG⊖) & Spontaneity\n\n" +
         "Combining enthalpy and entropy at constant T and P defines the **Gibbs free energy change**:\n\n" +
@@ -476,8 +476,8 @@ export const guide: TopicGuide = {
         `<text x="340" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Gibbs Free Energy vs Temperature: ΔG = ΔH − TΔS (y = c + mx) [HL]</text>` +
         `<rect x="74" y="42" width="386" height="98" fill="#fef2f2"/>` +
         `<rect x="74" y="140" width="386" height="98" fill="#ecfdf5"/>` +
-        `<text x="452" y="57" text-anchor="end" font-size="10.5" font-weight="700" fill="#b91c1c">Non-spontaneous (ΔG &gt; 0)</text>` +
-        `<text x="452" y="230" text-anchor="end" font-size="10.5" font-weight="700" fill="#047857">Spontaneous (ΔG &lt; 0)</text>` +
+        `<text x="84" y="56" font-size="10.5" font-weight="700" fill="#b91c1c">Non-spontaneous (ΔG &gt; 0)</text>` +
+        `<text x="84" y="231" font-size="10.5" font-weight="700" fill="#047857">Spontaneous (ΔG &lt; 0)</text>` +
         `<line x1="74" y1="242" x2="74" y2="40" stroke="#334155" stroke-width="2"/>` +
         `<polygon points="74,34 70,43 78,43" fill="#334155"/>` +
         `<line x1="74" y1="140" x2="466" y2="140" stroke="#0f172a" stroke-width="2"/>` +
@@ -490,7 +490,7 @@ export const guide: TopicGuide = {
         `<line x1="74" y1="68" x2="444" y2="212" stroke="#2563eb" stroke-width="2.8"/>` +
         `<line x1="74" y1="204" x2="444" y2="78" stroke="#d97706" stroke-width="2.8"/>` +
         `<circle cx="259" cy="140" r="5" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>` +
-        `<text x="259" y="128" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">T* = ΔH/ΔS</text>` +
+        `<text x="259" y="119" text-anchor="middle" font-size="10" font-weight="700" fill="#1d4ed8">T* = ΔH/ΔS</text>` +
         `<rect x="480" y="44" width="186" height="196" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>` +
         `<text x="573" y="64" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">Four Sign Cases</text>` +
         `<line x1="492" y1="84" x2="514" y2="84" stroke="#059669" stroke-width="3"/>` +
@@ -553,7 +553,7 @@ export const guide: TopicGuide = {
       strategies: [
         "Treat `ΔG = ΔH − TΔS` as the linear equation `y = c + m x`: y-intercept is `ΔH`, gradient is `−ΔS`. If an IB Paper 1B/2 graph plots ΔG against T, **negative gradient means ΔS > 0** and **positive gradient means ΔS < 0**!",
         "When calculating `T = ΔH / ΔS`, check units twice: if ΔH is in kJ mol⁻¹ and ΔS is in J K⁻¹ mol⁻¹, write `T = (ΔH × 1000) / ΔS` so you never get a silly 0.4 K crossover temperature.",
-        "If an IB question asks why an exothermic, ΔG < 0 reaction does not happen on mixing at room temperature, your golden two-word answer is **high activation energy** (kinetically stable).",
+        "If an IB question asks why an exothermic, ΔG < 0 reaction does not happen on mixing at room temperature, your golden three-word answer is **high activation energy** (kinetically stable).",
       ],
       thinkDeeper:
         "Why is it valid to assume ΔH and ΔS are approximately independent of temperature over modest ranges, and when does that approximation break down sharply? It breaks down whenever a reactant or product undergoes a **phase change** (such as H₂O(l) boiling to H₂O(g) at 373 K), which introduces a sudden jump in both ΔH and ΔS — visible as a kink in the ΔG vs T straight line!",
@@ -575,17 +575,17 @@ export const guide: TopicGuide = {
       {
         front: "Define standard enthalpy of combustion (ΔH_c⊖).",
         back: "The enthalpy change when **1 mole of a substance** is completely burned in excess oxygen under standard conditions (298 K, 100 kPa).",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "Define standard enthalpy of formation (ΔH_f⊖). What is ΔH_f⊖ for O₂(g)?",
         back: "The enthalpy change when **1 mole of a compound** is formed from its elements in their standard states under standard conditions. For any element in its standard state like O₂(g), ΔH_f⊖ = **0 kJ mol⁻¹**.",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "Compare the sign order in Formation, Combustion, and Bond Enthalpy formulas.",
         back: "• Formation: ΣΔH_f(Products) − ΣΔH_f(Reactants)\n• Combustion: ΣΔH_c(Reactants) − ΣΔH_c(Products)\n• Bond enthalpy: ΣE(Bonds broken / Reactants) − ΣE(Bonds formed / Products)",
-        level: "SL",
+        level: "HL",
       },
       {
         front: "Give two reasons why ΔH calculated from average bond enthalpies differs from experimental Hess values.",
@@ -636,7 +636,7 @@ export const guide: TopicGuide = {
     mustKnow: [
       "q = mcΔT (c = 4.18 J g⁻¹ K⁻¹ for water) and ΔH = −q / n_limiting (convert J → kJ!).",
       "Cooling-curve back-extrapolation to t_mix gives a more accurate ΔT by correcting for heat loss during mixing.",
-      "Hess's Law: enthalpy is a state function, so ΔH_r = ΣΔH_f(P) − ΣΔH_f(R) = ΣΔH_c(R) − ΣΔH_c(P).",
+      "Hess's Law: enthalpy is a state function, so ΔH does not depend on the route. [HL] From data tables: ΔH_r = ΣΔH_f(P) − ΣΔH_f(R) = ΣΔH_c(R) − ΣΔH_c(P).",
       "Bond enthalpies: ΔH ≈ Σ(bonds broken) − Σ(bonds formed), valid strictly for gaseous reactants and products.",
       "Specific energy (|ΔH_c|/M, per mass) vs Energy density (specific energy × ρ, per volume); fuel cells convert chemical energy directly into electricity.",
       "[HL] IB Lattice enthalpy is endothermic dissociation: MX(s) → M⁺(g) + X⁻(g), ΔH_lat⊖ > 0.",
@@ -659,7 +659,7 @@ export const guide: TopicGuide = {
       {
         wrong: "ΔH_r from combustion data is ΣΔH_c(products) − ΣΔH_c(reactants), just like formation data.",
         right: "Combustion arrows point *down* to CO₂ + H₂O, reversing the cycle: **ΔH_r = ΣΔH_c(reactants) − ΣΔH_c(products)**.",
-        level: "SL",
+        level: "HL",
       },
       {
         wrong: "In a Born–Haber cycle for MgCl₂, multiply the Cl−Cl bond enthalpy by 2 because there are two Cl atoms.",
@@ -673,7 +673,7 @@ export const guide: TopicGuide = {
       },
       {
         wrong: "In ΔG = ΔH − TΔS, substitute ΔS directly in J K⁻¹ mol⁻¹ and T in °C.",
-        right: "That produces answers wrong by a factor of 1000! Always convert **ΔS to kJ K⁻¹ mol⁻¹ (÷ 1000)** and **T to Kelvin (+ 273)**.",
+        right: "That makes the TΔS term 1000 times too big, and °C is not an absolute temperature. Always convert **ΔS to kJ K⁻¹ mol⁻¹ (÷ 1000)** and **T to Kelvin (+ 273)**.",
         level: "HL",
       },
       {
@@ -709,7 +709,7 @@ export const guide: TopicGuide = {
         topic: "Formation vs Combustion Cycles",
         device: "Formation = Final − Initial (P − R); Combustion = C starts with Reactants (R − P)",
         explanation: "Formation arrows point up to products; combustion arrows point down to CO₂ + H₂O, flipping the subtraction.",
-        level: "SL",
+        level: "HL",
       },
       {
         topic: "Gibbs Free Energy Equation",
@@ -731,7 +731,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "Industrial Lime Kilns & Cement Decarbonisation",
-        detail: "Calcining limestone (CaCO₃ → CaO + CO₂) has ΔH > 0 and ΔS > 0, so kilns must operate above its ~1110 K crossover temperature — making cement one of the hardest sectors to decarbonise.",
+        detail: "Calcining limestone (CaCO₃ → CaO + CO₂) has ΔH > 0 and ΔS > 0, so kilns must operate above its ~1110 K crossover temperature, and the reaction itself gives off CO₂ — making cement one of the hardest sectors to decarbonise.",
         emoji: "🏭",
       },
       {
@@ -741,7 +741,7 @@ export const guide: TopicGuide = {
       },
       {
         title: "Flameless Ration Heaters (MREs)",
-        detail: "Adding water to magnesium-iron alloy powder triggers Mg(s) + 2H₂O(l) → Mg(OH)₂(s) + H₂(g) (ΔH = −353 kJ mol⁻¹), boiling a meal pouch in minutes via galvanic-accelerated exothermic reaction.",
+        detail: "Adding water to magnesium-iron alloy powder triggers Mg(s) + 2H₂O(l) → Mg(OH)₂(s) + H₂(g) (ΔH = −353 kJ mol⁻¹), heating a meal pouch in minutes; the iron speeds the reaction up by forming tiny galvanic cells with the magnesium.",
         emoji: "🍱",
       },
     ],
@@ -770,8 +770,8 @@ export const guide: TopicGuide = {
     formulas: [
       { name: "Heat energy transferred", formula: "{{q = m c ΔT}}", note: "c(water) = 4.18 J g⁻¹ K⁻¹; m is mass undergoing ΔT (in g)", level: "SL" },
       { name: "Molar enthalpy change", formula: "{{ΔH = -q / n}}", note: "Convert q from J to kJ (÷ 1000); n = limiting moles", level: "SL" },
-      { name: "Hess's Law (formation)", formula: "{{ΔH_r = Σ ΔH_f(products) - Σ ΔH_f(reactants)}}", note: "ΔH_f⊖ = 0 for elements in standard states", level: "SL" },
-      { name: "Hess's Law (combustion)", formula: "{{ΔH_r = Σ ΔH_c(reactants) - Σ ΔH_c(products)}}", note: "Arrows point down to CO₂(g) + H₂O(l)", level: "SL" },
+      { name: "Hess's Law (formation)", formula: "{{ΔH_r = Σ ΔH_f(products) - Σ ΔH_f(reactants)}}", note: "ΔH_f⊖ = 0 for elements in standard states", level: "HL" },
+      { name: "Hess's Law (combustion)", formula: "{{ΔH_r = Σ ΔH_c(reactants) - Σ ΔH_c(products)}}", note: "Arrows point down to CO₂(g) + H₂O(l)", level: "HL" },
       { name: "Average bond enthalpy", formula: "{{ΔH ≈ Σ E(bonds broken) - Σ E(bonds formed)}}", note: "Valid only when all reactants and products are gases", level: "SL" },
       { name: "Specific energy of fuel", formula: "{{Specific energy = |ΔH_c| / M}}", note: "Units: kJ g⁻¹ or MJ kg⁻¹ (energy per mass)", level: "SL" },
       { name: "Energy density of fuel", formula: "{{Energy density = Specific energy * ρ}}", note: "Units: kJ cm⁻³ or kJ dm⁻³ (energy per volume)", level: "SL" },

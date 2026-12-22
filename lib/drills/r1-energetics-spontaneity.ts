@@ -9,6 +9,22 @@ function signedNum(n: number): string {
   return "0";
 }
 
+/** An answer "to 1 decimal place" keeps its final zero: −105 → "−105.0". */
+function signedFixed(n: number, dp: number): string {
+  const size = Math.abs(n).toFixed(dp);
+  return n > 0 ? `+${size}` : n < 0 ? `−${size}` : size;
+}
+
+/** 12 → "₁₂", for formulae such as C₅H₁₂. */
+function sub(n: number): string {
+  return String(n).replace(/\d/g, (d) => "₀₁₂₃₄₅₆₇₈₉"[Number(d)]);
+}
+
+/** Negative numbers go in brackets in a fraction: (-132) / (-0.208). */
+function inFrac(n: number): string {
+  return n < 0 ? `(${clean(n)})` : String(clean(n));
+}
+
 function safeTraps(ans: number, tol: number, candidates: Array<{ value: number; feedback: string }>): Trap[] {
   const out: Trap[] = [];
   const used = new Set<number>();
@@ -46,7 +62,7 @@ export const drills: Drill[] = [
         const qkJ = roundTo(qJ / 1000, 2);
         return {
           prompt: `A sample of **${m}.0 g** of water warms from **${t1.toFixed(1)} °C** to **${t2.toFixed(1)} °C**. Given \`c = 4.18 J g⁻¹ K⁻¹\`, calculate the thermal energy \`q\` absorbed by the water in **kJ** (to 2 decimal places).`,
-          answer: { type: "number", value: qkJ, tolerance: 0.03, display: `${num(qkJ)} kJ` },
+          answer: { type: "number", value: qkJ, tolerance: 0.03, display: `${qkJ.toFixed(2)} kJ` },
           hint: "Find ΔT = T_final − T_initial, multiply m × c × ΔT (in J), then divide by 1000 for kJ.",
           traps: safeTraps(qkJ, 0.03, [
             { value: roundTo(qJ, 1), feedback: "That value is in Joules — divide by 1000 to convert to kJ!" },
@@ -55,7 +71,7 @@ export const drills: Drill[] = [
           solution: [
             `ΔT = ${t2.toFixed(1)} − ${t1.toFixed(1)} = ${dT.toFixed(1)} K.`,
             `{{q = m c ΔT = ${m} * 4.18 * ${dT.toFixed(1)} = ${roundTo(qJ, 1)}}} J.`,
-            `Convert to kJ: {{${roundTo(qJ, 1)} / 1000 = ${qkJ}}} kJ.`,
+            `Convert to kJ: {{${roundTo(qJ, 1)} / 1000 = ${qkJ.toFixed(2)}}} kJ.`,
           ],
         };
       }
@@ -71,7 +87,7 @@ export const drills: Drill[] = [
         const dirWord = exo ? `rises by **${absDT.toFixed(1)} °C**` : `falls by **${absDT.toFixed(1)} °C**`;
         return {
           prompt: `In a coffee-cup calorimeter, **${n.toFixed(3)} mol** of limiting reactant reacts inside **${m}.0 g** of aqueous solution (\`c = 4.18 J g⁻¹ K⁻¹\`). The solution temperature ${dirWord}. Calculate \`ΔH\` in **kJ mol⁻¹** (include the sign, to 1 decimal place).`,
-          answer: { type: "number", value: dH, tolerance: 0.25, display: `${signedNum(dH)} kJ mol⁻¹` },
+          answer: { type: "number", value: dH, tolerance: 0.25, display: `${signedFixed(dH, 1)} kJ mol⁻¹` },
           hint: "Compute q = mcΔT in kJ, divide by n, and reverse the sign (temperature rise ⇒ exothermic −; fall ⇒ endothermic +).",
           traps: safeTraps(dH, 0.25, [
             { value: -dH, feedback: exo ? "Temperature rose ⇒ heat left the system ⇒ ΔH must be negative!" : "Temperature fell ⇒ heat entered the system ⇒ ΔH must be positive!" },
@@ -79,7 +95,7 @@ export const drills: Drill[] = [
           ]),
           solution: [
             `q = ${m}.0 × 4.18 × (${signedNum(dT)}) = ${roundTo(qkJ * 1000, 1)} J = ${signedNum(roundTo(qkJ, 4))} kJ.`,
-            `{{ΔH = -q / n = ${signedNum(roundTo(-qkJ, 4))} / ${n.toFixed(3)} = ${dH}}} kJ mol⁻¹.`,
+            `{{ΔH = -q / n = ${signedNum(roundTo(-qkJ, 4))} / ${n.toFixed(3)} = ${dH.toFixed(1)}}} kJ mol⁻¹.`,
           ],
         };
       }
@@ -103,7 +119,7 @@ export const drills: Drill[] = [
         const wrongExc = roundTo(-qkJ / nExc, 1);
         return {
           prompt: `**${vEach}.0 cm³** of **${cHCl.toFixed(1)} mol dm⁻³** HCl(aq) is mixed with **${vEach}.0 cm³** of **${cNaOH.toFixed(1)} mol dm⁻³** NaOH(aq) in a polystyrene cup. The temperature rises by **${dT.toFixed(1)} °C**. Assuming density \`1.00 g cm⁻³\` and \`c = 4.18 J g⁻¹ K⁻¹\`, calculate \`ΔH_neut\` in **kJ mol⁻¹** (include the sign, to 1 decimal place).`,
-          answer: { type: "number", value: dH, tolerance: 0.35, display: `${signedNum(dH)} kJ mol⁻¹` },
+          answer: { type: "number", value: dH, tolerance: 0.35, display: `${signedFixed(dH, 1)} kJ mol⁻¹` },
           hint: "Add BOTH volumes for total mass m, and divide q (in kJ) by the SMALLER (limiting) moles of acid/base.",
           traps: safeTraps(dH, 0.35, [
             { value: -dH, feedback: "Neutralisation warms the solution (exothermic), so ΔH_neut must be negative." },
@@ -114,7 +130,7 @@ export const drills: Drill[] = [
             `Total mass m = ${vEach}.0 + ${vEach}.0 = ${mTotal}.0 g.`,
             `q = ${mTotal}.0 × 4.18 × ${dT.toFixed(1)} = ${roundTo(qkJ * 1000, 1)} J = ${roundTo(qkJ, 4)} kJ.`,
             `Limiting reactant: n(H₂O) = ${(vEach / 1000).toFixed(3)} × ${cLim.toFixed(1)} = ${nLim} mol.`,
-            `{{ΔH_neut = -${roundTo(qkJ, 4)} / ${nLim} = ${dH}}} kJ mol⁻¹.`,
+            `{{ΔH_neut = -${roundTo(qkJ, 4)} / ${nLim} = ${dH.toFixed(1)}}} kJ mol⁻¹.`,
           ],
         };
       }
@@ -141,9 +157,9 @@ export const drills: Drill[] = [
           { value: -dH, feedback: "Combustion is exothermic — remember the negative sign!" },
         ]),
         solution: [
-          `Heat absorbed by water: q = ${mWater}.0 × 4.18 × ${dT.toFixed(1)} = ${roundTo(qkJ * 1000, 1)} J = ${roundTo(qkJ, 3)} kJ.`,
-          `Moles of fuel burnt: {{n = ${mFuel.toFixed(2)} / ${fuel.M.toFixed(2)} = ${roundTo(nFuel, 5)}}} mol.`,
-          `{{ΔH_c = -${roundTo(qkJ, 3)} / ${roundTo(nFuel, 5)} = ${dH}}} kJ mol⁻¹.`,
+          `Heat absorbed by water: q = ${mWater}.0 × 4.18 × ${dT.toFixed(1)} = ${roundTo(qkJ * 1000, 1)} J = ${roundTo(qkJ, 4)} kJ.`,
+          `Moles of fuel burnt: {{n = ${mFuel.toFixed(2)} / ${fuel.M.toFixed(2)} = ${roundTo(nFuel, 7)}}} mol.`,
+          `{{ΔH_c = -${roundTo(qkJ, 4)} / ${roundTo(nFuel, 7)} = ${dH}}} kJ mol⁻¹.`,
         ],
       };
     },
@@ -192,8 +208,8 @@ export const drills: Drill[] = [
         };
       }
 
-      if (tier === 2) {
-        // Formation cycle vs Combustion cycle — tests the P−R vs R−P direction!
+      if (tier === 3) {
+        // [HL] Formation cycle vs Combustion cycle — tests the P−R vs R−P direction!
         const isFormation = rng.bool(0.5);
         const a = rng.pick([1, 2]);
         const b = rng.pick([1, 2, 3]);
@@ -207,7 +223,7 @@ export const drills: Drill[] = [
           const dH = sumP - sumR;
           if (dH === 0) return this.generate(rng, tier);
           return {
-            prompt: `For the reaction \`${a === 1 ? "" : a}X(g) + O₂(g) → ${b === 1 ? "" : b}Y(g) + ${c === 1 ? "" : c}Z(l)\`, standard enthalpies of formation \`ΔH_f⊖\` (\`kJ mol⁻¹\`) are: \`X = ${signedNum(hfR1)}\`, \`Y = ${signedNum(hfP1)}\`, \`Z = ${signedNum(hfP2)}\` (\`ΔH_f⊖[O₂] = 0\`). Calculate \`ΔH_r⊖\` in **kJ mol⁻¹** (include sign).`,
+            prompt: `[HL] For the reaction \`${a === 1 ? "" : a}X(g) + O₂(g) → ${b === 1 ? "" : b}Y(g) + ${c === 1 ? "" : c}Z(l)\`, standard enthalpies of formation \`ΔH_f⊖\` (\`kJ mol⁻¹\`) are: \`X = ${signedNum(hfR1)}\`, \`Y = ${signedNum(hfP1)}\`, \`Z = ${signedNum(hfP2)}\` (\`ΔH_f⊖[O₂] = 0\`). Calculate \`ΔH_r⊖\` in **kJ mol⁻¹** (include sign).`,
             answer: { type: "number", value: dH, tolerance: 0.5, display: `${signedNum(dH)} kJ mol⁻¹` },
             hint: "Formation arrows point UP from elements: ΔH_r⊖ = ΣΔH_f⊖(products) − ΣΔH_f⊖(reactants).",
             traps: safeTraps(dH, 0.5, [
@@ -231,9 +247,9 @@ export const drills: Drill[] = [
         const offset = rng.nonZero(-180, 120);
         const hcProd = sumR - offset; // so dH_f = sumR - hcProd = offset
         const dH = sumR - hcProd;
-        const formula = `C_${nC}H_${2 * nH2}`;
+        const formula = `C${sub(nC)}H${sub(2 * nH2)}`;
         return {
-          prompt: `Use standard enthalpies of combustion \`ΔH_c⊖\` (\`kJ mol⁻¹\`) to calculate \`ΔH_f⊖\` (in **kJ mol⁻¹**, include sign) for \`${nC}C(s) + ${nH2}H₂(g) → ${formula}(g)\`, given: \`ΔH_c⊖(C) = −394\`, \`ΔH_c⊖(H₂) = −286\`, \`ΔH_c⊖(${formula}) = ${signedNum(hcProd)}\`.`,
+          prompt: `[HL] Use standard enthalpies of combustion \`ΔH_c⊖\` (\`kJ mol⁻¹\`) to calculate \`ΔH_f⊖\` (in **kJ mol⁻¹**, include sign) for \`${nC}C(s) + ${nH2}H₂(g) → ${formula}(g)\`, given: \`ΔH_c⊖(C) = −394\`, \`ΔH_c⊖(H₂) = −286\`, \`ΔH_c⊖(${formula}) = ${signedNum(hcProd)}\`.`,
           answer: { type: "number", value: dH, tolerance: 0.5, display: `${signedNum(dH)} kJ mol⁻¹` },
           hint: "Combustion arrows point DOWN to CO₂ + H₂O: ΔH_r⊖ = ΣΔH_c⊖(reactants) − ΣΔH_c⊖(products).",
           traps: safeTraps(dH, 0.5, [
@@ -246,7 +262,7 @@ export const drills: Drill[] = [
         };
       }
 
-      // Tier 3: Algebraic 2-step Hess's Law manipulation (reverse + scale)
+      // Tier 2: Algebraic 2-step Hess's Law manipulation (reverse + scale)
       const h1 = rng.nonZero(-280, 240);
       const h2 = rng.nonZero(-280, 240);
       const rev2 = rng.bool(0.5);
@@ -373,7 +389,7 @@ export const drills: Drill[] = [
         const dHLat = gasSum - dHf;
         if (rng.bool(0.6)) {
           return {
-            prompt: `Calculate \`ΔH_lat⊖\` (IB endothermic dissociation convention, in **kJ mol⁻¹**, include sign) of \`${M}${X}(s)\` given (\`kJ mol⁻¹\`): \`ΔH_f⊖ = ${signedNum(dHf)}\`, \`ΔH_at⊖(${M}) = +${atM}\`, \`IE₁(${M}) = +${ie1}\`, \`ΔH_at⊖(½${X}₂) = +${atX}\`, \`EA₁(${X}) = ${signedNum(ea1)}\`.`,
+            prompt: `Calculate \`ΔH_lat⊖\` (IB endothermic dissociation convention, in **kJ mol⁻¹**, include sign) of \`${M}${X}(s)\` given these practice values (\`kJ mol⁻¹\`, not Data Booklet data): \`ΔH_f⊖ = ${signedNum(dHf)}\`, \`ΔH_at⊖(${M}) = +${atM}\`, \`IE₁(${M}) = +${ie1}\`, \`ΔH_at⊖(½${X}₂) = +${atX}\`, \`EA₁(${X}) = ${signedNum(ea1)}\`.`,
             answer: { type: "number", value: dHLat, tolerance: 1, display: `+${dHLat} kJ mol⁻¹` },
             hint: "ΔH_f⊖ = ΔH_at(M) + IE₁(M) + ΔH_at(X) + EA₁(X) − ΔH_lat⊖, so ΔH_lat⊖ = (gaseous-ion sum) − ΔH_f⊖.",
             traps: safeTraps(dHLat, 1, [
@@ -387,7 +403,7 @@ export const drills: Drill[] = [
           };
         }
         return {
-          prompt: `Calculate \`ΔH_f⊖\` (in **kJ mol⁻¹**, include sign) of \`${M}${X}(s)\` given (\`kJ mol⁻¹\`): \`ΔH_at⊖(${M}) = +${atM}\`, \`IE₁(${M}) = +${ie1}\`, \`ΔH_at⊖(½${X}₂) = +${atX}\`, \`EA₁(${X}) = ${signedNum(ea1)}\`, \`ΔH_lat⊖(${M}${X}) = +${dHLat}\` (IB endothermic convention).`,
+          prompt: `Calculate \`ΔH_f⊖\` (in **kJ mol⁻¹**, include sign) of \`${M}${X}(s)\` given these practice values (\`kJ mol⁻¹\`, not Data Booklet data): \`ΔH_at⊖(${M}) = +${atM}\`, \`IE₁(${M}) = +${ie1}\`, \`ΔH_at⊖(½${X}₂) = +${atX}\`, \`EA₁(${X}) = ${signedNum(ea1)}\`, \`ΔH_lat⊖(${M}${X}) = +${dHLat}\` (IB endothermic convention).`,
           answer: { type: "number", value: dHf, tolerance: 1, display: `${signedNum(dHf)} kJ mol⁻¹` },
           hint: "Sum all gaseous-ion formation steps, then SUBTRACT ΔH_lat⊖ to step down into the solid crystal.",
           traps: safeTraps(dHf, 1, [
@@ -413,7 +429,7 @@ export const drills: Drill[] = [
         const gasSum = atM + ie1 + ie2 + bondXX + 2 * ea1;
         const dHLat = gasSum - dHf;
         return {
-          prompt: `Calculate \`ΔH_lat⊖\` (IB endothermic convention, in **kJ mol⁻¹**, include sign) of \`${M}${X}₂(s)\` given (\`kJ mol⁻¹\`): \`ΔH_f⊖ = ${signedNum(dHf)}\`, \`ΔH_at⊖(${M}) = +${atM}\`, \`IE₁(${M}) = +${ie1}\`, \`IE₂(${M}) = +${ie2}\`, \`E(${X}−${X}) = +${bondXX}\`, \`EA₁(${X}) = ${signedNum(ea1)}\`.`,
+          prompt: `Calculate \`ΔH_lat⊖\` (IB endothermic convention, in **kJ mol⁻¹**, include sign) of \`${M}${X}₂(s)\` given these practice values (\`kJ mol⁻¹\`, not Data Booklet data): \`ΔH_f⊖ = ${signedNum(dHf)}\`, \`ΔH_at⊖(${M}) = +${atM}\`, \`IE₁(${M}) = +${ie1}\`, \`IE₂(${M}) = +${ie2}\`, \`E(${X}−${X}) = +${bondXX}\`, \`EA₁(${X}) = ${signedNum(ea1)}\`.`,
           answer: { type: "number", value: dHLat, tolerance: 1, display: `+${dHLat} kJ mol⁻¹` },
           hint: `1 mol ${X}₂ → 2${X}(g) uses 1 × E(${X}−${X}), while forming 2${X}⁻(g) uses 2 × EA₁(${X})!`,
           traps: safeTraps(dHLat, 1, [
@@ -432,7 +448,7 @@ export const drills: Drill[] = [
       const dHLat = Math.abs(hydM + 2 * hydX) + rng.nonZero(-160, 90);
       const dHSol = dHLat + hydM + 2 * hydX;
       return {
-        prompt: `Calculate \`ΔH_sol⊖\` (in **kJ mol⁻¹**, include sign) for \`${M}${X}₂(s)\` given \`ΔH_lat⊖ = +${dHLat}\` (IB endothermic convention), \`ΔH_hyd⊖(${M}²⁺) = ${signedNum(hydM)}\`, and \`ΔH_hyd⊖(${X}⁻) = ${signedNum(hydX)}\` (\`kJ mol⁻¹\`).`,
+        prompt: `Calculate \`ΔH_sol⊖\` (in **kJ mol⁻¹**, include sign) for \`${M}${X}₂(s)\` given \`ΔH_lat⊖ = +${dHLat}\` (IB endothermic convention), \`ΔH_hyd⊖(${M}²⁺) = ${signedNum(hydM)}\`, and \`ΔH_hyd⊖(${X}⁻) = ${signedNum(hydX)}\` (practice values in \`kJ mol⁻¹\`, not Data Booklet data).`,
         answer: { type: "number", value: dHSol, tolerance: 1, display: `${signedNum(dHSol)} kJ mol⁻¹` },
         hint: `Remember there are TWO ${X}⁻ ions per mole of ${M}${X}₂: ΔH_sol⊖ = ΔH_lat⊖ + ΔH_hyd⊖(${M}²⁺) + 2·ΔH_hyd⊖(${X}⁻).`,
         traps: safeTraps(dHSol, 1, [
@@ -466,7 +482,7 @@ export const drills: Drill[] = [
         const signTrap = roundTo(dH + T * (dS / 1000), 1);
         return {
           prompt: `A reaction has \`ΔH⊖ = ${signedNum(dH)} kJ mol⁻¹\` and \`ΔS⊖ = ${signedNum(dS)} J K⁻¹ mol⁻¹\`. Calculate \`ΔG\` at **${T} K** in **kJ mol⁻¹** (include the sign, to 1 decimal place).`,
-          answer: { type: "number", value: dG, tolerance: 0.2, display: `${signedNum(dG)} kJ mol⁻¹` },
+          answer: { type: "number", value: dG, tolerance: 0.2, display: `${signedFixed(dG, 1)} kJ mol⁻¹` },
           hint: "Convert ΔS⊖ from J K⁻¹ mol⁻¹ to kJ K⁻¹ mol⁻¹ (÷ 1000) before computing ΔG = ΔH − TΔS.",
           traps: safeTraps(dG, 0.2, [
             { value: unitTrap, feedback: "Unit mismatch! Divide ΔS⊖ (in J K⁻¹ mol⁻¹) by 1000 to convert to kJ K⁻¹ mol⁻¹ first." },
@@ -474,7 +490,7 @@ export const drills: Drill[] = [
           ]),
           solution: [
             `Convert ΔS⊖: {{${dS} / 1000 = ${clean(dS / 1000)}}} kJ K⁻¹ mol⁻¹.`,
-            `ΔG = (${dH}) − (${T} × ${clean(dS / 1000)}) = **${signedNum(dG)} kJ mol⁻¹**.`,
+            `ΔG = (${num(dH)}) − (${T} × ${num(dS / 1000)}) = **${signedFixed(dG, 1)} kJ mol⁻¹**.`,
           ],
         };
       }
@@ -490,7 +506,7 @@ export const drills: Drill[] = [
         const unitTrap = roundTo(dH - T * dS, 1);
         return {
           prompt: `A reaction has \`ΔH⊖ = ${signedNum(dH)} kJ mol⁻¹\` and \`ΔS⊖ = ${signedNum(dS)} J K⁻¹ mol⁻¹\`. Assuming \`ΔH\` and \`ΔS\` remain constant with temperature, calculate \`ΔG\` at **${tC} °C** in **kJ mol⁻¹** (include the sign, to 1 decimal place; use \`T(K) = t(°C) + 273\`).`,
-          answer: { type: "number", value: dG, tolerance: 0.25, display: `${signedNum(dG)} kJ mol⁻¹` },
+          answer: { type: "number", value: dG, tolerance: 0.25, display: `${signedFixed(dG, 1)} kJ mol⁻¹` },
           hint: `Convert ${tC} °C to Kelvin (+ 273) AND divide ΔS⊖ by 1000 before using ΔG = ΔH − TΔS.`,
           traps: safeTraps(dG, 0.25, [
             { value: celsiusTrap, feedback: `Always convert temperature to Kelvin first: T = ${tC} + 273 = ${T} K!` },
@@ -498,7 +514,7 @@ export const drills: Drill[] = [
           ]),
           solution: [
             `T = ${tC} + 273 = ${T} K; ΔS = ${clean(dS / 1000)} kJ K⁻¹ mol⁻¹.`,
-            `ΔG = (${dH}) − (${T} × ${clean(dS / 1000)}) = **${signedNum(dG)} kJ mol⁻¹**.`,
+            `ΔG = (${num(dH)}) − (${T} × ${num(dS / 1000)}) = **${signedFixed(dG, 1)} kJ mol⁻¹**.`,
           ],
         };
       }
@@ -523,7 +539,7 @@ export const drills: Drill[] = [
           solution: [
             `Set ΔG = ΔH − TΔS = 0 ⇒ {{T = ΔH / ΔS}}.`,
             `Convert ΔS⊖ = ${clean(dS / 1000)} kJ K⁻¹ mol⁻¹.`,
-            `{{T = ${dH} / ${clean(dS / 1000)} = ${roundTo((absDH * 1000) / absDS, 1)}}} ≈ **${Tstar} K**.`,
+            `{{T = ${inFrac(dH)} / ${inFrac(dS / 1000)} = ${roundTo((absDH * 1000) / absDS, 1)}}} ≈ **${Tstar} K**.`,
           ],
         };
       }

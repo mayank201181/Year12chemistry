@@ -461,7 +461,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Propan-1-ol (CH₃CH₂CH₂OH, M = 60.1 g mol⁻¹, bp 97 °C) and methoxyethane (CH₃OCH₂CH₃, M = 60.1 g mol⁻¹, bp 7 °C) are structural isomers. Why is the boiling point of propan-1-ol 90 °C higher?",
         options: [
-          "Propan-1-ol has stronger intramolecular C−O covalent bonds that absorb more heat before vapourising.",
+          "Propan-1-ol has stronger intramolecular C−O covalent bonds that absorb more heat before vaporising.",
           "Propan-1-ol forms intermolecular hydrogen bonds via its −OH group, whereas methoxyethane only has dipole–dipole and London forces.",
           "Methoxyethane is completely non-polar so it experiences only London dispersion forces, whereas propan-1-ol is polar.",
           "Propan-1-ol contains more electrons per molecule than methoxyethane, greatly increasing its London dispersion forces.",
@@ -509,7 +509,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Unbranched pentane molecules have a greater surface area of contact, giving stronger London dispersion forces than compact branched isomers.",
           "Pentane has a permanent molecular dipole along its zig-zag chain, whereas symmetrical 2,2-dimethylpropane is non-polar.",
-          "Branching in 2,2-dimethylpropane weakens its intramolecular C−C single bonds, making the liquid easier to vapourise.",
+          "Branching in 2,2-dimethylpropane weakens its intramolecular C−C single bonds, making the liquid easier to vaporise.",
           "Pentane contains more C−H bonds per molecule than 2,2-dimethylpropane, allowing weak hydrogen bonding between chains.",
         ],
         answerIndex: 0,
@@ -960,7 +960,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "bonding-triangle-polymers",
         question:
-          "Given Pauling electronegativities `Mg = 1.3` and `F = 4.0`, what are the Van Arkel–Ketelaar bonding triangle coordinates `({{χ_\"avg\"}}, {{Δχ}})` and predicted bonding type of magnesium fluoride (`MgF₂`)?",
+          "Given Pauling electronegativities `Mg = 1.3` and `F = 4.0`, what are the Van Arkel–Ketelaar bonding triangle coordinates ({{χ_\"avg\"}}, {{Δχ}}) and predicted bonding type of magnesium fluoride (`MgF₂`)?",
         options: [
           "(2.7, 2.65); polar covalent",
           "(1.35, 2.7); metallic",
@@ -1804,7 +1804,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "bonding-triangle-polymers",
         question:
-          "Using Pauling electronegativities `Cs = 0.8` and `F = 4.0`, what are the Van Arkel–Ketelaar bonding triangle coordinates `({{χ_\"avg\"}}, {{Δχ}})` and classification of caesium fluoride (`CsF`)?",
+          "Using Pauling electronegativities `Cs = 0.8` and `F = 4.0`, what are the Van Arkel–Ketelaar bonding triangle coordinates ({{χ_\"avg\"}}, {{Δχ}}) and classification of caesium fluoride (`CsF`)?",
         options: [
           "χ_avg = 3.2, Δχ = 2.4 · ionic",
           "χ_avg = 2.4, Δχ = 3.2 · ionic",
@@ -2154,7 +2154,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "bonding-triangle-polymers",
         question:
-          "Given Pauling electronegativities `Na = 0.9` and `O = 3.4`, what are the Van Arkel–Ketelaar bonding triangle coordinates `({{χ_\"avg\"}}, {{Δχ}})` and bonding classification of sodium oxide (`Na₂O`)?",
+          "Given Pauling electronegativities `Na = 0.9` and `O = 3.4`, what are the Van Arkel–Ketelaar bonding triangle coordinates ({{χ_\"avg\"}}, {{Δχ}}) and bonding classification of sodium oxide (`Na₂O`)?",
         options: [
           "χ_avg = 1.73, Δχ = 1.6 · polar covalent",
           "χ_avg = 2.50, Δχ = 2.15 · ionic",
@@ -2204,7 +2204,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "PTFE chains form extensive inter-chain hydrogen bonds between fluorine atoms, whereas poly(ethene) cannot.",
           "PTFE is a condensation polymer containing ionic C⁺−F⁻ bridges that resist thermal melting up to 327 °C.",
-          "Strong C−F bonds resist chemical attack, while much higher molar mass and electron count per repeat unit strengthen inter-chain London dispersion forces.",
+          "Strong C−F bonds resist chemical attack, while heavy, stiff, closely packed chains (held by London dispersion forces) need a higher temperature to separate.",
           "PTFE contains alternating C=C double bonds along its backbone that lock the polymer into a rigid diamond-like lattice.",
         ],
         answerIndex: 2,
@@ -2213,7 +2213,7 @@ export const mcqPapers: Paper[] = [
           "Check whether PTFE has any hydrogen atoms at all before considering hydrogen bonding!",
         ],
         explanation:
-          "PTFE has no hydrogen atoms, so hydrogen bonding is impossible! Its chemical inertness stems from very strong C−F covalent bonds shielding the C−C backbone, while its much higher electron count per repeat unit (48 e⁻ vs 16 e⁻ in poly(ethene)) creates far stronger London dispersion forces between tightly packed rigid chains, raising its melting point to 327 °C.",
+          "PTFE has no hydrogen atoms, so hydrogen bonding is impossible! Its chemical inertness stems from very strong C−F covalent bonds shielding the C−C backbone, and only London dispersion forces act between its chains. The bulky fluorine atoms make each chain heavy (48 e⁻ per repeat unit vs 16 e⁻ in poly(ethene)) and stiff, and let the chains pack closely, so they only move apart at a much higher temperature, 327 °C.",
       },
       {
         id: "s2-bonding-materials-m5-q14",
@@ -2228,7 +2228,7 @@ export const mcqPapers: Paper[] = [
           "2-Hydroxypropanoic acid (`HO−CH(CH₃)−COOH`) and `H₂O`",
           "Propanoic acid (`CH₃CH₂COOH`) and `H₂`",
           "Propene (`CH₂=CHCH₃`) and no small molecule",
-          "Propan-1,2-diol (`HOCH₂CH(OH)CH₃`) and `CO₂`",
+          "Propane-1,2-diol (`HOCH₂CH(OH)CH₃`) and `CO₂`",
         ],
         answerIndex: 0,
         hints: [
@@ -2414,7 +2414,7 @@ export const mcqPapers: Paper[] = [
           "Among the three 1+/1− halides, smaller ionic radii produce shorter inter-ionic distances and higher melting points.",
         ],
         explanation:
-          "CaO contains doubly charged Ca²⁺ and O²⁻ ions, giving by far the highest lattice enthalpy and melting point (2572 °C). Among the singly charged alkali halides, shrinking ionic radius increases electrostatic attraction from KCl at 770 °C to NaCl at 801 °C to NaF at 993 °C, giving KCl < NaCl < NaF < CaO. Reversing the halide order mistakes larger molar mass for stronger ionic bonding.",
+          "CaO contains doubly charged Ca²⁺ and O²⁻ ions, giving by far the highest lattice enthalpy and melting point (2613 °C). Among the singly charged alkali halides, shrinking ionic radius increases electrostatic attraction from KCl at 770 °C to NaCl at 801 °C to NaF at 993 °C, giving KCl < NaCl < NaF < CaO. Reversing the halide order mistakes larger molar mass for stronger ionic bonding.",
       },
       {
         id: "s2-bonding-materials-m5-q23",
@@ -2979,11 +2979,11 @@ export const mcqPapers: Paper[] = [
         id: "s2-bonding-materials-m6-q19",
         kind: "mcq",
         difficulty: "challenge",
-        level: "HL",
+        level: "SL",
         commandTerm: "Calculate",
         guideRef: "bonding-triangle-polymers",
         question:
-          "Using Pauling electronegativities `P = 2.2`, `Cl = 3.2`, `Al = 1.6`, `O = 3.4`, `Cu = 1.9`, and `Zn = 1.6`, which binary substance sits directly on the approximate ionic / polar-covalent boundary (`{{Δχ = 1.8}}`) of the Van Arkel–Ketelaar bonding triangle?",
+          "Using Pauling electronegativities `P = 2.2`, `Cl = 3.2`, `Al = 1.6`, `O = 3.4`, `Cu = 1.9`, and `Zn = 1.6`, which binary substance sits directly on the approximate ionic / polar-covalent boundary ({{Δχ = 1.8}}) of the Van Arkel–Ketelaar bonding triangle?",
         options: [
           "Phosphorus trichloride (`PCl₃`)",
           "Brass (`CuZn`)",

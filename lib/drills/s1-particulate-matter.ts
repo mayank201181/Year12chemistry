@@ -8,6 +8,23 @@ const H_PLANCK = 6.63e-34;
 const C_LIGHT = 3.0e8;
 const N_A = 6.02e23;
 
+/** 35, "Cl" → ³⁵Cl */
+function nuclide(a: number, sym: string): string {
+  return String(a).replace(/\d/g, (d) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(d)]) + sym;
+}
+
+/** For a cation, writing the empty 4s sublevel ([Ar] 3d6 4s0) is just as correct as leaving it out. */
+function withEmpty4s(sp: ConfigSpecies): string[] {
+  const plain = sp.accepts[0];
+  return [
+    ...sp.accepts,
+    `${plain} 4s0`,
+    plain.replace("] ", "] 4s0 "),
+    `${sp.condensed} 4s⁰`,
+    sp.condensed.replace("] ", "] 4s⁰ "),
+  ];
+}
+
 function safeTrap(traps: Trap[], ans: number, tol: number, wrongVal: number, feedback: string) {
   const w = clean(wrongVal);
   if (!Number.isFinite(w)) return;
@@ -221,7 +238,7 @@ export const drills: Drill[] = [
         safeTrap(traps, ar, 0.02, swapped, "Check you multiplied each isotope mass by its OWN percentage abundance!");
         safeTrap(traps, ar, 0.02, roundTo((el.m1 + el.m2) / 2, 2), "Weight each mass by its abundance instead of taking a simple unweighted average.");
         return {
-          prompt: `A sample of element **${el.sym}** contains **${num(p1)}%** of isotope **${el.m1}${el.sym}** and **${num(p2)}%** of isotope **${el.m2}${el.sym}**. Calculate its relative atomic mass ({{A_r}}) to **2 decimal places**.`,
+          prompt: `A sample of element **${el.sym}** contains **${num(p1)}%** of isotope **${nuclide(el.m1, el.sym)}** and **${num(p2)}%** of isotope **${nuclide(el.m2, el.sym)}**. Calculate its relative atomic mass ({{A_r}}) to **2 decimal places**.`,
           answer: { type: "number", value: ar, tolerance: 0.02, display: ar.toFixed(2) },
           traps,
           hint: "Compute A_r = [(m₁ × %₁) + (m₂ × %₂)] / 100.",
@@ -251,16 +268,16 @@ export const drills: Drill[] = [
         const other = askLight ? p2 : p1;
         const targetMass = askLight ? el.m1 : el.m2;
         const traps: Trap[] = [];
-        safeTrap(traps, ans, 0.2, other, `That is the percentage of the OTHER isotope — re-read carefully: the question asks for ${targetMass}${el.sym}!`);
+        safeTrap(traps, ans, 0.2, other, `That is the percentage of the OTHER isotope — re-read carefully: the question asks for ${nuclide(targetMass, el.sym)}!`);
         return {
-          prompt: `A sample of **${el.sym}** has relative atomic mass **${num(ar)}** and consists solely of **${el.m1}${el.sym}** and **${el.m2}${el.sym}**. Calculate the percentage abundance of **${targetMass}${el.sym}** to **1 decimal place**.`,
-          answer: { type: "number", value: ans, tolerance: 0.2, display: `${num(ans)}%` },
+          prompt: `A sample of **${el.sym}** has relative atomic mass **${num(ar)}** and consists solely of **${nuclide(el.m1, el.sym)}** and **${nuclide(el.m2, el.sym)}**. Calculate the percentage abundance of **${nuclide(targetMass, el.sym)}** to **1 decimal place**.`,
+          answer: { type: "number", value: ans, tolerance: 0.2, display: `${ans.toFixed(1)}%` },
           traps,
-          hint: `Let x be the fractional abundance of ${el.m1}${el.sym} and (1 − x) that of ${el.m2}${el.sym}, then solve ${el.m1}x + ${el.m2}(1 − x) = ${num(ar)}.`,
+          hint: `Let x be the fractional abundance of ${nuclide(el.m1, el.sym)} and (1 − x) that of ${nuclide(el.m2, el.sym)}, then solve ${el.m1}x + ${el.m2}(1 − x) = ${num(ar)}.`,
           solution: [
-            `Let {{x}} = fraction of ${el.m1}${el.sym}: {{${el.m1}x + ${el.m2}(1 - x) = ${num(ar)}}}.`,
-            `{{${el.m2} - 2x = ${num(ar)}}} → {{x = ${num(roundTo(p1 / 100, 4))}}} (${num(p1)}% ${el.m1}${el.sym}, ${num(p2)}% ${el.m2}${el.sym}).`,
-            `Percentage of **${targetMass}${el.sym}** = **${num(ans)}%**.`,
+            `Let {{x}} = fraction of ${nuclide(el.m1, el.sym)}: {{${el.m1}x + ${el.m2}(1 - x) = ${num(ar)}}}.`,
+            `{{${el.m2} - 2x = ${num(ar)}}} → {{x = ${num(roundTo(p1 / 100, 4))}}} (${num(p1)}% ${nuclide(el.m1, el.sym)}, ${num(p2)}% ${nuclide(el.m2, el.sym)}).`,
+            `Percentage of **${nuclide(targetMass, el.sym)}** = **${ans.toFixed(1)}%**.`,
           ],
         };
       }
@@ -275,14 +292,14 @@ export const drills: Drill[] = [
       const ar = roundTo(weighted / totalH, 2);
       const wrong100 = roundTo(weighted / 100, 2);
       const traps: Trap[] = [];
-      safeTrap(traps, ar, 0.02, wrong100, `The peak heights sum to ${totalH}, not 100 — divide by ${totalH}!`);
+      safeTrap(traps, ar, 0.02, wrong100, `The relative amounts sum to ${totalH}, not 100 — divide by ${totalH}!`);
       return {
-        prompt: `A mass spectrum of element X shows three isotope peaks with **relative peak heights** (not percentages): **${h1}** at m/z = ${base}, **${h2}** at m/z = ${base + 1}, and **${h3}** at m/z = ${base + 2}. Calculate {{A_r}} to **2 decimal places**.`,
+        prompt: `Element X has three isotopes, present in these **relative amounts** (not percentages): **${h1}** with mass number ${base}, **${h2}** with mass number ${base + 1}, and **${h3}** with mass number ${base + 2}. Calculate {{A_r}} to **2 decimal places**.`,
         answer: { type: "number", value: ar, tolerance: 0.02, display: ar.toFixed(2) },
         traps,
-        hint: `Sum the relative peak heights (${h1} + ${h2} + ${h3} = ${totalH}) and divide the weighted sum by that total.`,
+        hint: `Sum the relative amounts (${h1} + ${h2} + ${h3} = ${totalH}) and divide the weighted sum by that total.`,
         solution: [
-          `Total relative height = {{${h1} + ${h2} + ${h3} = ${totalH}}}.`,
+          `Total relative amount = {{${h1} + ${h2} + ${h3} = ${totalH}}}.`,
           `{{A_r = ((${base} * ${h1}) + (${base + 1} * ${h2}) + (${base + 2} * ${h3}))/${totalH} = ${weighted}/${totalH} = ${ar.toFixed(2)}}}.`,
         ],
       };
@@ -407,7 +424,7 @@ export const drills: Drill[] = [
       if (rng.bool(0.6)) {
         return {
           prompt: `Write the **condensed (noble-gas core) ground-state electron configuration** of **${sp.label}** (use plain ASCII, e.g. [Ne] 3s2 3p1).`,
-          answer: { type: "text", accept: sp.accepts, display: sp.condensed },
+          answer: { type: "text", accept: sp.q > 0 ? withEmpty4s(sp) : sp.accepts, display: sp.condensed },
           hint: "Use [He], [Ne], or [Ar] for the noble-gas core; remember Cr/Cu exceptions and remove 4s before 3d for cations.",
           solution: [
             `Total electrons = {{${sp.z} - (${sp.q}) = ${sp.z - sp.q}}}.`,
@@ -587,7 +604,7 @@ export const drills: Drill[] = [
         const traps: Trap[] = [];
         safeTrap(traps, mAns, 0.5, roundTo(mAns / 1000, 3), "Convert cm³ to dm³ (÷ 1000) when pressure is in kPa!");
         return {
-          prompt: `A **${mass.toFixed(3)} g** sample of a volatile liquid vaporizes completely to occupy **${vCm3} cm³** at **${tC} °C** (use {{T(K) = t(°C) + 273}}) and **${pKpa} kPa** ({{R = 8.31}} J K⁻¹ mol⁻¹). Calculate its molar mass in **g mol⁻¹** to **1 decimal place**.`,
+          prompt: `A **${mass.toFixed(3)} g** sample of an unknown gas occupies **${vCm3} cm³** at **${tC} °C** (use {{T(K) = t(°C) + 273}}) and **${pKpa} kPa** ({{R = 8.31}} J K⁻¹ mol⁻¹). Calculate its molar mass in **g mol⁻¹** to **1 decimal place**.`,
           answer: { type: "number", value: mAns, tolerance: 0.6, display: `${mAns.toFixed(1)} g mol⁻¹` },
           traps,
           hint: "Convert V to dm³ (÷ 1000) and T to kelvin (+ 273), then compute M = (mRT) / (pV).",
