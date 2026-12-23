@@ -3,7 +3,7 @@ import type { Paper } from "../../types.ts";
 export const mcqPapers: Paper[] = [
   {
     id: "r2-amount-rate-extent-m1",
-    title: "Paper 1A · Set 1: Stoichiometry & Collision Kinetics (SL)",
+    title: "MCQ Set 1 · Stoichiometry & Collision Kinetics (SL)",
     level: "SL",
     questions: [
       {
@@ -444,7 +444,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "r2-amount-rate-extent-m2",
-    title: "Paper 1A · Set 2: Equilibrium, Titrations & Kinetics (SL)",
+    title: "MCQ Set 2 · Equilibrium, Titrations & Kinetics (SL)",
     level: "SL",
     questions: [
       {
@@ -898,7 +898,7 @@ export const mcqPapers: Paper[] = [
   },
   {
     id: "r2-amount-rate-extent-m3",
-    title: "Paper 1A · Set 3: HL Kinetics, Arrhenius, ICE & ΔG⊖–K",
+    title: "MCQ Set 3 · HL Kinetics, Arrhenius, ICE & ΔG⊖–K",
     level: "HL",
     questions: [
       {

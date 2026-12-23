@@ -255,7 +255,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "r1-energetics-spontaneity-p1",
-      title: "Practice Paper 1 · Calorimetry, Hess's Law & Fuels (SL & HL Structured)",
+      title: "Written Set 1 · Calorimetry, Hess's Law & Fuels (SL & HL Structured)",
       level: "SL",
       questions: [
         {
@@ -660,7 +660,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "r1-energetics-spontaneity-p2",
-      title: "Practice Paper 2 · Born–Haber Cycles, Entropy & Gibbs (HL)",
+      title: "Written Set 2 · Born–Haber Cycles, Entropy & Gibbs (HL)",
       level: "HL",
       questions: [
         {

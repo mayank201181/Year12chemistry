@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-m1",
-    title: "Paper 1A · SL Core Periodicity & Period 3 Oxides",
+    title: "MCQ Set 1 · SL Core Periodicity & Period 3 Oxides",
     level: "SL",
     questions: [
       {
@@ -544,7 +544,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-m2",
-    title: "Paper 1A · SL–HL Mixed Periodicity & Complexes",
+    title: "MCQ Set 2 · SL–HL Mixed Periodicity & Complexes",
     level: "HL",
     questions: [
       {
@@ -1036,7 +1036,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-1-periodicity-m3",
-    title: "Paper 1A · HL Transition Elements & Crystal Field Theory",
+    title: "MCQ Set 3 · HL Transition Elements & Crystal Field Theory",
     level: "HL",
     questions: [
       {

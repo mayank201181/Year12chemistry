@@ -543,7 +543,7 @@ const cellPotentialFaradayDrill: Drill = {
       if (tier === 1) {
         return {
           prompt: `Given E⊖(${a.label}) = ${fmtSignedV(a.e0)} and E⊖(${b.label}) = ${fmtSignedV(b.e0)}, calculate the standard cell potential E⊖_cell (in V) for the spontaneous voltaic cell combining these half-cells. Give your answer to 2 decimal places.`,
-          answer: { type: "number", value: eCell, tolerance: 0.01, display: `${eCell.toFixed(2)} V` },
+          answer: { type: "number", value: eCell, tolerance: 0.005, display: `${eCell.toFixed(2)} V` },
           hint: "The more positive E⊖ half-cell is the cathode; compute E⊖_cell = E⊖_cathode − E⊖_anode (never multiply E⊖!).",
           solution: [
             `Cathode (higher E⊖): ${cat.label} (${fmtSignedV(cat.e0)}); Anode (lower E⊖): ${an.label} (${fmtSignedV(an.e0)}).`,
@@ -592,7 +592,7 @@ const cellPotentialFaradayDrill: Drill = {
       : undefined;
 
     return {
-      prompt: `A steady current of ${current.toFixed(1)} A is passed through an electrolyte containing ${metal.ion} ions for ${mins} minutes. Calculate the mass (in g) of ${metal.name} (${metal.symbol}) deposited at the cathode (M(${metal.symbol}) = ${metal.M.toFixed(2)} g mol⁻¹, F = 96 500 C mol⁻¹). Give your answer to 2 decimal places.`,
+      prompt: `*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* a steady current of ${current.toFixed(1)} A is passed through an electrolyte containing ${metal.ion} ions for ${mins} minutes. Calculate the mass (in g) of ${metal.name} (${metal.symbol}) deposited at the cathode (M(${metal.symbol}) = ${metal.M.toFixed(2)} g mol⁻¹, F = 96 500 C mol⁻¹). Give your answer to 2 decimal places.`,
       answer: { type: "number", value: mass, tolerance: tol, display: `${fmtDp(mass, 2)} g` },
       traps,
       hint: `Convert ${mins} min to seconds, find Q = I × t, divide by 96 500 to get n(e⁻), divide by z = ${metal.z}, then multiply by ${metal.M.toFixed(2)}.`,

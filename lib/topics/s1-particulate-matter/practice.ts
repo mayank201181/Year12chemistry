@@ -236,7 +236,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "s1-particulate-matter-p1",
-      title: "Paper 2 · Set 1 — SL Particulate Matter, Spectra & Stoichiometry",
+      title: "Written Set 1 · SL Particulate Matter, Spectra & Stoichiometry",
       level: "SL",
       questions: [
         {
@@ -686,7 +686,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "s1-particulate-matter-p2",
-      title: "Paper 2 · Set 2 — HL Ionization Energies, Spectra & Multi-Step Mole Problems",
+      title: "Written Set 2 · HL Ionization Energies, Spectra & Multi-Step Mole Problems",
       level: "HL",
       questions: [
         {

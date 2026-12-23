@@ -220,7 +220,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "s3-1-periodicity-p1",
-      title: "Structured Practice Paper 1 · SL Periodicity, Groups & Oxides",
+      title: "Written Set 1 · SL Periodicity, Groups & Oxides",
       level: "SL",
       questions: [
         {
@@ -706,7 +706,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "s3-1-periodicity-p2",
-      title: "Structured Practice Paper 2 · HL Transition Metals & Crystal Field",
+      title: "Written Set 2 · HL Transition Metals & Crystal Field",
       level: "HL",
       questions: [
         {

@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-m1",
-    title: "Paper 1A · Set 1 — Foundations, Isotopes & Electron Shells",
+    title: "MCQ Set 1 · Foundations, Isotopes & Electron Shells",
     level: "SL",
     questions: [
       {
@@ -549,7 +549,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-m2",
-    title: "Paper 1A · Set 2 — The Mole, Solutions & Ideal Gases",
+    title: "MCQ Set 2 · The Mole, Solutions & Ideal Gases",
     level: "SL",
     questions: [
       {
@@ -1076,7 +1076,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s1-particulate-matter-m3",
-    title: "Paper 1A · Set 3 — HL Extensions, Spectra & Integrated Problems",
+    title: "MCQ Set 3 · HL Extensions, Spectra & Integrated Problems",
     level: "HL",
     questions: [
       {

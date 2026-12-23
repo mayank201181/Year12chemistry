@@ -277,7 +277,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "r3-2-organic-mechanisms-p1",
-      title: "Practice Paper 1: Free-Radical Substitution, Nucleophiles & Core Reactions",
+      title: "Written Set 1 · Free-Radical Substitution, Nucleophiles & Core Reactions",
       questions: [
         {
           id: "r3-2-organic-mechanisms-p1-q01",
@@ -713,7 +713,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "r3-2-organic-mechanisms-p2",
-      title: "Practice Paper 2: SN1/SN2, Markovnikov, Benzene & Retrosynthesis [HL]",
+      title: "Written Set 2 · SN1/SN2, Markovnikov, Benzene & Retrosynthesis [HL]",
       level: "HL",
       questions: [
         {

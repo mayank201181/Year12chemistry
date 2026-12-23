@@ -449,7 +449,7 @@ export const drills: Drill[] = [
       const dHSol = dHLat + hydM + 2 * hydX;
       return {
         prompt: `Calculate \`ΔH_sol⊖\` (in **kJ mol⁻¹**, include sign) for \`${M}${X}₂(s)\` given \`ΔH_lat⊖ = +${dHLat}\` (IB endothermic convention), \`ΔH_hyd⊖(${M}²⁺) = ${signedNum(hydM)}\`, and \`ΔH_hyd⊖(${X}⁻) = ${signedNum(hydX)}\` (practice values in \`kJ mol⁻¹\`, not Data Booklet data).`,
-        answer: { type: "number", value: dHSol, tolerance: 1, display: `${signedNum(dHSol)} kJ mol⁻¹` },
+        answer: { type: "number", value: dHSol, tolerance: 0.5, display: `${signedNum(dHSol)} kJ mol⁻¹` },
         hint: `Remember there are TWO ${X}⁻ ions per mole of ${M}${X}₂: ΔH_sol⊖ = ΔH_lat⊖ + ΔH_hyd⊖(${M}²⁺) + 2·ΔH_hyd⊖(${X}⁻).`,
         traps: safeTraps(dHSol, 1, [
           { value: dHLat + hydM + hydX, feedback: `Multiply ΔH_hyd⊖(${X}⁻) by 2 because 1 mol of ${M}${X}₂ releases 2 mol of ${X}⁻ ions!` },

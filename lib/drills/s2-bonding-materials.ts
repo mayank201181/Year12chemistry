@@ -114,7 +114,7 @@ interface TriangleSpecies {
   region: "ionic" | "metallic" | "polar covalent" | "non-polar covalent";
 }
 
-// 48 unambiguous substances well inside their IB Section 17 bonding-triangle regions
+// 47 unambiguous substances well inside their IB Section 17 bonding-triangle regions
 const TRIANGLE_SPECIES: readonly TriangleSpecies[] = [
   // Ionic (Δχ >= 2.1)
   { label: "CsF", elemA: "Cs", chiA: 0.8, elemB: "F", chiB: 4.0, region: "ionic" },
@@ -133,7 +133,6 @@ const TRIANGLE_SPECIES: readonly TriangleSpecies[] = [
   { label: "KBr", elemA: "K", chiA: 0.8, elemB: "Br", chiB: 3.0, region: "ionic" },
   // Metallic (low χ_avg <= 1.95, low Δχ <= 0.5)
   { label: "CuZn (brass)", elemA: "Cu", chiA: 1.9, elemB: "Zn", chiB: 1.6, region: "metallic" },
-  { label: "CuSn (bronze)", elemA: "Cu", chiA: 1.9, elemB: "Sn", chiB: 2.0, region: "metallic" },
   { label: "FeCr (chromium steel)", elemA: "Fe", chiA: 1.8, elemB: "Cr", chiB: 1.7, region: "metallic" },
   { label: "NaK alloy", elemA: "Na", chiA: 0.9, elemB: "K", chiB: 0.8, region: "metallic" },
   { label: "MgAl (magnalium)", elemA: "Mg", chiA: 1.3, elemB: "Al", chiB: 1.6, region: "metallic" },

@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s2-bonding-materials-m1",
-    title: "Paper 1A · Set 1: Ionic, Metallic & Covalent Core (SL)",
+    title: "MCQ Set 1 · Ionic, Metallic & Covalent Core (SL)",
     level: "SL",
     questions: [
       {
@@ -448,7 +448,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s2-bonding-materials-m2",
-    title: "Paper 1A · Set 2: VSEPR, IMFs, Bonding Triangle & Polymers (SL & HL)",
+    title: "MCQ Set 2 · VSEPR, IMFs, Bonding Triangle & Polymers (SL & HL)",
     level: "SL",
     questions: [
       {
@@ -1007,7 +1007,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s2-bonding-materials-m3",
-    title: "Paper 1A · Set 3: Expanded Octets, Resonance & Hybridization (HL)",
+    title: "MCQ Set 3 · Expanded Octets, Resonance & Hybridization (HL)",
     level: "HL",
     questions: [
       {

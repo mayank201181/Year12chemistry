@@ -240,7 +240,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "r3-1-proton-electron-transfer-p1",
-      title: "Paper 2 · Set 1: Proton Transfer, Buffers & Titration Curves (SL/HL)",
+      title: "Written Set 1 · Proton Transfer, Buffers & Titration Curves (SL/HL)",
       level: "HL",
       questions: [
         {
@@ -625,13 +625,13 @@ export const practice: TopicPractice = {
           guideRef: "weak-acids-buffers-titrations-hl",
           marks: 6,
           question:
-            "Describe the four key features of the titration curve obtained when 25.0 cm³ of 0.100 mol dm⁻³ CH₃COOH (`pK_a = 4.76`) is titrated with 0.100 mol dm⁻³ NaOH(aq), and justify why phenolphthalein (range 8.3–10.0) is suitable whereas methyl orange (range 3.1–4.4) is not.",
+            "Describe the four key features of the titration curve obtained when 25.0 cm³ of 0.100 mol dm⁻³ CH₃COOH (`pK_a = 4.76`) is titrated with 0.100 mol dm⁻³ NaOH(aq), and justify why phenolphthalein (range 8.0–10.0) is suitable whereas methyl orange (range 3.1–4.4) is not.",
           hints: [
             "Walk left-to-right along the curve: initial pH (~2.9), gradual buffer region + half-equivalence landmark at 12.5 cm³, equivalence point at 25.0 cm³ (why pH > 7?), and excess base plateau.",
             "Compare each indicator's colour-change range against the vertical inflection (~pH 7–10.5).",
           ],
           modelAnswer:
-            "First, the curve starts around pH 2.9 (higher than strong HCl because ethanoic acid only dissociates partially). Second, between roughly 5 and 20 cm³ of NaOH, the slope flattens across the buffer region, passing through the half-equivalence point at 12.5 cm³ where [CH₃COOH] = [CH₃COO⁻] and pH = pK_a = 4.76. Third, a sharp vertical inflection occurs at the equivalence volume of 25.0 cm³ spanning roughly pH 7 to 10.5, with an alkaline equivalence pH (~8.7) caused by ethanoate hydrolysis (CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻). Fourth, beyond equivalence the pH levels off asymptotically near 13 as excess strong base dominates. Phenolphthalein (8.3–10.0) is suitable because its entire transition interval falls within the steep vertical jump, giving a sharp end-point, whereas methyl orange (3.1–4.4) changes colour gradually inside the acidic buffer zone well before equivalence.",
+            "First, the curve starts around pH 2.9 (higher than strong HCl because ethanoic acid only dissociates partially). Second, between roughly 5 and 20 cm³ of NaOH, the slope flattens across the buffer region, passing through the half-equivalence point at 12.5 cm³ where [CH₃COOH] = [CH₃COO⁻] and pH = pK_a = 4.76. Third, a sharp vertical inflection occurs at the equivalence volume of 25.0 cm³ spanning roughly pH 7 to 10.5, with an alkaline equivalence pH (~8.7) caused by ethanoate hydrolysis (CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻). Fourth, beyond equivalence the pH levels off asymptotically near 13 as excess strong base dominates. Phenolphthalein (8.0–10.0) is suitable because its entire transition interval falls within the steep vertical jump, giving a sharp end-point, whereas methyl orange (3.1–4.4) changes colour gradually inside the acidic buffer zone well before equivalence.",
           markScheme: [{"point":"Start: the pH is about 3 (calculated 2.9). No reason is needed.","keywords":["2.9","2.88","about ph 3","around ph 3","starts at ph 3","begins at ph 3","ph of about 3","ph of around 3","ph of 3","partial","partly"]},{"point":"Buffer region: the pH rises slowly, passing the half-equivalence point (12.5 cm³), where pH = pK_a = 4.76. Naming either is enough.","keywords":["half-equivalence","half equivalence","12.5","buffer region","ph = pk_a"]},{"point":"Equivalence point (25.0 cm³): the pH is above 7 (about 8.7). The reason, CH₃COO⁻ ions reacting with water to form OH⁻, is a bonus detail.","keywords":["8.7","hydrolysis","alkaline equivalence","above 7","greater than 7","higher than 7","ph > 7"]},{"point":"After equivalence: the pH levels off near 13 (accept 12–13), as NaOH is now in excess.","keywords":["levels off","near 13","about 13","around 13","ph 13","excess strong base","excess naoh","excess oh","naoh is in excess"]},{"point":"Phenolphthalein is suitable: its range lies within the steep part of the curve.","keywords":["vertical jump","steep vertical","sharp end-point","transition interval","steep part","steep section","steep rise","steep region","within the steep"]},{"point":"Methyl orange is not suitable: it changes colour before the equivalence point.","keywords":["before equivalence","before the equivalence","buffer zone","gradually","too early","too soon"]}],
           markbands: [
             { band: "0", marks: [0, 0], descriptor: "No accurate description of titration curve landmarks or indicator choice." },
@@ -648,7 +648,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "r3-1-proton-electron-transfer-p2",
-      title: "Paper 2 · Set 2: Redox, Voltaic Cells, E⊖ & Electrolysis (SL/HL)",
+      title: "Written Set 2 · Redox, Voltaic Cells, E⊖ & Electrolysis (SL/HL)",
       level: "HL",
       questions: [
         {
@@ -902,7 +902,7 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "electrode-potentials-aqueous-electrolysis-hl",
           question:
-            "A steady current of 3.20 A passes through an aqueous nickel(II) sulfate bath (`Ni²⁺(aq)`) for 45.0 minutes. Calculate the mass of nickel metal (in g) deposited at the cathode (M(Ni) = 58.69 g mol⁻¹, F = 96 500 C mol⁻¹). Give your answer to 2 decimal places.",
+            "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* a steady current of 3.20 A passes through an aqueous nickel(II) sulfate bath (`Ni²⁺(aq)`) for 45.0 minutes. Calculate the mass of nickel metal (in g) deposited at the cathode (M(Ni) = 58.69 g mol⁻¹, F = 96 500 C mol⁻¹). Give your answer to 2 decimal places.",
           answer: { type: "number", value: 2.63, tolerance: 0.03, display: "2.63 g" },
           traps: [
             {
@@ -928,7 +928,7 @@ export const practice: TopicPractice = {
           commandTerm: "Calculate",
           guideRef: "electrode-potentials-aqueous-electrolysis-hl",
           question:
-            "How many **minutes** must a steady current of 2.00 A flow through AgNO₃(aq) to deposit 5.40 g of silver metal at the cathode (M(Ag) = 107.87 g mol⁻¹, F = 96 500 C mol⁻¹)? Give your answer to 1 decimal place.",
+            "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* how many **minutes** must a steady current of 2.00 A flow through AgNO₃(aq) to deposit 5.40 g of silver metal at the cathode (M(Ag) = 107.87 g mol⁻¹, F = 96 500 C mol⁻¹)? Give your answer to 1 decimal place.",
           answer: { type: "number", value: 40.3, tolerance: 0.3, display: "40.3 min" },
           traps: [
             {
@@ -1212,7 +1212,7 @@ export const practice: TopicPractice = {
       commandTerm: "Calculate",
       guideRef: "electrode-potentials-aqueous-electrolysis-hl",
       question:
-        "An industrial Hall–Héroult electrolytic smelter operates at a steady current of 1.50 × 10⁵ A for 2.00 hours, reducing Al³⁺ in molten cryolite–alumina to liquid aluminium. Calculate the mass of aluminium produced in **kilograms (kg)** to 3 significant figures (M(Al) = 26.98 g mol⁻¹, F = 96 500 C mol⁻¹).",
+        "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* an industrial Hall–Héroult electrolytic smelter operates at a steady current of 1.50 × 10⁵ A for 2.00 hours, reducing Al³⁺ in molten cryolite–alumina to liquid aluminium. Calculate the mass of aluminium produced in **kilograms (kg)** to 3 significant figures (M(Al) = 26.98 g mol⁻¹, F = 96 500 C mol⁻¹).",
       answer: { type: "number", value: 101, tolerance: 1, display: "101 kg" },
       hints: [
         "Convert 2.00 hours into seconds (t = 7200 s) and compute Q = I × t.",
@@ -1328,7 +1328,7 @@ export const practice: TopicPractice = {
       guideRef: "electrode-potentials-aqueous-electrolysis-hl",
       marks: 5,
       question:
-        "You are given an aqueous nitrate salt of an unknown metal M (known molar mass `M_r`) whose cation has unknown charge `z+` (`M^z+`), alongside a `CuSO₄(aq)` bath, a DC power supply, copper foil, an ammeter, a stopwatch, and an analytical balance. Design a Faraday electrolysis experiment — either single-cell or series-cell — to determine `z`, specifying measurements, calculations, and two key sources of systematic error.",
+        "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* you are given an aqueous nitrate salt of an unknown metal M (known molar mass `M_r`) whose cation has unknown charge `z+` (`M^z+`), alongside a `CuSO₄(aq)` bath, a DC power supply, copper foil, an ammeter, a stopwatch, and an analytical balance. Design a Faraday electrolysis experiment — either single-cell or series-cell — to determine `z`, specifying measurements, calculations, and two key sources of systematic error.",
       hints: [
         "Explain how to measure mass gain Δm of the clean, dried cathode alongside either constant current I & time t (Q = It) OR mass of Cu plated in a series cell.",
         "Show the explicit algebraic formula solving for z = n(e⁻) / n(M) and discuss side reactions (H₂ evolution) or poor adhesion / incomplete drying.",

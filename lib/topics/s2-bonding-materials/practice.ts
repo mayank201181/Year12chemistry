@@ -273,7 +273,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "s2-bonding-materials-p1",
-      title: "Paper 2 · Core Structured Practice (SL)",
+      title: "Written Set 1 · Core Structured Practice (SL)",
       level: "SL",
       questions: [
         {
@@ -777,7 +777,7 @@ export const practice: TopicPractice = {
     // =========================================================================
     {
       id: "s2-bonding-materials-p2",
-      title: "Paper 2 · Extended & Higher Level Practice (SL & HL)",
+      title: "Written Set 2 · Extended & Higher Level Practice (SL & HL)",
       level: "HL",
       questions: [
         {

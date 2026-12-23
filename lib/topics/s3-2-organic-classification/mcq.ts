@@ -7,7 +7,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-2-organic-classification-m1",
-    title: "Paper M1 · Homologous Series, Functional Groups & IUPAC [SL]",
+    title: "MCQ Set 1 · Homologous Series, Functional Groups & IUPAC [SL]",
     level: "SL",
     questions: [
       {
@@ -466,7 +466,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-2-organic-classification-m2",
-    title: "Paper M2 · IHD, Mass Spec, IR & Stereochemistry Bridge [SL/HL]",
+    title: "MCQ Set 2 · IHD, Mass Spec, IR & Stereochemistry Bridge [SL/HL]",
     questions: [
       {
         id: "s3-2-organic-classification-m2-q01",
@@ -1316,7 +1316,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "s3-2-organic-classification-m3",
-    title: "Paper M3 · Stereoisomerism, ¹H NMR & Combined Analysis [HL]",
+    title: "MCQ Set 3 · Stereoisomerism, ¹H NMR & Combined Analysis [HL]",
     level: "HL",
     questions: [
       {

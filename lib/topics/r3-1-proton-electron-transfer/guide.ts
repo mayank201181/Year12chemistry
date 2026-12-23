@@ -210,7 +210,7 @@ A **buffer solution** resists changes in pH upon addition of small amounts of st
 
 ### pH Titration Curves & Acid–Base Indicators
 - **Strong acid + Strong base:** Starts low (~pH 1), huge vertical jump (pH 3 → 11), equivalence at **pH = 7.00**. Both methyl orange and phenolphthalein work!
-- **Weak acid + Strong base:** Starts higher (~pH 2.9), rises gradually through the **buffer region**, passes **half-equivalence where \`pH = pK_a\`**, shows a shorter vertical jump (pH 7 → 10.5) with **equivalence pH > 7** (e.g. 8.73). Choose **phenolphthalein** (range 8.3–10.0), NOT methyl orange!
+- **Weak acid + Strong base:** Starts higher (~pH 2.9), rises gradually through the **buffer region**, passes **half-equivalence where \`pH = pK_a\`**, shows a shorter vertical jump (pH 7 → 10.5) with **equivalence pH > 7** (e.g. 8.73). Choose **phenolphthalein** (range 8.0–10.0), NOT methyl orange!
 - **Strong acid + Weak base:** Equivalence **pH < 7** (e.g. 5.28 for HCl + NH₃), vertical jump ~pH 3 → 7. Choose **methyl orange** (3.1–4.4) or **methyl red** (4.4–6.2), NOT phenolphthalein!
 - **Weak acid + Weak base:** No sharp vertical jump — **no indicator is suitable**; use a pH meter instead.
 - **Indicator theory:** An indicator is a weak acid \`HIn(aq) ⇌ H⁺(aq) + In⁻(aq)\` whose protonated (\`HIn\`) and deprotonated (\`In⁻\`) forms have distinct colours. Colour changes visibly over **\`pK_In ± 1\`**; an indicator is suitable when its entire transition range lies inside the vertical inflection of the titration curve.`,
@@ -219,7 +219,7 @@ A **buffer solution** resists changes in pH upon addition of small amounts of st
   <text x="320" y="24" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Titration Curves: Weak Acid (CH₃COOH) vs Strong Acid (HCl) + 0.10 M NaOH</text>
   <rect x="70" y="42" width="380" height="224" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
   <rect x="70" y="106" width="380" height="27" fill="#fce7f3" opacity="0.8"/>
-  <text x="444" y="123" text-anchor="end" font-size="9.5" font-weight="700" fill="#be185d">Phenolphthalein (8.3–10.0) ✓</text>
+  <text x="444" y="123" text-anchor="end" font-size="9.5" font-weight="700" fill="#be185d">Phenolphthalein (8.0–10.0) ✓</text>
   <rect x="70" y="195" width="380" height="21" fill="#ffedd5" opacity="0.8"/>
   <text x="444" y="209" text-anchor="end" font-size="9.5" font-weight="700" fill="#c2410c">Methyl orange (3.1–4.4) ✗ for weak acid</text>
   <line x1="70" y1="154" x2="450" y2="154" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
@@ -504,6 +504,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
 3. **Nature of electrodes (inert vs active):** Electrolysing \`CuSO₄(aq)\` with **inert graphite/Pt electrodes** deposits Cu at the cathode and evolves **O₂(g)** at the anode (solution fades from blue to colourless and turns acidic as H⁺ accumulates). With **active copper electrodes**, the Cu anode itself oxidises (\`Cu(s) → Cu²⁺(aq) + 2e⁻\`, \`+0.34 V\`, much easier than oxidising water at \`+1.23 V\`!), so \`[Cu²⁺]\` and blue colour stay constant — the basis of industrial **copper electrorefining**!
 
 ### Quantitative Electrolysis (Faraday's Laws)
+*Extension: the 2025 guide asks for the electrode equations of electrolysis and electroplating, not for sums with charge and mass.*
 - Total charge passed: \`Q = I × t\` (current \`I\` in amperes, time \`t\` in **seconds**!).
 - Moles of electrons transferred: \`n(e⁻) = Q / F = (I × t) / 96 500\`.
 - Moles of product formed: \`n(product) = n(e⁻) / z\`, where \`z\` is the electrons per mole of product (e.g. \`z = 1\` for Ag, \`z = 2\` for Cu/H₂/Cl₂, \`z = 3\` for Al, \`z = 4\` for O₂).
@@ -572,7 +573,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
           },
         },
         {
-          title: "Quantitative Faraday Electroplating of Copper",
+          title: "Extension: Quantitative Faraday Electroplating of Copper",
           problem:
             "A steady current of 2.50 A is passed through aqueous copper(II) sulfate, CuSO₄(aq), for 32.0 minutes. Calculate the mass of copper deposited at the cathode (M(Cu) = 63.55 g mol⁻¹, F = 96 500 C mol⁻¹).",
           steps: [
@@ -691,7 +692,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
       "In ALL electrochemical cells, oxidation happens at the anode and reduction happens at the cathode (An Ox, Red Cat).",
       "In a voltaic cell, electrons flow through the external wire from anode (−) to cathode (+), while ions flow through the salt bridge (anions to anode, cations to cathode).",
       "[HL] E⊖_cell = E⊖_cathode − E⊖_anode (never multiply E⊖!); ΔG⊖ = −nFE⊖_cell (divide J mol⁻¹ by 1000 for kJ mol⁻¹).",
-      "[HL] Faraday's laws: Q = I × t (seconds!), n(e⁻) = Q / F (F = 96 500 C mol⁻¹), n(product) = n(e⁻) / z.",
+      "[HL] *Extension, not in the 2025 guide:* Faraday's laws: Q = I × t (seconds!), n(e⁻) = Q / F (F = 96 500 C mol⁻¹), n(product) = n(e⁻) / z.",
     ],
     misconceptions: [
       {
@@ -827,7 +828,7 @@ In aqueous solutions, water itself can be reduced at the cathode (\`2H₂O + 2e�
       { name: "Winkler BOD stoichiometry", formula: "n(O₂) = {{1/4}} n(S₂O₃²⁻)", note: "Extension, not named in the 2025 guide. BOD = [O₂]_day 0 − [O₂]_day 5 (mg dm⁻³)", level: "SL" },
       { name: "Standard cell potential", formula: "E⊖_cell = E⊖_cathode − E⊖_anode", note: "Intensive — never multiply E⊖ by coefficients!", level: "HL" },
       { name: "Gibbs free energy & cell potential", formula: "ΔG⊖ = −n F E⊖_cell", note: "F = 96 500 C mol⁻¹; ÷1000 for kJ mol⁻¹", level: "HL" },
-      { name: "Faraday's laws of electrolysis", formula: "Q = I t   ;   n(e⁻) = {{Q / F}}   ;   n(M) = {{n(e^-) / z}}", note: "t MUST be in seconds; z = ion charge", level: "HL" },
+      { name: "Faraday's laws of electrolysis", formula: "Q = I t   ;   n(e⁻) = {{Q / F}}   ;   n(M) = {{n(e^-) / z}}", note: "Extension, not in the 2025 guide. t MUST be in seconds; z = ion charge", level: "HL" },
     ],
   },
 };

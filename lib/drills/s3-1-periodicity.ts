@@ -1,5 +1,5 @@
 import type { Drill, DrillItem, Rng } from "./types.ts";
-import { clean, num, roundTo } from "./helpers.ts";
+import { clean, num, roundTo, withSigFigs } from "./helpers.ts";
 import type { Trap } from "../types.ts";
 
 // IB Data Booklet constants (FA 2025)
@@ -675,7 +675,7 @@ const dSplittingColourDrill: Drill = {
 
 export const drills: Drill[] = [
   oxidationStatesDrill,
-  periodicTrendsOxidesDrill,
+  { ...periodicTrendsOxidesDrill, generate: (rng, tier) => withSigFigs(periodicTrendsOxidesDrill.generate(rng, tier)) },
   complexIonsDrill,
   dSplittingColourDrill,
 ];

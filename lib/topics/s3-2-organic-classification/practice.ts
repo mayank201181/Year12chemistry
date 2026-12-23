@@ -251,7 +251,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "s3-2-organic-classification-p1",
-      title: "Practice Paper 1 · Functional Groups, IUPAC, IHD, MS & IR [SL/HL]",
+      title: "Written Set 1 · Functional Groups, IUPAC, IHD, MS & IR [SL/HL]",
       level: "SL",
       questions: [
         {
@@ -744,7 +744,7 @@ export const practice: TopicPractice = {
     // -------------------------------------------------------------------------
     {
       id: "s3-2-organic-classification-p2",
-      title: "Practice Paper 2 · Stereoisomerism, ¹H NMR & Combined Analysis [HL]",
+      title: "Written Set 2 · Stereoisomerism, ¹H NMR & Combined Analysis [HL]",
       level: "HL",
       questions: [
         {

@@ -256,7 +256,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "r2-amount-rate-extent-p1",
-      title: "Paper 2 · Core Stoichiometry, Kinetics & Equilibrium (SL)",
+      title: "Written Set 1 · Core Stoichiometry, Kinetics & Equilibrium (SL)",
       level: "SL",
       questions: [
         {
@@ -706,7 +706,7 @@ export const practice: TopicPractice = {
     },
     {
       id: "r2-amount-rate-extent-p2",
-      title: "Paper 2 · HL Rate Laws, Arrhenius, ICE Tables & ΔG⊖–K",
+      title: "Written Set 2 · HL Rate Laws, Arrhenius, ICE Tables & ΔG⊖–K",
       level: "HL",
       questions: [
         {

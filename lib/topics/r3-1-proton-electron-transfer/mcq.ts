@@ -6,7 +6,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-m1",
-    title: "Paper 1A · Set 1: Acids, Bases & Redox Core (SL/HL)",
+    title: "MCQ Set 1 · Acids, Bases & Redox Core (SL/HL)",
     level: "SL",
     questions: [
       {
@@ -560,7 +560,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-m2",
-    title: "Paper 1A · Set 2: Buffers, Titrations & Electrode Potentials (SL/HL)",
+    title: "MCQ Set 2 · Buffers, Titrations & Electrode Potentials (SL/HL)",
     level: "HL",
     questions: [
       {
@@ -632,7 +632,7 @@ export const mcqPapers: Paper[] = [
         question:
           "A 25.0 cm³ sample of 0.10 mol dm⁻³ NH₃(aq) is titrated with 0.10 mol dm⁻³ HCl(aq). Which indicator is most suitable to detect the equivalence point?",
         options: [
-          "Phenolphthalein (transition range pH 8.3–10.0)",
+          "Phenolphthalein (transition range pH 8.0–10.0)",
           "Phenol red (transition range pH 6.8–8.4)",
           "Methyl red (transition range pH 4.4–6.2)",
           "No indicator can detect a strong acid + weak base equivalence point",
@@ -845,7 +845,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "electrode-potentials-aqueous-electrolysis-hl",
         question:
-          "A steady current of 1.93 A passes through CuSO₄(aq) for 1000 s. What mass of copper deposits at the cathode (M(Cu) = 63.55 g mol⁻¹, F = 96 500 C mol⁻¹)?",
+          "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* a steady current of 1.93 A passes through CuSO₄(aq) for 1000 s. What mass of copper deposits at the cathode (M(Cu) = 63.55 g mol⁻¹, F = 96 500 C mol⁻¹)?",
         options: ["1.27 g", "2.54 g", "0.318 g", "0.636 g"],
         answerIndex: 3,
         hints: [
@@ -996,7 +996,7 @@ export const mcqPapers: Paper[] = [
   // ===========================================================================
   {
     id: "r3-1-proton-electron-transfer-m3",
-    title: "Paper 1A · Set 3: Mixed IB Diploma Exam Challenge (SL/HL)",
+    title: "MCQ Set 3 · Mixed IB Diploma Exam Challenge (SL/HL)",
     level: "HL",
     questions: [
       {
@@ -1432,7 +1432,7 @@ export const mcqPapers: Paper[] = [
           "An indicator requires its entire transition range to fit inside a steep vertical inflection.",
         ],
         explanation:
-          "Strong HCl + strong NaOH produces a huge vertical jump (pH 3 → 11), which encompasses both methyl orange (3.1–4.4) and phenolphthalein (8.3–10.0). By contrast, weak CH₃COOH + weak NH₃ has no sharp vertical inflection, so neither indicator gives a clear end-point (a pH meter must be used instead). Students often assume methyl orange fails for strong+strong because its range does not bracket pH 7.00.",
+          "Strong HCl + strong NaOH produces a huge vertical jump (pH 3 → 11), which encompasses both methyl orange (3.1–4.4) and phenolphthalein (8.0–10.0). By contrast, weak CH₃COOH + weak NH₃ has no sharp vertical inflection, so neither indicator gives a clear end-point (a pH meter must be used instead). Students often assume methyl orange fails for strong+strong because its range does not bracket pH 7.00.",
       },
     ],
   },
@@ -2266,7 +2266,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "electrode-potentials-aqueous-electrolysis-hl",
         question:
-          "What steady electric current is required to deposit `3.24 g` of silver metal from `AgNO₃(aq)` onto a cathode in `10.0 minutes` (`M(Ag) = 107.87 g mol⁻¹`, `F = 96 500 C mol⁻¹`)?",
+          "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* what steady electric current is required to deposit `3.24 g` of silver metal from `AgNO₃(aq)` onto a cathode in `10.0 minutes` (`M(Ag) = 107.87 g mol⁻¹`, `F = 96 500 C mol⁻¹`)?",
         options: ["2.42 A", "4.83 A", "9.66 A", "290 A"],
         answerIndex: 1,
         hints: [
@@ -2284,7 +2284,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Calculate",
         guideRef: "electrode-potentials-aqueous-electrolysis-hl",
         question:
-          "A steady current of `9.65 A` passes through dilute `H₂SO₄(aq)` with inert platinum electrodes for `10.0 minutes`. What volume of `H₂(g)` is evolved at the cathode at STP (`22.7 dm³ mol⁻¹`, `F = 96 500 C mol⁻¹`)?",
+          "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* a steady current of `9.65 A` passes through dilute `H₂SO₄(aq)` with inert platinum electrodes for `10.0 minutes`. What volume of `H₂(g)` is evolved at the cathode at STP (`22.7 dm³ mol⁻¹`, `F = 96 500 C mol⁻¹`)?",
         options: ["0.681 dm³", "1.36 dm³", "0.341 dm³", "0.0114 dm³"],
         answerIndex: 0,
         hints: [
@@ -2719,7 +2719,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Deduce",
         guideRef: "electrode-potentials-aqueous-electrolysis-hl",
         question:
-          "During electroplating of chromium from aqueous `Cr³⁺(aq)`, the steady electric current is **doubled** while the electrolysis duration is cut to **one-third**. By what factor does the mass of chromium deposited change?",
+          "*Extension (electrolysis sums with charge and mass are not in the 2025 guide):* during electroplating of chromium from aqueous `Cr³⁺(aq)`, the steady electric current is **doubled** while the electrolysis duration is cut to **one-third**. By what factor does the mass of chromium deposited change?",
         options: [
           "It increases by a factor of 6",
           "It decreases to one-sixth of the original mass",

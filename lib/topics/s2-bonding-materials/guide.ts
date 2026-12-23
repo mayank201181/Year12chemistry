@@ -601,20 +601,20 @@ export const guide: TopicGuide = {
         '<rect x="385" y="5" width="250" height="242" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>' +
         '<text x="190" y="24" font-size="12.5" font-weight="800" text-anchor="middle" fill="#1e293b">Van Arkel–Ketelaar Bonding Triangle</text>' +
         '<polygon points="62,208 338,208 200,48" fill="#eff6ff" stroke="#334155" stroke-width="1.8"/>' +
-        '<polygon points="200,48 140,118 260,118" fill="#ede9fe" fill-opacity="0.85"/>' +
-        '<polygon points="62,208 175,208 136,155 107,155" fill="#fef3c7" fill-opacity="0.9"/>' +
-        '<polygon points="175,208 338,208 316,183 157,183" fill="#d1fae5" fill-opacity="0.9"/>' +
-        '<line x1="140" y1="118" x2="260" y2="118" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 3"/>' +
-        '<line x1="175" y1="208" x2="136" y2="155" stroke="#d97706" stroke-width="1.3" stroke-dasharray="4 3"/>' +
-        '<line x1="157" y1="183" x2="316" y2="183" stroke="#059669" stroke-width="1.3" stroke-dasharray="4 3"/>' +
-        '<text x="200" y="96" font-size="11" font-weight="800" text-anchor="middle" fill="#6d28d9">IONIC</text>' +
-        '<text x="116" y="192" font-size="10.5" font-weight="800" text-anchor="middle" fill="#b45309">METALLIC</text>' +
-        '<text x="218" y="168" font-size="10" font-weight="800" text-anchor="middle" fill="#1d4ed8">POLAR COVALENT</text>' +
+        '<polygon points="200,48 113.7,148 142.2,187 232.8,86.5" fill="#ede9fe" fill-opacity="0.85"/>' +
+        '<polygon points="62,208 157.7,208 113.7,148" fill="#fef3c7" fill-opacity="0.9"/>' +
+        '<polygon points="157.7,208 338,208 319.9,187 142.2,187" fill="#d1fae5" fill-opacity="0.9"/>' +
+        '<line x1="142.2" y1="187" x2="232.8" y2="86.5" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="4 3"/>' +
+        '<line x1="157.7" y1="208" x2="113.7" y2="148" stroke="#d97706" stroke-width="1.3" stroke-dasharray="4 3"/>' +
+        '<line x1="142.2" y1="187" x2="319.9" y2="187" stroke="#059669" stroke-width="1.3" stroke-dasharray="4 3"/>' +
+        '<text x="160" y="142" font-size="11" font-weight="800" text-anchor="middle" fill="#6d28d9">IONIC</text>' +
+        '<text x="108" y="196" font-size="10" font-weight="800" text-anchor="middle" fill="#b45309">METALLIC</text>' +
+        '<text x="236" y="174" font-size="10" font-weight="800" text-anchor="middle" fill="#1d4ed8">POLAR COVALENT</text>' +
         '<text x="256" y="200" font-size="9.5" font-weight="800" text-anchor="middle" fill="#047857">COVALENT</text>' +
         '<circle cx="200" cy="48" r="4" fill="#6d28d9"/><text x="208" y="51" font-size="9" font-weight="700" fill="#1e293b">CsF (2.4, 3.2)</text>' +
         '<circle cx="170" cy="93" r="4" fill="#6d28d9"/><text x="155" y="96" font-size="9" font-weight="700" text-anchor="end" fill="#1e293b">NaCl (2.05, 2.3)</text>' +
         '<circle cx="196" cy="103" r="4" fill="#6d28d9"/><text x="203" y="106" font-size="9" font-weight="700" fill="#1e293b">MgO (2.35, 2.1)</text>' +
-        '<circle cx="200" cy="128" r="4" fill="#1d4ed8"/><text x="194" y="131" font-size="9" font-weight="700" text-anchor="end" fill="#1e293b">AlCl₃ (2.4, 1.6)</text>' +
+        '<circle cx="200" cy="128" r="4" fill="#1d4ed8"/><text x="207" y="124" font-size="9" font-weight="700" fill="#1e293b">AlCl₃ (2.4, 1.6)</text>' +
         '<circle cx="222" cy="133" r="4" fill="#1d4ed8"/><text x="222" y="148" font-size="9" font-weight="700" text-anchor="middle" fill="#1e293b">SiO₂ (2.65, 1.5)</text>' +
         '<circle cx="62" cy="208" r="4" fill="#b45309"/><text x="58" y="222" font-size="9" font-weight="700" text-anchor="middle" fill="#1e293b">Cs (0.8)</text>' +
         '<circle cx="338" cy="208" r="4" fill="#047857"/><text x="338" y="222" font-size="9" font-weight="700" text-anchor="middle" fill="#1e293b">F₂ (4.0)</text>' +

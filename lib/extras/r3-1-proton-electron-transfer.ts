@@ -123,7 +123,7 @@ export const extras: TopicExtras = {
   <text x="320" y="241" text-anchor="middle" font-size="9.5" fill="#475569">Series cells share identical n(e⁻):  z₁ × n₁ = z₂ × n₂  (e.g. 2 mol Ag : 1 mol Cu : ⅔ mol Al : ½ mol O₂)</text>
 </svg>`,
       caption:
-        "Learn these four aqueous electrolysis cases and the 4-step Faraday stoichiometry chain.",
+        "Learn these four aqueous electrolysis cases. The 4-step Faraday chain is extension: sums with charge and mass are not in the 2025 guide.",
     },
   ],
   history: {

@@ -24,7 +24,7 @@ const INDICATORS: readonly IndicatorDef[] = [
   { id: "mo", name: "Methyl orange", short: "Methyl orange", lo: 3.1, hi: 4.4, pKIn: 3.7, colorHex: "#fb923c", acidColor: "red", baseColor: "yellow" },
   { id: "mr", name: "Methyl red", short: "Methyl red", lo: 4.4, hi: 6.2, pKIn: 5.1, colorHex: "#f43f5e", acidColor: "red", baseColor: "yellow" },
   { id: "btb", name: "Bromothymol blue", short: "Bromothymol", lo: 6.0, hi: 7.6, pKIn: 7.0, colorHex: "#38bdf8", acidColor: "yellow", baseColor: "blue" },
-  { id: "phph", name: "Phenolphthalein", short: "Phenolphthalein", lo: 8.3, hi: 10.0, pKIn: 9.3, colorHex: "#ec4899", acidColor: "colourless", baseColor: "pink" },
+  { id: "phph", name: "Phenolphthalein", short: "Phenolphthalein", lo: 8.0, hi: 10.0, pKIn: 9.6, colorHex: "#ec4899", acidColor: "colourless", baseColor: "pink" },
 ];
 
 const KW = 1e-14;

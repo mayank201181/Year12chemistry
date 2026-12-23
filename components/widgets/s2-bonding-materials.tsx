@@ -623,7 +623,10 @@ function classifyBonding(avg: number, diff: number): {
   tone: "brand" | "good" | "bad" | "ink";
   summary: string;
 } {
-  if (diff >= 1.8) {
+  // Borders as printed in section 17 of the data booklet. Metallic corner: (1.91, 0) up to (1.4, 1.2).
+  const metallic = diff <= 1.2 && avg <= 1.91 - (0.51 / 1.2) * diff + 1e-9;
+  // Ionic: a slanted band down the left side; its right-hand border runs from (1.73, 0.42) to (2.78, 2.43).
+  if (!metallic && (diff >= 2.43 || (diff >= 0.42 && avg <= 1.73 + ((diff - 0.42) * 1.05) / 2.01 + 1e-9))) {
     return {
       region: "Ionic",
       tone: "bad",
@@ -631,16 +634,15 @@ function classifyBonding(avg: number, diff: number): {
         "Large Δχ drives electron transfer into a 3D lattice of cations and anions: high melting point, brittle, conducts only when molten or aqueous.",
     };
   }
-  // Same sloping border as the one drawn: (2.05, 0) to (1.9, 0.85).
-  if (diff <= 0.85 && avg <= 2.05 - (0.15 / 0.85) * diff + 1e-9) {
+  if (metallic) {
     return {
       region: "Metallic",
       tone: "brand",
       summary:
-        "Low χ_avg and low Δχ mean valence electrons delocalize freely across a cation lattice: malleable, lustrous, conducts electricity in solid and molten states. Near the covalent border (χ_avg ≈ 1.9–2.1) the model is blurred: Cu (1.9) is a metal, but Si (also 1.9) is a covalent network semiconductor.",
+        "Low χ_avg and low Δχ mean valence electrons delocalize freely across a cation lattice: malleable, lustrous, conducts electricity in solid and molten states. Near the covalent border (χ_avg ≈ 1.9) the model is blurred: Cu (1.9) is a metal, but Si (also 1.9) is a covalent network semiconductor.",
     };
   }
-  if (diff < 0.45) {
+  if (diff < 0.42) {
     return {
       region: "Non-polar Covalent",
       tone: "good",
@@ -653,7 +655,7 @@ function classifyBonding(avg: number, diff: number): {
     tone: "ink",
     summary:
       "High χ_avg and intermediate Δχ produce unequal covalent sharing (δ⁺/δ⁻ dipoles): either polar molecular liquids/gases (H₂O, HCl, Al₂Cl₆) or polar covalent networks (SiO₂)." +
-      (diff >= 1.5 && avg < 2.2 ? " This point is close to the ionic border, where the model is only approximate: Na₂S and Mg₃N₂ (both Δχ = 1.7) are ionic compounds." : ""),
+      (avg <= 1.73 + ((diff - 0.42) * 1.05) / 2.01 + 0.12 ? " This point is close to the ionic border, where the model is only approximate." : ""),
   };
 }
 
@@ -739,32 +741,31 @@ function BondingTrianglePlotter() {
               strokeWidth={1.8}
             />
 
-            {/* Ionic upper cap (Δχ >= 1.8) */}
+            {/* Ionic band down the left side (data booklet, section 17) */}
             <polygon
-              points={`${px(2.4)},${py(3.2)} ${px(1.7)},${py(1.8)} ${px(3.1)},${py(1.8)}`}
+              points={`${px(2.4)},${py(3.2)} ${px(1.4)},${py(1.2)} ${px(1.73)},${py(0.42)} ${px(2.78)},${py(2.43)}`}
               fill="#ede9fe"
               fillOpacity={0.9}
             />
 
             {/* Metallic bottom-left zone */}
             <polygon
-              points={`${px(0.8)},${py(0)} ${px(2.05)},${py(0)} ${px(1.9)},${py(0.85)} ${px(1.225)},${py(0.85)}`}
+              points={`${px(0.8)},${py(0)} ${px(1.91)},${py(0)} ${px(1.4)},${py(1.2)}`}
               fill="#fef3c7"
               fillOpacity={0.92}
             />
 
             {/* Non-polar covalent bottom-right zone */}
             <polygon
-              points={`${px(2.05)},${py(0)} ${px(4.0)},${py(0)} ${px(3.775)},${py(0.45)} ${px(1.97)},${py(0.45)}`}
+              points={`${px(1.91)},${py(0)} ${px(4.0)},${py(0)} ${px(3.79)},${py(0.42)} ${px(1.73)},${py(0.42)}`}
               fill="#d1fae5"
               fillOpacity={0.92}
             />
 
             {/* Region dividers */}
-            <line x1={px(1.7)} y1={py(1.8)} x2={px(3.1)} y2={py(1.8)} stroke="#7c3aed" strokeWidth={1.3} strokeDasharray="4 3" />
-            <line x1={px(2.05)} y1={py(0)} x2={px(1.9)} y2={py(0.85)} stroke="#d97706" strokeWidth={1.3} strokeDasharray="4 3" />
-            <line x1={px(1.225)} y1={py(0.85)} x2={px(1.9)} y2={py(0.85)} stroke="#d97706" strokeWidth={1.3} strokeDasharray="4 3" />
-            <line x1={px(1.97)} y1={py(0.45)} x2={px(3.775)} y2={py(0.45)} stroke="#059669" strokeWidth={1.3} strokeDasharray="4 3" />
+            <line x1={px(1.73)} y1={py(0.42)} x2={px(2.78)} y2={py(2.43)} stroke="#7c3aed" strokeWidth={1.3} strokeDasharray="4 3" />
+            <line x1={px(1.91)} y1={py(0)} x2={px(1.4)} y2={py(1.2)} stroke="#d97706" strokeWidth={1.3} strokeDasharray="4 3" />
+            <line x1={px(1.73)} y1={py(0.42)} x2={px(3.79)} y2={py(0.42)} stroke="#059669" strokeWidth={1.3} strokeDasharray="4 3" />
 
             {/* Re-stroke triangle outline crisply */}
             <polygon
@@ -775,13 +776,13 @@ function BondingTrianglePlotter() {
             />
 
             {/* Region labels */}
-            <text x={px(2.4)} y={py(2.35)} fontSize={11.5} fontWeight={800} textAnchor="middle" fill="#6d28d9">
+            <text x={px(2.0)} y={py(1.45)} fontSize={11.5} fontWeight={800} textAnchor="middle" fill="#6d28d9">
               IONIC
             </text>
-            <text x={px(1.42)} y={py(0.32)} fontSize={10.5} fontWeight={800} textAnchor="middle" fill="#b45309">
+            <text x={px(1.36)} y={py(0.3)} fontSize={10} fontWeight={800} textAnchor="middle" fill="#b45309">
               METALLIC
             </text>
-            <text x={px(2.58)} y={py(1.12)} fontSize={10.5} fontWeight={800} textAnchor="middle" fill="#1d4ed8">
+            <text x={px(2.74)} y={py(0.72)} fontSize={10.5} fontWeight={800} textAnchor="middle" fill="#1d4ed8">
               POLAR COVALENT
             </text>
             <text x={px(3.18)} y={py(0.16)} fontSize={9.5} fontWeight={800} textAnchor="middle" fill="#047857">
